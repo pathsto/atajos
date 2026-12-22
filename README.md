@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [Paths To](https://pathsto.org)
 
-Un atajo es un curso corto que responde una pregunta concreta. Podés leer una cápsula suelta, practicar con un caso o seguir el recorrido completo. Cada cápsula lleva 2 a 3 minutos e incluye una pregunta para contestar de memoria.
+Un atajo es un curso corto que responde una pregunta concreta. Podés leer una cápsula suelta, practicar con un caso o seguir el recorrido completo. Cada cápsula incluye una pregunta para contestar de memoria.
 
 **[Fallar bien](atajos/fallar-bien/INICIO.md)** · Borrador · ¿Cuánto puede fallar un servicio y qué podemos aprender cuando falla? Ocho cápsulas sobre Google SRE, Cloudflare, Netflix y Stripe.
 
@@ -16,13 +16,15 @@ Un atajo es un curso corto que responde una pregunta concreta. Podés leer una c
 6. Escribí la versión inglesa de cada archivo de contenido junto al original, sin traducción automática. Los `.en.md` llevan el texto completo. Los `.en.json` contienen solo textos, agrupados por id o número. Revisá las dos versiones antes de actualizar la huella `original`.
 7. Ejecutá la validación y abrí un PR a `main`. Para publicar, revisá las cápsulas, actualizá las portadas y cambiá el estado del índice a `publicado` y el de cada cápsula a `publicada`.
 
+Si agregás [lectura continua](https://github.com/pathsto/app/blob/a19d44c22afc0ba5a5301e432aeedab7cfd725ee/docs/capsulas.md#lectura-continua-por-unidad-piloto-de-atajos), poné un único `lecciones.json` junto a `capsulas.json` para ambos idiomas. Cada práctica necesita su solución en otro archivo. La validación del catálogo falla si el manifiesto es inválido o si alguna lectura, práctica o solución carece de traducción al inglés con una huella válida y al día.
+
 ## Validación local
 
 Con Node.js 24, desde la raíz del repo y con una copia de la app en una carpeta hermana, ejecutá lo siguiente.
 
 ```sh
 git clone https://github.com/pathsto/app.git ../app
-git -C ../app checkout b8ac990f4106f25ac7a8d11e0c0bddaed6975a3e
+git -C ../app checkout a19d44c22afc0ba5a5301e432aeedab7cfd725ee
 (cd ../app && npm ci --workspaces=false --omit=dev --ignore-scripts --no-audit --no-fund)
 node tools/validar.mjs ../app
 node ../app/tools/traducir.mjs atajos/fallar-bien

@@ -1,0 +1,39 @@
+{
+  "servicio": {
+    "02": {
+      "lectura": "lecciones/02/lectura.md",
+      "practica": "lecciones/02/practica.md",
+      "solucion": "lecciones/02/solucion.md"
+    },
+    "03": {
+      "lectura": "lecciones/03/lectura.md",
+      "practica": "lecciones/03/practica.md",
+      "solucion": "lecciones/03/solucion.md"
+    },
+    "04": {
+      "lectura": "lecciones/04/lectura.md",
+      "practica": "lecciones/04/practica.md",
+      "solucion": "lecciones/04/solucion.md"
+    },
+    "05": {
+      "lectura": "lecciones/05/lectura.md",
+      "practica": "lecciones/05/practica.md",
+      "solucion": "lecciones/05/solucion.md"
+    },
+    "06": {
+      "lectura": "lecciones/06/lectura.md",
+      "practica": "lecciones/06/practica.md",
+      "solucion": "lecciones/06/solucion.md"
+    },
+    "07": {
+      "lectura": "lecciones/07/lectura.md",
+      "practica": "lecciones/07/practica.md",
+      "solucion": "lecciones/07/solucion.md"
+    },
+    "08": {
+      "lectura": "lecciones/08/lectura.md",
+      "practica": "lecciones/08/practica.md",
+      "solucion": "lecciones/08/solucion.md"
+    }
+  }
+}
