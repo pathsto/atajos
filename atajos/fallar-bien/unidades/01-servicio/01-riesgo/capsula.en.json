@@ -1,0 +1,19 @@
+{
+  "original": "410674332b4c",
+  "titulo": "Is 100% worth aiming for?",
+  "fuentes": {
+    "riesgo": {
+      "para_que": "The cost of demanding perfect availability."
+    },
+    "objetivos": {
+      "para_que": "How to tell indicators, objectives and agreements apart."
+    }
+  },
+  "preguntas": {
+    "riesgo": {
+      "enunciado": "How much room does a 100% target leave for a change that might interrupt service?",
+      "explicacion": "An absolute target makes risks expensive even when the change could improve service.",
+      "respuesta_modelo": "None for downtime covered by the measure. The first outage already misses the target."
+    }
+  }
+}

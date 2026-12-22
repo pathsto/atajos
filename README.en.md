@@ -1,0 +1,33 @@
+# Paths To shortcuts
+
+[Español](README.md) · [Paths To](https://pathsto.org)
+
+A shortcut is a short course built around a specific question. Read a single lesson, practise with a case or follow the whole sequence. Each lesson takes 2–3 minutes and includes one question to answer from memory.
+
+**[Failing well](atajos/fallar-bien/INICIO.en.md)** · Draft · How much failure can a service tolerate, and what can we learn when it breaks? Eight lessons covering Google SRE, Cloudflare, Netflix and Stripe.
+
+## Add a shortcut
+
+1. Create a branch and a directory under `atajos/<id>/`. Choose a stable lowercase id with hyphens. Use [Failing well](atajos/fallar-bien/) as a model.
+2. Add a `borrador` entry to [atajos.json](atajos.json) and the title under the same id in [atajos.en.json](atajos.en.json). The directory name matches the id.
+3. Introduce the guiding question in `INICIO.md`. Set the title, version, languages, licence, review days and reading order in `capsulas.json`. The [app’s file names and schemas](https://github.com/pathsto/app/blob/main/docs/capsulas.md) let us validate each directory as a standalone course.
+4. In `unidades/01-<unit>/01-<topic>/`, write the cards in `texto.md` separated by `##` headings. Develop one idea, include practice and close with `## Takeaway {llevarte}` in English. In `capsula.json`, use the id `<unit>/01`, status `borrador`, minutes, sources and one question with an explanation. Include a sample answer for open questions.
+5. Record sources in `recursos.json` and cite them by id in each lesson. Date figures, distinguish reported findings from your proposals and label fictional cases. Leave `revisado` set to `null` until a person reviews the source.
+6. Write an English version alongside each Spanish content file without machine translation. The `.en.md` files contain the full text. The `.en.json` files contain only text fields keyed by id or number. Review both versions before updating the `original` fingerprint.
+7. Run validation and open a PR against `main`. For publication, review the lessons, update the introductions and set the index status to `publicado` and each lesson to `publicada`.
+
+## Local validation
+
+With Node.js 24, run the following from the repository root using a sibling checkout of the app.
+
+```sh
+git clone https://github.com/pathsto/app.git ../app
+git -C ../app checkout b8ac990f4106f25ac7a8d11e0c0bddaed6975a3e
+(cd ../app && npm ci --workspaces=false --omit=dev --ignore-scripts --no-audit --no-fund)
+node tools/validar.mjs ../app
+node ../app/tools/traducir.mjs atajos/fallar-bien
+```
+
+The last command reports the course fingerprints. The validator reports the new index fingerprint when the index changes. It also checks directories, source references and English coverage. GitHub Actions runs validation on every PR and on pushes to `main`.
+
+Original material is available under [CC BY-SA 4.0](LICENSE). Linked works retain their own licences. For Google’s SRE book and workbook (CC BY-NC-ND 4.0), we explain concepts in our own words and link to the originals.

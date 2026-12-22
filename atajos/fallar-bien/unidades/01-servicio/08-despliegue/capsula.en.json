@@ -1,0 +1,25 @@
+{
+  "original": "28c5e1831884",
+  "titulo": "Final exercise · The day the release failed",
+  "fuentes": {
+    "tabla": {
+      "para_que": "A reference for checking the monthly time-based calculation."
+    },
+    "informe": {
+      "para_que": "How to investigate the conditions behind a failure and agree on specific actions."
+    },
+    "claves": {
+      "para_que": "What Stripe stores for each key and how it compares parameters."
+    },
+    "caos": {
+      "para_que": "How to state a hypothesis and limit the impact of a test."
+    }
+  },
+  "preguntas": {
+    "despliegue": {
+      "enunciado": "How would you close the ticket office postmortem with the remaining allowance, an explanation of the outage and a test before releasing again?",
+      "explicacion": "The outage used 30 of 43.2 minutes. Restoring the previous version ended the incident. The test checks whether the system can reject another incomplete file and preserve the payment’s identity.",
+      "respuesta_modelo": "There are 13.2 minutes left, so the rule allows routine changes. I’d still verify the fix before releasing. The release activated an unchecked shared dependency and every copy stopped responding. In isolation I’d try an incomplete file and check that the previous version stays active and a payment retry keeps its key."
+    }
+  }
+}

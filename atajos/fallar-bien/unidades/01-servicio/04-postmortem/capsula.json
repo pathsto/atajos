@@ -1,0 +1,22 @@
+{
+  "id": "servicio/04",
+  "titulo": "Un postmortem sin buscar culpables",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "informe",
+      "para_que": "Cómo investigar las condiciones de una falla y acordar medidas concretas."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "postmortem",
+      "tipo": "abierta",
+      "enunciado": "¿Qué pregunta reemplazaría a «¿quién subió el archivo equivocado?» y qué mejora podrías verificar después?",
+      "respuesta_modelo": "¿Qué información mostraba la herramienta al confirmar? Probaría si detecta un archivo de otra función antes de publicarlo.",
+      "explicacion": "Reconstruir las condiciones de la decisión permite diseñar una barrera y comprobar que funcione."
+    }
+  ]
+}

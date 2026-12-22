@@ -1,0 +1,22 @@
+{
+  "id": "servicio/02",
+  "titulo": "SLI, SLO y SLA en una boletería",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "objetivos",
+      "para_que": "Cómo distinguir indicadores, objetivos y acuerdos."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "indicador",
+      "tipo": "abierta",
+      "enunciado": "Un contrato da crédito al cliente si la disponibilidad cae por debajo de lo pactado. ¿Qué sigla describe ese acuerdo y qué pista lo indica?",
+      "respuesta_modelo": "SLA. El contrato establece una consecuencia para el proveedor si incumple lo pactado.",
+      "explicacion": "El indicador permite medir y el objetivo fija el umbral. El acuerdo agrega qué pasa entre las partes si se cruza ese umbral."
+    }
+  ]
+}

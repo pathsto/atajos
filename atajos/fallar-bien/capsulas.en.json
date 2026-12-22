@@ -1,0 +1,36 @@
+{
+  "original": "302ad6faf2d1",
+  "titulo": "Failing well",
+  "descripcion": "How much failure can a service tolerate, and what can we learn when it breaks?",
+  "unidades": {
+    "servicio": {
+      "titulo": "Keeping a service running",
+      "capsulas": {
+        "1": {
+          "titulo": "Is 100% worth aiming for?"
+        },
+        "2": {
+          "titulo": "SLI, SLO and SLA at the ticket office"
+        },
+        "3": {
+          "titulo": "Working out an error budget"
+        },
+        "4": {
+          "titulo": "Writing a blameless postmortem"
+        },
+        "5": {
+          "titulo": "Reading Cloudflare’s postmortem"
+        },
+        "6": {
+          "titulo": "Chaos Monkey and the limits of a test"
+        },
+        "7": {
+          "titulo": "Retrying without charging twice"
+        },
+        "8": {
+          "titulo": "Final exercise · The day the release failed"
+        }
+      }
+    }
+  }
+}

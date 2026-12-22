@@ -1,0 +1,45 @@
+{
+  "original": "66b6e210122b",
+  "recursos": {
+    "riesgo": {
+      "titulo": "SRE (2016) · Embracing Risk",
+      "por_que": "The cost of demanding perfect availability."
+    },
+    "objetivos": {
+      "titulo": "SRE (2016) · Service Level Objectives",
+      "por_que": "How to tell indicators, objectives and agreements apart."
+    },
+    "tabla": {
+      "titulo": "SRE (2016) · Availability Table",
+      "por_que": "A reference for checking the monthly time-based calculation."
+    },
+    "informe": {
+      "titulo": "SRE (2016) · Postmortem Culture",
+      "por_que": "How to investigate the conditions behind a failure and agree on specific actions."
+    },
+    "politica": {
+      "titulo": "The Site Reliability Workbook (2018) · Example Error Budget Policy",
+      "por_que": "A sample policy for restricting releases when a service misses its target."
+    },
+    "cloudflare": {
+      "titulo": "Cloudflare outage on November 18, 2025",
+      "por_que": "How a faulty file reached the proxy and how the team restored service."
+    },
+    "monkey": {
+      "titulo": "The Netflix Simian Army (2011)",
+      "por_que": "Why Netflix shut down production instances."
+    },
+    "caos": {
+      "titulo": "Principles of Chaos Engineering (2019)",
+      "por_que": "How to state a hypothesis and limit the impact of a test."
+    },
+    "reintentos": {
+      "titulo": "Designing robust and predictable APIs with idempotency (2017)",
+      "por_que": "How to space out retries when a response gets lost."
+    },
+    "claves": {
+      "titulo": "Idempotent requests · API v1",
+      "por_que": "What Stripe stores for each key and how it compares parameters."
+    }
+  }
+}

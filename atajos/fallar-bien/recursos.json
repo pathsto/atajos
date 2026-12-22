@@ -1,0 +1,114 @@
+{
+  "recursos": [
+    {
+      "id": "riesgo",
+      "titulo": "SRE (2016) · Embracing Risk",
+      "autor": "Google",
+      "url": "https://sre.google/sre-book/embracing-risk/",
+      "licencia": "CC-BY-NC-ND-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "El costo de exigir disponibilidad absoluta."
+    },
+    {
+      "id": "objetivos",
+      "titulo": "SRE (2016) · Service Level Objectives",
+      "autor": "Google",
+      "url": "https://sre.google/sre-book/service-level-objectives/",
+      "licencia": "CC-BY-NC-ND-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo distinguir indicadores, objetivos y acuerdos."
+    },
+    {
+      "id": "tabla",
+      "titulo": "SRE (2016) · Availability Table",
+      "autor": "Google",
+      "url": "https://sre.google/sre-book/availability-table/",
+      "licencia": "CC-BY-NC-ND-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Referencia para comprobar el cálculo mensual por tiempo."
+    },
+    {
+      "id": "informe",
+      "titulo": "SRE (2016) · Postmortem Culture",
+      "autor": "Google",
+      "url": "https://sre.google/sre-book/postmortem-culture/",
+      "licencia": "CC-BY-NC-ND-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo investigar las condiciones de una falla y acordar medidas concretas."
+    },
+    {
+      "id": "politica",
+      "titulo": "The Site Reliability Workbook (2018) · Example Error Budget Policy",
+      "autor": "Google",
+      "url": "https://sre.google/workbook/error-budget-policy/",
+      "licencia": "CC-BY-NC-ND-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Una política para frenar cambios cuando se incumple el objetivo."
+    },
+    {
+      "id": "cloudflare",
+      "titulo": "Cloudflare outage on November 18, 2025",
+      "autor": "Cloudflare",
+      "url": "https://blog.cloudflare.com/18-november-2025-outage/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo llegó un archivo defectuoso al proxy y cómo recuperaron el servicio."
+    },
+    {
+      "id": "monkey",
+      "titulo": "The Netflix Simian Army (2011)",
+      "autor": "Netflix",
+      "url": "https://netflixtechblog.com/the-netflix-simian-army-16e57fbab116",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Por qué Netflix apagaba instancias en producción."
+    },
+    {
+      "id": "caos",
+      "titulo": "Principles of Chaos Engineering (2019)",
+      "autor": "Principles of Chaos Engineering",
+      "url": "https://principlesofchaos.org/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo definir una hipótesis y limitar el impacto de una prueba."
+    },
+    {
+      "id": "reintentos",
+      "titulo": "Designing robust and predictable APIs with idempotency (2017)",
+      "autor": "Brandur Leach, Stripe",
+      "url": "https://stripe.com/blog/idempotency",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo espaciar reintentos cuando se pierde una respuesta."
+    },
+    {
+      "id": "claves",
+      "titulo": "Idempotent requests · API v1",
+      "autor": "Stripe",
+      "url": "https://docs.stripe.com/api/idempotent_requests",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Qué guarda Stripe con cada clave y cómo compara los parámetros."
+    }
+  ]
+}

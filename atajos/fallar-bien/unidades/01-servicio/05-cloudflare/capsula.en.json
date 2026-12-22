@@ -1,0 +1,19 @@
+{
+  "original": "029de2d8fcd5",
+  "titulo": "Reading Cloudflare’s postmortem",
+  "fuentes": {
+    "cloudflare": {
+      "para_que": "How a faulty file reached the proxy and how the team restored service."
+    },
+    "informe": {
+      "para_que": "How to investigate the conditions behind a failure and agree on specific actions."
+    }
+  },
+  "preguntas": {
+    "cloudflare": {
+      "enunciado": "How did a permissions change end up affecting requests passing through Cloudflare’s proxy?",
+      "explicacion": "The change triggered the chain. The missing database filter and the handling of the oversized file explain how it spread.",
+      "respuesta_modelo": "The query returned duplicate rows. The generated file exceeded the bot module’s feature limit and the FL2 proxy failed while processing it."
+    }
+  }
+}

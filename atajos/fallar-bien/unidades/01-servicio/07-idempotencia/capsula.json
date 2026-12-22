@@ -1,0 +1,26 @@
+{
+  "id": "servicio/07",
+  "titulo": "Reintentar sin cobrar dos veces",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "claves",
+      "para_que": "Qué guarda Stripe con cada clave y cómo compara los parámetros."
+    },
+    {
+      "ref": "reintentos",
+      "para_que": "Cómo espaciar reintentos cuando se pierde una respuesta."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "idempotencia",
+      "tipo": "abierta",
+      "enunciado": "Se perdió la respuesta al crear un pago en Stripe. ¿Qué debe conservar el cliente al reintentar enseguida la misma operación?",
+      "respuesta_modelo": "Debe enviar la misma clave de idempotencia con los mismos parámetros al mismo endpoint.",
+      "explicacion": "Una clave nueva identifica otra operación. La espera entre intentos reduce la carga, pero por sí sola no evita un cobro duplicado."
+    }
+  ]
+}

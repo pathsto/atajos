@@ -1,0 +1,26 @@
+{
+  "id": "servicio/06",
+  "titulo": "Chaos Monkey y los límites de una prueba",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "monkey",
+      "para_que": "Por qué Netflix apagaba instancias en producción."
+    },
+    {
+      "ref": "caos",
+      "para_que": "Cómo definir una hipótesis y limitar el impacto de una prueba."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "caos",
+      "tipo": "abierta",
+      "enunciado": "¿Qué prepararías antes de ensayar la pérdida de una instancia en una réplica de la boletería?",
+      "respuesta_modelo": "Capacidad de reemplazo, una medición de reservas exitosas, un alcance acotado y una forma de detener la prueba y recuperar el servicio.",
+      "explicacion": "Sin una medida previa no hay comparación. Sin límites ni recuperación, una falla inducida puede afectar a más personas de las previstas."
+    }
+  ]
+}
