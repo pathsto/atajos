@@ -1,0 +1,26 @@
+{
+  "id": "servicio/05",
+  "titulo": "Cómo leer el postmortem de Cloudflare",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "cloudflare",
+      "para_que": "Cómo llegó un archivo defectuoso al proxy y cómo recuperaron el servicio."
+    },
+    {
+      "ref": "informe",
+      "para_que": "Cómo investigar las condiciones de una falla y acordar medidas concretas."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "cloudflare",
+      "tipo": "abierta",
+      "enunciado": "¿Por qué un cambio de permisos llegó a afectar solicitudes que pasaban por el proxy de Cloudflare?",
+      "respuesta_modelo": "La consulta devolvió filas repetidas. El archivo generado superó el límite de atributos del módulo de bots y el proxy FL2 falló al procesarlo.",
+      "explicacion": "El cambio disparó la cadena. La consulta sin filtro de base y el manejo del archivo excesivo explican cómo se propagó."
+    }
+  ]
+}

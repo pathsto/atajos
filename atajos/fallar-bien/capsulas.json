@@ -1,0 +1,70 @@
+{
+  "id": "fallar-bien",
+  "titulo": "Fallar bien",
+  "version": "0.1.0",
+  "descripcion": "¿Cuánto puede fallar un servicio y qué podemos aprender cuando falla?",
+  "repo": "pathsto/atajos",
+  "idiomas": [
+    "es",
+    "en"
+  ],
+  "licencia": "CC-BY-SA-4.0",
+  "repaso": [
+    1,
+    3,
+    7,
+    21
+  ],
+  "unidades": [
+    {
+      "id": "servicio",
+      "numero": 1,
+      "titulo": "Mantener un servicio en marcha",
+      "icono": "alerta",
+      "color": "coral",
+      "capsulas": [
+        {
+          "numero": 1,
+          "titulo": "¿Vale la pena pedir el 100 %?",
+          "carpeta": "01-riesgo"
+        },
+        {
+          "numero": 2,
+          "titulo": "SLI, SLO y SLA en una boletería",
+          "carpeta": "02-indicador"
+        },
+        {
+          "numero": 3,
+          "titulo": "El presupuesto de error, con números",
+          "carpeta": "03-presupuesto"
+        },
+        {
+          "numero": 4,
+          "titulo": "Un postmortem sin buscar culpables",
+          "carpeta": "04-postmortem"
+        },
+        {
+          "numero": 5,
+          "titulo": "Cómo leer el postmortem de Cloudflare",
+          "carpeta": "05-cloudflare"
+        },
+        {
+          "numero": 6,
+          "titulo": "Chaos Monkey y los límites de una prueba",
+          "carpeta": "06-caos"
+        },
+        {
+          "numero": 7,
+          "titulo": "Reintentar sin cobrar dos veces",
+          "carpeta": "07-idempotencia"
+        },
+        {
+          "numero": 8,
+          "titulo": "Práctica final · El día que falló el despliegue",
+          "carpeta": "08-despliegue",
+          "tipo": "integracion"
+        }
+      ]
+    }
+  ]
+}

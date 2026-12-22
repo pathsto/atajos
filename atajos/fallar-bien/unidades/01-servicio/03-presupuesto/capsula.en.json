@@ -1,0 +1,22 @@
+{
+  "original": "5da9eaeeae6d",
+  "titulo": "Working out an error budget",
+  "fuentes": {
+    "riesgo": {
+      "para_que": "The cost of demanding perfect availability."
+    },
+    "tabla": {
+      "para_que": "A reference for checking the monthly time-based calculation."
+    },
+    "politica": {
+      "para_que": "A sample policy for restricting releases when a service misses its target."
+    }
+  },
+  "preguntas": {
+    "presupuesto": {
+      "enunciado": "In a 30-day month with a time-based target of 99.9%, how much budget remains after 30 minutes of total downtime and no other outages?",
+      "explicacion": "The allowance is 0.1% of the 43,200 minutes in the period. Deduct what the service has already used.",
+      "respuesta_modelo": "13.2 minutes remain. Subtract the 30-minute outage from the monthly allowance of 43.2 minutes."
+    }
+  }
+}

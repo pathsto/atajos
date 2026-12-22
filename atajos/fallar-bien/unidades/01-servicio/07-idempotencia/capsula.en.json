@@ -1,0 +1,19 @@
+{
+  "original": "b82380e513e1",
+  "titulo": "Retrying without charging twice",
+  "fuentes": {
+    "claves": {
+      "para_que": "What Stripe stores for each key and how it compares parameters."
+    },
+    "reintentos": {
+      "para_que": "How to space out retries when a response gets lost."
+    }
+  },
+  "preguntas": {
+    "idempotencia": {
+      "enunciado": "The reply to a payment creation request to Stripe got lost. What should the client preserve when retrying the same operation right away?",
+      "explicacion": "A fresh key identifies another operation. Waiting between attempts reduces load but cannot by itself prevent a duplicate charge.",
+      "respuesta_modelo": "Send the same idempotency key with the same parameters to the same endpoint."
+    }
+  }
+}

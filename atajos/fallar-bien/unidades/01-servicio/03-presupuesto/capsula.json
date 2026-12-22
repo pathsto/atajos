@@ -1,0 +1,30 @@
+{
+  "id": "servicio/03",
+  "titulo": "El presupuesto de error, con números",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "riesgo",
+      "para_que": "El costo de exigir disponibilidad absoluta."
+    },
+    {
+      "ref": "tabla",
+      "para_que": "Referencia para comprobar el cálculo mensual por tiempo."
+    },
+    {
+      "ref": "politica",
+      "para_que": "Una política para frenar cambios cuando se incumple el objetivo."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "presupuesto",
+      "tipo": "abierta",
+      "enunciado": "En un mes de 30 días con un objetivo del 99,9 % por tiempo, ¿qué presupuesto queda tras 30 minutos de caída total sin otros cortes?",
+      "respuesta_modelo": "Quedan 13,2 minutos. A los 43,2 minutos del mes les resto los 30 del corte.",
+      "explicacion": "El margen es el 0,1 % de los 43.200 minutos del período. Hay que descontar lo que ya se consumió."
+    }
+  ]
+}

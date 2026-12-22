@@ -1,0 +1,26 @@
+{
+  "id": "servicio/01",
+  "titulo": "¿Vale la pena pedir el 100 %?",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "riesgo",
+      "para_que": "El costo de exigir disponibilidad absoluta."
+    },
+    {
+      "ref": "objetivos",
+      "para_que": "Cómo distinguir indicadores, objetivos y acuerdos."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "riesgo",
+      "tipo": "abierta",
+      "enunciado": "¿Qué margen deja un objetivo del 100 % para un cambio que podría interrumpir el servicio?",
+      "respuesta_modelo": "Ninguno para cortes que cuenten en la medición. El primer corte ya incumple el objetivo.",
+      "explicacion": "Un objetivo absoluto vuelve costoso asumir riesgos incluso cuando el cambio podría mejorar el servicio."
+    }
+  ]
+}

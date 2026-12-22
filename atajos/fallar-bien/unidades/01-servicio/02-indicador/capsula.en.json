@@ -1,0 +1,16 @@
+{
+  "original": "66422439ad35",
+  "titulo": "SLI, SLO and SLA at the ticket office",
+  "fuentes": {
+    "objetivos": {
+      "para_que": "How to tell indicators, objectives and agreements apart."
+    }
+  },
+  "preguntas": {
+    "indicador": {
+      "enunciado": "A contract gives customers credit if availability falls below the agreed level. Which acronym describes the agreement and what gives it away?",
+      "explicacion": "The indicator supplies a measurement and the objective sets a threshold. The agreement specifies what happens between the parties if the threshold is missed.",
+      "respuesta_modelo": "SLA. The contract spells out a consequence for the provider if it misses the agreed level."
+    }
+  }
+}

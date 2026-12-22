@@ -1,0 +1,19 @@
+{
+  "original": "33440b622967",
+  "titulo": "Chaos Monkey and the limits of a test",
+  "fuentes": {
+    "monkey": {
+      "para_que": "Why Netflix shut down production instances."
+    },
+    "caos": {
+      "para_que": "How to state a hypothesis and limit the impact of a test."
+    }
+  },
+  "preguntas": {
+    "caos": {
+      "enunciado": "What would you prepare before simulating the loss of an instance in a copy of the ticket site?",
+      "explicacion": "You need a baseline for comparison. Without limits and recovery, an induced failure may reach more people than intended.",
+      "respuesta_modelo": "Spare capacity, a measure of successful bookings, a limited scope and a way to stop the test and restore service."
+    }
+  }
+}

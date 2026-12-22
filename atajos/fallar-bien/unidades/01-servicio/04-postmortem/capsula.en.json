@@ -1,0 +1,16 @@
+{
+  "original": "085120b6be86",
+  "titulo": "Writing a blameless postmortem",
+  "fuentes": {
+    "informe": {
+      "para_que": "How to investigate the conditions behind a failure and agree on specific actions."
+    }
+  },
+  "preguntas": {
+    "postmortem": {
+      "enunciado": "What could you ask instead of “who uploaded the wrong file?” and what improvement could you verify afterwards?",
+      "explicacion": "Reconstructing the conditions of a decision helps you design a safeguard you can test.",
+      "respuesta_modelo": "What did the tool show at confirmation time? I’d check whether it catches a file for the wrong show before publication."
+    }
+  }
+}

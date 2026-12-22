@@ -1,0 +1,34 @@
+{
+  "id": "servicio/08",
+  "titulo": "Práctica final · El día que falló el despliegue",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "tabla",
+      "para_que": "Referencia para comprobar el cálculo mensual por tiempo."
+    },
+    {
+      "ref": "informe",
+      "para_que": "Cómo investigar las condiciones de una falla y acordar medidas concretas."
+    },
+    {
+      "ref": "claves",
+      "para_que": "Qué guarda Stripe con cada clave y cómo compara los parámetros."
+    },
+    {
+      "ref": "caos",
+      "para_que": "Cómo definir una hipótesis y limitar el impacto de una prueba."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "despliegue",
+      "tipo": "abierta",
+      "enunciado": "¿Cómo cerrarías el postmortem de la boletería con el margen restante, una explicación del corte y una prueba antes de volver a publicar?",
+      "respuesta_modelo": "Quedan 13,2 minutos, así que la regla no obliga a pausar. Antes de publicar verificaría la mejora. El despliegue activó una dependencia compartida sin validar y todas las copias dejaron de responder. En un entorno aislado probaría un archivo incompleto y comprobaría que sigue activa la versión anterior y que reintentar el mismo pago conserva su clave.",
+      "explicacion": "El corte consumió 30 de los 43,2 minutos. Recuperar la versión anterior resolvió el incidente. La prueba verifica si el sistema puede rechazar otro archivo incompleto y preservar la identidad del pago."
+    }
+  ]
+}
