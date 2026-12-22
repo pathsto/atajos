@@ -1,13 +1,13 @@
 ---
-original: a0bf705001d0
+original: 80dc54428c0d
 ---
 # Failing well
 
-**Draft** · Eight short lessons. Allow 2–3 minutes each, including practice.
+**Draft** · A short introduction and seven cases to practice with.
 
 How much failure can a service tolerate, and what can we learn when it breaks?
 
-Start anywhere. Read the cards, then open the question and answer from memory before checking the sample answer. The final exercise brings the cases together.
+Start with any case. Work through each case on paper before opening the solution. Then answer the question from memory. The final exercise brings the cases together.
 
 1. [Is 100% worth aiming for?](./unidades/01-servicio/01-riesgo/texto.en.md) · [Question](./unidades/01-servicio/01-riesgo/capsula.en.json)
 2. [SLI, SLO and SLA at the ticket office](./unidades/01-servicio/02-indicador/texto.en.md) · [Question](./unidades/01-servicio/02-indicador/capsula.en.json)

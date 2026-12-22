@@ -1,0 +1,3 @@
+Detendría el ensayo y cancelaría el lote pendiente. El experimental cubrió 49 turnos de 50, justo el mínimo, pero el turno 12 aparece dos veces. Las **50 hojas** ocultan un turno sin comprobante y otro duplicado. El control cumple ambas condiciones.
+
+Repondría la impresora, aislaría cualquier trabajo pendiente y volvería al estado inicial. Con un lote de recuperación de 50 identificadores nuevos, compararía los identificadores impresos con los enviados en cada réplica. Para volver al nivel inicial espero 50 coincidencias distintas, una impresión por turno y ninguna hoja de lotes anteriores. Revisaría el registro de reenvíos del turno 12 antes de atribuir la causa.

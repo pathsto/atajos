@@ -1,10 +1,10 @@
 # Fallar bien
 
-**Borrador** · Ocho cápsulas de 2 a 3 minutos cada una, con práctica.
+**Borrador** · Una introducción breve y siete casos con práctica.
 
 ¿Cuánto puede fallar un servicio y qué podemos aprender cuando falla?
 
-Podés empezar por cualquiera. Leé las tarjetas, abrí la pregunta y contestá de memoria antes de mirar la respuesta modelo. La práctica final junta los casos.
+Podés empezar por cualquier caso. Resolvé cada caso en papel antes de abrir la solución. Después contestá la pregunta de memoria. La práctica final junta los casos.
 
 1. [¿Vale la pena pedir el 100 %?](./unidades/01-servicio/01-riesgo/texto.md) · [Pregunta](./unidades/01-servicio/01-riesgo/capsula.json)
 2. [SLI, SLO y SLA en una boletería](./unidades/01-servicio/02-indicador/texto.md) · [Pregunta](./unidades/01-servicio/02-indicador/capsula.json)

@@ -2,7 +2,7 @@
 
 [Español](README.md) · [Paths To](https://pathsto.org)
 
-A shortcut is a short course built around a specific question. Read a single lesson, practise with a case or follow the whole sequence. Each lesson takes 2–3 minutes and includes one question to answer from memory.
+A shortcut is a short course built around a specific question. Read a single lesson, practise with a case or follow the whole sequence. Each lesson includes one question to answer from memory.
 
 **[Failing well](atajos/fallar-bien/INICIO.en.md)** · Draft · How much failure can a service tolerate, and what can we learn when it breaks? Eight lessons covering Google SRE, Cloudflare, Netflix and Stripe.
 
@@ -16,13 +16,15 @@ A shortcut is a short course built around a specific question. Read a single les
 6. Write an English version alongside each Spanish content file without machine translation. The `.en.md` files contain the full text. The `.en.json` files contain only text fields keyed by id or number. Review both versions before updating the `original` fingerprint.
 7. Run validation and open a PR against `main`. For publication, review the lessons, update the introductions and set the index status to `publicado` and each lesson to `publicada`.
 
+For [continuous reading](https://github.com/pathsto/app/blob/a19d44c22afc0ba5a5301e432aeedab7cfd725ee/docs/capsulas.md#lectura-continua-por-unidad-piloto-de-atajos), place a single `lecciones.json` next to `capsulas.json` for both languages. Each exercise needs a solution in a separate file. Catalogue validation fails if the manifest is invalid or if any reading, exercise or solution lacks an English translation with a valid, up-to-date fingerprint.
+
 ## Local validation
 
 With Node.js 24, run the following from the repository root using a sibling checkout of the app.
 
 ```sh
 git clone https://github.com/pathsto/app.git ../app
-git -C ../app checkout b8ac990f4106f25ac7a8d11e0c0bddaed6975a3e
+git -C ../app checkout a19d44c22afc0ba5a5301e432aeedab7cfd725ee
 (cd ../app && npm ci --workspaces=false --omit=dev --ignore-scripts --no-audit --no-fund)
 node tools/validar.mjs ../app
 node ../app/tools/traducir.mjs atajos/fallar-bien

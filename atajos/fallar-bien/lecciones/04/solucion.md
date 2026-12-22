@@ -1,0 +1,3 @@
+Hubo 12 rechazos entre 40 pedidos, un 30 %. Nueve, el **22,5 %** del total, son compatibles con el cambio de lista. Para atribuirlos cotejaría cada producto con las dos listas y el inventario de A. Los tres rechazos por saldo tienen otra explicación registrada. Los 20 éxitos posteriores a la restauración muestran recuperación en esa muestra.
+
+La pantalla hacía indistinguibles las listas y permitió cruzar sucursales. El equipo del panel puede mostrar ambas sucursales y exigir coincidencia. En una copia de A, al enviar B debe quedar disponible el menú anterior y verse el rechazo. Al enviar una lista válida de A debe poder pedirse un producto recién agregado. Guardaría ambos resultados junto al informe.
