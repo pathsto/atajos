@@ -2,7 +2,7 @@
 
 Esta lectura explica qué es un FDE, de dónde salió el puesto y qué problemas trae. Al terminar vas a poder leer un aviso de trabajo y decir qué parte de este oficio pide, y también reconocer cuándo el nombre tapa otra cosa.
 
-**Tiempo:** unos 17 minutos, más las preguntas. Lo calculamos por cantidad de palabras y todavía no lo medimos con lectores. Hay dos lugares marcados para cortar.
+**Tiempo:** unos 17 minutos de lectura. Las seis preguntas llevan entre 10 y 15 más. Son estimaciones: todavía no las medimos con lectores. Hay tres lugares marcados para cortar. Si una pregunta no te sale, volvé a la sección, cerrala y probá de nuevo antes de mirar la respuesta.
 
 **Caso ficticio.** Una empresa mantiene heladeras y cámaras de frío de comercios: carnicerías, almacenes, un par de heladerías. Usa un software de agenda para repartir las visitas entre sus técnicos. Osvaldo, el gerente de operaciones, le escribe a la empresa que le vende ese software: «Queremos una IA que optimice las rutas».
 
@@ -31,19 +31,19 @@ Una definición así no dice cómo es el puesto en cada empresa. Sirve para preg
 
 El puesto se asocia con Palantir, una empresa de software de análisis de datos que empezó vendiéndoles a organismos de inteligencia y de defensa de Estados Unidos. Su aviso de trabajo dice que fueron los pioneros del modelo. Es la empresa hablando de sí misma, aunque en este punto coinciden las fuentes de afuera que leímos.
 
-En qué año empezó es menos claro. The Pragmatic Engineer, el boletín de Gergely Orosz, lo ubica a principios de la década de 2010. Otra guía, de una empresa que vende preparación para entrevistas, dice 2009 y lo vincula con un producto que salió en 2016. First Round, un fondo de inversión, habla de «casi dos décadas». Nos quedamos con «hacia 2010» y no intentamos ser más exactos.
+En qué año empezó es menos claro. The Pragmatic Engineer, el boletín de Gergely Orosz, lo ubica a principios de la década de 2010. Otra guía, de una empresa que vende preparación para entrevistas, dice 2009 y lo vincula con dos productos, uno de los cuales salió recién en 2016. First Round, un fondo de inversión, habla de «casi dos décadas». Nos quedamos con «hacia 2010» y no intentamos ser más exactos.
 
-La razón de fondo se entiende mejor que la fecha. Un organismo de inteligencia no le explica a un proveedor cómo trabaja, no le manda sus datos y no llena una encuesta de requisitos. Para saber qué necesitaba había que estar adentro. Y una vez adentro convenía que quien miraba el problema pudiera programar la solución ahí mismo, porque cada vuelta a la oficina costaba semanas.
+Nuestra lectura de por qué surgió es esta: un organismo de inteligencia difícilmente le explique a un proveedor cómo trabaja o le mande sus datos. Para saber qué necesitaba había que estar adentro. Y una vez adentro convenía que quien miraba el problema pudiera programar la solución ahí mismo, porque cada vuelta a la oficina costaba tiempo.
 
 Palantir partió su ingeniería en dos. Al equipo de producto lo llamó «Dev» y a los que iban a los clientes, «Delta». La propia empresa lo resume así en su blog: un Dev trabaja en una capacidad para muchos clientes y un Delta trabaja en muchas capacidades para un cliente. Según Orosz, hasta 2016 hubo más FDE que ingenieros de software. Ese año salió Foundry, un producto que reunía buena parte de lo que se repetía de un cliente a otro, y muchos se pasaron a desarrollarlo.
 
-Ted Mabrey, que trabaja en Palantir, cuenta el origen con una comparación de su director. En un buen restaurante francés, el mozo es parte de la cocina: conoce los platos por dentro y, si elegís mal el vino, te lo dice. El FDE sería ese mozo. Es una linda imagen. También es la versión que la empresa prefiere contar, y deja afuera lo que se dijo durante años de ese modelo: que era una consultora con precio de software.
+Ted Mabrey, que trabaja en Palantir, cuenta el origen con una comparación de su director. En un buen restaurante francés, el mozo es parte de la cocina: conoce los platos por dentro y, si elegís mal el vino, te lo dice. El FDE sería ese mozo. Es una linda imagen. También es la versión de la empresa. El propio Mabrey cuenta que durante mucho tiempo los criticaron por trabajar así, y sostiene que la crítica estaba equivocada. Más abajo la miramos con otras fuentes.
 
 ## Por qué volvió con los modelos de lenguaje
 
-Durante la década de 2010, vender software siguió sobre todo el camino contrario: un producto igual para todos, que el cliente configura solo. El FDE parecía una rareza cara. Entre 2025 y 2026 el nombre volvió a aparecer en todos lados.
+Hay otra manera de vender software: un producto igual para todos, que el cliente configura solo. Al lado de eso, el FDE parece una rareza cara. Entre 2025 y 2026, sin embargo, el nombre empezó a aparecer en muchos avisos.
 
-Hay datos de ese crecimiento, con sus límites. Fortune publicó en septiembre de 2026, con números de Lightcast, que los avisos que piden FDE crecieron más de 1000 % entre enero y agosto frente a los mismos meses de 2025. En ese período el total de avisos de tecnología creció 13 %. Un porcentaje así suele salir de una base chica, y cuenta avisos publicados: no dice cuánta gente consiguió trabajo ni cuántos puestos ya existían con otro nombre.
+Hay datos de ese crecimiento, con sus límites. Fortune publicó en septiembre de 2026, con números de Lightcast, que los avisos que piden FDE crecieron más de 1000 % entre enero y agosto frente a los mismos meses de 2025. En ese período el total de avisos de tecnología creció 13 %. Un porcentaje así puede salir de una base chica. Además cuenta avisos publicados: no dice cuánta gente consiguió trabajo ni cuántos puestos ya existían con otro nombre.
 
 ¿Por qué ahora? Las explicaciones que encontramos coinciden en tres puntos. Son argumentos de gente del rubro, no mediciones.
 
@@ -65,9 +65,9 @@ Las empresas de modelos armaron sus propios equipos. El de OpenAI, según Orosz,
 - **11 horas al lado de alguien que trabaja.** Casi todas con Miriam, la coordinadora, que recibe los pedidos y decide qué técnico va a cada lugar. Miriam atiende el teléfono, mira la agenda y le pregunta a un técnico por radio si le quedan burletes. La agenda no tiene dónde anotar los burletes. Renata lo escribe en su cuaderno sin proponer nada.
 - **7 horas para conseguir un permiso.** Iván, el encargado de sistemas, quiso saber quién más iba a ver el historial de visitas y pidió la respuesta por escrito. Tiene razón.
 - **5 horas de mostrar y corregir.** Miriam encontró tres errores en cinco minutos. Dos eran del programa. El tercero era una regla que nadie había contado: a las carnicerías no se va los viernes.
-- **4 horas de escribir y hablar con su propia empresa.** Tomás, de producto, se enteró de que hay un segundo cliente que necesita anotar repuestos en la agenda.
+- **4 horas de escribir y hablar con su propia empresa.** Gustavo, de producto, se enteró de que hay un segundo cliente que necesita anotar repuestos en la agenda.
 
-Dos tercios del tiempo no fueron de programar. El reparto es inventado y se parece a lo que cuentan las fuentes, con diferencias grandes entre ellas. En el blog de Palantir, un empleado cuenta que pasa un par de días por semana en lo del cliente, entre reuniones, vigilar lo que ya funciona, corregir y desplegar. Otra persona aclara que lo suyo cambia de un mes a otro. Nabeel Qureshi, que trabajó ahí ocho años y se declara optimista sobre la empresa, habla de tres o cuatro días por semana. En los avisos, los viajes van de un 25 % del tiempo en Palantir y Anthropic a un máximo de 50 % en OpenAI.
+Dos tercios del tiempo no fueron de programar. El reparto es inventado y se parece a lo que cuentan las fuentes, con diferencias grandes entre ellas. En 2019, en el blog de Palantir, un empleado contaba que pasaba un par de días por semana en lo del cliente, entre reuniones, vigilar lo que ya funcionaba, corregir y desplegar. Otra persona aclaraba que lo suyo cambiaba de un mes a otro. Nabeel Qureshi, que trabajó ahí ocho años y se declara optimista sobre la empresa, habla de tres o cuatro días por semana. En los avisos, los viajes van de un 25 % del tiempo en Palantir y Anthropic a un máximo de 50 % en OpenAI.
 
 Orosz divide el trabajo de OpenAI en tres momentos: entender el problema, con unos días en lo del cliente; acordar con sus usuarios cómo se va a juzgar si anda; y entregar. En ese orden, el criterio de éxito aparece antes que el producto terminado. Vas a volver a encontrarlo en todas las lecturas.
 
@@ -105,7 +105,7 @@ El aviso casi nunca contesta las cinco. Sirven como preguntas para una entrevist
 
 ## La tensión: este cliente o todos
 
-**Caso ficticio.** Al segundo mes, Osvaldo pide que la agenda calcule las comisiones de los técnicos. Es razonable, Renata lo podría programar en dos días y lo dejaría contento. Tomás, de producto, pregunta cuántos otros clientes pagan comisiones con esa fórmula. Ninguno, que se sepa.
+**Caso ficticio.** Al segundo mes, Osvaldo pide que la agenda calcule las comisiones de los técnicos. Es razonable, Renata lo podría programar en dos días y lo dejaría contento. Gustavo, de producto, pregunta cuántos otros clientes pagan comisiones con esa fórmula. Ninguno, que se sepa.
 
 Acá aparece el conflicto propio del puesto. Si Renata dice siempre que sí, la empresa termina manteniendo un sistema distinto por cliente. Si dice siempre que no, deja de enterarse de lo que el producto no resuelve, que era para lo que la mandaron.
 
@@ -121,6 +121,8 @@ Las tres posiciones se pueden ordenar si preguntás en qué momento está el pro
 
 En el caso, Renata no programa las comisiones. Le propone a Osvaldo una exportación con las visitas por técnico, que él puede llevar a la planilla con la que ya calcula. La exportación sí les sirve a otros. Osvaldo queda conforme a medias, y eso también es un resultado posible.
 
+> **Buen lugar para cortar.** Al volver, tratá de decir qué le contestarías a Osvaldo si insistiera con las comisiones.
+
 ## Las críticas, en serio
 
 **«Es consultoría con otro nombre.»** A veces es cierto, y se puede comprobar. Ganesh propone fijarse en si lo aprendido vuelve a la empresa: si cada proyecto termina en el cliente y nadie cambia el producto, hay un equipo de servicios con un título más vistoso. La consultoría es un trabajo legítimo. El problema aparece cuando la empresa les dice a sus inversores, a sus empleados o a sí misma que está haciendo producto.
@@ -129,7 +131,7 @@ Orosz agregó a su artículo, en 2026, una observación que baja las expectativa
 
 **«No escala.»** Marc Andrusko, de la firma de inversión a16z, escribió en enero de 2026 sobre las startups que copian a Palantir. Advierte que muchas van a quedar como consultoras de un rubro, con márgenes de consultora. Recomienda despliegues con fecha de fin y mirar si el esfuerzo por cliente baja con el tiempo. A favor de Palantir, Qureshi recuerda que en 2023 su margen bruto rondaba el 80 % contra un 32 % de Accenture, lo que para él muestra que dejó de ser una empresa de servicios. Los dos argumentos conviven: que una lo haya logrado no dice cuántas lo intentaron y quedaron en el camino.
 
-**«Deja al cliente dependiendo de una persona.»** Esta la agregamos nosotros. Un sistema hecho a medida por alguien brillante que después se va es una deuda para quien lo recibe. Ganesh cuenta de un arreglo provisorio suyo, un archivo con su propio nombre, que siguió en uso más de un año. Buena parte de este atajo trata de que eso no pase: runbooks, entrega, gente del cliente que pueda seguir sola.
+**«Deja al cliente dependiendo de una persona.»** Esta la agregamos nosotros. Un sistema hecho a medida por alguien brillante que después se va es una deuda para quien lo recibe. Ganesh cuenta de un arreglo provisorio suyo, un archivo con su propio nombre, que un año después seguía en uso. Buena parte de este atajo trata de que eso no pase: runbooks, entrega, gente del cliente que pueda seguir sola.
 
 **«Quema a la gente.»** Hay viajes, dos equipos con intereses distintos y poca separación entre semana y fin de semana cuando algo falla. No encontramos datos buenos sobre rotación o desgaste en este puesto. Si te interesa el trabajo, preguntalo.
 
@@ -151,6 +153,6 @@ Volvamos a Osvaldo y su «IA que optimice las rutas». Antes de discutir qué ro
 Los enlaces están en las fuentes del atajo, con estos títulos.
 
 - **«What are Forward Deployed Engineers, and why are they so in demand?»**, Gergely Orosz, agosto de 2025. Es la mejor entrada: entrevistas con varias empresas, y la actualización de 2026 le discute a su propio artículo.
-- **«Sorry, that isn’t an FDE»**, Ted Mabrey, septiembre de 2024. La defensa del modelo desde Palantir. Leelo buscando qué costos admite y cuáles no nombra.
+- **«Sorry, that isn’t an FDE»**, Ted Mabrey, septiembre de 2024. La defensa del modelo desde Palantir. Leelo buscando qué costos admite y cómo los justifica.
 - **«Forward Deployed Engineers»**, Marty Cagan, septiembre de 2025. Corto y en contra de confundir producto con soluciones a medida. Conviene leerlo justo después del anterior.
 - **«How to Become a Forward Deployed Engineer in 2027»**, Shubh Jain. Un cuaderno de trabajo con ejercicios para prepararse para el puesto. Tiene otro orden y otro propósito que este atajo.

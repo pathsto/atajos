@@ -2,15 +2,15 @@
 
 Esta lectura trata de la parte del oficio que no se ve en el código: que te crean, dar malas noticias a tiempo, cambiar de plan sin romper el acuerdo, lograr que algo se use y saber irse. Al terminar vas a poder explicar por qué fracasan herramientas que funcionan bien, y qué se puede hacer antes de que pase.
 
-**Tiempo:** unos 15 minutos, más las preguntas. Está calculado por cantidad de palabras, sin medir. Hay dos lugares marcados para cortar.
+**Tiempo:** unos 16 minutos de lectura. Las seis preguntas llevan entre 10 y 15 más. Son estimaciones, sin medir. Hay dos lugares marcados para cortar. Si una pregunta no te sale, volvé a la sección, cerrala y probá de nuevo antes de mirar la respuesta.
 
-**Caso ficticio.** Renata, la FDE, ya tiene andando una lista que sugiere qué repuestos cargar para las visitas del día siguiente. El cliente mantiene heladeras de comercios. Osvaldo es el gerente; Miriam, la coordinadora que asigna las visitas; Iván, el encargado de sistemas. Los números son inventados.
+**Caso ficticio.** Renata, la FDE, ya tiene andando una lista que sugiere qué repuestos cargar para las visitas del día siguiente. El cliente mantiene heladeras de comercios. Osvaldo es el gerente; Miriam, la coordinadora que asigna las visitas; Iván, el encargado de sistemas. En la tercera y la cuarta de las seis semanas acordadas, mientras se terminaba, la lista corrió en *shadow mode*, sin que nadie la usara, y después con la revisión de Miriam. En la quinta y la sexta se probó en la zona norte. Los números son inventados.
 
 ## De qué está hecha la confianza
 
 Se habla de «ganarse la confianza» como si fuera cuestión de simpatía. En este trabajo tiene efectos concretos: decide si te muestran la planilla de verdad o la presentable, y si te avisan que algo anda mal o dejan que te enteres.
 
-Hay teorías académicas sobre el tema y no se ponen de acuerdo en una lista. Proponemos una definición chica, que sirve para trabajar: **alguien confía en vos cuando lo que dijiste que iba a pasar se parece a lo que después vio**. No hace falta que todo salga bien. Hace falta que tus predicciones valgan algo.
+Proponemos una definición chica, que sirve para trabajar: **alguien confía en vos cuando lo que dijiste que iba a pasar se parece a lo que después vio**. No hace falta que todo salga bien. Hace falta que tus predicciones valgan algo.
 
 De ahí se sacan consecuencias que se pueden practicar.
 
@@ -30,17 +30,19 @@ En la tercera semana Renata descubre que el catálogo que dice qué repuesto va 
 
 ¿Cuándo se lo dice a Osvaldo?
 
-La respuesta parece obvia y la mayoría hace otra cosa. Mark Keil y otros investigadores revisaron los registros de 56 gerentes de proyectos de software y encontraron que en el 60 % de los casos los informes estaban sesgados. Era más del doble de probable que el sesgo fuera optimista. En otro estudio del mismo grupo, la gente avisaba menos cuando se sentía responsable del problema y cuando creía que todavía había tiempo de arreglarlo.
+La respuesta parece obvia, y muchas veces no es lo que pasa. Mark Keil y otros investigadores revisaron los registros de 56 gerentes de proyectos de software y encontraron que el 60 % de los informes tenía algún sesgo, hacia un lado o hacia el otro. Era más del doble de probable que el sesgo mostrara el proyecto mejor de lo que estaba. En otro estudio del mismo grupo, la gente avisaba menos cuando se sentía responsable del problema y cuando creía que todavía había tiempo de arreglarlo.
 
-La segunda razón es la más peligrosa, porque suena responsable. «Primero lo resuelvo y después aviso» ahorra una preocupación si sale bien. Si sale mal, se gastó el tiempo en que Osvaldo podía elegir otra cosa. **Lo que vence es la posibilidad de decidir**, y esa es la medida para saber cuándo avisar: antes de que se cierre la última opción buena.
+La segunda razón es la más peligrosa, porque suena responsable. «Primero lo resuelvo y después aviso» ahorra una preocupación si sale bien. Si sale mal, se gastó el tiempo en que Osvaldo podía elegir otra cosa. **Lo que vence es la posibilidad de decidir.** El último momento posible para avisar es antes de que se cierre la última opción buena, y casi nunca sabés con exactitud cuál es. Por eso la regla práctica no espera hasta ahí: **si algo cambia o puede cambiar la fecha, el alcance o el riesgo, se avisa ese mismo día**, aunque falte conocer la causa.
 
-Avisar enseguida cualquier cosa tampoco es la solución. Quien recibe tres alarmas por semana deja de leerlas. Renata separa. Si el problema no cambia fecha, alcance ni riesgo, va en el resumen del viernes. Si cambia alguna de las tres, se avisa ese día.
+Avisar enseguida cualquier cosa tampoco es la solución. Quien recibe tres alarmas por semana puede dejar de leerlas. Lo que no toca ninguna de las tres cosas va en el resumen del viernes. El catálogo toca el alcance, así que Renata avisa ese día.
 
 Un buen aviso le permite a Osvaldo decidir sin saber de sistemas. Tiene el hecho, lo que significa para él, lo que se puede hacer y hasta cuándo se puede elegir:
 
 > «El catálogo no tiene los equipos viejos, que son 3 de cada 10. Para esos la lista va a salir vacía. Podemos seguir igual y mostrar el resultado con los otros 7, en la fecha. O cargar a mano los 40 modelos que faltan, con ayuda de un técnico durante cuatro días, y mostrarlo una semana después. Yo seguiría con los 7, porque alcanza para saber si la idea sirve. Necesito que elijas antes del lunes, porque ese día el técnico arma su semana».
 
-Mirá lo que no tiene. No cuenta el trabajo que costó descubrirlo ni reparte culpas. Tampoco dice «hay un tema con el catálogo que estamos viendo», una frase con la que Osvaldo no puede hacer nada.
+Osvaldo elige seguir con los 7. Desde entonces, 3 de cada 10 visitas salen sin sugerencia, y hay que recordarlo al leer cualquier resultado.
+
+Mirá lo que no tiene el aviso. No cuenta el trabajo que costó descubrirlo ni reparte culpas. Tampoco dice «hay un tema con el catálogo que estamos viendo», una frase con la que Osvaldo no puede hacer nada.
 
 Dar una recomendación es discutido. Hay quien prefiere mostrar las opciones neutras para no influir. En general nos parece mejor recomendar y decir por qué, porque Renata sabe cosas que Osvaldo no, y esconder la preferencia también es influir. La excepción es cuando la decisión depende de algo que solo él conoce, como cuánto le importa la fecha del dueño. Ahí conviene preguntar.
 
@@ -62,11 +64,11 @@ Después hay que separar tres situaciones que suelen venir mezcladas:
 - **Cambió la situación.** Un cliente grande se fue, llegó otra persona, hay menos plata. Se vuelve a acordar con quien decide.
 - **Cambiaron las ganas.** Apareció una idea atractiva. Se anota y compite con lo demás cuando termine lo acordado.
 
-Las tres merecen respuesta, y ninguna se resuelve sumando. Una regla sencilla ayuda: **si algo entra, se dice qué sale, qué fecha se mueve o qué riesgo crece**. Quien pide elige. «Lo puedo sumar. Entonces no llegamos a probar con los técnicos de la zona sur, y la comparación queda más floja. ¿Qué preferís?».
+Las tres merecen respuesta, y ninguna se resuelve sumando. Una regla sencilla ayuda: **si algo entra, se dice qué sale, qué fecha se mueve o qué riesgo crece**. Quien pide elige. «Lo puedo sumar. Entonces la prueba con los técnicos empieza dos semanas más tarde. ¿Qué preferís?». Osvaldo prefiere probar primero, y el pedido al proveedor queda anotado.
 
 En la lectura de apertura vimos que Ted Mabrey, de Palantir, defiende que el alcance se expanda, porque los problemas importantes aparecen una vez adentro. Se puede estar de acuerdo con él y usar esta misma regla. Lo que cambia es quién paga. Una empresa que apuesta a crecer con ese cliente puede decidir que pone más gente. Es una decisión de negocio, y no la debería tomar Renata sola un miércoles a la noche trabajando hasta tarde.
 
-Ese es el modo más común en que crece un proyecto. Nadie dijo que sí. Alguien lo hizo de buena voluntad, salió bien, y a partir de entonces es lo normal.
+Así puede crecer un proyecto sin que nadie lo decida. Nadie dijo que sí. Alguien lo hizo de buena voluntad, salió bien, y a partir de entonces es lo normal.
 
 ## Funciona y nadie lo usa
 
@@ -82,7 +84,7 @@ La primera explicación que aparece es que «la gente se resiste al cambio». Es
 
 Renata deja de mirar el tablero y va al depósito a las siete. Ve tres cosas en media hora. La lista sale ordenada por visita y el depósito está ordenado por estante, así que armar la carga lleva quince minutos que nadie tiene. Los técnicos con más años miran la lista, se ríen y cargan lo que ya sabían. Uno nuevo la sigue entera y le va bien.
 
-Cada una tiene un arreglo diferente. La primera es de diseño: ordenar por estante. Se hace en una tarde. La segunda no es un error de los técnicos. Un estudio con 5.172 personas que atendían clientes encontró que un asistente con IA mejoraba la productividad un 15 % en promedio, con mucha diferencia: quienes tenían menos experiencia mejoraban en velocidad y calidad, y los más expertos ganaban poco en velocidad y perdían un poco de calidad. Es otro trabajo y otra herramienta, pero sugiere una pregunta mejor. Quizás la lista sea para los nuevos, y los expertos deban servir para corregirla.
+Cada una tiene un arreglo diferente. La primera es de diseño: ordenar por estante. Se hace en una tarde. El error fue de Renata: la había ordenado como le quedaba cómodo a la pantalla, sin ir antes a mirar cómo se carga. Se lo dice así a Osvaldo y le pide dos semanas más para probar la lista corregida. Osvaldo acepta y la fecha nueva queda por escrito. La segunda no es un error de los técnicos. Un estudio con 5.172 personas que atendían clientes encontró que un asistente con IA mejoraba la productividad un 15 % en promedio, con mucha diferencia: quienes tenían menos experiencia mejoraban en velocidad y calidad, y los más expertos ganaban poco en velocidad y perdían un poco de calidad. Es otro trabajo y otra herramienta, pero sugiere una pregunta mejor. Quizás la lista sea para los nuevos, y los expertos deban servir para corregirla.
 
 Queda Miriam, que no dijo nada en las reuniones. Cuando Renata le pregunta a solas qué le preocupa, contesta: «Que en marzo me digan que esto lo hace la máquina». Renata no puede prometerle que no va a pasar, porque no lo decide ella. Puede preguntárselo a Osvaldo y pedirle que lo conteste él. **No prometas en nombre de quien decide**, sobre todo cuando la promesa tranquiliza.
 
@@ -96,7 +98,11 @@ El **cierre** empieza con una pregunta: ¿esto sirvió? Conviene haber acordado 
 
 En las dos semanas siguientes, ya con la lista ordenada por estante, la zona norte tuvo 80 pedidos. Con la proporción de antes, unos 9 habrían necesitado otra visita por falta de repuesto. Hubo 5. Se ve bien, y sería fácil informar «bajamos las segundas visitas un 44 %».
 
-Renata hace una cuenta más. Si la herramienta no sirviera para nada, ¿cuántas veces saldría un 5 o menos por casualidad? Alrededor de una de cada diez. Es una señal a favor, con pocos casos. No alcanza para prometer un porcentaje. Entonces escribe: «En 80 pedidos hubo 5 segundas visitas por repuesto; esperábamos unas 9. Es compatible con que sirva, y todavía puede ser suerte. Proponemos usarla un mes en todas las zonas y decidir con la regla que ya acordamos: seguir solo si evita 15 visitas o más por mes».
+Renata hace una cuenta más. Si la herramienta no sirviera para nada, ¿cuántas veces saldría un 5 o menos por casualidad? Alrededor de una de cada diez. Esa cuenta supone que la zona norte tenía la misma proporción que el resto y que en esas semanas no cambió nada más. No lo sabe. Es una señal a favor, con pocos casos, y no alcanza para prometer un porcentaje. Entonces escribe:
+
+> «En 80 pedidos hubo 5 segundas visitas por repuesto; esperábamos unas 9, según el mes de toda la empresa. Puede ser la lista, la suerte o algo propio de esa zona o de esas semanas. No comparamos con otra zona. Los equipos viejos siguieron sin sugerencia. Proponemos usarla un mes en todas las zonas, mirar también los pedidos repetidos en siete días y los repuestos que vuelven sin usar, y decidir con la regla que ya acordamos: seguir solo si evita 15 visitas o más por mes».
+
+Usarla en todas las zonas tiene un costo que también se dice: no va a quedar ninguna para comparar. Si Osvaldo quiere saber cuánto se debe a la lista, conviene dejar una zona afuera ese mes y que esa espere.
 
 Hay tres finales honestos:
 
@@ -110,7 +116,7 @@ Cerrar bien incluye contar lo que no salió. Si Renata informa solo la mejora, O
 
 ## Lo que vuelve al producto
 
-Renata vuelve a su empresa y se sienta con Tomás, de producto. Esta es la parte que distingue el puesto, y según Gergely Orosz, que lo observó en 2026, la que la mayoría de los FDE no llega a hacer.
+Renata vuelve a su empresa y se sienta con Gustavo, de producto. Esta es la parte que distingue el puesto, y según Gergely Orosz, que lo observó en 2026, la que la mayoría de los FDE no llega a hacer.
 
 ¿Qué se trae? La tentación es traer lo que se construyó. Casi nunca es lo más útil, porque tiene pegado todo lo de ese cliente. Sirve más separar tres capas:
 
@@ -120,11 +126,11 @@ Renata vuelve a su empresa y se sienta con Tomás, de producto. Esta es la parte
 
 En Ramp, la primera capa terminó en una función para todos: los viáticos que necesitaba un contratista del Estado se construyeron de manera general y después los usaron otros. En OpenAI, los FDE comparten notas de campo en un canal abierto a la empresa. Las dos cosas las contaron esas empresas en el artículo de Orosz.
 
-¿Cuándo conviene convertir algo en producto? Con el primer cliente todavía no sabés qué parte es general. Con el segundo aparecen las diferencias. Muchos equipos esperan a un tercero para construirlo en común. Es una costumbre razonable y no hay un número demostrado. Ganesh muestra lo que pasa al esperar demasiado: el programita de una tarde que hizo para salir del paso seguía corriendo un año después, en una organización de casi cien mil personas, y nunca se había vuelto producto.
+¿Cuándo conviene convertir algo en producto? Con el primer cliente todavía no sabés qué parte es general. Con el segundo aparecen las diferencias. Esperar a un tercero para construirlo en común nos parece una regla razonable. No conocemos un número demostrado. Ganesh muestra lo que pasa al esperar demasiado: el programita de una tarde que hizo para salir del paso seguía corriendo un año después, en una organización de casi cien mil personas, y nunca se había vuelto producto.
 
 Hay un límite que no se negocia. Lo que vuelve es lo que Renata **aprendió**. Los datos del cliente no vuelven, salvo que el contrato lo permita y ellos lo sepan. «Los técnicos cargan mal porque el depósito está ordenado por estante» es un aprendizaje. La planilla del depósito es de ellos.
 
-También se vuelve con lo incómodo. Si la agenda fue difícil de conectar o la documentación estaba mal, Tomás tiene que saberlo. Un FDE que solo trae buenas noticias a su propia empresa comete el mismo error que Keil encontró en los informes.
+También se vuelve con lo incómodo. Si la agenda fue difícil de conectar o la documentación estaba mal, Gustavo tiene que saberlo. Un FDE que solo trae buenas noticias a su propia empresa comete el mismo error que Keil encontró en los informes.
 
 ## Dónde se discute todavía
 

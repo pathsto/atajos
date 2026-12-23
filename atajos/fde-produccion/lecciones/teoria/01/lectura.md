@@ -2,7 +2,7 @@
 
 Esta lectura trata de lo que pasa antes de construir: entender qué necesita el cliente, medirlo, decidir qué entra y descubrir en qué te podés estar equivocando. Al terminar vas a poder explicar por qué cada una de esas cosas ahorra trabajo y en qué casos no alcanza.
 
-**Tiempo:** unos 17 minutos, más las preguntas. Está calculado por cantidad de palabras, sin medir. Hay dos lugares marcados para cortar.
+**Tiempo:** unos 18 minutos de lectura. Las seis preguntas llevan entre 10 y 15 más. Son estimaciones, sin medir. Hay dos lugares marcados para cortar. Si una pregunta no te sale, volvé a la sección, cerrala y probá de nuevo antes de mirar la respuesta.
 
 **Caso ficticio.** Seguimos a Renata, la FDE que una empresa de software de agenda mandó a trabajar con un cliente que mantiene heladeras de comercios. Osvaldo, el gerente de operaciones, pidió «una IA que optimice las rutas». Todos los números del caso son inventados y las cuentas se pueden rehacer con lo que está escrito.
 
@@ -75,6 +75,8 @@ La tercera separa lo que depende de Renata de lo que no. Ella puede comprometers
 
 Ese 15 no es un pronóstico. Es un **umbral de decisión**: el punto a partir del cual conviene seguir. Se calcula sin saber el futuro, porque depende de costos que ya se conocen. En la lectura sobre entregar y operar vas a ver de dónde sale. Acordarlo antes de empezar protege a los dos, porque después cualquiera se encariña con lo que construyó.
 
+Puede que Osvaldo lo rechace: «Si escribo que con menos de 15 cortamos, el dueño no lo firma». No conviene borrar el umbral para que el proyecto salga. Renata puede preguntarle qué resultado le parecería poco a él, o proponer que en esa fecha se revise en vez de cortar, con el costo a la vista. Si tampoco acepta mirar el resultado en una fecha, eso también es información: hay que decidir si se empieza igual, y quien lo decide tiene que saber que no hay criterio para parar.
+
 El estilo depende del cliente. Hay quien prefiere que le digan un número y se lo corrijan más tarde. Si te toca uno así, dalo con sus condiciones en la misma frase, y por escrito. Las condiciones que se dicen aparte se pierden en el primer reenvío.
 
 ## Un número que se puede cumplir haciendo trampa
@@ -85,7 +87,7 @@ Un técnico podría cerrar el pedido y abrir otro nuevo para la segunda visita. 
 
 Se conoce como **ley de Goodhart**: cuando una medida se vuelve objetivo, deja de ser buena medida. David Manheim y Scott Garrabrant separan varias formas en que pasa. Nos sirven dos. En una, la gente cambia lo que hace para mover el número. En la otra nadie hace trampa: la medida acompañaba al resultado en condiciones normales y, al empujarla mucho, se separan.
 
-La respuesta habitual es sumar **medidas de resguardo**, que muestran si el objetivo se está cumpliendo a costa de otra cosa. Para el caso:
+La respuesta habitual es sumar **medidas de resguardo** (*guardrail metrics*), que muestran si el objetivo se está cumpliendo a costa de otra cosa. Para el caso:
 
 - pedidos nuevos en el mismo comercio y equipo dentro de los siete días, que descubren la segunda visita disfrazada;
 - repuestos que salen y vuelven sin usar, que descubren la camioneta cargada de más.
@@ -107,11 +109,11 @@ El libro defiende la segunda con un caso propio. Un cliente pedía reglas de per
 
 El límite tiene su punto flojo. Basecamp decide sobre su propio producto, y si algo queda corto nadie le reclama. Con un cliente hay partes que no se achican: permisos, datos personales, el acuerdo de Iván para tocar el sistema. **Proponemos** usar las dos. Primero, listar lo que no se puede recortar y estimarlo. Con lo que queda del tiempo, decidir qué versión entra.
 
-En el caso, el límite es de seis semanas. Lo que no se recorta: el acceso de solo lectura, que nadie fuera de la empresa vea nombres de comercios y una forma de apagar todo. Eso se lleva dos semanas. En las otras cuatro entra una lista diaria: para cada visita de mañana, qué repuesto conviene cargar y en qué se basa. Queda afuera asignar visitas, tocar rutas y hacer pedidos al depósito.
+En el caso, el límite es de seis semanas. Lo que no se recorta: una cuenta que solo pueda leer la agenda y agregarle notas, sin modificar ni borrar visitas; que nadie fuera de la empresa vea nombres de comercios; y una forma de apagar todo. Eso se lleva dos semanas. En las otras cuatro entra una lista diaria: para cada visita de mañana, qué repuesto conviene cargar y en qué se basa. Queda afuera asignar visitas, tocar rutas y hacer pedidos al depósito.
 
 Escribir lo que queda afuera incomoda, porque parece que uno se está atajando. Le sirve sobre todo al cliente: Osvaldo se entera hoy, y no en la semana seis, de que las rutas no se tocan. La lección sobre acordar el scope trabaja con una hoja de dos lados para escribirlo.
 
-**¿Hay que defender el scope?** Las fuentes chocan. Ted Mabrey, de Palantir, escribe que un FDE desea que el alcance crezca, porque así se llega a los problemas importantes. La mayoría de los manuales de proyectos enseña lo opuesto. Las dos cosas pueden ser razonables según quién paga el cambio. Si la empresa del FDE apuesta a una relación larga y absorbe el costo, crecer puede ser la estrategia. Si hay una fecha y un presupuesto cerrados, crecer sin sacar nada es prometer lo mismo con menos tiempo. Lo que no funciona en ningún caso es que crezca sin que nadie lo haya decidido.
+**¿Hay que defender el scope?** Las fuentes chocan. Ted Mabrey, de Palantir, escribe que un FDE desea que el alcance crezca, porque así se llega a los problemas importantes. Con fecha y presupuesto cerrados, la lógica es la opuesta. Las dos cosas pueden ser razonables según quién paga el cambio, y eso suele estar en el contrato: no es lo mismo cobrar por horas, por una suma fija o dentro de la licencia. Leelo antes de discutir. Si la empresa del FDE apuesta a una relación larga y absorbe el costo, crecer puede ser la estrategia. Si hay una fecha y un presupuesto cerrados, crecer sin sacar nada es prometer lo mismo con menos tiempo. Lo que no funciona en ningún caso es que crezca sin que nadie lo haya decidido.
 
 > **Buen lugar para cortar.** Al volver, tratá de decir qué versión achicarías si las seis semanas fueran cuatro, y qué parte no se podría tocar.
 
@@ -126,7 +128,7 @@ Un pedido entra por una persona y afecta a varias. Se les dice **stakeholders**:
 
 Ninguno está equivocado, y el sistema no puede poner a todos primero.
 
-Una herramienta clásica es ubicar a cada persona según su influencia y su interés. La guía de métodos de 18F, el equipo de tecnología que tuvo el gobierno de Estados Unidos, la explica así y agrega una advertencia que casi nunca aparece: ese mapa puede exponer a la gente. Un papel que dice «Miriam: poca influencia, en contra» es una falta de respeto y un problema si circula. Escribilo como si lo fuera a leer ella.
+Una herramienta clásica es ubicar a cada persona según su influencia y su interés. La guía de métodos de 18F, el equipo de tecnología que tuvo el gobierno de Estados Unidos, la explica así y agrega una advertencia: ese mapa puede exponer a la gente. Un papel que dice «Miriam: poca influencia, en contra» es una falta de respeto y un problema si circula. Escribilo como si lo fuera a leer ella.
 
 El mapa además ordena mal algo importante. La influencia para **aprobar** y la influencia para que algo **se use** son distintas. Osvaldo puede aprobar la herramienta en una reunión. Miriam puede dejarla morir sin decir una palabra, simplemente siguiendo como siempre.
 
@@ -149,7 +151,7 @@ Renata escribe los suyos con la prueba más barata para cada uno:
 | El pedido trae información suficiente para adivinar el repuesto | No hay nada para construir | Que un técnico con experiencia lo intente con 30 pedidos viejos, sin ver la solución |
 | Los técnicos van a cargar lo que diga la lista | Se construye algo que nadie usa | Una lista hecha a mano durante tres días |
 | El depósito tiene los repuestos comunes | La lista acierta y la camioneta sale vacía | Contar existencias de los diez más usados |
-| Iván puede dar acceso de lectura | No hay datos | Pedirlo el primer día |
+| Iván puede dar una cuenta que lea la agenda y agregue notas | No hay datos, o no hay dónde mostrar la lista | Pedirla el primer día |
 
 La primera prueba no usa computadora. Si una persona que conoce el oficio no puede adivinar el repuesto con lo que dice el pedido, hay pocas razones para esperar que un modelo pueda. La segunda, tampoco: si con una lista hecha a mano los técnicos no cambian lo que cargan, el problema no es la lista.
 
@@ -167,7 +169,7 @@ El método tiene límites, y es mejor conocerlos.
 
 **A veces el pedido estaba bien.** Podría pasar que las rutas fueran el problema. Si después de medir da eso, el discovery no se desperdició: ahora hay un número para saber si la solución funciona.
 
-Una frase resume el resultado de estas semanas. La de Renata dice: «De cada 100 pedidos, 20 necesitan otra visita, y en más de la mitad de esos faltaba un repuesto. Vamos a probar durante seis semanas si una lista de repuestos sugeridos los reduce, sin cambiar rutas ni quién asigna». Tiene un hecho, una apuesta, un plazo y un límite. En la lección de las canchas vacías vas a escribir una con otro pedido y sin ayuda.
+Dos frases resumen el resultado de estas semanas. Las de Renata dicen: «De cada 100 pedidos, 20 necesitan otra visita, y en más de la mitad de esos faltaba un repuesto. Vamos a probar durante seis semanas si una lista de repuestos sugeridos los reduce, sin cambiar rutas ni quién asigna». La primera frase es el problema, y seguiría siendo cierta aunque nadie construyera nada. La segunda es la apuesta, con su plazo y su límite. En la lección de las canchas vacías vas a escribir las dos por separado, con otro pedido y sin ayuda.
 
 ## Para seguir leyendo
 

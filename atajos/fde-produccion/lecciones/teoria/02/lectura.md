@@ -2,7 +2,7 @@
 
 Esta lectura trata de tres decisiones técnicas que aparecen en casi cualquier trabajo con un cliente: cómo unir datos que nadie pensó para unir, cómo repetir un proceso sin hacer daño y cuándo un modelo de lenguaje aporta algo. Al terminar vas a poder decir qué prueba haría falta antes de confiar en cada una.
 
-**Tiempo:** unos 16 minutos, más las preguntas. Está calculado por cantidad de palabras, sin medir. Hay dos lugares marcados para cortar. No hace falta programar para seguirla; los términos se explican cuando aparecen.
+**Tiempo:** unos 16 minutos de lectura. Las seis preguntas llevan entre 10 y 15 más. Son estimaciones, sin medir. Hay dos lugares marcados para cortar. Si una pregunta no te sale, volvé a la sección, cerrala y probá de nuevo antes de mirar la respuesta. No hace falta programar para seguirla; los términos se explican cuando aparecen.
 
 **Caso ficticio.** Renata, la FDE, trabaja para un cliente que mantiene heladeras de comercios. Acordaron probar durante seis semanas una lista diaria: para cada visita de mañana, qué repuesto conviene cargar en la camioneta. La lista sugiere y Miriam, la coordinadora, decide. Los números son inventados.
 
@@ -66,7 +66,7 @@ Renata tiene por fin una tabla con visitas, equipos y repuestos. Antes de llamar
 
 Zinkevich, de Google, abre sus reglas de aprendizaje automático con ese consejo: no tengas miedo de lanzar sin él. Anthropic dice algo parecido sobre los modelos de lenguaje: buscá la solución más simple y sumá complejidad cuando esté demostrado que mejora. Que lo diga una empresa que vende modelos le da algo de peso, aunque tampoco le cuesta mucho decirlo.
 
-Zinkevich agrega el otro lado, que se cita menos. Una regla simple está bien; cuando las reglas se vuelven una maraña de excepciones, un modelo entrenado es más fácil de mantener. Lo simple no gana siempre. Gana mientras siga siendo simple.
+Zinkevich agrega el otro lado. Una regla simple está bien; cuando las reglas se vuelven una maraña de excepciones, un modelo entrenado es más fácil de mantener. Lo simple no gana siempre. Gana mientras siga siendo simple.
 
 ¿Dónde aporta un **LLM**, un modelo de lenguaje? Cuando la entrada es texto libre que varía más de lo que se puede listar y un error se puede detectar antes de que haga daño. Los pedidos dicen «hace un ruidito y después para», «no enfría de abajo», «gotea». La tabla de repuestos frecuentes ignora esas frases. Un modelo las puede leer.
 
@@ -90,6 +90,8 @@ RAG agrega un lugar más donde fallar. El buscador puede traer el manual de otro
 
 El **fine-tuning** sigue entrenando el modelo con ejemplos propios. Ayuda a que tome una forma, un tono o un criterio difícil de describir. Para enseñarle datos es mala elección: un estudio de 2023 que comparó las dos cosas con preguntas de conocimiento encontró que RAG daba mejores resultados que seguir entrenando con esos textos. Los modelos cambiaron desde entonces y vale la pena volver a mirarlo. Hay además una razón que no depende de los modelos: un dato que cambia el jueves obligaría a entrenar de nuevo el viernes.
 
+La lista de Renata usa poco de todo esto. En el prompt van las instrucciones, el texto del pedido y los repuestos compatibles, que caben enteros. El código consulta las existencias en el momento y no hace falta un buscador. Tampoco entrena nada.
+
 **¿Y poner todo en el contexto, por las dudas?** Las ventanas crecieron y la tentación es grande. Un trabajo de 2023, conocido como *Lost in the Middle*, mostró que los modelos de esa época aprovechaban peor lo que quedaba en el medio de un texto largo. Anthropic, en su guía de 2025 sobre contexto, sostiene que la precisión sigue bajando a medida que crece y recomienda buscar el conjunto más chico que alcance. Cuánto baja en tu caso se averigua probando. Mandar de más tiene otros dos costos que no dependen del modelo: se paga por cantidad de texto, y viajan datos del cliente que no hacían falta.
 
 ## Cómo sabés que funciona
@@ -100,13 +102,13 @@ Un modelo puede dar respuestas distintas a la misma pregunta, y un cambio en el 
 
 **Contra qué se compara.** El número solo no dice nada. En los 50 pedidos, el repuesto correcto aparece entre los dos primeros así:
 
-| Método | Aciertos en 50 |
-|---|---|
-| Repuestos más usados, sin modelo | 24 |
-| Modelo con el texto del pedido | 33 |
-| Un técnico con experiencia, leyendo lo mismo | 35 |
+| Método | Aciertos en 50 | Listas vacías en los 20 que no necesitaban nada |
+|---|---|---|
+| Repuestos más usados, sin modelo | 24 | 0 |
+| Modelo con el texto del pedido | 33 | 14 |
+| Un técnico con experiencia, leyendo lo mismo | 35 | 16 |
 
-El 33 parecía bajo hasta que apareció la última fila. Con lo que dice el pedido, ni quien conoce el oficio acierta siempre. Para subir de ahí hace falta otra información, quizás una foto. Cambiar de modelo no la va a traer.
+El 33 parecía bajo hasta que apareció la última fila. Con lo que dice el pedido, ni quien conoce el oficio acierta siempre. Es una pista de que para subir quizás haga falta otra información, como una foto. No es un techo demostrado: un solo técnico pudo pasar algo por alto. La última columna muestra lo que los 50 escondían: la regla simple nunca se queda callada, y en los 20 carga repuestos de más.
 
 **Quién decide si está bien.** Cuando hay una respuesta conocida, el código compara. Cuando es un texto, lo juzga una persona, que cuesta tiempo, u otro modelo, que es barato y tiene sus manías. Un estudio de 2023 encontró que un modelo como juez coincidía con las personas más del 80 % de las veces, y también que tendía a preferir la respuesta que aparecía primero, la más larga y la escrita por él mismo. Se puede usar si antes lo comparaste con personas en tus propios casos. Hamel Husain, que asesora a equipos en esto, insiste en algo menos vistoso: leer los datos, siempre, también cuando los números dan bien.
 
@@ -120,7 +122,7 @@ La práctica sobre la eval del asistente de la sodería tiene un caso en el que 
 
 **¿Primero la eval o primero el producto?** Anthropic recomienda escribirla temprano, porque obliga a definir qué es acertar. Husain pone el acento en otro lado: advierte contra las evaluaciones genéricas y arma las suyas con fallas que vio en los registros de uso. Se pueden combinar: diez casos obvios antes de empezar, y el resto a medida que aparecen fallas. La combinación es propuesta nuestra.
 
-**¿Cuánto se deja en manos del modelo?** Un **agente** decide solo qué pasos seguir. Un **flujo** tiene los pasos escritos en el código y usa el modelo en algunos. El agente se adapta a lo inesperado y es más difícil de probar, porque cada vez puede tomar otro camino. En lo de un cliente que recién empieza, preferimos el flujo: cuando falla se puede señalar en qué paso.
+**¿Cuánto se deja en manos del modelo?** Un **agente** decide solo qué pasos seguir. Un **flujo** (*workflow*) tiene los pasos escritos en el código y usa el modelo en algunos. El agente se adapta a lo inesperado y es más difícil de probar, porque cada vez puede tomar otro camino. En lo de un cliente que recién empieza, preferimos el flujo: cuando falla se puede señalar en qué paso.
 
 **¿Vale la pena construir algo así si el modelo del año que viene lo hace solo?** Puede ser que una parte del trabajo sobre prompts envejezca rápido. Las uniones de datos, las claves para no duplicar y los casos de prueba van a seguir sirviendo con cualquier modelo. Si el tiempo es poco, esa es la parte en la que conviene ponerlo.
 

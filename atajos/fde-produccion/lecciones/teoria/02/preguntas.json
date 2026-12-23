@@ -43,7 +43,7 @@
       "tipo": "abierta",
       "enunciado": "Caso ficticio. Un modelo clasifica bien 70 de 100 reclamos. ¿Qué dos comparaciones pedirías antes de decir si es bueno?",
       "respuesta_modelo": "Cuántos acierta una regla simple, como elegir siempre la categoría más común, y cuántos acierta una persona que sabe, con la misma información.",
-      "explicacion": "Si la regla simple acierta 68, el modelo aporta poco. Si la persona acierta 72, para mejorar hace falta otra información."
+      "explicacion": "Si la regla simple acierta 68, el modelo aporta poco. Si la persona acierta 72, es una pista de que para mejorar quizás haga falta otra información."
     },
     {
       "id": "cero",

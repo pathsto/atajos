@@ -1,11 +1,11 @@
 ---
-original: 44f9a5099341
+original: 311c760d4f1a
 ---
 # Building on systems that aren’t yours
 
 This reading is about three technical decisions that come up in almost any work with a customer: how to join data nobody meant to be joined, how to repeat a process without doing harm, and when a language model adds something. By the end you’ll be able to say what test you’d need before trusting each one.
 
-**Time:** about 16 minutes, plus the questions. It’s worked out from the word count, not timed. Two places are marked as good points to stop. You don’t need to program to follow it; terms are explained as they appear.
+**Time:** about 16 minutes of reading. The six questions take another 10 to 15. These are estimates, not timed. Two places are marked as good points to stop. If you can’t answer a question, go back to the section, close it and try again before looking at the answer. You don’t need to program to follow it; terms are explained as they appear.
 
 **Fictional case.** Renata, the FDE, works for a customer that maintains refrigerators for shops. They agreed to spend six weeks trying a daily list: for each of tomorrow’s visits, which part to load in the van. The list suggests, and Miriam, the coordinator, decides. The numbers are made up.
 
@@ -69,7 +69,7 @@ At last Renata has a table with visits, units and parts. Before calling a model 
 
 Zinkevich, of Google, opens his rules of machine learning with that advice: don’t be afraid to launch without it. Anthropic says something similar about language models: look for the simplest solution, and add complexity once it’s shown to improve things. Coming from a company that sells models that carries some weight, although saying it doesn’t cost them much either.
 
-Zinkevich adds the other side, which gets quoted less. A simple rule is fine; when the rules turn into a tangle of exceptions, a trained model is easier to maintain. Simple doesn’t always win. It wins for as long as it stays simple.
+Zinkevich adds the other side. A simple rule is fine; when the rules turn into a tangle of exceptions, a trained model is easier to maintain. Simple doesn’t always win. It wins for as long as it stays simple.
 
 Where does an **LLM**, a language model, add something? Where the input is free text that varies more than you can list, and an error can be caught before it does harm. The requests say “makes a little noise and then stops,” “not cooling at the bottom,” “dripping.” The table of common parts ignores those phrases. A model can read them.
 
@@ -93,6 +93,8 @@ RAG adds one more place to fail. The search can bring back the manual for anothe
 
 **Fine-tuning** goes on training the model with your own examples. It helps it take on a form, a tone or a judgment that’s hard to describe. For teaching it facts it’s a poor choice: a 2023 study that compared the two on knowledge questions found that RAG gave better results than further training on those texts. Models have changed since then, and it’s worth looking again. There’s also a reason that doesn’t depend on the models: a fact that changes on Thursday would force you to train again on Friday.
 
+Renata’s list uses little of this. The prompt holds the instructions, the text of the request and the compatible parts, which fit in full. The code looks up the stock on the spot, and no search is needed. Nor does it train anything.
+
 **What about putting everything in the context, just in case?** Context windows have grown, and the temptation is strong. A 2023 paper known as *Lost in the Middle* showed that the models of that time made poorer use of whatever sat in the middle of a long text. Anthropic, in its 2025 guide to context, maintains that accuracy still drops as context grows, and recommends looking for the smallest set that’s enough. How much it drops in your case is something you find out by testing. Sending too much has two other costs that don’t depend on the model: you pay by the amount of text, and customer data travels that wasn’t needed.
 
 ## How you know it works
@@ -103,13 +105,13 @@ A model can give different answers to the same question, and a change to the pro
 
 **What it’s compared with.** The number alone says nothing. In the 50 requests, the right part appears among the first two this often:
 
-| Method | Correct out of 50 |
-|---|---|
-| Most-used parts, no model | 24 |
-| Model with the text of the request | 33 |
-| An experienced technician, reading the same thing | 35 |
+| Method | Correct out of 50 | Empty lists in the 20 that needed nothing |
+|---|---|---|
+| Most-used parts, no model | 24 | 0 |
+| Model with the text of the request | 33 | 14 |
+| An experienced technician, reading the same thing | 35 | 16 |
 
-The 33 looked low until the last row turned up. With what the request says, not even someone who knows the trade always gets it right. Going higher takes other information, maybe a photo. Switching models won’t bring it.
+The 33 looked low until the last row turned up. With what the request says, not even someone who knows the trade always gets it right. It’s a hint that going higher may take other information, such as a photo. It isn’t a proven ceiling: a single technician may have missed something. The last column shows what the 50 were hiding: the simple rule never stays quiet, and loads unneeded parts in all 20.
 
 **Who decides whether it’s right.** When there’s a known answer, code compares. When it’s a piece of writing, the judge is a person, which takes time, or another model, which is cheap and has its quirks. A 2023 study found that a model acting as judge agreed with people more than 80% of the time, and also that it tended to prefer the answer shown first, the longest one and the one it had written itself. You can use one if you’ve first compared it with people on your own cases. Hamel Husain, who advises teams on this, insists on something less glamorous: read the data, always, even when the numbers look good.
 

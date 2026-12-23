@@ -2,7 +2,7 @@
 
 Esta lectura trata de lo que hace falta para que un sistema se use de verdad y siga andando después: qué puede tocar, qué datos ve, cómo se larga de a poco, cómo se sabe que falló y quién se queda con él. Al terminar vas a poder mirar un sistema listo para entregar y señalar qué le falta.
 
-**Tiempo:** unos 16 minutos, más las preguntas. Está calculado por cantidad de palabras, sin medir. Hay dos lugares marcados para cortar.
+**Tiempo:** unos 17 minutos de lectura. Las seis preguntas llevan entre 10 y 15 más. Son estimaciones, sin medir. Hay tres lugares marcados para cortar. Si una pregunta no te sale, volvé a la sección, cerrala y probá de nuevo antes de mirar la respuesta.
 
 **Caso ficticio.** Renata, la FDE, tiene lista la herramienta que sugiere qué repuestos cargar para las visitas de mañana, en una empresa que mantiene heladeras de comercios. Los números son inventados.
 
@@ -12,7 +12,7 @@ Iván, el encargado de sistemas, pregunta con qué usuario se va a conectar la h
 
 Si el programa entra como Miriam, puede hacer todo lo que ella puede, incluso borrar una visita. En el historial no se distingue qué hizo ella y qué hizo el programa. Y si alguien cambia esa contraseña, la herramienta se apaga sin aviso.
 
-El programa necesita su propia identidad y solo los permisos que usa. Se conoce como **mínimo privilegio**. Vale para cualquier sistema, y pesa más cuando adentro hay un modelo de lenguaje, porque no podés prever todo lo que va a pedir.
+El programa necesita su propia identidad y solo los permisos que usa: leer la agenda y agregar notas, como se acordó al empezar. Se conoce como **mínimo privilegio**. Vale para cualquier sistema, y pesa más cuando adentro hay un modelo de lenguaje, porque no podés prever todo lo que va a pedir.
 
 OWASP, una fundación que publica guías de seguridad abiertas, le dice **agencia excesiva** a darle de más, y separa tres formas:
 
@@ -26,17 +26,17 @@ OWASP también recomienda que el control lo haga el sistema de destino. Escribir
 
 ## Datos de personas
 
-Los pedidos tienen nombres, direcciones y a veces el teléfono personal del encargado del comercio. Son **datos personales**: hablan de alguien que se puede identificar.
+Los pedidos tienen nombres, direcciones y a veces el teléfono personal del encargado del comercio. Son **datos personales**: hablan de alguien que se puede identificar. La ley argentina incluye además los datos de empresas, así que el nombre de un comercio también cuenta.
 
-Lo que sigue explica ideas para trabajar con cuidado. No es asesoramiento legal: en un proyecto real, preguntá a quien se ocupe de lo legal en las dos empresas.
+Lo que sigue explica ideas para trabajar con cuidado. No es asesoramiento legal: en un proyecto real, preguntá a quien se ocupe de lo legal en las dos empresas. Usamos dos leyes de ejemplo. Si el cliente o las personas están en otro país, hay que mirar las de ahí.
 
 La idea más útil es la **minimización**: usar solo lo que hace falta para el fin que se declaró. La ley argentina 25.326 pide que los datos sean adecuados, pertinentes y no excesivos (artículo 4). El reglamento europeo, el RGPD, tiene un principio equivalente (artículo 5). Para adivinar un repuesto hacen falta el modelo del equipo y la descripción de la falla. El nombre del encargado, no.
 
-Sacar el nombre y dejar un número de cliente ayuda, y tiene un límite. Con otra tabla se puede volver a saber quién es. Eso se llama **seudonimizar**, y el RGPD aclara que esos datos siguen siendo personales. Tampoco alcanza con borrar una columna: en el texto libre alguien pudo escribir «preguntar por Marta, vive arriba del local».
+Sacar el nombre y dejar un número de cliente ayuda, y tiene un límite. Con otra tabla se puede volver a saber quién es. Eso se llama **seudonimizar**, y según el RGPD esos datos siguen siendo personales para quien puede volver a vincularlos. Tampoco alcanza con borrar una columna: en el texto libre alguien pudo escribir «preguntar por Marta, vive arriba del local».
 
-La segunda idea es que **los datos no son tuyos para usarlos en otra cosa**. La empresa de Renata los trata por encargo del cliente. En Argentina, el artículo 25 dice que quien trata datos por cuenta de otro no puede usarlos para un fin distinto del que figura en el contrato, ni cederlos, y que al terminar tiene que destruirlos salvo autorización expresa. En Europa, quien hace ese trabajo solo sigue instrucciones documentadas del responsable (artículo 28). Entonces, «llevarse unos pedidos para mejorar el producto» no lo decide Renata, por buena que sea la idea.
+La segunda idea es que **los datos no son tuyos para usarlos en otra cosa**. La empresa de Renata los trata por encargo del cliente. En Argentina, el artículo 25 dice que quien trata datos por cuenta de otro no puede usarlos para un fin distinto del que figura en el contrato, ni cederlos a otros, ni siquiera para guardarlos, y que al terminar tiene que destruirlos salvo autorización expresa. En Europa, quien hace ese trabajo solo sigue instrucciones documentadas del responsable (artículo 28). Entonces, «llevarse unos pedidos para mejorar el producto» no lo decide Renata, por buena que sea la idea.
 
-Un modelo ajeno agrega un tercero. Mandarle el texto de un pedido es pasarle datos a otra empresa, muchas veces en otro país. La ley argentina tiene reglas para eso (artículo 12). Las preguntas concretas son qué se envía, dónde se procesa, cuánto tiempo se guarda y si se usa para entrenar. La respuesta cambia según el proveedor y el contrato, así que se busca ahí, con fecha.
+Un modelo ajeno agrega un tercero. Mandarle el texto de un pedido es pasarle datos a otra empresa, muchas veces en otro país. Puede ser un impedimento: la ley argentina prohíbe, con excepciones, transferir datos a países sin protección adecuada (artículo 12). Por eso sumar un proveedor de modelo se consulta y se acuerda con el cliente antes de mandar el primer pedido. Las preguntas concretas son qué se envía, dónde se procesa, cuánto tiempo se guarda y si se usa para entrenar. La respuesta cambia según el proveedor y el contrato, así que se busca ahí, con fecha.
 
 ## Cuando el texto trae órdenes
 
@@ -60,13 +60,13 @@ Mirá cómo queda la herramienta de Renata. El modelo lee pedidos escritos por d
 
 Hasta acá la herramienta anduvo en pruebas. Ahora la va a usar gente apurada con pedidos nuevos. El **despliegue gradual** consiste en exponer primero una parte, mirar y recién después ampliar.
 
-En los servicios grandes se hace con un **canario**: se manda la versión nueva a una porción del tráfico durante un tiempo. El libro de Google sobre confiabilidad da la cuenta que lo justifica. Si la versión nueva falla en el 20 % de los casos y la recibe el 5 % del tráfico, falla el 1 % del total. El mismo texto pone la condición: la porción tiene que ser representativa y durar lo suficiente.
+En los servicios grandes se hace con un **canario** (*canary*): se manda la versión nueva a una porción del tráfico durante un tiempo. El libro de Google sobre confiabilidad da la cuenta que lo justifica. Si la versión nueva falla en el 20 % de los casos y la recibe el 5 % del tráfico, falla el 1 % del total. El mismo texto pone la condición: la porción tiene que ser representativa y durar lo suficiente.
 
 Esa condición es la que no se cumple en lo de un cliente chico. En nuestro caso hay 24 pedidos por día. Un canario de 10 % recibiría unos dos. Si hubiera una falla grave en el 2 % de los casos, para tener un 95 % de probabilidad de verla al menos una vez harían falta 149 casos. A ese ritmo son 62 días hábiles, unos tres meses.
 
 Con pocos casos conviene otra escalera:
 
-1. **En la sombra.** La herramienta corre sobre todos los pedidos y nadie usa lo que dice. Se compara con lo que pasó. Los mismos 149 casos se juntan en algo más de seis días hábiles, sin riesgo para nadie. No muestra cómo reacciona la gente al usarla.
+1. **En *shadow mode*, a la sombra de lo que ya se hace.** La herramienta corre sobre todos los pedidos y nadie usa lo que dice. Se compara con lo que pasó. Los mismos 149 casos se juntan en algo más de seis días hábiles, sin que nadie trabaje con una sugerencia equivocada. No muestra cómo reacciona la gente al usarla.
 2. **Con una persona que decide.** Miriam ve la sugerencia y la acepta o la cambia. Muestra si sirve.
 3. **Con parte del equipo.** Los técnicos de una zona durante dos semanas. Se elige una zona parecida al resto; la del técnico más entusiasta daría un resultado lindo y poco útil.
 4. **Con todos.**
@@ -79,11 +79,11 @@ GOV.UK sigue una idea parecida para los servicios públicos. En la etapa que lla
 
 Mucho de lo anterior descansa en que Miriam mire. ¿Cuánto se puede confiar en eso?
 
-Menos de lo que parece. Una revisión de 74 estudios publicada en 2012 en una revista de informática médica describe el **sesgo de automatización**: la gente tiende a aceptar lo que propone un sistema aunque tenga a la vista razones para dudar, y empeora con apuro y mucho trabajo. Ben Green revisó 41 políticas públicas que exigían supervisión humana sobre algoritmos y concluyó que las personas no logran hacer ese control como se espera. Agrega algo incómodo: poner a alguien a aprobar puede dar una seguridad falsa y servir para echarle la culpa. De los dos trabajos leímos solo el resumen.
+Menos de lo que parece. Una revisión de 74 estudios publicada en 2012 en una revista de informática médica trata el **sesgo de automatización**: la tendencia a apoyarse de más en lo que propone un sistema. Entre los factores que influyen nombra la carga de trabajo y la falta de tiempo. Ben Green revisó 41 políticas que exigían supervisión humana sobre algoritmos del Estado y concluyó que las personas no logran hacer ese control como se espera. Agrega algo incómodo: esas políticas pueden dar una seguridad falsa y permitir que proveedores y organismos eludan su responsabilidad. De los dos trabajos leímos solo el resumen.
 
-No significa que haya que sacar a Miriam. Significa que su revisión se diseña:
+De ahí no sale que haya que sacar a Miriam. Lo que sigue es propuesta nuestra para diseñar su revisión:
 
-- Que la sugerencia diga **en qué se basa**. «Burlete: el pedido dice que gotea y se cambió hace tres años» se puede discutir. «Burlete, 87 %», no.
+- Que la sugerencia diga **en qué se basa**. «Burlete: el pedido dice que gotea y se cambió hace tres años» se puede discutir. La razón la arma el código, con palabras copiadas del pedido y la fecha del historial, así el modelo sigue sin escribir texto libre. A nuestro juicio, «Burlete, 87 %» solo no alcanza para discutirla. La revisión de 2012 nombra los niveles de confianza actualizados entre lo que puede reducir el sesgo, así que mostrarlos además de la razón puede ayudar.
 - Que rechazar sea tan fácil como aceptar.
 - Que no tenga que mirar 24 iguales. Las dudosas van primero.
 - Que se mida. Si acepta el 100 %, o la herramienta es perfecta o dejó de mirar. Se puede averiguar repasando con ella unas cuantas de la semana pasada.
@@ -121,6 +121,8 @@ En este caso el modelo es la parte barata y las personas, la cara. Bajar la revi
 Las horas no son intercambiables. Las 40 que se ahorran son de los técnicos y las 16 que se gastan son de Miriam. En la planilla queda un saldo a favor. Para ella es trabajo nuevo. ¿Quién gana y quién pone las horas?
 
 El costo que más crece es el que no se ve al principio. En los libros de Google se llama *toil* al trabajo manual, repetitivo, que aumenta con el tamaño del servicio y no deja nada mejor que antes. Si cada repuesto nuevo obliga a tocar una lista a mano, esas 6 horas van a ser 12. ¿Qué parte crece cuando crece el uso?
+
+> **Buen lugar para cortar.** Al volver, tratá de decir de dónde salen las 15 visitas del umbral.
 
 ## El papel para el peor día
 

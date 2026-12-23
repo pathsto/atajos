@@ -1,5 +1,5 @@
 {
-  "original": "35527209e919",
+  "original": "b220e5cdf08a",
   "preguntas": {
     "timeout": {
       "enunciado": "You sent a note to the schedule and the timeout ran out. What do you know?",
@@ -32,7 +32,7 @@
     "tres-filas": {
       "enunciado": "Fictional case. A model classifies 70 out of 100 complaints correctly. Which two comparisons would you ask for before saying whether it’s good?",
       "respuesta_modelo": "How many a simple rule gets right, such as always choosing the most common category, and how many a knowledgeable person gets right with the same information.",
-      "explicacion": "If the simple rule gets 68, the model adds little. If the person gets 72, improving takes other information."
+      "explicacion": "If the simple rule gets 68, the model adds little. If the person gets 72, it’s a hint that improving may take other information."
     },
     "cero": {
       "enunciado": "A version had zero serious errors in 50 cases. Your manager wants to write “it makes no serious errors.” What would you write?",

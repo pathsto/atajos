@@ -27,9 +27,9 @@
     {
       "id": "sombra",
       "tipo": "abierta",
-      "enunciado": "Con 24 pedidos por día, ¿por qué conviene correr primero en la sombra sobre todos y no con un canario de 10 %?",
-      "respuesta_modelo": "Porque el canario vería unos dos casos por día y tardaría meses en mostrar una falla poco frecuente. En la sombra pasan los 24, y nadie sufre un error.",
-      "explicacion": "La sombra no muestra cómo reacciona la gente. Por eso después viene la etapa con una persona que decide."
+      "enunciado": "Con 24 pedidos por día, ¿por qué conviene correr primero en shadow mode sobre todos y no con un canario de 10 %?",
+      "respuesta_modelo": "Porque el canario vería unos dos casos por día y tardaría meses en mostrar una falla poco frecuente. En shadow mode pasan los 24, y nadie trabaja con una sugerencia equivocada.",
+      "explicacion": "El shadow mode no muestra cómo reacciona la gente. Por eso después viene la etapa con una persona que decide."
     },
     {
       "id": "peor-caso",
@@ -43,7 +43,7 @@
       "tipo": "abierta",
       "enunciado": "Caso ficticio. Quien revisa aceptó las 600 sugerencias del mes. ¿Qué dos explicaciones hay y cómo las distinguirías?",
       "respuesta_modelo": "Que todas estaban bien o que dejó de mirarlas. Tomaría una muestra, la haría revisar por alguien que no vea la sugerencia y compararía.",
-      "explicacion": "También sirve preguntarle cuánto tiempo tiene por cada una. Con diez segundos no hay revisión posible."
+      "explicacion": "Repasar algunas con quien revisó también sirve y es más fácil de hacer. La otra manera muestra más, porque esa persona ya vio la sugerencia y puede volver a apoyarse en ella."
     },
     {
       "id": "handover",

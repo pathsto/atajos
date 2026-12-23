@@ -1,5 +1,5 @@
 {
-  "original": "df24ab882641",
+  "original": "260ed530b919",
   "recursos": {
     "cuaderno": {
       "titulo": "How to Become a Forward Deployed Engineer in 2027",
@@ -251,15 +251,15 @@
     },
     "automatizacion": {
       "titulo": "Automation bias: a systematic review of frequency, effect mediators, and mitigators (2012)",
-      "por_que": "When people rely too much on what a system proposes. For the reading we used only the abstract."
+      "por_que": "Which factors are involved when people rely too much on a system. For the reading we used only the abstract."
     },
     "supervision": {
       "titulo": "The Flaws of Policies Requiring Human Oversight of Government Algorithms (2021)",
-      "por_que": "Why having a person approve can give a false sense of security. For the reading we used the abstract."
+      "por_que": "Why policies that require human oversight can give a false sense of security. For the reading we used the abstract."
     },
     "ley-datos": {
       "titulo": "Argentina’s Personal Data Protection Law 25,326 (current text)",
-      "por_que": "Articles 4, 12 and 25: data that isn’t excessive, transfers to other countries and work on another’s behalf. In Spanish."
+      "por_que": "Articles 1, 2, 4, 12 and 25: who it covers, data that isn’t excessive, transfers to other countries and work on another’s behalf. In Spanish."
     },
     "proveedores": {
       "titulo": "De-risking Government Technology · Vendor management",

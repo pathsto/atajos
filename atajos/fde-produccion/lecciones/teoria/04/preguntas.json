@@ -3,19 +3,19 @@
     {
       "id": "vence",
       "tipo": "opcion",
-      "enunciado": "Encontraste un problema y todavía podés arreglarlo sin ayuda. ¿Qué define hasta cuándo podés esperar para avisar?",
+      "enunciado": "Encontraste un problema que puede correr la fecha acordada. Creés que podés arreglarlo sin ayuda. ¿Cuándo avisás?",
       "opciones": [
-        "El momento en que estés seguro de cuál es la causa",
-        "El próximo informe semanal, si falta poco",
-        "El momento en que se cierra una opción del cliente"
+        "Cuando estés seguro de cuál es la causa",
+        "En el resumen del viernes, si falta poco",
+        "Ese mismo día, aunque no sepas la causa"
       ],
       "correcta": 2,
-      "explicacion": "Lo que se pierde al esperar es la posibilidad de elegir otra cosa. Se puede avisar sin conocer la causa, diciendo que todavía no se sabe."
+      "explicacion": "Puede cambiar la fecha, así que se avisa ese día. Esperar gasta el tiempo en que el cliente podía elegir otra cosa. Se puede decir que la causa todavía no se conoce."
     },
     {
       "id": "casualidad",
       "tipo": "opcion",
-      "enunciado": "En 80 pedidos se esperaban 9 segundas visitas y hubo 5. Sin ninguna mejora, eso pasaría una de cada diez veces. ¿Qué informás?",
+      "enunciado": "Caso ficticio. En 80 pedidos de una zona se esperaban 9 segundas visitas, según lo que pasó el año anterior en la misma zona y época. Hubo 5. Sin ninguna mejora, eso pasaría una de cada diez veces. ¿Qué informás?",
       "opciones": [
         "Que hay una señal a favor y faltan casos",
         "Que las segundas visitas bajaron 44 %",

@@ -1,11 +1,11 @@
 ---
-original: 9df01100cb51
+original: b83e284a3878
 ---
 # Working when you’re not there
 
 This reading is about what it takes for a system to be truly used and to keep running afterwards: what it can touch, what data it sees, how it’s released little by little, how you know it failed and who ends up with it. By the end you’ll be able to look at a system that’s ready to deliver and point out what’s missing.
 
-**Time:** about 16 minutes, plus the questions. It’s worked out from the word count, not timed. Two places are marked as good points to stop.
+**Time:** about 17 minutes of reading. The six questions take another 10 to 15. These are estimates, not timed. Three places are marked as good points to stop. If you can’t answer a question, go back to the section, close it and try again before looking at the answer.
 
 **Fictional case.** Renata, the FDE, has finished the tool that suggests which parts to load for tomorrow’s visits, at a company that maintains refrigerators for shops. The numbers are made up.
 
@@ -15,7 +15,7 @@ Iván, who runs the systems, asks which user the tool will connect as. The quick
 
 If the program goes in as Miriam, it can do everything she can, including deleting a visit. The history won’t tell apart what she did and what the program did. And if somebody changes that password, the tool goes dark without warning.
 
-The program needs its own identity and only the permissions it uses. This is known as **least privilege**. It applies to any system, and it matters more when there’s a language model inside, because you can’t foresee everything it’s going to ask for.
+The program needs its own identity and only the permissions it uses: reading the schedule and adding notes, as agreed at the start. This is known as **least privilege**. It applies to any system, and it matters more when there’s a language model inside, because you can’t foresee everything it’s going to ask for.
 
 OWASP, a foundation that publishes open security guides, calls giving too much **excessive agency**, and separates three forms:
 
@@ -29,17 +29,17 @@ OWASP also recommends that the check be made by the system on the receiving end.
 
 ## Data about people
 
-The requests have names, addresses and sometimes the personal phone number of whoever runs the shop. Those are **personal data**: they’re about someone who can be identified.
+The requests have names, addresses and sometimes the personal phone number of whoever runs the shop. Those are **personal data**: they’re about someone who can be identified. Argentine law also covers data about companies, so a shop’s name counts too.
 
-What follows explains ideas for working with care. It isn’t legal advice: on a real project, ask whoever handles legal matters at both companies.
+What follows explains ideas for working with care. It isn’t legal advice: on a real project, ask whoever handles legal matters at both companies. We use two laws as examples. If the customer or the people are in another country, look at the laws there.
 
 The most useful idea is **minimization**: using only what’s needed for the stated purpose. Argentina’s Law 25,326 requires data to be adequate, relevant and not excessive (article 4). The European regulation, the GDPR, has an equivalent principle (article 5). To guess a part you need the model of the unit and the description of the fault. You don’t need the shopkeeper’s name.
 
-Taking out the name and leaving a customer number helps, and has a limit. With another table, you can find out again who it is. That’s called **pseudonymizing**, and the GDPR makes clear that the data is still personal. Deleting a column isn’t enough either: in the free text somebody may have written “ask for Marta, she lives above the shop.”
+Taking out the name and leaving a customer number helps, and has a limit. With another table, you can find out again who it is. That’s called **pseudonymizing**, and under the GDPR the data is still personal for whoever can link it back. Deleting a column isn’t enough either: in the free text somebody may have written “ask for Marta, she lives above the shop.”
 
-The second idea is that **the data isn’t yours to use for something else**. Renata’s company handles it on the customer’s behalf. In Argentina, article 25 says that whoever processes data on another’s behalf can’t use it for a purpose other than the one in the contract, or pass it on, and that on finishing they have to destroy it unless expressly authorized. In Europe, whoever does that work only follows documented instructions from the party responsible (article 28). So “taking a few requests to improve the product” isn’t Renata’s decision, however good the idea is.
+The second idea is that **the data isn’t yours to use for something else**. Renata’s company handles it on the customer’s behalf. In Argentina, article 25 says that whoever processes data on another’s behalf can’t use it for a purpose other than the one in the contract, or pass it on to others, even just for storage, and that on finishing they have to destroy it unless expressly authorized. In Europe, whoever does that work only follows documented instructions from the party responsible (article 28). So “taking a few requests to improve the product” isn’t Renata’s decision, however good the idea is.
 
-An outside model adds a third party. Sending it the text of a request means passing data to another company, often in another country. Argentine law has rules for that (article 12). The specific questions are what’s sent, where it’s processed, how long it’s kept and whether it’s used for training. The answer varies with the provider and the contract, so that’s where you look, and you note the date.
+An outside model adds a third party. Sending it the text of a request means passing data to another company, often in another country. It can be an obstacle: Argentine law prohibits, with exceptions, transferring data to countries without adequate protection (article 12). That’s why adding a model provider is raised and agreed with the customer before the first request is sent. The specific questions are what’s sent, where it’s processed, how long it’s kept and whether it’s used for training. The answer varies with the provider and the contract, so that’s where you look, and you note the date.
 
 ## When the text brings orders
 
@@ -69,7 +69,7 @@ That condition is the one a small customer doesn’t meet. In our case there are
 
 With few cases, a different ladder works better:
 
-1. **In the shadows.** The tool runs on every request and nobody uses what it says. It’s compared with what happened. The same 149 cases come in within a little over six working days, at no risk to anyone. It doesn’t show how people react when they use it.
+1. **In *shadow mode*, alongside what’s already done.** The tool runs on every request and nobody uses what it says. It’s compared with what happened. The same 149 cases come in within a little over six working days, without anyone working from a wrong suggestion. It doesn’t show how people react when they use it.
 2. **With a person deciding.** Miriam sees the suggestion and accepts or changes it. This shows whether it’s useful.
 3. **With part of the team.** The technicians of one area, for two weeks. You choose an area similar to the rest; the most enthusiastic technician’s would give a nice result that isn’t much use.
 4. **With everyone.**
@@ -82,11 +82,11 @@ GOV.UK follows a similar idea for public services. In the phase it calls beta, i
 
 Much of the above rests on Miriam looking. How far can you rely on that?
 
-Less than it seems. A review of 74 studies published in 2012 in a medical informatics journal describes **automation bias**: people tend to accept what a system proposes even with reasons for doubt in plain sight, and it gets worse with haste and a heavy workload. Ben Green reviewed 41 public policies that required human oversight of algorithms, and concluded that people don’t manage to perform that check as expected. He adds something uncomfortable: putting someone there to approve can give a false sense of security and help shift the blame. We read only the abstract of both papers.
+Less than it seems. A review of 74 studies published in 2012 in a medical informatics journal deals with **automation bias**: the tendency to rely too much on what a system proposes. Among the factors involved it names workload and lack of time. Ben Green reviewed 41 policies requiring human oversight of government algorithms, and concluded that people don’t manage to perform that check as expected. He adds something uncomfortable: those policies can give a false sense of security and let vendors and agencies avoid responsibility. We read only the abstract of both papers.
 
-This doesn’t mean Miriam should be taken out. It means her review gets designed:
+It doesn’t follow that Miriam should be taken out. What comes next is our own suggestion for designing her review:
 
-- The suggestion says **what it’s based on**. “Door seal: the request says it’s dripping, and it was last changed three years ago” can be argued with. “Door seal, 87%” can’t.
+- The suggestion says **what it’s based on**. “Door seal: the request says it’s dripping, and it was last changed three years ago” can be argued with. The code puts the reason together, from words copied out of the request and the date in the history, so the model still doesn’t write free text. In our view, “Door seal, 87%” on its own isn’t enough to argue with. The 2012 review names updated confidence levels among the things that can reduce the bias, so showing them as well as the reason may help.
 - Rejecting is as easy as accepting.
 - She doesn’t have to look at 24 that are all alike. The doubtful ones go first.
 - It’s measured. If she accepts 100%, either the tool is perfect or she’s stopped looking. You can find out by going over a few of last week’s with her.
@@ -124,6 +124,8 @@ Here the model is the cheap part and people are the expensive one. Cutting the r
 Hours aren’t interchangeable. The 40 saved belong to the technicians, and the 16 spent are Miriam’s. The spreadsheet shows a positive balance. For her it’s new work. Who gains, and who puts in the hours?
 
 The cost that grows most is the one you don’t see at the start. Google’s books use *toil* for manual, repetitive work that increases with the size of the service and leaves nothing better than before. If every new part means editing a list by hand, those 6 hours will turn into 12. Which part grows when use grows?
+
+> **Good place to stop.** When you come back, try to say where the threshold’s 15 visits come from.
 
 ## The page for the worst day
 

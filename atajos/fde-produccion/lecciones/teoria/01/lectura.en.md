@@ -1,11 +1,11 @@
 ---
-original: e2f6ce5a74fd
+original: 94ccf780e9e9
 ---
 # From the request to the problem
 
 This reading is about what happens before building: understanding what the customer needs, measuring it, deciding what’s in and finding out where you might be wrong. By the end you’ll be able to explain why each of those saves work, and when it isn’t enough.
 
-**Time:** about 17 minutes, plus the questions. It’s worked out from the word count, not timed. Two places are marked as good points to stop.
+**Time:** about 18 minutes of reading. The six questions take another 10 to 15. These are estimates, not timed. Two places are marked as good points to stop. If you can’t answer a question, go back to the section, close it and try again before looking at the answer.
 
 **Fictional case.** We’re following Renata, the FDE that a scheduling software company sent to work with a customer that maintains refrigerators for shops. Osvaldo, the operations manager, asked for “an AI that optimizes the routes.” Every number in the case is made up, and you can redo the sums with what’s written here.
 
@@ -78,6 +78,8 @@ The third separates what depends on Renata from what doesn’t. She can commit t
 
 That 15 isn’t a forecast. It’s a **decision threshold**: the point from which it’s worth going on. You can calculate it without knowing the future, because it depends on costs you already know. In the reading on delivering and operating you’ll see where it comes from. Agreeing on it before starting protects them both, because later on everyone gets attached to what they built.
 
+Osvaldo may turn it down: “If I write that we stop below 15, the owner won’t sign.” Erasing the threshold to get the project approved isn’t a good idea. Renata can ask him which result would seem too low to him, or suggest that on that date they review it instead of stopping, with the cost in view. If he won’t agree to look at the result on a date either, that’s information too: someone has to decide whether to start anyway, and whoever decides has to know there’s no criterion for stopping.
+
 The style depends on the customer. Some would rather hear a number and have it corrected later. If you get one of those, give the number with its conditions in the same sentence, and in writing. Conditions stated separately get lost the first time someone forwards the message.
 
 ## A number you can hit by cheating
@@ -110,11 +112,11 @@ The book defends the second with a case of its own. A customer was asking for mo
 
 The limit has its weak spot. Basecamp decides about its own product, and if something falls short nobody files a complaint. With a customer there are parts that don’t shrink: permissions, personal data, Iván’s agreement to touch the system. **We suggest** using both. First, list what can’t be cut and estimate it. With the time that’s left, decide which version fits.
 
-In our case, the limit is six weeks. What can’t be cut: read-only access, no one outside the company seeing shop names, and a way of turning everything off. That takes two weeks. The other four have room for a daily list: for each of tomorrow’s visits, which part to load and what that’s based on. Assigning visits, touching routes and placing orders with the storeroom all stay out.
+In our case, the limit is six weeks. What can’t be cut: an account that can only read the schedule and add notes to it, without changing or deleting visits; no one outside the company seeing shop names; and a way of turning everything off. That takes two weeks. The other four have room for a daily list: for each of tomorrow’s visits, which part to load and what that’s based on. Assigning visits, touching routes and placing orders with the storeroom all stay out.
 
 Writing down what stays out is uncomfortable, because it looks as if you’re covering yourself. It mostly helps the customer: Osvaldo finds out today, and not in week six, that the routes won’t be touched. The lesson on agreeing the scope uses a two-sided sheet for writing it.
 
-**Should you defend the scope?** The sources clash. Ted Mabrey, of Palantir, writes that an FDE wants the scope to grow, because that’s how you reach the important problems. Most project manuals teach the opposite. Both can be reasonable depending on who pays for the change. If the FDE’s company is betting on a long relationship and absorbs the cost, growing can be the strategy. If there’s a fixed date and a fixed budget, growing without taking anything out means promising the same thing with less time. What never works is for it to grow without anyone having decided that.
+**Should you defend the scope?** The sources clash. Ted Mabrey, of Palantir, writes that an FDE wants the scope to grow, because that’s how you reach the important problems. With a fixed date and budget, the logic is the opposite. Both can be reasonable depending on who pays for the change, and that’s usually in the contract: charging by the hour, a fixed sum or as part of the license aren’t the same. Read it before you argue. If the FDE’s company is betting on a long relationship and absorbs the cost, growing can be the strategy. If there’s a fixed date and a fixed budget, growing without taking anything out means promising the same thing with less time. What never works is for it to grow without anyone having decided that.
 
 > **Good place to stop.** When you come back, try to say which version you’d shrink to if the six weeks were four, and which part couldn’t be touched.
 
@@ -129,7 +131,7 @@ A request comes in through one person and affects several. They’re called **st
 
 None of them is wrong, and the system can’t put them all first.
 
-A classic tool is to place each person according to their influence and their interest. The methods guide from 18F, the technology team the US government used to have, explains it that way and adds a warning you hardly ever see: that map can expose people. A sheet that says “Miriam: low influence, against” is disrespectful, and a problem if it gets around. Write it as if she were going to read it.
+A classic tool is to place each person according to their influence and their interest. The methods guide from 18F, the technology team the US government used to have, explains it that way and adds a warning: that map can expose people. A sheet that says “Miriam: low influence, against” is disrespectful, and a problem if it gets around. Write it as if she were going to read it.
 
 The map also gets something important wrong. Influence over whether something is **approved** and influence over whether it’s **used** are different. Osvaldo can approve the tool in one meeting. Miriam can let it die without saying a word, just by carrying on as always.
 
@@ -152,7 +154,7 @@ Renata writes hers down with the cheapest test for each:
 | The request has enough information to guess the part | There’s nothing to build | Have an experienced technician try with 30 old requests, without seeing the answer |
 | Technicians will load what the list says | You build something nobody uses | A list made by hand for three days |
 | The storeroom has the common parts | The list is right and the van leaves empty | Count the stock of the ten most used |
-| Iván can give read access | There’s no data | Ask on the first day |
+| Iván can give an account that reads the schedule and adds notes | There’s no data, or nowhere to show the list | Ask for it on the first day |
 
 The first test doesn’t use a computer. If a person who knows the trade can’t guess the part from what the request says, there’s little reason to expect a model to. Neither does the second: if the technicians don’t change what they load when given a handmade list, the list isn’t the problem.
 
@@ -170,7 +172,7 @@ The method has limits, and it’s better to know them.
 
 **Sometimes the request was right.** The routes could turn out to be the problem. If that’s what the measuring shows, the discovery wasn’t wasted: now there’s a number for knowing whether the solution works.
 
-One statement sums up the result of these weeks. Renata’s says: “Out of every 100 requests, 20 need another visit, and in more than half of those a part was missing. For six weeks we’ll try whether a list of suggested parts reduces them, without changing routes or who assigns visits.” It has a fact, a bet, a deadline and a limit. In the lesson about the empty courts you’ll write one for another request, with no help.
+Two sentences sum up the result of these weeks. Renata’s say: “Out of every 100 requests, 20 need another visit, and in more than half of those a part was missing. For six weeks we’ll try whether a list of suggested parts reduces them, without changing routes or who assigns visits.” The first sentence is the problem, and it would still be true if nobody built anything. The second is the bet, with its deadline and its limit. In the lesson about the empty courts you’ll write the two separately, for another request and with no help.
 
 ## Further reading
 

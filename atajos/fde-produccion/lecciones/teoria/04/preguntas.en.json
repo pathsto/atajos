@@ -1,21 +1,21 @@
 {
-  "original": "2d527960a266",
+  "original": "37ae73b3c34f",
   "preguntas": {
     "vence": {
-      "enunciado": "You found a problem, and you can still fix it without help. What defines how long you can wait before saying so?",
+      "enunciado": "You found a problem that could move the agreed date. You think you can fix it without help. When do you say so?",
       "opciones": [
-        "The moment you’re certain about what the cause is",
-        "The next weekly report, if it’s close",
-        "The moment one of the customer’s options closes"
+        "Once you’re certain what the cause is",
+        "In Friday’s summary, if it’s close",
+        "That same day, even without knowing the cause"
       ],
-      "explicacion": "What’s lost by waiting is the chance to choose something else. You can speak up without knowing the cause, saying it isn’t known yet."
+      "explicacion": "It could change the date, so you say so that day. Waiting uses up the time in which the customer could have chosen something else. You can say the cause isn’t known yet."
     },
     "casualidad": {
-      "enunciado": "In 80 requests, 9 second visits were expected and there were 5. With no improvement at all, that would happen one time in ten. What do you report?",
+      "enunciado": "Fictional case. In 80 requests from one area, 9 second visits were expected, based on what happened the year before in the same area and season. There were 5. With no improvement at all, that would happen one time in ten. What do you report?",
       "opciones": [
         "That there’s a sign in favor, from few cases",
         "That second visits went down by 44%",
-        "That the tool changed nothing in the north area"
+        "That the tool changed nothing in the area"
       ],
       "explicacion": "The data points the way you’d hoped, with few cases. It isn’t enough for a percentage, or to rule out that it works."
     },

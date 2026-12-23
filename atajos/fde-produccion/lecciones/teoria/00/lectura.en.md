@@ -1,11 +1,11 @@
 ---
-original: 310626196362
+original: e95a0b6f0837
 ---
 # The code lives in someone else’s house
 
 This reading explains what an FDE is, where the job came from and what problems it brings. By the end you’ll be able to read a job posting and say which part of this work it’s asking for, and to notice when the name is covering for something else.
 
-**Time:** about 17 minutes, plus the questions. We worked it out from the word count and haven’t timed it with readers yet. Two places are marked as good points to stop.
+**Time:** about 17 minutes of reading. The six questions take another 10 to 15. These are estimates: we haven’t timed them with readers yet. Three places are marked as good points to stop. If you can’t answer a question, go back to the section, close it and try again before looking at the answer.
 
 **Fictional case.** A company maintains refrigerators and cold rooms for shops: butchers, corner stores, a couple of ice cream parlors. It uses scheduling software to share out the visits among its technicians. Osvaldo, the operations manager, writes to the company that sells him that software: “We want an AI that optimizes the routes.”
 
@@ -34,19 +34,19 @@ A definition like this won’t tell you what the job is like at each company. It
 
 The job is associated with Palantir, a data analysis software company that started out selling to US intelligence and defense agencies. Its job posting says it pioneered the model. That’s the company talking about itself, although on this point the outside sources we read agree.
 
-The starting year is less clear. The Pragmatic Engineer, Gergely Orosz’s newsletter, puts it in the early 2010s. Another guide, from a company that sells interview preparation, says 2009 and links it to a product that came out in 2016. First Round, a venture capital firm, says “nearly two decades.” We’ll settle for “around 2010” and not try to be more exact.
+The starting year is less clear. The Pragmatic Engineer, Gergely Orosz’s newsletter, puts it in the early 2010s. Another guide, from a company that sells interview preparation, says 2009 and links it to two products, one of which only came out in 2016. First Round, a venture capital firm, says “nearly two decades.” We’ll settle for “around 2010” and not try to be more exact.
 
-The underlying reason is easier to pin down than the date. An intelligence agency doesn’t explain to a supplier how it works, doesn’t send over its data and doesn’t fill in a requirements survey. To find out what it needed, you had to be inside. And once inside, it helped if the person looking at the problem could program the solution right there, because every trip back to the office cost weeks.
+Our reading of why it came about is this: an intelligence agency is unlikely to explain to a supplier how it works, or to send over its data. To find out what it needed, you had to be inside. And once inside, it helped if the person looking at the problem could program the solution right there, because every trip back to the office cost time.
 
 Palantir split its engineering in two. It called the product team “Dev,” and the people who went out to customers “Delta.” The company sums it up on its own blog: a Dev works on one capability for many customers, and a Delta works on many capabilities for one customer. According to Orosz, until 2016 it had more FDEs than software engineers. That year Foundry came out, a product that brought together much of what kept repeating from one customer to the next, and many of them moved over to build it.
 
-Ted Mabrey, who works at Palantir, tells the origin through a comparison made by its chief executive. In a good French restaurant the waiter is part of the kitchen: they know the dishes from the inside and, if you pick the wrong wine, they tell you. The FDE would be that waiter. It’s a lovely image. It’s also the version the company prefers to tell, and it leaves out what people said about the model for years: that it was a consulting firm charging software prices.
+Ted Mabrey, who works at Palantir, tells the origin through a comparison made by its chief executive. In a good French restaurant the waiter is part of the kitchen: they know the dishes from the inside and, if you pick the wrong wine, they tell you. The FDE would be that waiter. It’s a lovely image. It’s also the company’s version. Mabrey himself says they were criticized for a long time for working this way, and argues that the criticism was wrong. Further down we look at it through other sources.
 
 ## Why it came back with language models
 
-Through the 2010s, selling software mostly went the other way: one product, the same for everybody, that customers set up themselves. The FDE looked like an expensive oddity. Between 2025 and 2026 the name was suddenly everywhere again.
+There’s another way to sell software: one product, the same for everybody, that customers set up themselves. Next to that, the FDE looks like an expensive oddity. Between 2025 and 2026, though, the name began turning up in many postings.
 
-There are figures for that growth, and they have limits. In September 2026 Fortune reported, using Lightcast numbers, that postings asking for FDEs grew more than 1,000% between January and August compared with the same months of 2025. Over that period, tech postings as a whole grew 13%. A percentage like that usually starts from a small base, and it counts published postings: it doesn’t say how many people got a job, or how many of those jobs already existed under another name.
+There are figures for that growth, and they have limits. In September 2026 Fortune reported, using Lightcast numbers, that postings asking for FDEs grew more than 1,000% between January and August compared with the same months of 2025. Over that period, tech postings as a whole grew 13%. A percentage like that may start from a small base. It also counts published postings: it doesn’t say how many people got a job, or how many of those jobs already existed under another name.
 
 Why now? The explanations we found agree on three points. They’re arguments from people in the business, not measurements.
 
@@ -68,9 +68,9 @@ The companies that make the models built teams of their own. OpenAI’s, accordi
 - **11 hours beside someone who’s working.** Nearly all with Miriam, the coordinator, who takes the requests and decides which technician goes where. Miriam answers the phone, checks the schedule and asks a technician over the radio whether he has any door seals left. The schedule has nowhere to record door seals. Renata writes that in her notebook and doesn’t suggest anything.
 - **7 hours getting a permission.** Iván, who runs the systems, wanted to know who else was going to see the visit history, and asked for the answer in writing. He’s right.
 - **5 hours showing and fixing.** Miriam found three mistakes in five minutes. Two were the program’s. The third was a rule nobody had mentioned: you don’t visit butchers on Fridays.
-- **4 hours writing and talking to her own company.** Tomás, from product, found out that there’s a second customer that needs to record parts in the schedule.
+- **4 hours writing and talking to her own company.** Gustavo, from product, found out that there’s a second customer that needs to record parts in the schedule.
 
-Two thirds of the time wasn’t programming. The split is made up, and it resembles what the sources describe, though they differ a lot from one another. On Palantir’s blog, one employee describes spending a couple of days a week at the customer’s, between meetings, watching over what’s already running, fixing and deploying. Another person says theirs changes from month to month. Nabeel Qureshi, who worked there for eight years and says he’s optimistic about the company, talks about three or four days a week. In the postings, travel goes from about 25% of the time at Palantir and Anthropic to as much as 50% at OpenAI.
+Two thirds of the time wasn’t programming. The split is made up, and it resembles what the sources describe, though they differ a lot from one another. In 2019, on Palantir’s blog, one employee described spending a couple of days a week at the customer’s, between meetings, watching over what was already running, fixing and deploying. Another person said theirs changed from month to month. Nabeel Qureshi, who worked there for eight years and says he’s optimistic about the company, talks about three or four days a week. In the postings, travel goes from about 25% of the time at Palantir and Anthropic to as much as 50% at OpenAI.
 
 Orosz divides the work at OpenAI into three moments: understanding the problem, with a few days at the customer’s; agreeing with its users how to judge whether it works; and delivering. In that order, the measure of success shows up before the finished product does. You’ll meet that again in every reading.
 
@@ -108,7 +108,7 @@ A posting almost never answers all five. They make good interview questions.
 
 ## The tension: this customer or all of them
 
-**Fictional case.** In the second month, Osvaldo asks for the schedule to calculate the technicians’ commissions. It’s reasonable, Renata could program it in two days, and he’d be happy. Tomás, from product, asks how many other customers pay commissions with that formula. None that anyone knows of.
+**Fictional case.** In the second month, Osvaldo asks for the schedule to calculate the technicians’ commissions. It’s reasonable, Renata could program it in two days, and he’d be happy. Gustavo, from product, asks how many other customers pay commissions with that formula. None that anyone knows of.
 
 Here’s the conflict that comes with the job. If Renata always says yes, the company ends up maintaining a different system for each customer. If she always says no, she stops finding out what the product doesn’t solve, which is what she was sent for.
 
@@ -123,6 +123,8 @@ The sources disagree about how hard to resist.
 You can put the three positions in order by asking what stage the product is at. Early on, nobody knows what the common shape is, and custom work is how you find out. With a mature product, every exception gets maintained for years. That way of ordering them is ours.
 
 In our case, Renata doesn’t program the commissions. She offers Osvaldo an export with the visits per technician, which he can take to the spreadsheet he already uses for the calculation. The export is useful to others. Osvaldo is half satisfied, and that’s a possible outcome too.
+
+> **Good place to stop.** When you come back, try to say what you’d answer Osvaldo if he insisted on the commissions.
 
 ## The criticisms, taken seriously
 
@@ -154,6 +156,6 @@ Back to Osvaldo and his “AI that optimizes the routes.” Before arguing about
 The links are in the shortcut’s sources, under these titles.
 
 - **“What are Forward Deployed Engineers, and why are they so in demand?”**, Gergely Orosz, August 2025. The best way in: interviews with several companies, and a 2026 update that argues with his own article.
-- **“Sorry, that isn’t an FDE”**, Ted Mabrey, September 2024. The case for the model, from inside Palantir. Read it looking for which costs he admits and which he never mentions.
+- **“Sorry, that isn’t an FDE”**, Ted Mabrey, September 2024. The case for the model, from inside Palantir. Read it looking for which costs he admits and how he justifies them.
 - **“Forward Deployed Engineers”**, Marty Cagan, September 2025. Short, and against confusing a product with custom solutions. It’s good to read right after the previous one.
 - **“How to Become a Forward Deployed Engineer in 2027”**, Shubh Jain. A workbook with exercises to prepare for the job. Its order and purpose are different from this shortcut’s.

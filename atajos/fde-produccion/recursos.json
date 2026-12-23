@@ -511,7 +511,7 @@
       "titulo": "The Fellegi-Sunter model",
       "autor": "Splink, Ministerio de Justicia británico",
       "url": "https://moj-analytical-services.github.io/splink/topic_guides/theory/fellegi_sunter.html",
-      "licencia": "sin-licencia-abierta",
+      "licencia": "MIT",
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
@@ -588,7 +588,7 @@
       "titulo": "Prompt injection is not SQL injection (it may be worse)",
       "autor": "NCSC, Reino Unido",
       "url": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection",
-      "licencia": "sin-licencia-abierta",
+      "licencia": "OGL-UK-3.0",
       "idioma": "en",
       "tipo": "articulo",
       "revisado": null,
@@ -691,7 +691,7 @@
       "idioma": "en",
       "tipo": "articulo",
       "revisado": null,
-      "por_que": "Cuándo la gente acepta de más lo que propone un sistema. Para la lectura usamos solo el resumen."
+      "por_que": "Qué factores influyen en que la gente se apoye de más en un sistema. Para la lectura usamos solo el resumen."
     },
     {
       "id": "supervision",
@@ -702,18 +702,18 @@
       "idioma": "en",
       "tipo": "articulo",
       "revisado": null,
-      "por_que": "Por qué poner a una persona a aprobar puede dar una seguridad falsa. Para la lectura usamos el resumen."
+      "por_que": "Por qué las políticas que exigen supervisión humana pueden dar una seguridad falsa. Para la lectura usamos el resumen."
     },
     {
       "id": "ley-datos",
       "titulo": "Ley 25.326 de Protección de los Datos Personales (texto actualizado)",
       "autor": "República Argentina",
       "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/actualizacion",
-      "licencia": "sin-licencia-abierta",
+      "licencia": "CC-BY-4.0",
       "idioma": "es",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "Los artículos 4, 12 y 25: datos no excesivos, transferencia a otros países y trabajo por cuenta de terceros."
+      "por_que": "Los artículos 1, 2, 4, 12 y 25: a quién alcanza, datos no excesivos, transferencia a otros países y trabajo por cuenta de terceros."
     },
     {
       "id": "proveedores",
