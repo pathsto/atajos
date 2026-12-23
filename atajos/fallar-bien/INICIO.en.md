@@ -1,11 +1,11 @@
 ---
-original: df0a53c894ed
+original: 055d0ac95c25
 ---
 # Failing well
 
 How much failure can a service tolerate, and what can we learn when it breaks?
 
-A short introduction and seven cases to practice with. Published. No one has reviewed it in full yet; if you find a mistake, let us know.
+A short introduction and seven cases to practice with. Published. No one has reviewed it yet; if you find a mistake, let us know.
 
 Start with any case. Work through each case on paper before opening the solution. Then answer the question from memory. The final exercise brings the cases together.
 

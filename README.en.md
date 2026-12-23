@@ -4,7 +4,7 @@
 
 A shortcut is a short course built around a specific question. Read a single lesson, practise with a case or follow the whole sequence. Each lesson includes one question to answer from memory.
 
-**[Failing well](atajos/fallar-bien/INICIO.en.md)** · How much failure can a service tolerate, and what can we learn when it breaks? Eight lessons covering Google SRE, Cloudflare, Netflix and Stripe. Published. No one has reviewed it in full yet; if you find a mistake, let us know.
+**[Failing well](atajos/fallar-bien/INICIO.en.md)** · How much failure can a service tolerate, and what can we learn when it breaks? Eight lessons covering Google SRE, Cloudflare, Netflix and Stripe. Published. No one has reviewed it yet; if you find a mistake, let us know.
 
 ## Add a shortcut
 
