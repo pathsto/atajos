@@ -28,7 +28,7 @@ With Node.js 24, run the following from the repository root using a sibling chec
 
 ```sh
 git clone https://github.com/pathsto/app.git ../app
-git -C ../app checkout 3658669eed4dff44ad0601e9c08788a38c0b113b
+git -C ../app checkout 00f36de651a3fb7703f4b0f64b6b321b5227a301
 (cd ../app && npm ci --workspaces=false --omit=dev --ignore-scripts --no-audit --no-fund)
 node tools/validar.mjs ../app
 APP=../app node --test tools/validar.test.mjs
