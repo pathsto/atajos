@@ -1,9 +1,9 @@
 ---
-original: e545ae8f9d6b
+original: 1415fcb0225a
 ---
 # What a Forward Deployed Engineer is
 
-This reading explains what an FDE is, where the job came from and what problems it brings. By the end you’ll be able to read a job posting and say which part of this work it’s asking for, and to notice when the name is covering for something else.
+This reading explains what a Forward Deployed Engineer (FDE) is, where the job came from and what problems it brings. By the end you’ll be able to read a job posting and say which part of this work it’s asking for, and to notice when the name is covering for something else.
 
 **Time:** about 17 minutes of reading. The six questions take another 10 to 15. These are estimates: we haven’t timed them with readers yet. Three places are marked as good points to stop. If you can’t answer a question, go back to the section, close it and try again before looking at the answer.
 

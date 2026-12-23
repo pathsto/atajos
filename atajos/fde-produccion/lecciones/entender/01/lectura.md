@@ -1,6 +1,6 @@
 # Qué es un Forward Deployed Engineer
 
-Esta lectura explica qué es un FDE, de dónde salió el puesto y qué problemas trae. Al terminar vas a poder leer un aviso de trabajo y decir qué parte de este oficio pide, y también reconocer cuándo el nombre tapa otra cosa.
+Esta lectura explica qué es un Forward Deployed Engineer (FDE), de dónde salió el puesto y qué problemas trae. Al terminar vas a poder leer un aviso de trabajo y decir qué parte de este oficio pide, y también reconocer cuándo el nombre tapa otra cosa.
 
 **Tiempo:** unos 17 minutos de lectura. Las seis preguntas llevan entre 10 y 15 más. Son estimaciones: todavía no las medimos con lectores. Hay tres lugares marcados para cortar. Si una pregunta no te sale, volvé a la sección, cerrala y probá de nuevo antes de mirar la respuesta.
 
