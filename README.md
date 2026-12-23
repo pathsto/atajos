@@ -18,15 +18,18 @@ Un atajo es un curso corto que responde una pregunta concreta. Podés leer una c
 
 Si agregás [lectura continua](https://github.com/pathsto/app/blob/a19d44c22afc0ba5a5301e432aeedab7cfd725ee/docs/capsulas.md#lectura-continua-por-unidad-piloto-de-atajos), poné un único `lecciones.json` junto a `capsulas.json` para ambos idiomas. Cada práctica necesita su solución en otro archivo. La validación del catálogo falla si el manifiesto es inválido o si alguna lectura, práctica o solución carece de traducción al inglés con una huella válida y al día.
 
+La validación también acepta un atajo con etapas y lecciones en un solo plan, `atajo.json`. Antes de sumar uno al índice, fijate en la [guía](https://github.com/pathsto/app/blob/main/docs/atajos.md) si el sitio ya lo muestra. Ese plan reemplaza a `capsulas.json`, `lecciones.json` y `unidades/`. Cada carpeta lleva uno solo de los dos planes.
+
 ## Validación local
 
 Con Node.js 24, desde la raíz del repo y con una copia de la app en una carpeta hermana, ejecutá lo siguiente.
 
 ```sh
 git clone https://github.com/pathsto/app.git ../app
-git -C ../app checkout a19d44c22afc0ba5a5301e432aeedab7cfd725ee
+git -C ../app checkout 3658669eed4dff44ad0601e9c08788a38c0b113b
 (cd ../app && npm ci --workspaces=false --omit=dev --ignore-scripts --no-audit --no-fund)
 node tools/validar.mjs ../app
+APP=../app node --test tools/validar.test.mjs
 node ../app/tools/traducir.mjs atajos/fallar-bien
 ```
 
