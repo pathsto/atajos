@@ -23,7 +23,7 @@ Si no programás, podés seguir una selección de lecciones, de unas 15 horas si
 
 En esas lecturas podés pasar por alto el código. El cierre con un cliente no lo usa.
 
-«Seguir» también propone, desde la cuarta lección, las que esta selección saltea. Cuando pase, elegí la próxima en «Las etapas». El cierre con un cliente termina la selección, no el atajo completo.
+«Seguir» también propone, desde la cuarta lección, las que esta selección saltea. Cuando pase, elegí la próxima en [Las etapas](#etapas). El cierre con un cliente termina la selección, no el atajo completo.
 
 Los clientes, los datos y las conversaciones son ficticios. El modelo de lenguaje del proyecto también: contesta con respuestas escritas de antemano, así que lo que midas ahí no habla de un modelo real.
 

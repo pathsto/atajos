@@ -1,5 +1,5 @@
 ---
-original: 0167ef938793
+original: 565ace615ff8
 ---
 # FDE: from request to production
 
@@ -26,7 +26,7 @@ If you don’t program, you can follow a selection of lessons, about 15 hours lo
 
 You can skip over the code in those readings. The final project with a customer doesn’t use it.
 
-From the fourth lesson on, “Continue” also suggests the ones this selection skips. When that happens, choose the next one in “The stages.” The final project with a customer completes the selection, not the whole shortcut.
+From the fourth lesson on, “Continue” also suggests the ones this selection skips. When that happens, choose the next one in [The stages](#etapas). The final project with a customer completes the selection, not the whole shortcut.
 
 The customers, the data and the conversations are fictional. So is the project’s language model: it replies with answers written in advance, so what you measure there says nothing about a real model.
 
