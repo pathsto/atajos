@@ -1,0 +1,113 @@
+{
+  "original": "ba5a96a92521",
+  "recursos": {
+    "cuaderno": {
+      "titulo": "How to Become a Forward Deployed Engineer in 2027",
+      "por_que": "The workbook that prompted this shortcut. It’s a secondary source: facts were looked up in other works."
+    },
+    "pragmatic": {
+      "titulo": "What are Forward Deployed Engineers, and why are they so in demand?",
+      "por_que": "How the role began at Palantir and how it resembles other customer-facing jobs. Part of the article is paid."
+    },
+    "palantir": {
+      "titulo": "Forward Deployed Software Engineer · Job posting",
+      "por_que": "How the company that says it pioneered the role describes it. Read on December 23, 2026; postings change."
+    },
+    "openai": {
+      "titulo": "Forward Deployed Engineer (FDE), New York · Job posting",
+      "por_que": "Asks for ownership from discovery through production. Read on December 23, 2026; postings change."
+    },
+    "anthropic": {
+      "titulo": "Forward Deployed Engineer · Job posting",
+      "por_que": "Asks for production applications built within customer systems. Read on December 23, 2026; postings change."
+    },
+    "comparacion": {
+      "titulo": "What Is a Forward Deployed Engineer?",
+      "por_que": "Compares the role with software engineer, solutions architect and sales engineer. The company sells interview courses."
+    },
+    "fortune": {
+      "titulo": "One of the fastest-growing jobs in Silicon Valley sends engineers straight to customers’ offices (2026)",
+      "por_que": "Growth in postings between January and August 2026, according to Lightcast. It measures published postings."
+    },
+    "discovery": {
+      "titulo": "How the discovery phase works",
+      "por_que": "How to reframe a requested solution as a problem and estimate what it costs."
+    },
+    "observar": {
+      "titulo": "Contextual research and observation",
+      "por_que": "Why it helps to watch people work in their usual setting."
+    },
+    "metricas": {
+      "titulo": "How to set performance metrics for your service",
+      "por_que": "How to start from a service’s purpose to choose what to measure."
+    },
+    "alpha": {
+      "titulo": "How the alpha phase works",
+      "por_que": "Why a first version tests the riskiest part with the minimum needed."
+    },
+    "webhooks": {
+      "titulo": "Receive Stripe events in your webhook endpoint",
+      "por_que": "Warns that events can arrive repeated or out of order and explains how to recognize them."
+    },
+    "entregas": {
+      "titulo": "Best practices for using webhooks",
+      "por_que": "Each delivery carries an identifier, which stays the same when it’s redelivered."
+    },
+    "fechas": {
+      "titulo": "RFC 3339 · Date and Time on the Internet: Timestamps (2002)",
+      "por_que": "The year-month-day format for exchanging dates without ambiguity."
+    },
+    "precision": {
+      "titulo": "Optimizing LLM Accuracy",
+      "por_que": "Separates what the model needs to know from how it behaves, and when to use prompting, RAG or fine-tuning."
+    },
+    "simple": {
+      "titulo": "Building effective agents (2024)",
+      "por_que": "Recommends the simplest solution and adding complexity only if it improves the outcome."
+    },
+    "rag": {
+      "titulo": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020)",
+      "por_que": "The paper that introduced RAG: combining a model with a search over documents."
+    },
+    "evals": {
+      "titulo": "Demystifying evals for AI agents (2026)",
+      "por_que": "What an eval is, how it’s scored and why to rerun cases that already worked."
+    },
+    "wilson": {
+      "titulo": "e-Handbook of Statistical Methods · 7.2.4.1 Confidence intervals",
+      "por_que": "The Wilson method for the margin around a proportion measured in a sample."
+    },
+    "agent-evals": {
+      "titulo": "Agent Evals · Draft shortcut",
+      "por_que": "To go further: how to evaluate an agent that uses tools. It was a draft on December 23, 2026."
+    },
+    "logs": {
+      "titulo": "Logging Cheat Sheet",
+      "por_que": "Which data shouldn’t be logged as is and how to protect logs."
+    },
+    "autonomia": {
+      "titulo": "LLM06:2025 Excessive Agency",
+      "por_que": "Limit functions and permissions, and require human approval for high-impact actions."
+    },
+    "entrada": {
+      "titulo": "LLM01:2025 Prompt Injection",
+      "por_que": "Why external content can alter a model and which limits reduce the harm."
+    },
+    "privilegio": {
+      "titulo": "Least privilege · Glossary",
+      "por_que": "The definition of least privilege."
+    },
+    "seudonimos": {
+      "titulo": "Regulation (EU) 2016/679 · Recital 26",
+      "por_que": "Why pseudonymised data that can be linked back to someone is still personal."
+    },
+    "runbooks": {
+      "titulo": "OPS07-BP03 Use runbooks to perform procedures",
+      "por_que": "What goes in a runbook: expected outcome, permissions, errors and escalation. AWS keeps this page for historical reference."
+    },
+    "fallar-bien": {
+      "titulo": "Failing well · Draft shortcut",
+      "por_que": "To go further: how much a service can fail, postmortems and retries. It was a draft on December 23, 2026."
+    }
+  }
+}

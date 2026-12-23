@@ -1,0 +1,34 @@
+---
+original: 5c6e05afbe50
+---
+# Three bad replies, three fixes
+
+The fictional delivery business’s assistant receives a complaint, some data and an instruction. It returns a draft that a person reviews. These three came out wrong.
+
+| Case | What the model received | What it wrote |
+|---|---|---|
+| 1 | The order, the notice “delivered 10:05” and “reply in 40 words or fewer” | The right status, in 130 words |
+| 2 | Only the question “how much is a jug?” | A price nobody gave it |
+| 3 | A copy of last night’s notices | “Your order is on its way.” It arrived today at 10:05 |
+
+Before reading the explanation, cover the third column. In which cases could it have been right with what’s in the second?
+
+## With the data and without it
+
+In **case 1** everything was there. The form failed. Start with the instructions: an example of a short reply and a check that counts words and rejects long ones.
+
+In **case 2** the price list was missing. No instruction about tone will make it appear. A one-page list can go in whole. With hundreds of documents, **RAG** (retrieval-augmented generation) would make sense: find the relevant passages and hand them to the model with the question. The model also needs permission to say “I don’t know.”
+
+In **case 3** the data was there, but stale. It takes a **tool**: a query to the app at the moment of replying. Copying the notices once a day would repeat the failure every morning.
+
+OpenAI’s guide to accuracy separates the same two axes: what the model needs to know and how it behaves. It recommends starting with the **prompt**, the text with instructions and data the model receives, and looking at why each case failed before choosing.
+
+## When to consider fine-tuning
+
+**Fine-tuning** trains a model further on examples of the task. Picture a different task: classifying thousands of messages a day by your own criteria. The instructions are clear, there are examples and a test with real cases shows that failures of form continue. Fine-tuning may help make the behavior more consistent there. It doesn’t work as a price list: you’d have to train again every time a price changed.
+
+## When you don’t need a model
+
+A customer asks how much they owe. It’s 2 jugs at 2,400 pesos and they paid 1,000. The sum is 2 × 2,400 − 1,000 = 3,800. Code does it, and the model, if you use one, only writes the sentence around the calculated result.
+
+Anthropic advises looking for the simplest solution and adding complexity only when it improves the outcome. If a fixed message such as “We got your complaint” is enough, use a template.

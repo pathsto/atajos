@@ -1,0 +1,75 @@
+{
+  "id": "fde-produccion",
+  "titulo": "FDE: del pedido a producción",
+  "version": "0.1.0",
+  "descripcion": "¿Cómo llevás el pedido vago de un cliente a algo que funciona en su producción?",
+  "repo": "pathsto/atajos",
+  "idiomas": [
+    "es",
+    "en"
+  ],
+  "licencia": "CC-BY-SA-4.0",
+  "repaso": [
+    1,
+    3,
+    7,
+    21
+  ],
+  "unidades": [
+    {
+      "id": "entrega",
+      "numero": 1,
+      "titulo": "Del pedido a la entrega",
+      "icono": "brujula",
+      "color": "azul",
+      "capsulas": [
+        {
+          "numero": 1,
+          "titulo": "Qué hace un Forward Deployed Engineer",
+          "carpeta": "01-rol"
+        },
+        {
+          "numero": 2,
+          "titulo": "Del pedido al problema",
+          "carpeta": "02-problema"
+        },
+        {
+          "numero": 3,
+          "titulo": "Una página de scope",
+          "carpeta": "03-scope"
+        },
+        {
+          "numero": 4,
+          "titulo": "Unir los datos de dos sistemas",
+          "carpeta": "04-datos"
+        },
+        {
+          "numero": 5,
+          "titulo": "¿Instrucciones, RAG, herramientas o ajuste fino?",
+          "carpeta": "05-modelo"
+        },
+        {
+          "numero": 6,
+          "titulo": "Una eval antes de salir",
+          "carpeta": "06-eval"
+        },
+        {
+          "numero": 7,
+          "titulo": "La revisión de seguridad empieza el primer día",
+          "carpeta": "07-seguridad"
+        },
+        {
+          "numero": 8,
+          "titulo": "Avisar a tiempo y dejar un runbook",
+          "carpeta": "08-avisos"
+        },
+        {
+          "numero": 9,
+          "titulo": "Práctica final · Una hora con un pedido vago",
+          "carpeta": "09-encargo",
+          "tipo": "integracion"
+        }
+      ]
+    }
+  ]
+}

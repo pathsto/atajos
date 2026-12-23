@@ -1,0 +1,34 @@
+{
+  "original": "43b82c0cf782",
+  "titulo": "A one-page scope",
+  "fuentes": {
+    "alpha": {
+      "para_que": "Why a first version tests the riskiest part with the minimum needed."
+    },
+    "metricas": {
+      "para_que": "How to start from a service’s purpose to choose what to measure."
+    },
+    "discovery": {
+      "para_que": "How to reframe a requested solution as a problem and estimate what it costs."
+    }
+  },
+  "preguntas": {
+    "scope": {
+      "enunciado": "The first version answers complaints and has five days of work. The customer asks to add payments. Which three things do you check before replying?",
+      "explicacion": "Collecting payments doesn’t shorten the wait for a complaint and needs other permissions. It goes on the list for later, or you ask the customer whether the priority has changed.",
+      "respuesta_modelo": "Whether it moves the agreed metric, whether we have the data and permission, and whether it can be ready by the date with time to test."
+    }
+  },
+  "repaso": {
+    "scope-nuevo": {
+      "enunciado": "There are 6 hours left. The rule requires a trial with two users before release, which takes 4. Which optional extra fits?",
+      "opciones": [
+        "A 6-hour dashboard that management asked for",
+        "A 5-hour automatic message that’s been approved",
+        "A 3-hour screen that the office would use",
+        "A 2-hour log for measuring the wait"
+      ],
+      "explicacion": "The trial takes 4 of the 6 hours, leaving 2. Only the log fits, and it also lets you tell whether the wait went down. The others would mean cutting the trial."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "original": "589a6df806d6",
+  "titulo": "What a Forward Deployed Engineer does",
+  "fuentes": {
+    "pragmatic": {
+      "para_que": "How the role began at Palantir and how it resembles other customer-facing jobs. Part of the article is paid."
+    },
+    "palantir": {
+      "para_que": "How the company that says it pioneered the role describes it. Read on December 23, 2026; postings change."
+    },
+    "openai": {
+      "para_que": "Asks for ownership from discovery through production. Read on December 23, 2026; postings change."
+    },
+    "anthropic": {
+      "para_que": "Asks for production applications built within customer systems. Read on December 23, 2026; postings change."
+    },
+    "comparacion": {
+      "para_que": "Compares the role with software engineer, solutions architect and sales engineer. The company sells interview courses."
+    },
+    "fortune": {
+      "para_que": "Growth in postings between January and August 2026, according to Lightcast. It measures published postings."
+    },
+    "cuaderno": {
+      "para_que": "The workbook that prompted this shortcut. It’s a secondary source: facts were looked up in other works."
+    }
+  },
+  "preguntas": {
+    "rol": {
+      "enunciado": "A posting is titled “Solutions Engineer.” The person writes code in the customer’s systems and answers for how it runs after delivery. Which job does it describe?",
+      "opciones": [
+        "Sales engineer, because the title mentions solutions",
+        "Product engineer, because they write their own code",
+        "FDE, because of the code and what they answer for",
+        "Solutions architect, because they work with a customer"
+      ],
+      "explicacion": "It’s an FDE’s job under another title. What counts is who writes the code, where it runs and who answers for it afterward. Working with a customer or writing code, taken separately, shows up in several roles."
+    }
+  }
+}

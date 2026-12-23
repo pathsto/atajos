@@ -1,0 +1,34 @@
+{
+  "original": "9c82978d69b6",
+  "titulo": "From the request to the problem",
+  "fuentes": {
+    "discovery": {
+      "para_que": "How to reframe a requested solution as a problem and estimate what it costs."
+    },
+    "observar": {
+      "para_que": "Why it helps to watch people work in their usual setting."
+    },
+    "metricas": {
+      "para_que": "How to start from a service’s purpose to choose what to measure."
+    }
+  },
+  "preguntas": {
+    "problema": {
+      "enunciado": "A fictional bakery asks for “an app for special orders.” Which sentence best describes the problem to start from?",
+      "opciones": [
+        "Of the week’s 30 special orders, 6 were prepared for the wrong date",
+        "There’s no app with a calendar to remember each order’s date",
+        "Special orders are a mess and customers complain all the time",
+        "The competition takes orders through an app and we use paper"
+      ],
+      "explicacion": "The first sentence says what goes wrong, how much and over what period, without choosing the solution. The calendar one has already chosen it. The mess can’t be measured again, and the competition one doesn’t say what fails here."
+    }
+  },
+  "repaso": {
+    "problema-nuevo": {
+      "enunciado": "A fictional vet clinic asks for “a bot that reminds people of appointments.” Yesterday 4 of 20 people missed theirs, and 3 said they had called to cancel and nobody answered. How would you write the problem and what do you still need to know?",
+      "explicacion": "A reminder helps people who forget. Three of the four accounts point to the phone. They’re accounts from a single day, so check them before choosing.",
+      "respuesta_modelo": "Yesterday 4 of 20 appointments were lost, 20%, and in 3 the person says they couldn’t cancel. I need to observe more days and check the missed calls."
+    }
+  }
+}

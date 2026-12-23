@@ -1,0 +1,45 @@
+{
+  "id": "entrega/02",
+  "titulo": "Del pedido al problema",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "discovery",
+      "para_que": "Cómo convertir una solución pedida en un problema y estimar cuánto cuesta."
+    },
+    {
+      "ref": "observar",
+      "para_que": "Por qué conviene mirar a la gente trabajar en su lugar habitual."
+    },
+    {
+      "ref": "metricas",
+      "para_que": "Cómo partir del propósito de un servicio para elegir qué medir."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "problema",
+      "tipo": "opcion",
+      "enunciado": "Una panadería ficticia pide «una app para encargues». ¿Qué frase describe mejor el problema para empezar?",
+      "opciones": [
+        "De 30 encargues de la semana, 6 se prepararon con la fecha equivocada",
+        "Falta una app con calendario que recuerde la fecha de cada encargue",
+        "Los encargues son un desorden y los clientes se quejan todo el tiempo",
+        "La competencia ya toma encargues por una app y nosotros en papel"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera frase dice qué sale mal, cuánto y en qué período, sin elegir la solución. La del calendario ya la eligió. La del desorden no se puede volver a medir y la de la competencia no dice qué falla acá."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "problema-nuevo",
+      "tipo": "abierta",
+      "enunciado": "En una veterinaria ficticia piden «un bot que recuerde los turnos». Ayer faltaron 4 de 20 personas y 3 dijeron que habían llamado para cancelar y nadie atendió. ¿Cómo escribirías el problema y qué te falta saber?",
+      "respuesta_modelo": "Ayer se perdieron 4 de 20 turnos, un 20 %, y en 3 la persona dice que no pudo cancelar. Falta observar más días y revisar las llamadas perdidas.",
+      "explicacion": "Un recordatorio ayuda a quien se olvida. Tres de los cuatro relatos apuntan al teléfono. Son relatos de un solo día, así que se comprueban antes de elegir."
+    }
+  ]
+}

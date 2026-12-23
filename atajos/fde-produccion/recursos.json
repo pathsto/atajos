@@ -1,0 +1,301 @@
+{
+  "recursos": [
+    {
+      "id": "cuaderno",
+      "titulo": "How to Become a Forward Deployed Engineer in 2027",
+      "autor": "Shubh Jain (@shubh19)",
+      "url": "https://x.com/shubh19/status/2135357478988910988",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "El cuaderno de consulta que dio origen a este atajo. Es una fuente secundaria: los hechos se buscaron en otras obras."
+    },
+    {
+      "id": "pragmatic",
+      "titulo": "What are Forward Deployed Engineers, and why are they so in demand?",
+      "autor": "Gergely Orosz, The Pragmatic Engineer",
+      "url": "https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "El origen del puesto en Palantir y cómo se parece a otros trabajos con clientes. Parte del artículo es paga."
+    },
+    {
+      "id": "palantir",
+      "titulo": "Forward Deployed Software Engineer · Aviso de trabajo",
+      "autor": "Palantir",
+      "url": "https://jobs.lever.co/palantir/dab396d4-2f14-4796-aac0-0d82883dccf0",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo describe el puesto la empresa que dice haberlo creado. Leído el 23 de diciembre de 2026; los avisos cambian."
+    },
+    {
+      "id": "openai",
+      "titulo": "Forward Deployed Engineer (FDE), Nueva York · Aviso de trabajo",
+      "autor": "OpenAI",
+      "url": "https://jobs.ashbyhq.com/openai/9471b38b-f65c-4a01-9626-bd33fca90f1d",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Pide llevar el trabajo desde el discovery hasta producción. Leído el 23 de diciembre de 2026; los avisos cambian."
+    },
+    {
+      "id": "anthropic",
+      "titulo": "Forward Deployed Engineer · Aviso de trabajo",
+      "autor": "Anthropic",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5302966008",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Pide construir aplicaciones en producción dentro de los sistemas del cliente. Leído el 23 de diciembre de 2026; los avisos cambian."
+    },
+    {
+      "id": "comparacion",
+      "titulo": "What Is a Forward Deployed Engineer?",
+      "autor": "Aced (antes Exponent)",
+      "url": "https://www.aced.io/blog/what-is-a-forward-deployed-engineer",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Compara el puesto con ingeniería de software, solutions architect y sales engineer. La empresa vende cursos para entrevistas."
+    },
+    {
+      "id": "fortune",
+      "titulo": "One of the fastest-growing jobs in Silicon Valley sends engineers straight to customers’ offices (2026)",
+      "autor": "Preston Fore, Fortune",
+      "url": "https://fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "El crecimiento de los avisos entre enero y agosto de 2026, según Lightcast. Mide avisos publicados."
+    },
+    {
+      "id": "discovery",
+      "titulo": "How the discovery phase works",
+      "autor": "GOV.UK Service Manual",
+      "url": "https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works",
+      "licencia": "OGL-UK-3.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo convertir una solución pedida en un problema y estimar cuánto cuesta."
+    },
+    {
+      "id": "observar",
+      "titulo": "Contextual research and observation",
+      "autor": "GOV.UK Service Manual",
+      "url": "https://www.gov.uk/service-manual/user-research/contextual-research-and-observation",
+      "licencia": "OGL-UK-3.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Por qué conviene mirar a la gente trabajar en su lugar habitual."
+    },
+    {
+      "id": "metricas",
+      "titulo": "How to set performance metrics for your service",
+      "autor": "GOV.UK Service Manual",
+      "url": "https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service",
+      "licencia": "OGL-UK-3.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo partir del propósito de un servicio para elegir qué medir."
+    },
+    {
+      "id": "alpha",
+      "titulo": "How the alpha phase works",
+      "autor": "GOV.UK Service Manual",
+      "url": "https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works",
+      "licencia": "OGL-UK-3.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Por qué una primera versión prueba lo más riesgoso con lo mínimo necesario."
+    },
+    {
+      "id": "webhooks",
+      "titulo": "Receive Stripe events in your webhook endpoint",
+      "autor": "Stripe",
+      "url": "https://docs.stripe.com/webhooks",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Advierte que un evento puede llegar repetido o fuera de orden y cómo reconocerlo."
+    },
+    {
+      "id": "entregas",
+      "titulo": "Best practices for using webhooks",
+      "autor": "GitHub",
+      "url": "https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cada entrega lleva un identificador, que se conserva cuando se reenvía."
+    },
+    {
+      "id": "fechas",
+      "titulo": "RFC 3339 · Date and Time on the Internet: Timestamps (2002)",
+      "autor": "G. Klyne y C. Newman, IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc3339.txt",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "El formato año-mes-día para intercambiar fechas sin ambigüedad."
+    },
+    {
+      "id": "precision",
+      "titulo": "Optimizing LLM Accuracy",
+      "autor": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/guides/optimizing-llm-accuracy",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Separa lo que el modelo necesita saber de cómo se comporta, y cuándo usar prompt, RAG o ajuste fino."
+    },
+    {
+      "id": "simple",
+      "titulo": "Building effective agents (2024)",
+      "autor": "Anthropic",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Recomienda la solución más simple y sumar complejidad solo si mejora el resultado."
+    },
+    {
+      "id": "rag",
+      "titulo": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020)",
+      "autor": "Patrick Lewis y colegas",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "El trabajo que presentó RAG: combinar un modelo con una búsqueda en documentos."
+    },
+    {
+      "id": "evals",
+      "titulo": "Demystifying evals for AI agents (2026)",
+      "autor": "Anthropic",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Qué es una eval, cómo se puntúa y por qué volver a correr los casos que ya andaban."
+    },
+    {
+      "id": "wilson",
+      "titulo": "e-Handbook of Statistical Methods · 7.2.4.1 Confidence intervals",
+      "autor": "NIST/SEMATECH",
+      "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+      "licencia": "dominio-publico",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "El método de Wilson para el margen de una proporción medida en una muestra."
+    },
+    {
+      "id": "agent-evals",
+      "titulo": "Agent Evals · Atajo en borrador",
+      "autor": "Paths To",
+      "url": "https://github.com/pathsto/shortcuts_agent_evals",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "curso",
+      "revisado": null,
+      "por_que": "Para seguir: cómo evaluar un agente que usa herramientas. Era un borrador el 23 de diciembre de 2026."
+    },
+    {
+      "id": "logs",
+      "titulo": "Logging Cheat Sheet",
+      "autor": "OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Qué datos no conviene registrar tal cual y cómo proteger los registros."
+    },
+    {
+      "id": "autonomia",
+      "titulo": "LLM06:2025 Excessive Agency",
+      "autor": "OWASP Gen AI Security Project",
+      "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Limitar funciones y permisos, y pedir aprobación humana en acciones de mucho impacto."
+    },
+    {
+      "id": "entrada",
+      "titulo": "LLM01:2025 Prompt Injection",
+      "autor": "OWASP Gen AI Security Project",
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Por qué el contenido externo puede alterar a un modelo y qué límites reducen el daño."
+    },
+    {
+      "id": "privilegio",
+      "titulo": "Least privilege · Glossary",
+      "autor": "NIST",
+      "url": "https://csrc.nist.gov/glossary/term/least_privilege",
+      "licencia": "dominio-publico",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "La definición de mínimo privilegio."
+    },
+    {
+      "id": "seudonimos",
+      "titulo": "Reglamento (UE) 2016/679 · Considerando 26",
+      "autor": "Unión Europea",
+      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32016R0679",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "es",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Por qué un dato seudonimizado que se puede volver a vincular con alguien sigue siendo personal."
+    },
+    {
+      "id": "runbooks",
+      "titulo": "OPS07-BP03 Use runbooks to perform procedures",
+      "autor": "AWS Well-Architected",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ready_to_support_use_runbooks.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Qué lleva un runbook: resultado esperado, permisos, errores y a quién escalar. AWS conserva esta página como referencia histórica."
+    },
+    {
+      "id": "fallar-bien",
+      "titulo": "Fallar bien · Atajo en borrador",
+      "autor": "Paths To",
+      "url": "https://github.com/pathsto/atajos/blob/main/atajos/fallar-bien/INICIO.md",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "curso",
+      "revisado": null,
+      "por_que": "Para seguir: cuánto puede fallar un servicio, postmortems y reintentos. Era un borrador el 23 de diciembre de 2026."
+    }
+  ]
+}

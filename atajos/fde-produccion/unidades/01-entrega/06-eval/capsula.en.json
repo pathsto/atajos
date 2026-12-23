@@ -1,0 +1,39 @@
+{
+  "original": "1c855934d4a5",
+  "titulo": "An eval before release",
+  "fuentes": {
+    "evals": {
+      "para_que": "What an eval is, how it’s scored and why to rerun cases that already worked."
+    },
+    "wilson": {
+      "para_que": "The Wilson method for the margin around a proportion measured in a sample."
+    },
+    "agent-evals": {
+      "para_que": "To go further: how to evaluate an agent that uses tools. It was a draft on December 23, 2026."
+    }
+  },
+  "preguntas": {
+    "eval": {
+      "enunciado": "The rule requires 18 out of 20 and no serious failures. One version gets 19 right and in the other promises a refund, which is listed as serious. What do you do?",
+      "opciones": [
+        "It goes out, because it beats the minimum by one",
+        "It doesn’t go out, because one failure is serious",
+        "It goes out, if that case is swapped for another",
+        "It doesn’t go out, because 20 cases are never enough"
+      ],
+      "explicacion": "Both conditions are required and one isn’t met. Swapping the case after seeing it erases the signal. A small sample has limits, but it was enough to show this failure."
+    }
+  },
+  "repaso": {
+    "eval-nuevo": {
+      "enunciado": "A test of 30 cases showed no serious failures. Which sentence can you write in the report?",
+      "opciones": [
+        "The system makes no serious failures",
+        "The serious failure rate is 0%",
+        "We saw no serious failures in 30 cases",
+        "Nothing useful can be learned from 30 cases"
+      ],
+      "explicacion": "That sentence reports what was observed. The first two turn a sample into a guarantee. The last throws away information: 30 cases could have revealed a frequent problem."
+    }
+  }
+}

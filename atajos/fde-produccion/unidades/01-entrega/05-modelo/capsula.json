@@ -1,0 +1,45 @@
+{
+  "id": "entrega/05",
+  "titulo": "¿Instrucciones, RAG, herramientas o ajuste fino?",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "precision",
+      "para_que": "Separa lo que el modelo necesita saber de cómo se comporta, y cuándo usar prompt, RAG o ajuste fino."
+    },
+    {
+      "ref": "simple",
+      "para_que": "Recomienda la solución más simple y sumar complejidad solo si mejora el resultado."
+    },
+    {
+      "ref": "rag",
+      "para_que": "El trabajo que presentó RAG: combinar un modelo con una búsqueda en documentos."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "modelo",
+      "tipo": "opcion",
+      "enunciado": "Un asistente contesta bien sobre envíos, pero informa el stock de ayer porque recibe una copia nocturna. ¿Qué probás primero?",
+      "opciones": [
+        "Ajuste fino con las respuestas correctas de ayer",
+        "Una instrucción que le pida usar datos actuales",
+        "Una consulta al stock en el momento de responder",
+        "RAG sobre las copias nocturnas de todo el mes"
+      ],
+      "correcta": 2,
+      "explicacion": "El dato que recibe está viejo, así que hay que consultarlo en el momento. Pedirle datos actuales no se los da. Buscar en más copias viejas o entrenar con ellas mantiene el atraso."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "modelo-nuevo",
+      "tipo": "abierta",
+      "enunciado": "Un gimnasio ficticio quiere un modelo que calcule la cuota con descuento y mande siempre el mismo recordatorio. ¿Qué usarías y por qué?",
+      "respuesta_modelo": "Código para la cuenta y una plantilla para el mensaje. Las reglas son fijas y el resultado se puede comprobar con pocos casos.",
+      "explicacion": "Un modelo agregaría costo y variación sin resolver nada nuevo. Podría hacer falta si hubiera que interpretar mensajes escritos libremente."
+    }
+  ]
+}

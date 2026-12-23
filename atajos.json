@@ -1,5 +1,6 @@
 {
   "atajos": [
-    { "id": "fallar-bien", "carpeta": "fallar-bien", "estado": "borrador", "titulo": "Fallar bien" }
+    { "id": "fallar-bien", "carpeta": "fallar-bien", "estado": "borrador", "titulo": "Fallar bien" },
+    { "id": "fde-produccion", "carpeta": "fde-produccion", "estado": "borrador", "titulo": "FDE: del pedido a producción" }
   ]
 }

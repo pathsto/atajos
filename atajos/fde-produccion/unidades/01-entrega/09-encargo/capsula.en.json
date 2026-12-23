@@ -1,0 +1,25 @@
+{
+  "original": "4ad4b0b62ac7",
+  "titulo": "Final exercise · One hour with a vague request",
+  "fuentes": {
+    "discovery": {
+      "para_que": "How to reframe a requested solution as a problem and estimate what it costs."
+    },
+    "alpha": {
+      "para_que": "Why a first version tests the riskiest part with the minimum needed."
+    },
+    "metricas": {
+      "para_que": "How to start from a service’s purpose to choose what to measure."
+    },
+    "evals": {
+      "para_que": "What an eval is, how it’s scored and why to rerun cases that already worked."
+    }
+  },
+  "preguntas": {
+    "encargo": {
+      "enunciado": "You have an hour and a vague request from an organization you don’t know. Which five things should your page have when you finish?",
+      "explicacion": "If your list starts with the tool, take a step back. The page is useful when someone else can question your assumptions and check your proposal.",
+      "respuesta_modelo": "The problem with a number, the calculation that shows the biggest part, a first version with what’s left out, a way to know whether it worked and what would stop it, and the first question for the customer."
+    }
+  }
+}

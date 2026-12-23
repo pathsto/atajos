@@ -1,0 +1,39 @@
+{
+  "original": "40c6ed927010",
+  "titulo": "FDE: from request to production",
+  "descripcion": "How do you take a customer’s vague request to something that works in their production?",
+  "unidades": {
+    "entrega": {
+      "titulo": "From request to handover",
+      "capsulas": {
+        "1": {
+          "titulo": "What a Forward Deployed Engineer does"
+        },
+        "2": {
+          "titulo": "From the request to the problem"
+        },
+        "3": {
+          "titulo": "A one-page scope"
+        },
+        "4": {
+          "titulo": "Joining data from two systems"
+        },
+        "5": {
+          "titulo": "Instructions, RAG, tools or fine-tuning?"
+        },
+        "6": {
+          "titulo": "An eval before release"
+        },
+        "7": {
+          "titulo": "The security review starts on day one"
+        },
+        "8": {
+          "titulo": "Giving notice and leaving a runbook"
+        },
+        "9": {
+          "titulo": "Final exercise · One hour with a vague request"
+        }
+      }
+    }
+  }
+}

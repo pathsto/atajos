@@ -1,0 +1,53 @@
+{
+  "id": "entrega/07",
+  "titulo": "La revisión de seguridad empieza el primer día",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "logs",
+      "para_que": "Qué datos no conviene registrar tal cual y cómo proteger los registros."
+    },
+    {
+      "ref": "autonomia",
+      "para_que": "Limitar funciones y permisos, y pedir aprobación humana en acciones de mucho impacto."
+    },
+    {
+      "ref": "entrada",
+      "para_que": "Por qué el contenido externo puede alterar a un modelo y qué límites reducen el daño."
+    },
+    {
+      "ref": "privilegio",
+      "para_que": "La definición de mínimo privilegio."
+    },
+    {
+      "ref": "seudonimos",
+      "para_que": "Por qué un dato seudonimizado que se puede volver a vincular con alguien sigue siendo personal."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "seguridad",
+      "tipo": "abierta",
+      "enunciado": "Un asistente solo tiene que leer pedidos. Su cuenta también puede borrarlos y las instrucciones se lo prohíben. ¿Qué cambiarías y cómo lo comprobarías?",
+      "respuesta_modelo": "Le daría una cuenta de solo lectura. Con ella intentaría borrar un pedido de prueba y esperaría un rechazo, con el pedido intacto.",
+      "explicacion": "La instrucción orienta al modelo, pero no le quita el permiso a la cuenta. El límite tiene que funcionar aunque el modelo se equivoque."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "seguridad-nuevo",
+      "tipo": "opcion",
+      "enunciado": "En un consultorio ficticio, un asistente redacta mensajes para pacientes. El servicio del modelo deja de responder. ¿Qué diseño conviene?",
+      "opciones": [
+        "Enviar el último borrador guardado de ese paciente",
+        "Reintentar sin límite hasta que el servicio vuelva",
+        "Mandar un texto de otro paciente con caso parecido",
+        "Avisar en pantalla y dejar que alguien lo escriba"
+      ],
+      "correcta": 3,
+      "explicacion": "La persona sabe qué pasó y puede seguir trabajando. Un borrador viejo puede no corresponder a la consulta, el texto de otro paciente expone datos y reintentar sin límite deja a todos esperando."
+    }
+  ]
+}

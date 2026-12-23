@@ -1,0 +1,52 @@
+{
+  "id": "entrega/01",
+  "titulo": "Qué hace un Forward Deployed Engineer",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "pragmatic",
+      "para_que": "El origen del puesto en Palantir y cómo se parece a otros trabajos con clientes. Parte del artículo es paga."
+    },
+    {
+      "ref": "palantir",
+      "para_que": "Cómo describe el puesto la empresa que dice haberlo creado. Leído el 23 de diciembre de 2026; los avisos cambian."
+    },
+    {
+      "ref": "openai",
+      "para_que": "Pide llevar el trabajo desde el discovery hasta producción. Leído el 23 de diciembre de 2026; los avisos cambian."
+    },
+    {
+      "ref": "anthropic",
+      "para_que": "Pide construir aplicaciones en producción dentro de los sistemas del cliente. Leído el 23 de diciembre de 2026; los avisos cambian."
+    },
+    {
+      "ref": "comparacion",
+      "para_que": "Compara el puesto con ingeniería de software, solutions architect y sales engineer. La empresa vende cursos para entrevistas."
+    },
+    {
+      "ref": "fortune",
+      "para_que": "El crecimiento de los avisos entre enero y agosto de 2026, según Lightcast. Mide avisos publicados."
+    },
+    {
+      "ref": "cuaderno",
+      "para_que": "El cuaderno de consulta que dio origen a este atajo. Es una fuente secundaria: los hechos se buscaron en otras obras."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "rol",
+      "tipo": "opcion",
+      "enunciado": "Un aviso se titula «Solutions Engineer». La persona programa en los sistemas del cliente y responde por su funcionamiento después de la entrega. ¿Qué trabajo describe?",
+      "opciones": [
+        "Sales engineer, porque el título habla de soluciones",
+        "Ingeniero de producto, porque escribe código propio",
+        "FDE, por el código y la responsabilidad que asume",
+        "Solutions architect, porque trabaja con un cliente"
+      ],
+      "correcta": 2,
+      "explicacion": "Es el trabajo de un FDE con otro título. Pesan quién escribe el código, dónde corre y quién responde después. Trabajar con un cliente o programar, por separado, aparece en varios puestos."
+    }
+  ]
+}

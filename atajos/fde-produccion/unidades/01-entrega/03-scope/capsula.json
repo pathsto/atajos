@@ -1,0 +1,45 @@
+{
+  "id": "entrega/03",
+  "titulo": "Una página de scope",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "alpha",
+      "para_que": "Por qué una primera versión prueba lo más riesgoso con lo mínimo necesario."
+    },
+    {
+      "ref": "metricas",
+      "para_que": "Cómo partir del propósito de un servicio para elegir qué medir."
+    },
+    {
+      "ref": "discovery",
+      "para_que": "Cómo convertir una solución pedida en un problema y estimar cuánto cuesta."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "scope",
+      "tipo": "abierta",
+      "enunciado": "La primera versión contesta reclamos y tiene cinco días de trabajo. El cliente pide sumar cobros. ¿Qué tres cosas revisás antes de responder?",
+      "respuesta_modelo": "Si mueve la métrica acordada, si tenemos los datos y el permiso, y si llega a la fecha con tiempo para probarlo.",
+      "explicacion": "Cobrar no acorta la espera de un reclamo y necesita otros permisos. Se anota para después o se le pregunta al cliente si cambió la prioridad."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "scope-nuevo",
+      "tipo": "opcion",
+      "enunciado": "Quedan 6 horas. La regla pide probar con dos usuarios antes de salir, y eso lleva 4. ¿Qué agregado de los que no son obligatorios entra?",
+      "opciones": [
+        "Un tablero de 6 horas que pidió la dirección",
+        "Un envío automático de 5 horas ya aprobado",
+        "Una pantalla de 3 horas que usaría la oficina",
+        "Un registro de 2 horas para medir la espera"
+      ],
+      "correcta": 3,
+      "explicacion": "La prueba ocupa 4 de las 6 horas y quedan 2. Solo entra el registro, que además permite saber si la espera bajó. Los otros obligan a recortar la prueba."
+    }
+  ]
+}
