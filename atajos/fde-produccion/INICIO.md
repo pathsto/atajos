@@ -1,12 +1,12 @@
-# FDE: del pedido a producción
+# Forward Deployed Engineer: del pedido a producción
 
-Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
+Al terminar vas a poder tomar un pedido tan vago como «queremos una IA» y convertirlo en algo que otra persona usa sin vos: encontrar el problema, medirlo, acordar qué entra, construirlo y entregarlo. Lo practicás construyendo en Python un asistente para una sodería ficticia, que revisa cada reclamo, propone una respuesta y no envía nada hasta que una persona lo aprueba.
+
+Es el trabajo de un Forward Deployed Engineer; la primera lección explica qué es. Sirve también si tu puesto tiene otro nombre. No prepara para una entrevista ni promete un trabajo.
 
 Un curso corto de unas 25 horas con un cierre: lecturas, código y reuniones simuladas. Lo optativo suma unas 10 más.
 
-Un cliente pide «una IA». ¿Qué hacés desde ese día hasta que algo útil queda andando?
-
-Este atajo enseña a llevar un encargo así de punta a punta. Es el trabajo de un Forward Deployed Engineer (FDE); la primera lección explica qué es. Sirve también si tu puesto tiene otro nombre. No prepara para una entrevista ni promete un trabajo.
+Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
 
 ## Antes de empezar
 

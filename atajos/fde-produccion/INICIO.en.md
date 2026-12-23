@@ -1,15 +1,15 @@
 ---
-original: 565ace615ff8
+original: 62cd7a335f4c
 ---
-# FDE: from request to production
+# Forward Deployed Engineer: from request to production
 
-Published. No one has reviewed it yet; if you find a mistake, let us know.
+By the end you’ll be able to take a request as vague as “we want an AI” and turn it into something another person uses without you: find the problem, measure it, agree on what goes in, build it and hand it over. You’ll practice by building, in Python, an assistant for a fictional delivery business that checks each complaint, suggests a reply and sends nothing until a person approves it.
+
+That’s the job of a Forward Deployed Engineer; the first lesson explains what that is. It’s useful even if your role has another name. It doesn’t prepare you for an interview or promise you a job.
 
 A short course of about 25 hours with one final project: readings, code and simulated meetings. The optional parts add about 10 more.
 
-A customer asks for “an AI.” What do you do from that day until something useful is up and running?
-
-This shortcut teaches you to carry a request like that through from start to finish. That’s the job of a Forward Deployed Engineer (FDE); the first lesson explains what that is. It’s useful even if your role has another name. It doesn’t prepare you for an interview or promise you a job.
+Published. No one has reviewed it yet; if you find a mistake, let us know.
 
 ## Before you start
 

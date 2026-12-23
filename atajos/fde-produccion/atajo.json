@@ -2,9 +2,9 @@
   "formato": 1,
   "id": "fde-produccion",
   "repo": "pathsto/atajos",
-  "titulo": "FDE: del pedido a producción",
-  "descripcion": "Un cliente pide «una IA». ¿Qué hacés desde ese día hasta que algo útil queda andando?",
-  "version": "0.1.0",
+  "titulo": "Forward Deployed Engineer: del pedido a producción",
+  "descripcion": "Un cliente pide «una IA». Aprendé a entender qué necesita, construir un asistente que funcione y dejarlo andando con su equipo.",
+  "version": "0.1.1",
   "idiomas": [
     "es",
     "en"

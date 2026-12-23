@@ -1,7 +1,7 @@
 {
-  "original": "9bedf43e86b7",
-  "titulo": "FDE: from request to production",
-  "descripcion": "A customer asks for “an AI.” What do you do from that day until something useful is up and running?",
+  "original": "76f6ded5190d",
+  "titulo": "Forward Deployed Engineer: from request to production",
+  "descripcion": "A customer asks for “an AI.” Learn to work out what they need, build an assistant that works and get it running with their team.",
   "nota_tiempo": "It may take longer if you’re new to programming.",
   "etapas": {
     "entender": {
