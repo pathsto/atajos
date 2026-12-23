@@ -1,9 +1,9 @@
 ---
-original: afdad5a7ffd3
+original: d632937f3fd2
 ---
 # Closing review
 
-**When:** the stage of operating, once there’s real use.
+**When:** the stage of handing over and running, once there’s real use.
 **Don’t use it** to find someone to blame or to sell the next stage: if the conversation heads there, stop it and pick it up another day.
 
 Do it with the customer, one or more weeks after delivery, once there’s real use to look at.

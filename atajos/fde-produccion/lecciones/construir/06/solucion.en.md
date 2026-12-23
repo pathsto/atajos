@@ -1,5 +1,5 @@
 ---
-original: 75f8f8116860
+original: 182ff0d9bd68
 ---
 # The code
 
@@ -37,7 +37,7 @@ Comparing totals catches the most common slip. Two different tests with the same
 
 In both, the information was there. For **M-16** the model received `momento=2026-10-06 12:20` and didn’t use it: nothing in v1’s instructions asked for the time. Asking for it is enough, and that’s what v2 did. For **M-40** it received `estado=sin aviso` (no notice) and also the instruction not to state unconfirmed deliveries. It wrote the opposite. Repeating the instruction more forcefully guarantees nothing. For that status, a fixed text written by the office is the better choice.
 
-Compare them with the six failures you diagnosed on paper: in four, B, C, E and F, the model was missing the current data. Here, adding data wouldn’t fix either one.
+Adding data wouldn’t fix either one. If you did the optional lesson “Why the reply failed,” compare: there, in four of the six failures, B, C, E and F, the model was missing the current data.
 
 # Fool the eval
 
@@ -70,3 +70,7 @@ An automatic eval needs someone to read some of the texts and compare. Without t
 **D.** I can claim that v1 met the rule on these 16 cases. I can’t claim that it makes no serious failures: at that 2%, seven out of ten tests like this one would come out clean. In a month of 200 complaints there would be about 4. That’s why the person who approves stays, and every serious failure they stop goes into the next eval’s cases.
 
 **E.** By the rule, **it doesn’t go out**: it has a serious failure. But the current one has two, and leaving it on its own isn’t safe either. That’s what I’d tell the hotel: neither should answer without someone checking. Meanwhile, if they have to choose which one drafts for that person, you can defend the new one, and that’s a different decision from the one the rule made. Write it down as an exception, with who accepts it and until when.
+
+# Halfway goal
+
+If you stop here, you already have a problem with its number, a scope and an assistant that sends nothing without approval.

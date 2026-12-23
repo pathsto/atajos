@@ -1,5 +1,5 @@
 ---
-original: aa971b356b0f
+original: b3beb917b97e
 ---
 # Working in someone else’s place
 
@@ -94,6 +94,8 @@ That leaves Miriam, who said nothing in the meetings. When Renata asks her in pr
 Sometimes the right thing is to accept that it won’t be used. Forcing people to load the entire list would raise the number of “suggestions loaded” and fill the vans with useless things. The goal was to go back fewer times.
 
 > **Good place to stop.** When you come back, say which of the three things Renata saw could have been discovered without going to the storeroom.
+
+> The rest is more useful after your final project. You can leave it until then, along with the questions about results and about what goes back into the product.
 
 ## Closing
 

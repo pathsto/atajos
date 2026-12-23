@@ -1,6 +1,6 @@
 # «Un bot que le escriba a todo el que no devuelve»
 
-Este es uno de los dos cierres del curso. Hacé uno para terminar; el otro, [«El pedido cambia a mitad de camino»](../../cliente/09/lectura.md), queda para después.
+Este es uno de los dos cierres del curso. Hacé uno para terminar; el otro, [«El pedido cambia a mitad de camino»](../../cliente/09/lectura.md), queda para después. Si venís siguiendo el orden de la app, hacé antes la etapa «Usarlo con un cliente» y volvé acá para terminar.
 
 Una biblioteca de herramientas ficticia presta taladros, escaleras y lijadoras a la gente del barrio, por siete días. La coordinadora te escribe:
 

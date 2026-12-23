@@ -15,11 +15,11 @@ Una plantilla sirve si ayuda a una persona a decidir algo. Antes de abrir una, c
 | Entender | Ya entendiste el problema y hay que acordar qué entra | [Hoja de scope](../../../plantillas/02-scope.md) |
 | Entender | Necesitás datos o permisos de otra persona | [Pedido de accesos y datos](../../../plantillas/03-accesos-y-datos.md) |
 | Construir | Querés saber si algo funciona antes de salir o de cambiarlo | [Casos para una eval](../../../plantillas/04-casos-para-una-eval.md) |
-| Entregar | Va a tocar datos ajenos o actuar en un sistema | [Revisión de seguridad](../../../plantillas/05-revision-de-seguridad.md) |
+| Entregar y operar | Va a tocar datos ajenos o actuar en un sistema | [Revisión de seguridad](../../../plantillas/05-revision-de-seguridad.md) |
 | Todas | Terminó una semana de trabajo | [Actualización semanal](../../../plantillas/06-actualizacion-semanal.md) |
 | Todas | Sabés que no llegás a una fecha | [Aviso de atraso con opciones](../../../plantillas/07-aviso-de-atraso.md) |
-| Operar | Otra persona se va a hacer cargo | [Runbook y traspaso](../../../plantillas/08-runbook-y-traspaso.md) |
-| Operar | Terminó el trabajo y querés saber si valió la pena | [Revisión de cierre](../../../plantillas/09-revision-de-cierre.md) |
+| Entregar y operar | Otra persona se va a hacer cargo | [Runbook y traspaso](../../../plantillas/08-runbook-y-traspaso.md) |
+| Entregar y operar | Terminó el trabajo y querés saber si valió la pena | [Revisión de cierre](../../../plantillas/09-revision-de-cierre.md) |
 
 Cada archivo dice cuándo no usarlo y trae un ejemplo completo de un taller ficticio. La etapa es la primera en la que conviene abrirlo: la revisión de seguridad, por ejemplo, se empieza a llenar apenas pedís accesos.
 

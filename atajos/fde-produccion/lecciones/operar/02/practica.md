@@ -32,6 +32,8 @@ En `casos/respuestas.json`, cambiá la clave `"M-17"` de v1 por `"M-99"` y corr�
 
 **A.** Escribí un runbook de hasta siete pasos para «el asistente no muestra borradores». Lo va a seguir alguien de la oficina, sin saber programar. La responsable del sistema es Elsa. Dáselo a alguien que no conozca el proyecto, corré `oficina.py` con `--modelo-caido` y mirá sin ayudar. Corregí el texto donde se trabe.
 
+**Las que siguen son optativas,** unos 10 minutos más.
+
 **B.** Un proveedor ficticio cobra también los intentos que se cortan. Cada llamada cuesta 1,70 pesos. En un mes entran 200 reclamos y 1 de cada 5 necesita una segunda llamada. ¿Cuánto cuesta el mes? ¿Y cada reclamo?
 
 **C.** Alguien quiere agregar el nombre del cliente al registro «para buscar más rápido». ¿Qué le contestás?

@@ -1,5 +1,5 @@
 ---
-original: d63aa8d146a8
+original: 0448f35c3a1a
 ---
 # The project: from complaint to reply
 
@@ -9,7 +9,7 @@ This file is the reference. The explanations, the instructions and the worked so
 
 ## What you need
 
-Python 3.11 or newer, a terminal and having written short programs with functions, lists and dictionaries. The first lesson says what else you’ll use. There’s nothing to install: it uses the standard library, which includes SQLite.
+Python 3.11 or newer, a terminal and having written short programs with functions, lists and dictionaries. The lesson “Look at the data and write down the number” says what else you’ll use. There’s nothing to install: it uses the standard library, which includes SQLite.
 
 ```sh
 git clone https://github.com/pathsto/atajos.git
@@ -41,6 +41,17 @@ The tests look at the result. Your code can be very different from `solucion/` a
 Each step uses the ones before it. If you get stuck, copy the file with the same name from `solucion/` to `base/` and carry on.
 
 It takes several sessions. Nothing is lost between them: your code stays in `base/`, and `python3 probar.py` tells you which steps are complete and which are waiting. If you use Git, work on your own branch and commit at the end of each step. Before you break something on purpose, that commit lets you go back.
+
+Steps and lessons don’t share the same numbers:
+
+| Step | Lesson |
+|---|---|
+| 1 | [Look at the data and write down the number](../lecciones/entender/04/lectura.en.md) |
+| 2 | [Every order with its backing](../lecciones/construir/02/lectura.en.md) |
+| 3 | [Run it twice without duplicates](../lecciones/construir/03/lectura.en.md) |
+| 4 | [A draft waits for a sign-off](../lecciones/construir/04/lectura.en.md) |
+| 5 | [Compare two versions and stop one](../lecciones/construir/06/lectura.en.md) |
+| 6 | [Logs, outages and cost](../lecciones/operar/02/lectura.en.md) |
 
 ## Names in Spanish
 

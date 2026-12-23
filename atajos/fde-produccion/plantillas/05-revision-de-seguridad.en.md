@@ -1,9 +1,9 @@
 ---
-original: 982b50c17816
+original: 7bd27cff86a0
 ---
 # Security review checklist
 
-**When:** the stage of delivering. Start it when you request access and close it before going out.
+**When:** the stage of handing over and running. Start it when you request access and close it before going out.
 **Don’t use it** to replace the customer’s security reviewer or to declare that something complies with a law: it helps you arrive prepared for that conversation.
 
 Start it on day one. “Test” is for something you did, with its result. “It’s secure” doesn’t count. If a topic doesn’t apply, write why.

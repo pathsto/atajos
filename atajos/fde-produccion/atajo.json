@@ -39,7 +39,7 @@
               "enunciado": "Los avisos que piden FDE crecieron más de 1000 % en un año, según Lightcast. ¿Qué se puede afirmar con ese dato?",
               "opciones": [
                 "Se publicaron muchos más avisos con ese nombre",
-                "Trabaja como FDE diez veces más gente",
+                "Hay diez veces más gente trabajando como FDE que un año antes",
                 "El puesto es nuevo y hace dos años no existía"
               ],
               "correcta": 0,
@@ -91,7 +91,7 @@
                 "De 30 encargues de la semana, 6 se prepararon con la fecha equivocada",
                 "Falta una app con calendario que recuerde la fecha de cada encargue",
                 "Los encargues son un desorden y los clientes se quejan todo el tiempo",
-                "La competencia ya toma encargues por una app y nosotros en papel"
+                "La competencia ya toma encargues por una app y nosotros seguimos anotando en papel"
               ],
               "correcta": 0,
               "explicacion": "La primera frase dice qué sale mal, cuánto y en qué período, sin elegir la solución. La del calendario ya la eligió. La del desorden no se puede volver a medir y la de la competencia no dice qué falla acá."
@@ -187,7 +187,7 @@
               "opciones": [
                 "Sí, porque una fecha mal leída daría error",
                 "No, porque puede estar cambiando día por mes",
-                "Sí, si todas caen en el año correcto",
+                "Sí, si todas las fechas que leyó caen en el año correcto",
                 "No, porque falta la hora de cada turno"
               ],
               "correcta": 1,
@@ -425,7 +425,7 @@
         },
         {
           "numero": 5,
-          "titulo": "Por qué falló la respuesta",
+          "titulo": "Por qué falló la respuesta (optativa)",
           "minutos": 40,
           "lectura": "lecciones/construir/05/lectura.md",
           "practica": "lecciones/construir/05/practica.md",
@@ -531,7 +531,7 @@
               "tipo": "opcion",
               "enunciado": "Cambiás los nombres de los clientes por números y guardás aparte la tabla que los relaciona. Según el RGPD, ¿qué son esos datos?",
               "opciones": [
-                "Anónimos, porque el nombre no figura al lado",
+                "Anónimos, porque el nombre ya no figura al lado de cada uno",
                 "Personales, porque se pueden volver a vincular",
                 "Públicos, porque ya no son de nadie"
               ],
@@ -571,7 +571,7 @@
         {
           "numero": 2,
           "titulo": "Registros, caídas y costo",
-          "minutos": 150,
+          "minutos": 140,
           "lectura": "lecciones/operar/02/lectura.md",
           "practica": "lecciones/operar/02/practica.md",
           "solucion": "lecciones/operar/02/solucion.md",
@@ -679,7 +679,7 @@
               "opciones": [
                 "Sí, porque llegó hasta el final",
                 "No, porque ese dato no estaba escrito",
-                "Sí, si la ayuda fue una sola"
+                "Sí, siempre que la ayuda haya sido una sola"
               ],
               "correcta": 1,
               "explicacion": "La próxima persona no te va a tener al lado. Se agrega el comando y se repite desde una carpeta limpia."
@@ -835,7 +835,7 @@
               "enunciado": "La demo gustó, nadie del negocio quiere hacerse cargo y te piden dejarla prendida «por unos días». ¿Qué hacés?",
               "opciones": [
                 "La dejo prendida con una fecha de corte",
-                "La dejo prendida y la miro yo desde casa",
+                "La dejo prendida unos días y la miro yo desde casa",
                 "La apago y anoto qué falta para retomarla"
               ],
               "correcta": 2,
@@ -869,7 +869,7 @@
               "tipo": "opcion",
               "enunciado": "Escribiste una revisión de seguridad de dos páginas para Nora, que decide si el sistema puede salir. Elvira, la dueña, te pide «algo corto». ¿Qué le mandás?",
               "opciones": [
-                "La misma revisión, con las filas que ella no entiende borradas",
+                "La misma revisión de dos páginas, con las filas que ella no entiende borradas",
                 "La revisión completa, para no esconderle nada",
                 "Un mensaje con qué falta cerrar, quién lo hace y si mueve la fecha",
                 "Una línea que diga que la seguridad está bajo control"
@@ -913,7 +913,7 @@
               "enunciado": "Damián insiste: «Decime aunque sea un número aproximado». Todavía no contaste las llamadas. ¿Qué le contestás?",
               "opciones": [
                 "«Hoy no lo sé. Si el viernes cuento las llamadas, el lunes te mando un precio»",
-                "«Unas tres semanas, pero no me tomes la palabra»",
+                "«Unas tres semanas, si todo sale como espero, pero por favor no me tomes la palabra»",
                 "«Depende de muchas cosas, después lo vemos»",
                 "«Menos de lo que imaginás, seguro»"
               ],

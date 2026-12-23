@@ -1,9 +1,9 @@
 ---
-original: b032c552b893
+original: 9ce499aa4157
 ---
 # “A bot that writes to everyone who doesn’t return things”
 
-This is one of the course’s two final projects. Do one to finish; the other, [“The request changes halfway”](../../cliente/09/lectura.en.md), can wait for later.
+This is one of the course’s two final projects. Do one to finish; the other, [“The request changes halfway”](../../cliente/09/lectura.en.md), can wait for later. If you’re following the app’s order, do the stage “Using it with a customer” first and come back here to finish.
 
 A fictional tool library lends drills, ladders and sanders to people in the neighborhood for seven days. The coordinator writes to you:
 

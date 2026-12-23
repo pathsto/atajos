@@ -1,5 +1,5 @@
 ---
-original: 92f3bc805332
+original: 9725485c3302
 ---
 # The request changes halfway
 
@@ -7,7 +7,7 @@ This is one of the course’s two final projects. Do one to finish; the other, [
 
 A fictional campsite asks you for an assistant for its emails. You’ll understand the problem with data, agree on a version and get started. Then a message arrives that changes what was agreed.
 
-**You need:** a text editor, a spreadsheet or paper, whichever [templates](../../../plantillas/02-scope.en.md) you choose, and a person or an AI assistant for the meeting. Do simulated meetings 1 to 3 first: you’ll need what you practiced in them.
+**You need:** a text editor, a spreadsheet or paper, the templates listed below, and a person or an AI assistant for the meeting. Do simulated meetings 1 to 3 first: you’ll need what you practiced in them.
 **When you finish you have:** a folder with six documents that someone else could use to carry on the work without you.
 **Time:** five to five and a half hours, in three sessions. It’s our estimate; we haven’t measured it yet.
 
@@ -17,7 +17,7 @@ A fictional campsite asks you for an assistant for its emails. You’ll understa
 | 2. The change | The meeting and `agreement-2.md` |
 | 3. Before you leave | `eval.md`, `runbook.md` |
 
-This time there are no steps or gaps. The exercise gives you the facts and what you have to hand over. Which templates to use, what to ask and what to leave out is up to you. The table that says what each one is for is in [“Choosing and trimming a document”](../03/lectura.en.md).
+This time there are no steps or gaps. The exercise gives you the facts and what you have to hand over. What to ask and what to leave out is up to you. Five templates are enough: [scope](../../../plantillas/02-scope.en.md), [access](../../../plantillas/03-accesos-y-datos.en.md), [eval](../../../plantillas/04-casos-para-una-eval.en.md), [notice with options](../../../plantillas/07-aviso-de-atraso.en.md) and [runbook](../../../plantillas/08-runbook-y-traspaso.en.md). Remove whatever you don’t use. `problem.md` has no template: it’s two or three sentences with their number.
 
 ## How to know if it’s right
 

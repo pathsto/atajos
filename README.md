@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [Paths To](https://pathsto.org)
 
-Un atajo es un curso corto que responde una pregunta concreta. Podés leer una cápsula suelta, practicar con un caso o seguir el recorrido completo. Cada cápsula incluye una pregunta para contestar de memoria.
+Un atajo es un curso corto que responde una pregunta concreta. Podés leer una parte suelta, practicar con un caso o seguir el recorrido completo. Hay preguntas para contestar de memoria.
 
 **[Fallar bien](atajos/fallar-bien/INICIO.md)** · Borrador · ¿Cuánto puede fallar un servicio y qué podemos aprender cuando falla? Ocho cápsulas sobre Google SRE, Cloudflare, Netflix y Stripe.
 

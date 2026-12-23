@@ -47,6 +47,6 @@ Parece que el modelo estuvo lento dos veces. Una era un error nuestro y así nad
 
 El tuyo puede tener otros tiempos. Tiene que decir cómo atender mientras tanto, cómo comprobar que se arregló y a quién llamar. El fake model no usa internet, así que el paso 4 vale para el día en que haya un modelo real.
 
-**B.** Son 200 + 40 = 240 llamadas. 240 × 1,70 = **408 pesos** por mes. Cada reclamo cuesta 408 ÷ 200 = **2,04 pesos**. Con 1,70 por reclamo te habrías olvidado de los segundos intentos.
+**B, optativa.** Son 200 + 40 = 240 llamadas. 240 × 1,70 = **408 pesos** por mes. Cada reclamo cuesta 408 ÷ 200 = **2,04 pesos**. Con 1,70 por reclamo te habrías olvidado de los segundos intentos.
 
-**C.** El número de mensaje ya lleva al caso, en un sistema que tiene su propio acceso. Copiar el nombre crea otro lugar para proteger y borrar. Si buscar es lento, conviene mejorar la búsqueda por número o por hora. Si de verdad hiciera falta, lo decide quien responde por los datos, con quién lo ve y hasta cuándo se guarda.
+**C, optativa.** El número de mensaje ya lleva al caso, en un sistema que tiene su propio acceso. Copiar el nombre crea otro lugar para proteger y borrar. Si buscar es lento, conviene mejorar la búsqueda por número o por hora. Si de verdad hiciera falta, lo decide quien responde por los datos, con quién lo ve y hasta cuándo se guarda.

@@ -7,7 +7,7 @@ original: af014fad80c4
 - **What you’ll have done:** the problem in another part of the business written down with its number, and a cheap test to check it.
 - **Time:** about 40 minutes. That’s an estimate we haven’t measured yet.
 
-A fictional business delivers soda and jugs of water. The owner wants a bot to answer WhatsApp. She says they’re slow to reply and customers leave because of it. You start with **discovery**, the stage for understanding the problem before building. You spend a morning next to the person who answers and write down every message.
+A fictional business delivers soda and jugs of water. The owner wants a bot to answer WhatsApp. She says they’re slow to reply and customers leave because of it. You start with **discovery**, the phase for understanding the problem before building. You spend a morning next to the person who answers and write down every message.
 
 | Type of message | Count | Minutes of work per message |
 |---|---:|---:|

@@ -1,5 +1,5 @@
 ---
-original: ad3b012b359a
+original: f34cd568e894
 ---
 # From the request to the problem
 
@@ -64,7 +64,7 @@ The sum doesn’t prove the routes are fine. It says that, under these assumptio
 
 Look at the 6 requests with an unknown reason. Renata leaves them in the table. Spreading them across the other reasons would make a tidier table and hide the fact that the records have a hole in them.
 
-> **Good place to stop.** Before you come back, try to reconstruct where the 24 hours and the 40 and a half come from. If you’re missing a figure, look for it above.
+> **Good place to stop.** Before you come back, try to reconstruct where the 24 hours and the 40 and a half come from. If you’re missing a figure, look for it above. If you program, you can do “Look at the data and write down the number” now and come back.
 
 ## When they ask you to promise a number
 
@@ -168,7 +168,7 @@ The method has limits, and it’s better to know them.
 
 **Discovery never ends if nobody ends it.** There’s always one more interview. A rule we suggest: stop when a new answer would no longer change what you’ll build first.
 
-**Being close to the customer also skews your view.** After a month beside Miriam, Renata sees the world the way Miriam does. Adam Judelson, who also passed through Palantir, recommends doing the user’s job yourself for a while, and argues that this stage is a tool, not a permanent state. You have to go back to looking from outside.
+**Being close to the customer also skews your view.** After a month beside Miriam, Renata sees the world the way Miriam does. Adam Judelson, who also passed through Palantir, recommends doing the user’s job yourself for a while, and argues that this phase is a tool, not a permanent state. You have to go back to looking from outside.
 
 **Sometimes the request was right.** The routes could turn out to be the problem. If that’s what the measuring shows, the discovery wasn’t wasted: now there’s a number for knowing whether the solution works.
 

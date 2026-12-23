@@ -4,7 +4,7 @@ Alguien terminó el proyecto y anotó cinco decisiones. Todas son buenas y todas
 
 | | Decisión | Opción descartada | Prueba que anotó |
 |---|---|---|---|
-| 1 | Editar un borrador le saca la firma | Conservarla si el cambio es chico | En `ver.py 4`, después de agregar una frase, el envío queda frenado |
+| 1 | Editar un borrador le saca la firma | Conservarla aunque el texto cambie | En `ver.py 4`, después de agregar una frase, el envío queda frenado |
 | 2 | El evento y la visita se guardan en una sola transacción | Guardarlos en dos | Corrí `ver.py 3`: la segunda corrida deja todo igual |
 | 3 | La oficina sigue con v1 | Pasar a v2 | En `ver.py 5`, v1 acierta 11 de 16 y v2, 15 |
 | 4 | El registro tiene una lista de campos permitidos | Una lista de campos prohibidos | Busqué nombres y teléfonos en `registro.jsonl` y no había |

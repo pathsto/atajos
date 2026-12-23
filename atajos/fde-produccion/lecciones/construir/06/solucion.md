@@ -34,7 +34,7 @@ Comparar los totales detecta el descuido más común. Dos pruebas distintas con 
 
 En los dos el dato estaba. En **M-16** el modelo recibió `momento=2026-10-06 12:20` y no lo usó: nada en las instrucciones de v1 pedía la hora. Alcanza con pedirla, y es lo que hizo v2. En **M-40** recibió `estado=sin aviso` y también la instrucción de no afirmar entregas sin confirmar. Escribió lo contrario. Repetir la instrucción con más énfasis no da ninguna garantía. Para ese estado conviene un texto fijo escrito por la oficina.
 
-Compará con las seis fallas que diagnosticaste en papel: en cuatro, B, C, E y F, al modelo le faltaba el dato vigente. Acá, sumar datos no arreglaría ninguna de las dos.
+Sumar datos no arreglaría ninguna de las dos. Si hiciste la lección optativa «Por qué falló la respuesta», compará: ahí, en cuatro de las seis fallas, B, C, E y F, al modelo le faltaba el dato vigente.
 
 # Engañá a la eval
 
@@ -67,3 +67,7 @@ Una eval automática necesita que alguien lea una parte de los textos y compare.
 **D.** Puedo afirmar que v1 cumplió la regla en estos 16 casos. No puedo afirmar que no comete fallas graves: con ese 2 %, siete de cada diez pruebas como esta saldrían limpias. En un mes de 200 reclamos serían unas 4. Por eso la persona que aprueba se queda, y cada falla grave que frene entra en los casos de la próxima eval.
 
 **E.** Según la regla, **no sale**: tiene una falla grave. Pero la actual tiene dos, y dejarla sola tampoco es seguro. Le diría eso al hotel: ninguna de las dos debería contestar sin que alguien revise. Mientras tanto, si hay que elegir cuál redacta borradores para esa persona, se puede defender la nueva, y es una decisión distinta de la que tomó la regla. Hay que escribirla como excepción, con quién la acepta y hasta cuándo.
+
+# Meta intermedia
+
+Si parás acá, ya tenés un problema con su número, un scope y un asistente que no manda nada sin aprobación.

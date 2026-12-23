@@ -1,5 +1,5 @@
 {
-  "original": "498773d19cdc",
+  "original": "e58a9e12e79a",
   "titulo": "FDE: from request to production",
   "descripcion": "A customer asks for “an AI.” What do you do from that day until something useful is up and running?",
   "etapas": {
@@ -22,7 +22,7 @@
               "enunciado": "Postings asking for FDEs grew more than 1,000% in a year, according to Lightcast. What can you state from that figure?",
               "opciones": [
                 "Many more postings with that name were published",
-                "Ten times more people are working as FDEs",
+                "Ten times more people are working as FDEs than a year earlier",
                 "The job is new and didn’t exist two years ago"
               ],
               "explicacion": "The figure counts published postings. It doesn’t say how many were filled or how many of those jobs already existed under another name."
@@ -58,7 +58,7 @@
                 "Of the week’s 30 special orders, 6 were prepared for the wrong date",
                 "There’s no app with a calendar to remember each order’s date",
                 "Special orders are a mess and customers complain all the time",
-                "The competition takes orders through an app and we use paper"
+                "The competition takes orders through an app and we still write them down on paper"
               ],
               "explicacion": "The first sentence says what goes wrong, how much and over what period, without choosing the solution. The calendar one has already chosen it. The mess can’t be measured again, and the competition one doesn’t say what fails here."
             },
@@ -125,7 +125,7 @@
               "opciones": [
                 "Yes, because a misread date would give an error",
                 "No, because it may be swapping day and month",
-                "Yes, if they all fall in the right year",
+                "Yes, if all the dates it read fall in the right year",
                 "No, because each appointment’s time is missing"
               ],
               "explicacion": "You know they’re possible dates: it could be November 4 or April 11. Ask whoever enters them and check with an appointment whose day you already know."
@@ -288,7 +288,7 @@
           }
         },
         "5": {
-          "titulo": "Why the reply failed",
+          "titulo": "Why the reply failed (optional)",
           "preguntas": {
             "modelo": {
               "enunciado": "An assistant answers shipping questions well but reports yesterday’s stock because it receives a nightly copy. What do you try first?",
@@ -361,7 +361,7 @@
             "seudonimo": {
               "enunciado": "You replace customers’ names with numbers and keep the table that links them somewhere else. Under the GDPR, what is that data?",
               "opciones": [
-                "Anonymous, because the name isn’t there",
+                "Anonymous, because the name no longer appears next to them",
                 "Personal, because it can be linked back",
                 "Public, because it’s no longer anyone’s"
               ],
@@ -461,7 +461,7 @@
               "opciones": [
                 "Yes, because they reached the end",
                 "No, because that wasn’t written down",
-                "Yes, if you only helped once"
+                "Yes, as long as you only helped them once"
               ],
               "explicacion": "The next person won’t have you beside them. You add the command and repeat from a clean folder."
             },
@@ -570,7 +570,7 @@
               "enunciado": "They liked the demo, nobody at the business wants to take charge and they ask you to leave it on “for a few days”. What do you do?",
               "opciones": [
                 "Leave it on with an end date",
-                "Leave it on and watch it from home",
+                "Leave it on for a few days and watch it from home",
                 "Turn it off and note what’s missing to resume"
               ],
               "explicacion": "I don’t leave it on. If something fails, nobody would know how to turn it off or whom to tell. It ends as a demo and I leave them a note of what it would take to pick it up again."
@@ -593,7 +593,7 @@
             "quien-lee": {
               "enunciado": "You wrote a two-page security review for Nora, who decides whether the system can go out. Elvira, the owner, asks for “something short.” What do you send her?",
               "opciones": [
-                "The same review, with the rows she doesn’t understand deleted",
+                "The same two-page review, after deleting every row you think she won’t understand",
                 "The complete review, so you’re not hiding anything",
                 "A message with what’s left to close, who does it and whether it moves the date",
                 "One line saying that security is under control"
@@ -624,7 +624,7 @@
               "enunciado": "Damián insists: “Give me at least a rough number.” You haven’t counted the calls yet. What do you answer?",
               "opciones": [
                 "“I don’t know today. If I count the calls on Friday, I’ll send you a price on Monday”",
-                "“About three weeks, but don’t hold me to it”",
+                "“About three weeks, if everything goes the way I expect, but please don’t hold me to it”",
                 "“It depends on a lot of things, we’ll see later”",
                 "“Less than you imagine, for sure”"
               ],

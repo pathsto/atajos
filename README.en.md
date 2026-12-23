@@ -2,7 +2,7 @@
 
 [Español](README.md) · [Paths To](https://pathsto.org)
 
-A shortcut is a short course built around a specific question. Read a single lesson, practise with a case or follow the whole sequence. Each lesson includes one question to answer from memory.
+A shortcut is a short course built around a specific question. Read a single part, practise with a case or follow the whole sequence. There are questions to answer from memory.
 
 **[Failing well](atajos/fallar-bien/INICIO.en.md)** · Draft · How much failure can a service tolerate, and what can we learn when it breaks? Eight lessons covering Google SRE, Cloudflare, Netflix and Stripe.
 

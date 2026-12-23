@@ -38,7 +38,7 @@ Renata une 300 equipos con reglas. Revisa 50 elegidos al azar y encuentra 6 mal 
 
 Fijate que revisar una muestra de las uniones hechas solo encuentra las que sobran. Para encontrar las que faltan hay que mirar los registros que quedaron solos. Es un olvido común, porque a esos nadie los está viendo.
 
-> **Buen lugar para cortar.** Al volver, pensá en un dato que tengas en dos lugares, como un contacto en el teléfono y en el correo. ¿Cuál manda cuando no coinciden?
+> **Buen lugar para cortar.** Al volver, pensá en un dato que tengas en dos lugares, como un contacto en el teléfono y en el correo. ¿Cuál manda cuando no coinciden? Si programás, ahora podés hacer «Cada pedido con su respaldo» y volver.
 
 ## Hacerlo dos veces sin que se note
 
@@ -74,7 +74,7 @@ Zinkevich agrega el otro lado. Una regla simple está bien; cuando las reglas se
 
 La solución de Renata usa los dos. El código arma la lista de repuestos **compatibles** con ese modelo de heladera, porque eso está en un catálogo y no se adivina. El modelo lee el pedido y ordena esa lista. No puede proponer algo de afuera, porque el código descarta lo que no esté. La parte que puede fallar quedó chica y del lado donde Miriam la ve.
 
-> **Buen lugar para cortar.** Al volver, contestá sin mirar: ¿qué parte de la sugerencia decide el código y cuál decide el modelo? ¿Qué se gana con separarlas?
+> **Buen lugar para cortar.** Al volver, contestá sin mirar: ¿qué parte de la sugerencia decide el código y cuál decide el modelo? ¿Qué se gana con separarlas? Si programás, ahora podés hacer las lecciones 3 y 4 y volver.
 
 ## Qué ve el modelo cuando contesta
 

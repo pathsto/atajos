@@ -92,6 +92,8 @@ A veces lo que corresponde es aceptar que no se va a usar. Obligar a cargar la l
 
 > **Buen lugar para cortar.** Al volver, decí cuál de las tres cosas que vio Renata se podía descubrir sin ir al depósito.
 
+> Lo que sigue se aprovecha más después del cierre del curso. Podés dejarlo para entonces, con las preguntas sobre los resultados y sobre lo que vuelve al producto.
+
 ## Cerrar
 
 El **cierre** empieza con una pregunta: ¿esto sirvió? Conviene haber acordado antes cómo se iba a contestar, porque al final todos tienen motivos para decir que sí.

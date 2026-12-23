@@ -1,5 +1,5 @@
 ---
-original: 4d0386e8f80e
+original: 948867016f51
 ---
 ## Session 1. Before building (120 to 150 minutes)
 
@@ -37,9 +37,9 @@ To measure the wait, use the **median**: sort the waits and take the middle one.
 
 If you can’t open the file in a spreadsheet, open it as text: it has 26 rows.
 
-**Break.** You can stop once `problem.md` is done. To pick it up again, that document, your notes and the hours table are enough.
+**First break,** once `problem.md` is done: to pick it up again, that document, your notes and the hours table are enough.
 
-**Break.** To pick it up again, read only your three documents. If that isn’t enough to carry on, something’s missing from them.
+**Second break,** at the end of the session: to pick it up again, read only your three documents. If that isn’t enough to carry on, something’s missing from them.
 
 ## Session 2. The change (90 minutes)
 

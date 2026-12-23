@@ -6,7 +6,7 @@ Este archivo es la referencia. Las explicaciones, las consignas y las soluciones
 
 ## Qué hace falta
 
-Python 3.11 o más nuevo, una terminal y haber escrito programas cortos con funciones, listas y diccionarios. La primera lección dice qué más se usa. No se instala nada: usa la biblioteca estándar, que incluye SQLite.
+Python 3.11 o más nuevo, una terminal y haber escrito programas cortos con funciones, listas y diccionarios. La lección «Mirar los datos y escribir el número» dice qué más se usa. No se instala nada: usa la biblioteca estándar, que incluye SQLite.
 
 ```sh
 git clone https://github.com/pathsto/atajos.git
@@ -36,6 +36,17 @@ Las pruebas miran el resultado. Tu código puede ser muy distinto del de `soluci
 Cada paso usa los anteriores. Si te trabás, copiá el archivo del mismo nombre de `solucion/` a `base/` y seguí.
 
 Son varias sesiones. Entre una y otra no se pierde nada: tu código queda en `base/` y `python3 probar.py` te dice qué pasos están completos y cuáles esperan. Si usás Git, trabajá en una rama propia y hacé un commit al terminar cada paso. Antes de romper algo a propósito, ese commit te permite volver.
+
+Los pasos no llevan el mismo número que las lecciones:
+
+| Paso | Lección |
+|---|---|
+| 1 | [Mirar los datos y escribir el número](../lecciones/entender/04/lectura.md) |
+| 2 | [Cada pedido con su respaldo](../lecciones/construir/02/lectura.md) |
+| 3 | [Correr dos veces sin duplicar](../lecciones/construir/03/lectura.md) |
+| 4 | [Un borrador espera una firma](../lecciones/construir/04/lectura.md) |
+| 5 | [Comparar dos versiones y frenar](../lecciones/construir/06/lectura.md) |
+| 6 | [Registros, caídas y costo](../lecciones/operar/02/lectura.md) |
 
 ## Qué hay en cada lugar
 

@@ -1,5 +1,5 @@
 ---
-original: 68ff60015af8
+original: 011c1cc6d255
 ---
 # Part one: your code
 
@@ -34,6 +34,8 @@ In `casos/respuestas.json`, change v1’s `"M-17"` key to `"M-99"` and run `ver.
 # Part four: no steps
 
 **A.** Write a runbook of up to seven steps for “the assistant isn’t showing drafts”. Someone in the office who can’t program will follow it. Elsa is responsible for the system. Give it to someone who doesn’t know the project, run `oficina.py` with `--modelo-caido` and watch without helping. Fix the text wherever they get stuck.
+
+**The next two are optional,** about 10 more minutes.
 
 **B.** A fictional provider also charges for attempts that get cut off. Each call costs 1.70 pesos. In a month, 200 complaints come in and 1 in 5 needs a second call. How much does the month cost? And each complaint?
 

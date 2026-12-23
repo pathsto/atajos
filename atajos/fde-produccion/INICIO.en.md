@@ -1,9 +1,9 @@
 ---
-original: 1f386f5c9708
+original: 94994933dee1
 ---
 # FDE: from request to production
 
-**Draft** · A short course: about 25 and a half hours on the main path, with readings, code, simulated meetings and a final project you choose.
+**Draft** · A short course: between 25 and 34 hours on the main path, with readings, code, simulated meetings and a final project you choose.
 
 A customer asks for “an AI.” What do you do from that day until something useful is up and running?
 
@@ -11,15 +11,24 @@ This shortcut teaches you to carry a request like that through from start to fin
 
 ## Before you start
 
-For the part with code you need Python 3.11 or newer, a terminal and some experience writing short programs with functions, lists, dictionaries and `for`. Two lessons use SQL. Quick test: if you can loop over a list of dictionaries and count how many have `"tipo": "reclamo"`, you’re ready. There’s nothing to install and no accounts to create.
+For the part with code you need Python 3.11 or newer, a terminal and some experience writing short programs with functions, lists, dictionaries and `for`. Quick test: if you can loop over a list of dictionaries and count how many have `"tipo": "reclamo"`, you’re ready. There’s nothing to install and no accounts to create.
 
-If you don’t program, you can do the first stage without lesson 4, the fourth without lesson 2 and the final project with a customer.
+Two lessons expect you to have used `INSERT`, `SELECT` and `UPDATE` in SQL. If you never have, practice them before “Run it twice without duplicates,” or copy steps 3 and 4 from `solucion/` and carry on.
+
+If you don’t program, you can follow this route, about 15 hours long:
+
+1. The first stage, without lesson 4.
+2. From “Building it,” lesson 1 and the readings of lessons 4 and 6.
+3. From “Handing it over and running it,” lesson 1, the reading of lesson 2 and lesson 3.
+4. The fourth stage and the final project with a customer.
+
+You can skip over the code in those readings. The final project with a customer doesn’t use it.
 
 The customers, the data and the conversations are fictional. So is the project’s language model: it replies with answers written in advance, so what you measure there says nothing about a real model.
 
 ## How long it takes
 
-The main path adds up to about 25 and a half hours, counting only one of the two final projects. That’s several weeks if you give it a few hours a week. The optional lessons add another 9 hours, and you don’t need them to carry on. All the times are estimates: we haven’t timed them with readers yet.
+Allow between 25 and 34 hours for the main path, counting only one of the two final projects. The minutes given for the lessons add up to about 24 and a half hours, and the ones with code take longer if you’re new to programming. That’s several weeks if you give it a few hours a week. The optional parts add another 10 hours, and you don’t need them to carry on. All of this is an estimate: we haven’t timed it with readers yet.
 
 Do each practice before opening the solution, then answer the questions from memory.
 
@@ -36,21 +45,23 @@ What’s happening to the customer, how much it matters and what goes into the f
 
 ## 2. Building it
 
-The delivery business’s assistant, in code. Read 1 in three goes, following its stopping points: before 2, before 3 and before 5.
+The delivery business’s assistant, in code. Read 1 in three goes, following its stopping points: before 2, before 3 and after 4.
 
 1. [Building on systems that aren’t yours](./lecciones/construir/01/lectura.en.md) · **Reading** · 28 min
 2. [Every order with its backing](./lecciones/construir/02/lectura.en.md) · [Practice](./lecciones/construir/02/practica.en.md) · 105 min
 3. [Run it twice without duplicates](./lecciones/construir/03/lectura.en.md) · [Practice](./lecciones/construir/03/practica.en.md) · 105 min
 4. [A draft waits for a sign-off](./lecciones/construir/04/lectura.en.md) · [Practice](./lecciones/construir/04/practica.en.md) · 75 min
-5. [Why the reply failed](./lecciones/construir/05/lectura.en.md) · [Practice](./lecciones/construir/05/practica.en.md) · 40 min
+5. [Why the reply failed](./lecciones/construir/05/lectura.en.md) · [Practice](./lecciones/construir/05/practica.en.md) · 40 min · **optional**
 6. [Compare two versions and stop one](./lecciones/construir/06/lectura.en.md) · [Practice](./lecciones/construir/06/practica.en.md) · 105 min
+
+**Halfway goal, about 11 hours in.** If you stop here, you already have a problem with its number, a scope and an assistant that sends nothing without approval.
 
 ## 3. Handing it over and running it
 
 What it takes for someone else to use it without you. Read 1 before 2; it’s long and has three places to stop.
 
 1. [Working when you’re not there](./lecciones/operar/01/lectura.en.md) · **Reading** · 29 min
-2. [Logs, outages and cost](./lecciones/operar/02/lectura.en.md) · [Practice](./lecciones/operar/02/practica.en.md) · 150 min
+2. [Logs, outages and cost](./lecciones/operar/02/lectura.en.md) · [Practice](./lecciones/operar/02/practica.en.md) · 140 min
 3. [Permissions and security review](./lecciones/operar/03/lectura.en.md) · [Practice](./lecciones/operar/03/practica.en.md) · 50 min
 4. [When something changes](./lecciones/operar/04/lectura.en.md) · [Practice](./lecciones/operar/04/practica.en.md) · 75 min · **optional**
 5. [Someone else can run it and argue with it](./lecciones/operar/05/lectura.en.md) · [Practice](./lecciones/operar/05/practica.en.md) · 150 min · **optional**

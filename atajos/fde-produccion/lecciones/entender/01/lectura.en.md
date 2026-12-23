@@ -1,5 +1,5 @@
 ---
-original: f2f3d6a13712
+original: e545ae8f9d6b
 ---
 # What a Forward Deployed Engineer is
 
@@ -134,7 +134,7 @@ In 2026 Orosz added a note to his article that lowers expectations: in practice,
 
 **“It doesn’t scale.”** Marc Andrusko, of the investment firm a16z, wrote in January 2026 about the startups copying Palantir. He warns that many will end up as consulting firms for one industry, with a consulting firm’s margins. He recommends deployments with an end date, and watching whether the effort per customer falls over time. On Palantir’s side, Qureshi recalls that in 2023 its gross margin was around 80%, against 32% at Accenture, which for him shows it stopped being a services company. The two arguments can both hold: one company pulling it off doesn’t tell you how many tried and fell by the wayside.
 
-**“It leaves the customer depending on one person.”** This one is ours. A custom system made by somebody brilliant who then leaves is a debt for whoever receives it. Ganesh tells of a stopgap of his own, a file with his name on it, that was still in use a year later. A good part of this shortcut is about keeping that from happening: runbooks, handover, people at the customer’s who can carry on alone.
+**“It leaves the customer depending on one person.”** This one is ours. A custom system made by somebody brilliant who then leaves is a debt for whoever receives it. Ganesh tells of a stopgap of his own, a file with his name on it, that was still in use a year later. A good part of this shortcut is about keeping that from happening: runbooks (guides to resolving a known failure), handover, people at the customer’s who can carry on alone.
 
 **“It burns people out.”** There’s travel, two teams with different interests, and little separation between weekdays and weekends when something breaks. We found no good data on turnover or burnout in this job. If you’re interested in the work, ask.
 

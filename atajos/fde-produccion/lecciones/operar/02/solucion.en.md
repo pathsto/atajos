@@ -1,5 +1,5 @@
 ---
-original: 551cbe03bc87
+original: 694085b886a7
 ---
 # The code
 
@@ -50,6 +50,6 @@ It looks as if the model was slow twice. One was our own mistake, and this way n
 
 Yours can have different times. It has to say how to serve customers meanwhile, how to check that it’s fixed and whom to call. The fake model doesn’t use the internet, so step 4 is for the day there’s a real one.
 
-**B.** That’s 200 + 40 = 240 calls. 240 × 1.70 = **408 pesos** a month. Each complaint costs 408 ÷ 200 = **2.04 pesos**. At 1.70 per complaint you’d have forgotten the second attempts.
+**B, optional.** That’s 200 + 40 = 240 calls. 240 × 1.70 = **408 pesos** a month. Each complaint costs 408 ÷ 200 = **2.04 pesos**. At 1.70 per complaint you’d have forgotten the second attempts.
 
-**C.** The message number already leads to the case, in a system with its own access. Copying the name creates another place to protect and delete. If searching is slow, it’s better to improve the search by number or time. If it were truly needed, whoever answers for the data decides, along with who sees it and how long it’s kept.
+**C, optional.** The message number already leads to the case, in a system with its own access. Copying the name creates another place to protect and delete. If searching is slow, it’s better to improve the search by number or time. If it were truly needed, whoever answers for the data decides, along with who sees it and how long it’s kept.

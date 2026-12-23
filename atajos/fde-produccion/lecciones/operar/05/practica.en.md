@@ -1,5 +1,5 @@
 ---
-original: 2742ae020155
+original: a39bb8c31898
 ---
 # A log with three tests that prove nothing
 
@@ -7,7 +7,7 @@ Someone finished the project and wrote down five decisions. All of them are good
 
 | | Decision | Option ruled out | Test they wrote down |
 |---|---|---|---|
-| 1 | Editing a draft removes its sign-off | Keeping it if the change is small | In `ver.py 4`, after a sentence is added, sending gets stopped |
+| 1 | Editing a draft removes its sign-off | Keeping it even if the text changes | In `ver.py 4`, after a sentence is added, sending gets stopped |
 | 2 | The event and the visit are saved in a single transaction | Saving them in two | I ran `ver.py 3`: the second run leaves everything the same |
 | 3 | The office stays with v1 | Switching to v2 | In `ver.py 5`, v1 gets 11 of 16 right and v2, 15 |
 | 4 | The log has a list of allowed fields | A list of forbidden fields | I searched `registro.jsonl` for names and phone numbers and there weren’t any |

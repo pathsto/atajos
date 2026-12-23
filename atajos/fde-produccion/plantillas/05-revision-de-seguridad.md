@@ -1,6 +1,6 @@
 # Lista para la revisión de seguridad
 
-**Cuándo:** etapa de entregar. Empezala al pedir accesos y cerrala antes de salir.
+**Cuándo:** etapa de entregar y operar. Empezala al pedir accesos y cerrala antes de salir.
 **No la uses** para reemplazar a quien revisa la seguridad del cliente ni para declarar que algo cumple una ley: sirve para llegar preparado a esa charla.
 
 Empezala el primer día. En «Prueba» va algo que hiciste, con su resultado. «Es seguro» no cuenta. Si un tema no aplica, escribí por qué.

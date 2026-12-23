@@ -1,6 +1,6 @@
 # Revisión al cierre
 
-**Cuándo:** etapa de operar, cuando ya hay uso real.
+**Cuándo:** etapa de entregar y operar, cuando ya hay uso real.
 **No la uses** para buscar a quién culpar ni para vender la etapa siguiente: si la charla va hacia ahí, cortala y seguí otro día.
 
 Hacela con el cliente, una o varias semanas después de la entrega, cuando ya hay uso real para mirar.

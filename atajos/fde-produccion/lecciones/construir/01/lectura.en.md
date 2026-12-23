@@ -1,5 +1,5 @@
 ---
-original: 15855fe389ce
+original: d1828ccbb022
 ---
 # Building on systems that aren’t yours
 
@@ -41,7 +41,7 @@ Renata joins 300 units using rules. She checks 50 chosen at random and finds 6 j
 
 Notice that checking a sample of the joins that were made only finds the ones that shouldn’t be there. To find the missing ones you have to look at the records left on their own. It’s a common oversight, because nobody’s looking at those.
 
-> **Good place to stop.** When you come back, think of a piece of data you keep in two places, such as a contact on your phone and in your email. Which one wins when they disagree?
+> **Good place to stop.** When you come back, think of a piece of data you keep in two places, such as a contact on your phone and in your email. Which one wins when they disagree? If you program, you can do “Every order with its backing” now and come back.
 
 ## Doing it twice without anyone noticing
 
@@ -77,7 +77,7 @@ Where is it a poor choice? Where there’s an exact answer that can be calculate
 
 Renata’s solution uses both. The code puts together the list of parts **compatible** with that refrigerator model, because that’s in a catalog and nobody has to guess it. The model reads the request and puts that list in order. It can’t propose something from outside, because the code throws away whatever isn’t on the list. The part that can fail is now small, and on the side where Miriam can see it.
 
-> **Good place to stop.** When you come back, answer without looking: which part of the suggestion does the code decide, and which does the model? What’s gained by separating them?
+> **Good place to stop.** When you come back, answer without looking: which part of the suggestion does the code decide, and which does the model? What’s gained by separating them? If you program, you can do lessons 3 and 4 now and come back.
 
 ## What the model sees when it answers
 

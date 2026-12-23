@@ -3,7 +3,7 @@ original: 38b8d0e00d3f
 ---
 # Runbook and handover
 
-**When:** the stage of delivering and operating, before you leave.
+**When:** the stage of handing over and running, before you leave.
 **Don’t use it** as a full manual for the system: a runbook resolves one situation. If you have three situations, write three.
 
 The first part is for whoever is on duty. The second is filled in once, with the person taking over. Try both with someone who didn’t write them.

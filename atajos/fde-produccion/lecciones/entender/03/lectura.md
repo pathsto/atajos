@@ -61,7 +61,7 @@ La cuenta no demuestra que las rutas estén bien. Dice que, con estos supuestos,
 
 Fijate en los 6 pedidos con motivo desconocido. Renata los deja en la tabla. Repartirlos entre los otros motivos daría una tabla más prolija y taparía que el registro tiene un agujero.
 
-> **Buen lugar para cortar.** Antes de volver, intentá reconstruir de dónde salen las 24 horas y las 40 y media. Si te falta un dato, buscalo arriba.
+> **Buen lugar para cortar.** Antes de volver, intentá reconstruir de dónde salen las 24 horas y las 40 y media. Si te falta un dato, buscalo arriba. Si programás, ahora podés hacer «Mirar los datos y escribir el número» y volver.
 
 ## Cuando te piden que prometas un número
 

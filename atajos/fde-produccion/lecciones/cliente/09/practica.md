@@ -34,9 +34,9 @@ Para medir la espera, usá la **mediana**: ordená las esperas y tomá la del me
 
 Si no podés abrir el archivo en una planilla, abrilo como texto: son 26 filas.
 
-**Corte.** Podés parar cuando termines `problema.md`. Para retomar, alcanza con ese documento, tus notas y la tabla de horas.
+**Primer corte,** con `problema.md` listo: para retomar alcanza con ese documento, tus notas y la tabla de horas.
 
-**Corte.** Para retomar, leé solo tus tres documentos. Si con eso no alcanza para seguir, les falta algo.
+**Segundo corte,** al terminar la sesión: para retomar, leé solo tus tres documentos. Si con eso no alcanza para seguir, les falta algo.
 
 ## Sesión 2. El cambio (90 minutos)
 

@@ -10,7 +10,7 @@ Esta es una respuesta posible. La lista del final sirve para corregir la tuya, a
 
 - *No entra:* cobrar seña, llenar las 23, cancelar por falta de respuesta.
 - *Datos:* cuaderno de reservas y lista de rechazados.
-- *Modelo:* no hace falta. Una respuesta dudosa la lee una persona. Si el volumen creciera, se podría probar un modelo que las clasifique, con una eval, sin permiso para liberar turnos.
+- *Modelo:* no hace falta. Una respuesta dudosa la lee una persona. Si el volumen creciera, se podría probar un modelo que las clasifique, con una eval (los mismos casos, con su respuesta esperada, para cada versión) y sin permiso para liberar turnos.
 
 **Cómo saberlo.** Dos semanas, con el mismo registro. Mido ausencias sin aviso sobre reservas, turnos liberados y turnos vueltos a ocupar. La apuesta es bajar de 9 ausencias por semana a 6 o menos. Freno la prueba si le damos a otro un turno que alguien había confirmado. Con dos semanas no podré separar el efecto del mensaje de una semana floja.
 

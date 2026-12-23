@@ -1,5 +1,5 @@
 ---
-original: fe73bbd21cfc
+original: 6bb63ee95647
 ---
 This is one possible answer. Use the list at the end to check yours, even if it took a different route.
 
@@ -13,7 +13,7 @@ This is one possible answer. Use the list at the end to check yours, even if it 
 
 - *Out:* charging a deposit, filling 23:00, canceling when there’s no reply.
 - *Data:* the booking notebook and the list of requests turned down.
-- *Model:* not needed. A person reads any unclear reply. If volume grew, you could try a model that classifies them, with an eval and without permission to release slots.
+- *Model:* not needed. A person reads any unclear reply. If volume grew, you could try a model that classifies them, with an eval (the same cases, with their expected answers, for every version) and without permission to release slots.
 
 **How we’d know.** Two weeks, with the same records. I measure no-shows without notice over bookings, slots released and slots filled again. The bet is to go from 9 no-shows a week to 6 or fewer. I stop the trial if we give away a slot that someone had confirmed. Two weeks won’t let me separate the effect of the message from a slow week.
 
