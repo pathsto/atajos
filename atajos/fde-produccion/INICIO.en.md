@@ -3,7 +3,7 @@ original: 62cd7a335f4c
 ---
 # Forward Deployed Engineer: from request to production
 
-By the end you’ll be able to take a request as vague as “we want an AI” and turn it into something another person uses without you: find the problem, measure it, agree on what goes in, build it and hand it over. You’ll practice by building, in Python, an assistant for a fictional delivery business that checks each complaint, suggests a reply and sends nothing until a person approves it.
+By the end you’ll be able to take a request as vague as “we want an AI” and turn it into something another person uses without you: find the problem, measure it, agree on what goes in, build it and hand it over. You’ll practice by building an assistant in Python for a fictional soda and water delivery business. It checks each complaint, suggests a reply and sends nothing until a person approves it.
 
 That’s the job of a Forward Deployed Engineer; the first lesson explains what that is. It’s useful even if your role has another name. It doesn’t prepare you for an interview or promise you a job.
 
