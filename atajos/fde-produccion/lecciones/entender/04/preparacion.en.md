@@ -1,7 +1,7 @@
 ---
-original: bb7801e01664
+original: 87426c000bf4
 ---
-In “A morning at the office” you spent a morning next to the person who answers messages at the fictional delivery business. The owner was asking for a WhatsApp bot. This is what you need from it:
+This route skips “A morning at the office.” To carry on, imagine you spent that morning next to the person who answers messages at a fictional soda and water delivery business. The owner is asking for a WhatsApp bot. This is what you came away with:
 
 - **What you saw.** To answer a complaint, the office looks up the order in its spreadsheet and the delivery in the delivery app. If they disagree, it makes a phone call.
 - **What you measured.** There were eight complaints. The median wait was **80 minutes**: half of them waited that long or longer.
