@@ -1,0 +1,30 @@
+{
+  "original": "1f54983150ac",
+  "preguntas": {
+    "preparar": {
+      "enunciado": "A colleague thinks the laundry’s customers won’t use a chat. Where do you put that on your half page?",
+      "opciones": [
+        "Under “I saw it,” because they know similar businesses",
+        "Under “I was told,” because a person told you",
+        "Under “I’m guessing,” and you turn it into a question",
+        "Under “I won’t promise,” so you don’t offer a chat"
+      ],
+      "explicacion": "Your colleague hasn’t seen those customers. It’s a guess, even if someone else said it. In the meeting it becomes: “How did the last person who came get in touch?”"
+    },
+    "fecha": {
+      "enunciado": "Damián insists: “Give me at least a rough number.” You haven’t counted the calls yet. What do you answer?",
+      "opciones": [
+        "“I don’t know today. On Monday I’ll send you a proposal with a price”",
+        "“About three weeks, but don’t hold me to it”",
+        "“It depends on a lot of things, we’ll see later”",
+        "“Less than you imagine, for sure”"
+      ],
+      "explicacion": "People remember a rough number without the “rough.” “We’ll see later” doesn’t say when. The first one only works if you deliver on Monday."
+    },
+    "reparto": {
+      "enunciado": "A fictional pharmacy chain gives you 20 minutes with the manager. How do you split the time, and what do you ask for if nobody from the counter is there?",
+      "respuesta_modelo": "One option: 2 to open, 13 to ask and 5 to close. You ask to talk to someone from the counter another day, or to go and watch for an hour. Another split works if there’s time left to confirm what you understood.",
+      "explicacion": "The close is the first thing to go when a meeting runs long. That’s why you set it aside first."
+    }
+  }
+}

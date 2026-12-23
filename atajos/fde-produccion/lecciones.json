@@ -40,5 +40,42 @@
       "practica": "lecciones/09/practica.md",
       "solucion": "lecciones/09/solucion.md"
     }
+  },
+  "cliente": {
+    "01": {
+      "lectura": "lecciones/cliente/01/lectura.md",
+      "practica": "lecciones/cliente/01/practica.md",
+      "solucion": "lecciones/cliente/01/solucion.md"
+    },
+    "02": {
+      "lectura": "lecciones/cliente/02/lectura.md",
+      "practica": "lecciones/cliente/02/practica.md",
+      "solucion": "lecciones/cliente/02/solucion.md"
+    },
+    "03": {
+      "lectura": "lecciones/cliente/03/lectura.md",
+      "practica": "lecciones/cliente/03/practica.md",
+      "solucion": "lecciones/cliente/03/solucion.md"
+    },
+    "04": {
+      "lectura": "lecciones/cliente/04/lectura.md",
+      "practica": "lecciones/cliente/04/practica.md",
+      "solucion": "lecciones/cliente/04/solucion.md"
+    },
+    "05": {
+      "lectura": "lecciones/cliente/05/lectura.md",
+      "practica": "lecciones/cliente/05/practica.md",
+      "solucion": "lecciones/cliente/05/solucion.md"
+    },
+    "06": {
+      "lectura": "lecciones/cliente/06/lectura.md",
+      "practica": "lecciones/cliente/06/practica.md",
+      "solucion": "lecciones/cliente/06/solucion.md"
+    },
+    "07": {
+      "lectura": "lecciones/cliente/07/lectura.md",
+      "practica": "lecciones/cliente/07/practica.md",
+      "solucion": "lecciones/cliente/07/solucion.md"
+    }
   }
 }

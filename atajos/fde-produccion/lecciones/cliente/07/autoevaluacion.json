@@ -1,0 +1,37 @@
+{
+  "preguntas": [
+    {
+      "id": "final",
+      "tipo": "opcion",
+      "enunciado": "Irene pide que el asistente confirme solo un grupo de 60 personas y esté el miércoles 17. ¿Qué pregunta cambia más el trabajo?",
+      "opciones": [
+        "«¿Qué necesita recibir la guía ese día?»",
+        "«¿Cuántas horas más podemos sumar esta semana?»",
+        "«¿Pía puede darnos la clave del banco?»",
+        "«¿El grupo prefiere escribir por correo?»"
+      ],
+      "correcta": 0,
+      "explicacion": "La guía necesitaba un precio y lugares apartados. Eso lo escribe Irene, sin el asistente. Las horas y la clave dan por hecho que hay que construirlo; el correo del grupo no cambia la fecha."
+    },
+    {
+      "id": "permiso",
+      "tipo": "opcion",
+      "enunciado": "Medís los 23 correos juntos y la mediana es de 3 horas. Irene dice que tardan muchísimo. ¿Qué hacés?",
+      "opciones": [
+        "Le mostrás que la mediana es de 3 horas: no hay problema",
+        "Sacás los correos de seña, que son raros",
+        "Usás el promedio, que da más alto",
+        "Separás por tema y mirás dónde se espera más"
+      ],
+      "correcta": 3,
+      "explicacion": "Los de seña esperan 45 horas y son un tercio de los correos. La mediana de todos los esconde. El promedio sube, pero no dice a quién le pasa."
+    },
+    {
+      "id": "saldo",
+      "tipo": "abierta",
+      "enunciado": "La semana siguiente, Pía pide que el asistente también avise cuando falta pagar el saldo. ¿Qué necesitás saber para contestarle?",
+      "respuesta_modelo": "Para quién es el aviso y qué pasa hoy sin él, de dónde sale el saldo, y cuántas horas suma. Con eso podés decirle qué se corre si entra ahora. «Lo anoto» sin una fecha para volver a hablarlo la deja esperando.",
+      "explicacion": "Es otro cambio de pedido: primero para qué, después de dónde sale y cuánto lleva."
+    }
+  ]
+}

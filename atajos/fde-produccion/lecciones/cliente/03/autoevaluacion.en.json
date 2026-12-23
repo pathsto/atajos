@@ -1,0 +1,30 @@
+{
+  "original": "0b1e8f9013f6",
+  "preguntas": {
+    "revisar": {
+      "enunciado": "Omar said, “I think Celina approved it. I’m not sure.” What do you write on the problem page?",
+      "opciones": [
+        "“I don’t know yet who approved it,” and whom to ask",
+        "“Celina approved it,” with a note that it needs confirming",
+        "“Nobody approves the designs,” because Omar doesn’t know",
+        "Nothing, because Omar didn’t give a certain fact"
+      ],
+      "explicacion": "A name given with doubts isn’t a fact, even with a note: whoever reads the page remembers “Celina.” You don’t know that nobody approves either. Write down what’s missing along with who can answer it."
+    },
+    "numero": {
+      "enunciado": "Silvia said that in October results took 14 days. Which sentence can go on the problem page?",
+      "opciones": [
+        "“Results always take two weeks”",
+        "“Teachers take 14 days to mark”",
+        "“With an AI it would take four days”",
+        "“For the October exam it took 14 days, according to Silvia”"
+      ],
+      "explicacion": "It’s one exam and she’s the one who said it. “Always” adds exams nobody looked at. Teachers took 3 days. The four days assume the wait for entering results goes away."
+    },
+    "tablero": {
+      "enunciado": "Mark this sentence and correct it: “With a dashboard you’d see everything at a glance, don’t you think?” The person runs a warehouse.",
+      "respuesta_modelo": "It leads: it carries your solution and asks for approval. A better version: “What was the last thing you looked for and couldn’t find? Where did you look?”",
+      "explicacion": "Another question works too, if it asks for a fact and doesn’t name the dashboard."
+    }
+  }
+}

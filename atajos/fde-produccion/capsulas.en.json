@@ -1,5 +1,5 @@
 {
-  "original": "4a76c00cae06",
+  "original": "d359d512b990",
   "titulo": "FDE: from request to production",
   "descripcion": "A customer asks for “an AI.” What do you do from that day until something useful is up and running?",
   "unidades": {
@@ -32,6 +32,32 @@
         },
         "9": {
           "titulo": "Final exercise · The empty courts"
+        }
+      }
+    },
+    "cliente": {
+      "titulo": "Using it with a real customer",
+      "capsulas": {
+        "1": {
+          "titulo": "Choosing and trimming a document"
+        },
+        "2": {
+          "titulo": "Preparing and holding a first meeting"
+        },
+        "3": {
+          "titulo": "From the conversation to the problem"
+        },
+        "4": {
+          "titulo": "Negotiating a first version"
+        },
+        "5": {
+          "titulo": "Announcing a delay, twice"
+        },
+        "6": {
+          "titulo": "Correcting your work with a good source"
+        },
+        "7": {
+          "titulo": "Final exercise · The request changes halfway"
         }
       }
     }

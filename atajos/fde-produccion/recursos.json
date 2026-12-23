@@ -296,6 +296,163 @@
       "tipo": "curso",
       "revisado": null,
       "por_que": "Para seguir: cuánto puede fallar un servicio, postmortems y reintentos. Era un borrador el 23 de diciembre de 2026."
+    },
+    {
+      "id": "kepler",
+      "titulo": "How Forward Deployed Engineering is done at Kepler (2026)",
+      "autor": "Vinoo Ganesh, AI Engineer",
+      "url": "https://ai.engineer/talks/1OMHGsUZiqA-forward-deployed-engineering-is-done-kepler",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "video",
+      "minutos": 22,
+      "revisado": null,
+      "por_que": "De 4:51 a 12:33: un pedido de un tablero de 47 páginas termina en una alerta, después de mirar cómo se trabajaba. Tiene transcripción."
+    },
+    {
+      "id": "preguntar",
+      "titulo": "How To Talk To Users (2022)",
+      "autor": "Gustaf Alströmer, Y Combinator",
+      "url": "https://www.ycombinator.com/library/Iq-how-to-talk-to-users",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "video",
+      "minutos": 17,
+      "revisado": null,
+      "por_que": "De 5:58 a 14:37: por qué no presentar tu idea y qué preguntas evitar. Tiene transcripción."
+    },
+    {
+      "id": "entrevista",
+      "titulo": "Entrevista. Guía práctica (2022)",
+      "autor": "Catalina Cortés y Daniela Reyes, Universidad del Desarrollo",
+      "url": "https://diseno.udd.cl/doit/files/2022/03/DOiT_Ficha-Entrevista.pdf",
+      "licencia": "CC-BY-NC-ND-4.0",
+      "idioma": "es",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Para preparar y registrar una entrevista. Son 12 páginas en español."
+    },
+    {
+      "id": "investigacion",
+      "titulo": "Plan de investigación",
+      "autor": "Laboratorio de Gobierno de Chile",
+      "url": "https://www.lab.gob.cl/herramientas/plan-investigacion",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "es",
+      "tipo": "practica",
+      "revisado": null,
+      "por_que": "Ordena hipótesis, técnicas, tareas y responsables cuando hay varias personas para entrevistar. En español."
+    },
+    {
+      "id": "limites",
+      "titulo": "Set Boundaries · Shape Up, capítulo 3",
+      "autor": "Ryan Singer, Basecamp",
+      "url": "https://basecamp.com/shapeup/1.2-chapter-03",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Decidir primero cuánto tiempo vale un problema y después achicar la solución."
+    },
+    {
+      "id": "cursor",
+      "titulo": "Forward Deployed Engineering at Cursor (2026)",
+      "autor": "Pauline Brunet, AI Engineer",
+      "url": "https://ai.engineer/talks/APqXGyCoGW4-forward-deployed-engineering-at-cursor",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "video",
+      "minutos": 21,
+      "revisado": null,
+      "por_que": "De 16:41 a 20:03: hablar con quien es responsable del trabajo, acordar contra qué se compara y documentar. Habla alguien de la empresa que vende el producto."
+    },
+    {
+      "id": "medir",
+      "titulo": "AI Evals (2026)",
+      "autor": "Maud Nalpas, Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/ai/evals/introduction?hl=es-419",
+      "licencia": "CC-BY-4.0",
+      "idioma": "es",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo pensar y armar una eval. La versión en español es una traducción automática y el original está en inglés."
+    },
+    {
+      "id": "agentica",
+      "titulo": "Inteligencia artificial agéntica desde la perspectiva de protección de datos (2026)",
+      "autor": "Agencia Española de Protección de Datos",
+      "url": "https://www.aepd.es/guias/orientaciones-ia-agentica.pdf",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "es",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Páginas 27 a 29 y 63 a 67: autonomía, aprobación humana y acciones que no se pueden deshacer. Sigue las reglas europeas."
+    },
+    {
+      "id": "informar",
+      "titulo": "Stakeholder Comms Guide",
+      "autor": "PagerDuty",
+      "url": "https://docs.pagerduty.com/ops-guides/stakeholder-comms-guide",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Qué contar durante un incidente a quienes no lo están arreglando. Habla de personas de la propia empresa."
+    },
+    {
+      "id": "postmortem",
+      "titulo": "Postmortem Culture · The Site Reliability Workbook, capítulo 10",
+      "autor": "Google",
+      "url": "https://sre.google/workbook/postmortem-culture/",
+      "licencia": "CC-BY-NC-ND-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Compara un informe malo y uno bueno del mismo corte."
+    },
+    {
+      "id": "playbook",
+      "titulo": "Code With Engineering Playbook",
+      "autor": "Microsoft",
+      "url": "https://github.com/microsoft/code-with-engineering-playbook",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Prácticas de equipos que programan junto a clientes. Conviene empezar por «Envisioning and Problem Formulation»."
+    },
+    {
+      "id": "langchain",
+      "titulo": "LangChain con un agente de tienda · Atajo en borrador",
+      "autor": "Paths To",
+      "url": "https://pathsto.org/atajos/langchain/",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "curso",
+      "revisado": null,
+      "por_que": "Para seguir: construir con herramientas y pedir aprobación. Era un borrador el 23 de diciembre de 2026."
+    },
+    {
+      "id": "con-agentes",
+      "titulo": "Trabajar con agentes · Camino en borrador",
+      "autor": "Paths To",
+      "url": "https://pathsto.org/working-with-agents/",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "curso",
+      "revisado": null,
+      "por_que": "Para seguir: pedir, revisar y entregar trabajo hecho con agentes. Era un borrador el 23 de diciembre de 2026."
+    },
+    {
+      "id": "escritura",
+      "titulo": "Escritura y comunicación técnica · Tramo en borrador",
+      "autor": "Paths To",
+      "url": "https://pathsto.org/ciberseguridad/tramos/escritura/",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "curso",
+      "revisado": null,
+      "por_que": "Para seguir: escribir para quien decide y para quien arregla. Era un borrador el 23 de diciembre de 2026."
     }
   ]
 }

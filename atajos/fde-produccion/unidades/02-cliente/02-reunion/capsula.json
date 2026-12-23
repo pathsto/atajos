@@ -1,0 +1,32 @@
+{
+  "id": "cliente/02",
+  "titulo": "Preparar y hacer una primera reunión",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "entrevista",
+      "para_que": "Para preparar y registrar una entrevista. Son 12 páginas en español."
+    },
+    {
+      "ref": "preguntar",
+      "para_que": "De 5:58 a 14:37: por qué no presentar tu idea y qué preguntas evitar. Tiene transcripción."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "preparar",
+      "tipo": "opcion",
+      "enunciado": "Un compañero opina que la clientela del lavadero no va a usar un chat. ¿Dónde lo ponés en tu media página?",
+      "opciones": [
+        "En «lo vi», porque conoce negocios parecidos",
+        "En «me lo dijeron», porque te lo dijo una persona",
+        "En «lo supongo», y lo convertís en una pregunta",
+        "En «no voy a prometer», para no ofrecer un chat"
+      ],
+      "correcta": 2,
+      "explicacion": "Tu compañero no vio a esa clientela. Es una suposición, aunque la haya dicho otra persona. En la reunión se convierte en: «¿Cómo se comunicó la última persona que vino?»."
+    }
+  ]
+}

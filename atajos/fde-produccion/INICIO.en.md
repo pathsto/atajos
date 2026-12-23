@@ -1,5 +1,5 @@
 ---
-original: 7d6d789ce04e
+original: fc574aba3824
 ---
 # FDE: from request to production
 
@@ -22,5 +22,19 @@ Set aside 20 to 45 minutes per step and an hour for the end. That’s an estimat
 7. [What harm it could do and who stops it](./unidades/01-entrega/07-seguridad/texto.en.md) · [Question](./unidades/01-entrega/07-seguridad/capsula.en.json)
 8. [Giving notice and leaving a runbook](./unidades/01-entrega/08-avisos/texto.en.md) · [Question](./unidades/01-entrega/08-avisos/capsula.en.json)
 9. [Final exercise · The empty courts](./unidades/01-entrega/09-encargo/texto.en.md) · [Question](./unidades/01-entrega/09-encargo/capsula.en.json)
+
+## Using it with a real customer
+
+Seven lessons to practice the meetings and documents that surround the code. Help tapers off: the first includes a worked example and the last, a request that changes halfway, with no steps. You can start here. Each lesson says what it needs, what you’ll have done and where to stop; they take from 45 minutes to five hours, by our estimate.
+
+1. [Choosing and trimming a document](./unidades/02-cliente/01-documento/texto.en.md) · [Question](./unidades/02-cliente/01-documento/capsula.en.json)
+2. [Preparing and holding a first meeting](./unidades/02-cliente/02-reunion/texto.en.md) · [Question](./unidades/02-cliente/02-reunion/capsula.en.json)
+3. [From the conversation to the problem](./unidades/02-cliente/03-problema/texto.en.md) · [Question](./unidades/02-cliente/03-problema/capsula.en.json)
+4. [Negotiating a first version](./unidades/02-cliente/04-negociar/texto.en.md) · [Question](./unidades/02-cliente/04-negociar/capsula.en.json)
+5. [Announcing a delay, twice](./unidades/02-cliente/05-atraso/texto.en.md) · [Question](./unidades/02-cliente/05-atraso/capsula.en.json)
+6. [Correcting your work with a good source](./unidades/02-cliente/06-fuentes/texto.en.md) · [Question](./unidades/02-cliente/06-fuentes/capsula.en.json)
+7. [Final exercise · The request changes halfway](./unidades/02-cliente/07-final/texto.en.md) · [Question](./unidades/02-cliente/07-final/capsula.en.json)
+
+To copy and use: [nine templates](https://github.com/pathsto/atajos/blob/main/atajos/fde-produccion/lecciones/cliente/01/lectura.en.md), [four simulated meetings](https://github.com/pathsto/atajos/blob/main/atajos/fde-produccion/simulaciones/COMO-USARLAS.en.md) and an [annotated library](https://github.com/pathsto/atajos/blob/main/atajos/fde-produccion/biblioteca.en.md).
 
 [Sources and links](recursos.json) · [Reading notes](recursos.en.json)

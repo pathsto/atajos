@@ -1,0 +1,21 @@
+{
+  "original": "44217b170ae8",
+  "titulo": "Negotiating a first version",
+  "fuentes": {
+    "limites": {
+      "para_que": "Deciding first how much time a problem is worth, then shrinking the solution."
+    }
+  },
+  "preguntas": {
+    "negociar": {
+      "enunciado": "In the trial, 5 of 40 drafts ran over an hour, all between 4 and 5 p.m. The agreement was to talk again above 1 in 10. What do you do first?",
+      "opciones": [
+        "Nothing: 35 of 40 went out in time and the first version works",
+        "Raise the limit to 1 in 5, which is more realistic",
+        "Send the ones that arrive after 4 without approval",
+        "Talk to both and show them the hour when they get stuck"
+      ],
+      "explicacion": "5 of 40 is 12.5%, more than the limit they agreed on. Changing it on your own or sending without approval breaks the deal. Showing the hour gives them something specific to solve."
+    }
+  }
+}

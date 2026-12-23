@@ -20,4 +20,18 @@ Reservá entre 20 y 45 minutos por paso y una hora para el final. Es una estimac
 8. [Avisar a tiempo y dejar un runbook](./unidades/01-entrega/08-avisos/texto.md) · [Pregunta](./unidades/01-entrega/08-avisos/capsula.json)
 9. [Práctica final · Las canchas vacías](./unidades/01-entrega/09-encargo/texto.md) · [Pregunta](./unidades/01-entrega/09-encargo/capsula.json)
 
+## Usarlo con un cliente de verdad
+
+Siete lecciones para practicar las reuniones y los documentos que rodean al código. La ayuda baja de a poco: la primera trae un ejemplo resuelto y la última, un pedido que cambia a mitad de camino, sin pasos. Podés empezar acá. Cada lección dice qué necesita, qué te queda hecho y dónde cortar; llevan entre 45 minutos y cinco horas, según nuestra estimación.
+
+1. [Elegir y recortar un documento](./unidades/02-cliente/01-documento/texto.md) · [Pregunta](./unidades/02-cliente/01-documento/capsula.json)
+2. [Preparar y hacer una primera reunión](./unidades/02-cliente/02-reunion/texto.md) · [Pregunta](./unidades/02-cliente/02-reunion/capsula.json)
+3. [De la conversación al problema](./unidades/02-cliente/03-problema/texto.md) · [Pregunta](./unidades/02-cliente/03-problema/capsula.json)
+4. [Negociar una primera versión](./unidades/02-cliente/04-negociar/texto.md) · [Pregunta](./unidades/02-cliente/04-negociar/capsula.json)
+5. [Avisar un atraso, dos veces](./unidades/02-cliente/05-atraso/texto.md) · [Pregunta](./unidades/02-cliente/05-atraso/capsula.json)
+6. [Corregir un trabajo con una buena fuente](./unidades/02-cliente/06-fuentes/texto.md) · [Pregunta](./unidades/02-cliente/06-fuentes/capsula.json)
+7. [Práctica final · El pedido cambia a mitad de camino](./unidades/02-cliente/07-final/texto.md) · [Pregunta](./unidades/02-cliente/07-final/capsula.json)
+
+Para copiar y usar: [nueve plantillas](https://github.com/pathsto/atajos/blob/main/atajos/fde-produccion/lecciones/cliente/01/lectura.md), [cuatro reuniones simuladas](https://github.com/pathsto/atajos/blob/main/atajos/fde-produccion/simulaciones/COMO-USARLAS.md) y una [biblioteca comentada](https://github.com/pathsto/atajos/blob/main/atajos/fde-produccion/biblioteca.md).
+
 [Fuentes y enlaces](recursos.json)
