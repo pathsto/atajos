@@ -948,6 +948,127 @@
       "tipo": "documento",
       "revisado": null,
       "por_que": "Cómo apagar un servicio pensando en quienes lo usaban."
+    },
+    {
+      "id": "ideas-a-agentes",
+      "titulo": "How Anthropic’s engineers turn ideas into AI agents",
+      "autor": "Abby Sticha, Anthropic",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Criterios acordados antes de construir, prueba al lado del proceso real y un responsable con nombre. Es la experiencia de una empresa que vende modelos, con clientes grandes. Leído el 23 de diciembre de 2026."
+    },
+    {
+      "id": "ruta-fde",
+      "titulo": "Claude Forward Deployed Engineer · Learning path",
+      "autor": "Anthropic",
+      "url": "https://anthropic-partners.skilljar.com/path/claude-fde",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "curso",
+      "revisado": null,
+      "por_que": "Qué temas incluye la formación de Anthropic para sus empresas socias. Vimos solo la página pública, sin inscribirnos."
+    },
+    {
+      "id": "metodo-entrega",
+      "titulo": "Delivery Methodology",
+      "autor": "Anthropic",
+      "url": "https://anthropic-partners.skilljar.com/delivery-methodology",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "curso",
+      "revisado": null,
+      "por_que": "Cómo propone preparar referentes internos y mirar el uso a los 30 días. Es formación para vender e instalar su producto. Vimos solo la página pública."
+    },
+    {
+      "id": "ia-o-no",
+      "titulo": "Assessing if artificial intelligence is the right solution",
+      "autor": "Government Digital Service y Office for Artificial Intelligence, Reino Unido",
+      "url": "https://www.gov.uk/guidance/assessing-if-artificial-intelligence-is-the-right-solution",
+      "licencia": "OGL-UK-3.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Qué mirar antes de elegir IA y si conviene hacer, comprar o reutilizar. Es de 2019 y supone que vas a entrenar un modelo."
+    },
+    {
+      "id": "necesidades",
+      "titulo": "User Needs + Defining Success, People + AI Guidebook",
+      "autor": "Google PAIR",
+      "url": "https://pair.withgoogle.com/chapter/user-needs/",
+      "licencia": "CC-BY-NC-SA-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cuándo una regla alcanza y cuándo la IA agrega algo para quien la usa."
+    },
+    {
+      "id": "sombra",
+      "titulo": "Shadow mode deployments",
+      "autor": "Neal Lathia",
+      "url": "https://nlathia.github.io/2020/07/Shadow-mode-deployments.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Apagado, encendido o en la sombra: qué se aprende con cada uno, contado desde el trabajo con modelos en producción. Es de 2020."
+    },
+    {
+      "id": "prueba-silenciosa",
+      "titulo": "The silent trial: the bridge between bench-to-bedside clinical AI applications",
+      "autor": "Jethro C. C. Kwong y otros, Frontiers in Digital Health",
+      "url": "https://www.frontiersin.org/articles/10.3389/fdgth.2022.929508/full",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Un modelo que andaba bien en el desarrollo y falló en una prueba silenciosa. Es un solo caso, de un hospital."
+    },
+    {
+      "id": "atajos-salud",
+      "titulo": "Workarounds in Electronic Health Record Systems and the Revised Sociotechnical Electronic Health Record Workaround Analysis Framework: Scoping Review",
+      "autor": "Vincent Blijleven, Florian Hoxha y Monique Jaspers, JMIR",
+      "url": "https://www.jmir.org/2022/3/e33046",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Por qué el personal de salud esquiva un sistema y qué efectos tiene. Reúne 62 estudios; en otros sectores habría que comprobarlo."
+    },
+    {
+      "id": "mcp-spec",
+      "titulo": "Model Context Protocol · Specification 2026-07-28",
+      "autor": "Model Context Protocol",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+      "licencia": "Apache-2.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Los mensajes que usa la lección sobre MCP. Las versiones cambian: fijate en la fecha."
+    },
+    {
+      "id": "mcp-python",
+      "titulo": "MCP Python SDK · Running your server",
+      "autor": "Model Context Protocol",
+      "url": "https://py.sdk.modelcontextprotocol.io/run/",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "El SDK oficial para un trabajo real. De acá sale el ejemplo de la lección, que no corrimos."
+    },
+    {
+      "id": "mcp-anuncio",
+      "titulo": "Introducing the Model Context Protocol",
+      "autor": "Anthropic",
+      "url": "https://www.anthropic.com/news/model-context-protocol",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Por qué se creó y quién lo publicó. Es el anuncio de 2024 de la empresa que lo hizo."
     }
   ]
 }
