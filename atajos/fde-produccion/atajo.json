@@ -110,6 +110,7 @@
           "numero": 3,
           "titulo": "Del pedido al problema",
           "minutos": 30,
+          "rapida": true,
           "lectura": "lecciones/entender/03/lectura.md",
           "preguntas": [
             {
@@ -170,6 +171,12 @@
           "numero": 4,
           "titulo": "Mirar los datos y escribir el número",
           "minutos": 75,
+          "rapida": true,
+          "preparacion": {
+            "de": "entender/02",
+            "minutos": 5,
+            "texto": "lecciones/entender/04/preparacion.md"
+          },
           "lectura": "lecciones/entender/04/lectura.md",
           "practica": "lecciones/entender/04/practica.md",
           "solucion": "lecciones/entender/04/solucion.md",
@@ -207,6 +214,7 @@
           "numero": 5,
           "titulo": "Acordar el scope",
           "minutos": 50,
+          "rapida": true,
           "lectura": "lecciones/entender/05/lectura.md",
           "practica": "lecciones/entender/05/practica.md",
           "solucion": "lecciones/entender/05/solucion.md",
@@ -265,6 +273,7 @@
           "numero": 1,
           "titulo": "Construir sobre sistemas que no son tuyos",
           "minutos": 28,
+          "rapida": true,
           "lectura": "lecciones/construir/01/lectura.md",
           "preguntas": [
             {
@@ -325,6 +334,7 @@
           "numero": 2,
           "titulo": "Cada pedido con su respaldo",
           "minutos": 105,
+          "rapida": true,
           "lectura": "lecciones/construir/02/lectura.md",
           "practica": "lecciones/construir/02/practica.md",
           "solucion": "lecciones/construir/02/solucion.md",
@@ -397,6 +407,12 @@
           "numero": 4,
           "titulo": "Un borrador espera una firma",
           "minutos": 75,
+          "rapida": true,
+          "preparacion": {
+            "de": "construir/03",
+            "minutos": 5,
+            "texto": "lecciones/construir/04/preparacion.md"
+          },
           "lectura": "lecciones/construir/04/lectura.md",
           "practica": "lecciones/construir/04/practica.md",
           "solucion": "lecciones/construir/04/solucion.md",
@@ -468,6 +484,7 @@
           "numero": 6,
           "titulo": "Comparar dos versiones y frenar",
           "minutos": 105,
+          "rapida": true,
           "lectura": "lecciones/construir/06/lectura.md",
           "practica": "lecciones/construir/06/practica.md",
           "solucion": "lecciones/construir/06/solucion.md",
@@ -523,6 +540,7 @@
           "numero": 1,
           "titulo": "Que funcione cuando no estás",
           "minutos": 29,
+          "rapida": true,
           "lectura": "lecciones/operar/01/lectura.md",
           "preguntas": [
             {
@@ -583,6 +601,7 @@
           "numero": 2,
           "titulo": "Registros, caídas y costo",
           "minutos": 140,
+          "rapida": true,
           "lectura": "lecciones/operar/02/lectura.md",
           "practica": "lecciones/operar/02/practica.md",
           "solucion": "lecciones/operar/02/solucion.md",
@@ -736,6 +755,7 @@
             "para_que": "Resolver un pedido nuevo con un programa, una página con tu recomendación y tu lista de comprobaciones.",
             "requisitos": "Python y haber hecho el proyecto de la sodería. Se puede hacer a solas."
           },
+          "rapida": true,
           "lectura": "lecciones/operar/06/lectura.md",
           "practica": "lecciones/operar/06/practica.md",
           "solucion": "lecciones/operar/06/solucion.md",
@@ -927,6 +947,7 @@
           "numero": 4,
           "titulo": "Preparar y hacer una primera reunión",
           "minutos": 90,
+          "rapida": true,
           "lectura": "lecciones/cliente/04/lectura.md",
           "practica": "lecciones/cliente/04/practica.md",
           "solucion": "lecciones/cliente/04/solucion.md",

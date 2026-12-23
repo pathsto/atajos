@@ -2,11 +2,31 @@
 
 Al terminar vas a poder tomar un pedido tan vago como «queremos una IA» y convertirlo en algo que otra persona usa sin vos: encontrar el problema, medirlo, acordar qué entra, construirlo y entregarlo. Lo practicás construyendo en Python un asistente para una sodería ficticia, que revisa cada reclamo, propone una respuesta y no envía nada hasta que una persona lo aprueba.
 
-Es el trabajo de un Forward Deployed Engineer; la primera lección explica qué es. Sirve también si tu puesto tiene otro nombre. No prepara para una entrevista ni promete un trabajo.
+Es el trabajo de un **Forward Deployed Engineer**: escribe software que un cliente usa en su trabajo real, dentro de los sistemas y permisos de ese cliente, y responde por el resultado. En [Qué es un Forward Deployed Engineer](./lecciones/entender/01/lectura.md) está de dónde salió el puesto y qué se discute. El curso sirve también si tu puesto tiene otro nombre. No prepara para una entrevista ni promete un trabajo.
 
-Un curso corto de unas 25 horas con un cierre: lecturas, código y reuniones simuladas. Lo optativo suma unas 10 más.
+Un curso corto con lecturas, código y reuniones simuladas. Tiene una ruta rápida de unas 17 horas y una completa de unas 25.
 
 Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
+
+## Elegí una ruta
+
+Las dos usan las mismas lecciones. Las horas son estimaciones: todavía no las medimos con lectores.
+
+**Rápida, unas 17 horas.** Para quien ya programa y quiere hacer un caso de punta a punta. Son once lecciones: 3, 4 y 5 de la primera etapa; 1, 2, 4 y 6 de la segunda; 1 y 2 de la tercera; 4 de la cuarta, y al final el cierre con código. Pide saber programar en Python y haber usado SQL.
+
+**Completa, unas 25 horas con un cierre.** Para quien quiere practicar también la carga sin duplicados, la revisión de seguridad y más conversaciones con clientes, o prefiere terminar con el cierre sin código. Lo optativo suma unas 10 más.
+
+En la rápida se saltea esto:
+
+- La historia del puesto y la mañana en la oficina. Antes de la lección 4 de la primera etapa tenés un resumen de esa mañana.
+- «Correr dos veces sin duplicar». Antes de «Un borrador espera una firma» copiás ese código ya hecho.
+- La práctica de permisos y revisión de seguridad.
+- De la cuarta etapa, todo menos una primera reunión: negociar una versión, avisar un atraso y el cierre con un cliente quedan afuera.
+- Todas las optativas.
+
+«Construir sobre sistemas que no son tuyos» se lee en tres veces, y uno de sus cortes dice que ya podés hacer las lecciones 3 y 4. En la rápida, leé hasta el primer corte y hacé la 2; leé hasta el segundo y hacé la 4; después terminá la lectura y pasá a la 6.
+
+Si al terminar la rápida querés seguir, empezá por [Correr dos veces sin duplicar](./lecciones/construir/03/lectura.md): vas a escribir vos la parte que copiaste.
 
 ## Antes de empezar
 
@@ -29,7 +49,7 @@ Los clientes, los datos y las conversaciones son ficticios. El modelo de lenguaj
 
 ## Cuánto lleva
 
-Unas 25 horas con un cierre. Lo optativo suma unas 10 más, y podés saltearlo. Puede llevar más si programás hace poco. Son varias semanas si le dedicás unas horas por semana. Todo esto es una estimación: todavía no lo medimos con lectores.
+La ruta rápida, unas 17 horas. La completa, unas 25 con un cierre; lo optativo suma unas 10 más, y podés saltearlo. Puede llevar más si programás hace poco. Son varias semanas si le dedicás unas horas por semana. Todo esto es una estimación: todavía no lo medimos con lectores.
 
 Hacé cada práctica antes de abrir la solución y después contestá las preguntas de memoria.
 
@@ -55,7 +75,7 @@ El asistente de la sodería, con código. La 1 se lee en tres veces, siguiendo s
 5. [Por qué falló la respuesta](./lecciones/construir/05/lectura.md) · [Práctica](./lecciones/construir/05/practica.md) · 40 min · **optativa**
 6. [Comparar dos versiones y frenar](./lecciones/construir/06/lectura.md) · [Práctica](./lecciones/construir/06/practica.md) · 105 min
 
-**Meta intermedia, a unas 11 horas.** Si parás acá, ya tenés un problema con su número, un scope y un asistente que no manda nada sin aprobación.
+**Meta intermedia, a unas 11 horas en la ruta completa.** Si parás acá, ya tenés un problema con su número, un scope y un asistente que no manda nada sin aprobación.
 
 ## 3. Entregarlo y operarlo
 
