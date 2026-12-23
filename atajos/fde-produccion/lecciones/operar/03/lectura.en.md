@@ -1,5 +1,5 @@
 ---
-original: e8ec477ed1e7
+original: 84ce8bc7d63a
 ---
 # “Use my account and we’ll start today”
 
@@ -23,7 +23,7 @@ What if a customer writes something the model takes as an instruction? Marking t
 
 ## If it’s the data that’s missing
 
-You’ve seen what happens when the model doesn’t answer: the status and the time stay, and the office writes. If the notice lookup fails it’s different, because the data is missing. The screen says so and the office calls the driver. Showing the last status without its time would pass off old data as current.
+In the lesson on logs and outages, the model stopped answering. The status and the time stayed, and the office wrote the reply. If the notice lookup fails it’s different, because the data is missing. The screen says so and the office calls the driver. Showing the last status without its time would pass off old data as current.
 
 ## A test someone else can repeat
 

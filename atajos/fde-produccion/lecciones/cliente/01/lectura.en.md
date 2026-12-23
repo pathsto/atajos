@@ -1,5 +1,5 @@
 ---
-original: 5a3ff084b4cd
+original: 589a96987734
 ---
 # Working in someone else’s place
 
@@ -43,13 +43,13 @@ A good warning lets Osvaldo decide without knowing about systems. It has the fac
 
 > “The catalog doesn’t have the old units, which are 3 out of every 10. For those the list will come out empty. We can go on as we are and show the result for the other 7, on the date. Or enter the 40 missing models by hand, with a technician’s help for four days, and show it a week later. I’d go on with the 7, because that’s enough to know whether the idea works. I need you to choose before Monday, because that’s when the technician plans the week.”
 
-Osvaldo chooses to go on with the 7. From then on, 3 out of every 10 visits go out without a suggestion, and that has to be remembered when reading any result.
+Osvaldo chooses to go on with the 7. From then on, visits to those units go out without a suggestion, and that has to be remembered when reading any result.
 
 Look at what isn’t in the warning. It doesn’t describe how much work it took to find out, and it doesn’t hand out blame. Nor does it say “there’s an issue with the catalog that we’re looking into,” a sentence Osvaldo can do nothing with.
 
 Giving a recommendation is debated. Some prefer to lay out the options neutrally so as not to influence. In general we think it’s better to recommend and say why, because Renata knows things Osvaldo doesn’t, and hiding the preference is also a way of influencing. The exception is when the decision depends on something only he knows, such as how much the owner’s date matters to him. There, it’s better to ask.
 
-The lesson on what to do when something changes asks you to write a warning like this with the data from a pilot.
+In the lesson on announcing a delay you’ll give two warnings like this, out loud.
 
 > **Good place to stop.** When you come back, think of some bad news that reached you late. What could you have chosen if you’d known earlier?
 
@@ -69,7 +69,7 @@ Then you have to separate three situations that usually come mixed together:
 
 All three deserve an answer, and none is settled by adding. A simple rule helps: **if something comes in, say what goes out, which date moves or which risk grows**. The person asking chooses. “I can add it. Then the trial with the technicians starts two weeks later. Which do you prefer?” Osvaldo prefers the trial first, and the supplier order gets written down for later.
 
-In the opening reading we saw that Ted Mabrey, of Palantir, defends letting the scope expand, because the important problems appear once you’re inside. You can agree with him and use this same rule. What changes is who pays. A company betting on growing with that customer can decide to put in more people. It’s a business decision, and Renata shouldn’t be making it alone, working late on a Wednesday night.
+In the reading on the request we saw that Ted Mabrey, of Palantir, defends letting the scope expand, because the important problems appear once you’re inside. You can agree with him and use this same rule. What changes is who pays. A company betting on growing with that customer can decide to put in more people. It’s a business decision, and Renata shouldn’t be making it alone, working late on a Wednesday night.
 
 That’s how a project can grow without anyone deciding it. Nobody said yes. Someone did it out of goodwill, it turned out well, and from then on it’s normal.
 
@@ -105,7 +105,7 @@ Renata does one more sum. If the tool were no use at all, how often would 5 or f
 
 > “In 80 requests there were 5 second visits for parts; we expected about 9, based on the month for the whole company. It could be the list, luck or something about that area or those weeks. We didn’t compare with another area. The old units still had no suggestion. We suggest using it for a month in every area, also watching repeat requests within seven days and parts that come back unused, and deciding with the rule we already agreed: go on only if it avoids 15 or more visits a month.”
 
-Using it in every area has a cost that also gets said: there won’t be one left to compare with. If Osvaldo wants to know how much is down to the list, it’s better to leave one area out that month and have it wait.
+Using it in every area has a cost that also gets said: there won’t be one left to compare with. If Osvaldo wants to know how much is down to the list, it’s better to leave one area out that month and have it wait. In that case, the threshold of 15 has to be adjusted first, because it was worked out for the whole company.
 
 There are three honest endings:
 
@@ -147,7 +147,7 @@ You also go back with the uncomfortable parts. If the scheduling software was ha
 
 Osvaldo asked for an AI to optimize routes. He ended up with a parts list ordered by shelf, used mostly by the new technicians, that will be shut down if it doesn’t avoid fifteen visits a month. The AI does a small part, and the routes were never touched.
 
-Told like that, it sounds like little. Along the way someone had to discover that the problem was a different one, join three systems, decide what the program mustn’t be able to do, give bad news and listen to a person who didn’t speak up in meetings. That’s the job. Now it’s your turn with another customer, in the delivery business exercises, and with nobody to tell you what Miriam said.
+Told like that, it sounds like little. Along the way someone had to discover that the problem was a different one, join three systems, decide what the program mustn’t be able to do, give bad news and listen to a person who didn’t speak up in meetings. That’s the job. In the exercises it’s your turn, with other customers and with nobody to tell you what Miriam said.
 
 ## Further reading
 

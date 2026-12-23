@@ -1,5 +1,5 @@
 ---
-original: 311c760d4f1a
+original: 15855fe389ce
 ---
 # Building on systems that aren’t yours
 
@@ -129,7 +129,7 @@ The exercise on the eval for the delivery business’s assistant has a case wher
 
 **Is it worth building something like this if next year’s model will do it by itself?** Some of the work on prompts may age quickly. The data joins, the keys that prevent duplicates and the test cases will still be useful with any model. If time is short, that’s the part to put it into.
 
-Back to Renata’s list. It brings together three systems without inventing what’s missing, it can be run twice, it uses the model only where there’s text to read and it has a test that shows how often it’s right against two alternatives. Nobody has used it yet. The next reading is about what’s still needed before it can be used without anyone crossing their fingers.
+Back to Renata’s list. It brings together three systems without inventing what’s missing, it can be run twice, it uses the model only where there’s text to read and it has a test that shows how often it’s right against two alternatives. Nobody has used it yet. The reading that opens the next stage is about what’s still needed before it can be used without anyone crossing their fingers.
 
 ## Further reading
 

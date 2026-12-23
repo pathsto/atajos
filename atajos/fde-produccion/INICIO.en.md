@@ -1,42 +1,82 @@
 ---
-original: f3d1b6aff7d5
+original: 18b1019f27c5
 ---
 # FDE: from request to production
 
-**Draft** · A short introduction, seven steps with practice and a final one-hour assignment.
+**Draft** · A short course: about 25 hours on the main path, with readings, code, simulated meetings and a final exercise.
 
 A customer asks for “an AI.” What do you do from that day until something useful is up and running?
 
-Forward Deployed Engineer (FDE) is a software engineering job done on the customer’s side. This shortcut teaches you to carry an assignment like that and is useful even if your job has another name. It doesn’t prepare you for an interview or promise a job.
+A Forward Deployed Engineer (FDE) writes software that a customer uses in real work, with that customer’s systems and permissions, and answers for the result. What they learn goes back into their own company’s product. This shortcut teaches you to carry a job like that through, and it’s useful even if your role has another name. It doesn’t prepare you for an interview or promise you a job.
 
-From the second part to the eighth you’ll follow a fictional soda and water delivery business. Start with any of them: each one includes the data you need. Paper and a calculator are enough: in these steps you practice the decisions, without writing code or deploying. Work through each exercise before opening the solution, then answer the question from memory.
+## Before you start
 
-Set aside 20 to 45 minutes per step and an hour for the end. That’s an estimate: we haven’t measured it yet. If you have one afternoon, do 2, 3, 6 and 9. Come back later for data, models, security and updates.
+For the part with code you need Python 3.11 or newer, a terminal and some experience writing short programs with functions, lists, dictionaries and `for`. Two lessons use SQL. Quick test: if you can loop over a list of dictionaries and count how many have `"tipo": "reclamo"`, you’re ready. There’s nothing to install and no accounts to create.
 
-1. [What a Forward Deployed Engineer does](./unidades/01-entrega/01-rol/texto.en.md) · [Question](./unidades/01-entrega/01-rol/capsula.en.json)
-2. [A morning to understand the request](./unidades/01-entrega/02-problema/texto.en.md) · [Question](./unidades/01-entrega/02-problema/capsula.en.json)
-3. [A scope with two sides](./unidades/01-entrega/03-scope/texto.en.md) · [Question](./unidades/01-entrega/03-scope/capsula.en.json)
-4. [Joining data from two systems](./unidades/01-entrega/04-datos/texto.en.md) · [Question](./unidades/01-entrega/04-datos/capsula.en.json)
-5. [What the model was missing](./unidades/01-entrega/05-modelo/texto.en.md) · [Question](./unidades/01-entrega/05-modelo/capsula.en.json)
-6. [A rising average and a failure that stops it](./unidades/01-entrega/06-eval/texto.en.md) · [Question](./unidades/01-entrega/06-eval/capsula.en.json)
-7. [What harm it could do and who stops it](./unidades/01-entrega/07-seguridad/texto.en.md) · [Question](./unidades/01-entrega/07-seguridad/capsula.en.json)
-8. [Giving notice and leaving a runbook](./unidades/01-entrega/08-avisos/texto.en.md) · [Question](./unidades/01-entrega/08-avisos/capsula.en.json)
-9. [Final exercise · The empty courts](./unidades/01-entrega/09-encargo/texto.en.md) · [Question](./unidades/01-entrega/09-encargo/capsula.en.json)
+If you don’t program, you can do the first stage without lesson 4, and the fourth without lesson 2.
 
-## Project: from complaint to reply
+The customers, the data and the conversations are fictional. So is the project’s language model: it replies with answers written in advance, so what you measure there says nothing about a real model.
 
-**Draft** · Here you do write code. In nine lessons and several sessions you build an assistant for the fictional delivery business: it joins its data, suggests replies and waits for a person to approve them. You need Python 3.11 or later, to know how to use a terminal and to have written short programs with functions, lists, dictionaries and `for`. You’ll also use `raise`, `try` and `with`, and SQL in two lessons. Quick check: if you can go through a list of dictionaries and count how many have `"tipo": "reclamo"`, you can start. There’s nothing to install and no accounts to create.
+## How long it takes
 
-Start with the [project guide](./proyecto/LEEME.en.md). Most lessons take between 1 and 3 hours; the second case, 4 to 6, and the real business, an hour or less. In total it’s about 19 hours. That’s an estimate: we haven’t measured it yet.
+The main path adds up to 1500 minutes, about 25 hours. That’s several weeks if you give it a few hours a week. The optional lessons add another 15 hours, and you don’t need them to carry on. All the times are estimates: we haven’t timed them with readers yet.
 
-1. Look at the data and write down the number: [Reading](./lecciones/proyecto/01/lectura.en.md) · [Practice](./lecciones/proyecto/01/practica.en.md) · [Solution](./lecciones/proyecto/01/solucion.en.md) · [Questions](./lecciones/proyecto/01/preguntas.en.json)
-2. Every order with its backing: [Reading](./lecciones/proyecto/02/lectura.en.md) · [Practice](./lecciones/proyecto/02/practica.en.md) · [Solution](./lecciones/proyecto/02/solucion.en.md) · [Questions](./lecciones/proyecto/02/preguntas.en.json)
-3. Run it twice without duplicates: [Reading](./lecciones/proyecto/03/lectura.en.md) · [Practice](./lecciones/proyecto/03/practica.en.md) · [Solution](./lecciones/proyecto/03/solucion.en.md) · [Questions](./lecciones/proyecto/03/preguntas.en.json)
-4. A draft waits for a sign-off: [Reading](./lecciones/proyecto/04/lectura.en.md) · [Practice](./lecciones/proyecto/04/practica.en.md) · [Solution](./lecciones/proyecto/04/solucion.en.md) · [Questions](./lecciones/proyecto/04/preguntas.en.json)
-5. Compare two versions and stop one: [Reading](./lecciones/proyecto/05/lectura.en.md) · [Practice](./lecciones/proyecto/05/practica.en.md) · [Solution](./lecciones/proyecto/05/solucion.en.md) · [Questions](./lecciones/proyecto/05/preguntas.en.json)
-6. Keep it working when you’re not there: [Reading](./lecciones/proyecto/06/lectura.en.md) · [Practice](./lecciones/proyecto/06/practica.en.md) · [Solution](./lecciones/proyecto/06/solucion.en.md) · [Questions](./lecciones/proyecto/06/preguntas.en.json)
-7. Someone else can run it and argue with it: [Reading](./lecciones/proyecto/07/lectura.en.md) · [Practice](./lecciones/proyecto/07/practica.en.md) · [Solution](./lecciones/proyecto/07/solucion.en.md) · [Questions](./lecciones/proyecto/07/preguntas.en.json)
-8. Second case, no guide: [Reading](./lecciones/proyecto/08/lectura.en.md) · [Practice](./lecciones/proyecto/08/practica.en.md) · [Solution](./lecciones/proyecto/08/solucion.en.md) · [Questions](./lecciones/proyecto/08/preguntas.en.json)
-9. A real business: [Reading](./lecciones/proyecto/09/lectura.en.md) · [Practice](./lecciones/proyecto/09/practica.en.md) · [Solution](./lecciones/proyecto/09/solucion.en.md) · [Questions](./lecciones/proyecto/09/preguntas.en.json)
+The final exercise is a conversation with documents. If you’d rather finish with code, swap it for “Second case, no guide,” in stage 3: it takes about as long and has no steps either.
 
-[Sources and links](recursos.json) · [Reading notes](recursos.en.json)
+Do each practice before opening the solution, then answer the questions from memory.
+
+## 1. Understanding the request
+
+What’s happening to the customer, how much it matters and what goes into the first version. If you don’t know the job, start with 1. Read 3 in two goes: up to the first stopping point before 4, and the rest before 5.
+
+1. [The code lives in someone else’s house](./lecciones/entender/01/lectura.en.md) · 29 min · **optional**
+2. [A morning at the office](./lecciones/entender/02/lectura.en.md) · [Practice](./lecciones/entender/02/practica.en.md) · 40 min
+3. [From the request to the problem](./lecciones/entender/03/lectura.en.md) · 30 min
+4. [Look at the data and write down the number](./lecciones/entender/04/lectura.en.md) · [Practice](./lecciones/entender/04/practica.en.md) · 75 min
+5. [Agreeing on the scope](./lecciones/entender/05/lectura.en.md) · [Practice](./lecciones/entender/05/practica.en.md) · 50 min
+6. [The empty courts](./lecciones/entender/06/lectura.en.md) · [Practice](./lecciones/entender/06/practica.en.md) · 60 min · **optional**
+
+## 2. Building it
+
+The delivery business’s assistant, in code. Read 1 in three goes, following its stopping points: before 2, before 3 and before 5.
+
+1. [Building on systems that aren’t yours](./lecciones/construir/01/lectura.en.md) · 28 min
+2. [Every order with its backing](./lecciones/construir/02/lectura.en.md) · [Practice](./lecciones/construir/02/practica.en.md) · 105 min
+3. [Run it twice without duplicates](./lecciones/construir/03/lectura.en.md) · [Practice](./lecciones/construir/03/practica.en.md) · 105 min
+4. [A draft waits for a sign-off](./lecciones/construir/04/lectura.en.md) · [Practice](./lecciones/construir/04/practica.en.md) · 75 min
+5. [Why the reply failed](./lecciones/construir/05/lectura.en.md) · [Practice](./lecciones/construir/05/practica.en.md) · 40 min
+6. [Compare two versions and stop one](./lecciones/construir/06/lectura.en.md) · [Practice](./lecciones/construir/06/practica.en.md) · 105 min
+
+## 3. Handing it over and running it
+
+What it takes for someone else to use it without you. Read 1 before 2; it’s long and has three places to stop.
+
+1. [Working when you’re not there](./lecciones/operar/01/lectura.en.md) · 29 min
+2. [Logs, outages and cost](./lecciones/operar/02/lectura.en.md) · [Practice](./lecciones/operar/02/practica.en.md) · 150 min
+3. [Permissions and security review](./lecciones/operar/03/lectura.en.md) · [Practice](./lecciones/operar/03/practica.en.md) · 50 min
+4. [When something changes](./lecciones/operar/04/lectura.en.md) · [Practice](./lecciones/operar/04/practica.en.md) · 75 min · **optional**
+5. [Someone else can run it and argue with it](./lecciones/operar/05/lectura.en.md) · [Practice](./lecciones/operar/05/practica.en.md) · 150 min · **optional**
+6. [Second case, no guide](./lecciones/operar/06/lectura.en.md) · [Practice](./lecciones/operar/06/practica.en.md) · 300 min · **optional**
+
+## 4. Using it with a customer
+
+Conversations with other fictional customers, to practice out loud. In 1, leave everything from “Closing” on until after the final exercise.
+
+1. [Working in someone else’s place](./lecciones/cliente/01/lectura.en.md) · 28 min
+2. [A real business](./lecciones/cliente/02/lectura.en.md) · [Practice](./lecciones/cliente/02/practica.en.md) · 55 min · **optional**
+3. [Choosing and trimming a document](./lecciones/cliente/03/lectura.en.md) · [Practice](./lecciones/cliente/03/practica.en.md) · 75 min · **optional**
+4. [Preparing and holding a first meeting](./lecciones/cliente/04/lectura.en.md) · [Practice](./lecciones/cliente/04/practica.en.md) · 90 min
+5. [From the conversation to the problem](./lecciones/cliente/05/lectura.en.md) · [Practice](./lecciones/cliente/05/practica.en.md) · 90 min · **optional**
+6. [Negotiating a first version](./lecciones/cliente/06/lectura.en.md) · [Practice](./lecciones/cliente/06/practica.en.md) · 85 min
+7. [Announcing a delay, twice](./lecciones/cliente/07/lectura.en.md) · [Practice](./lecciones/cliente/07/practica.en.md) · 100 min
+8. [Correcting your work with a good source](./lecciones/cliente/08/lectura.en.md) · [Practice](./lecciones/cliente/08/practica.en.md) · 45 min · **optional**
+9. [Final exercise · The request changes halfway](./lecciones/cliente/09/lectura.en.md) · [Practice](./lecciones/cliente/09/practica.en.md) · 315 min
+
+## What you’ll use
+
+- [Project guide](./proyecto/LEEME.en.md): how to download it, the commands and what’s made up.
+- Templates: [first meeting](./plantillas/01-primera-reunion.en.md), [scope](./plantillas/02-scope.en.md), [access and data](./plantillas/03-accesos-y-datos.en.md), [cases for an eval](./plantillas/04-casos-para-una-eval.en.md), [security review](./plantillas/05-revision-de-seguridad.en.md), [weekly update](./plantillas/06-actualizacion-semanal.en.md), [delay notice](./plantillas/07-aviso-de-atraso.en.md), [runbook and handover](./plantillas/08-runbook-y-traspaso.en.md) and [closing review](./plantillas/09-revision-de-cierre.en.md).
+- [How to use the simulated meetings](./simulaciones/COMO-USARLAS.en.md), with a person or with an AI assistant.
+- [Library](./biblioteca.en.md): what to read depending on what got you stuck.
+
+[Sources and links](recursos.json)

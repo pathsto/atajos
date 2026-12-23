@@ -20,7 +20,7 @@ OWASP, una fundación que publica guías de seguridad, describe el riesgo de dar
 
 ## Si lo que falta es el dato
 
-Ya viste qué pasa cuando no contesta el modelo: quedan el estado y la hora, y la oficina escribe. Si falla la consulta de avisos es distinto, porque falta el dato. La pantalla lo dice y la oficina llama al repartidor. Mostrar el último estado sin su hora haría pasar un dato viejo por actual.
+En la lección de registros y caídas, el modelo dejaba de contestar. Quedaban el estado y la hora, y la oficina escribía. Si falla la consulta de avisos es distinto, porque falta el dato. La pantalla lo dice y la oficina llama al repartidor. Mostrar el último estado sin su hora haría pasar un dato viejo por actual.
 
 ## Una prueba que otro pueda repetir
 

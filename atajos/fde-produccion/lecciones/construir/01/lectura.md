@@ -126,7 +126,7 @@ La práctica sobre la eval del asistente de la sodería tiene un caso en el que 
 
 **¿Vale la pena construir algo así si el modelo del año que viene lo hace solo?** Puede ser que una parte del trabajo sobre prompts envejezca rápido. Las uniones de datos, las claves para no duplicar y los casos de prueba van a seguir sirviendo con cualquier modelo. Si el tiempo es poco, esa es la parte en la que conviene ponerlo.
 
-Volvamos a la lista de Renata. Junta tres sistemas sin inventar lo que falta, se puede correr dos veces, usa el modelo solo donde hay texto que leer y tiene una prueba que muestra cuánto acierta frente a dos alternativas. Todavía no la usó nadie. La lectura siguiente trata de lo que falta para que pueda usarse sin que haya que cruzar los dedos.
+Volvamos a la lista de Renata. Junta tres sistemas sin inventar lo que falta, se puede correr dos veces, usa el modelo solo donde hay texto que leer y tiene una prueba que muestra cuánto acierta frente a dos alternativas. Todavía no la usó nadie. La lectura que abre la etapa siguiente trata de lo que falta para que pueda usarse sin que haya que cruzar los dedos.
 
 ## Para seguir leyendo
 

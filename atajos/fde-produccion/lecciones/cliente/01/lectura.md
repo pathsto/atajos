@@ -40,13 +40,13 @@ Un buen aviso le permite a Osvaldo decidir sin saber de sistemas. Tiene el hecho
 
 > «El catálogo no tiene los equipos viejos, que son 3 de cada 10. Para esos la lista va a salir vacía. Podemos seguir igual y mostrar el resultado con los otros 7, en la fecha. O cargar a mano los 40 modelos que faltan, con ayuda de un técnico durante cuatro días, y mostrarlo una semana después. Yo seguiría con los 7, porque alcanza para saber si la idea sirve. Necesito que elijas antes del lunes, porque ese día el técnico arma su semana».
 
-Osvaldo elige seguir con los 7. Desde entonces, 3 de cada 10 visitas salen sin sugerencia, y hay que recordarlo al leer cualquier resultado.
+Osvaldo elige seguir con los 7. Desde entonces, las visitas a esos equipos salen sin sugerencia, y hay que recordarlo al leer cualquier resultado.
 
 Mirá lo que no tiene el aviso. No cuenta el trabajo que costó descubrirlo ni reparte culpas. Tampoco dice «hay un tema con el catálogo que estamos viendo», una frase con la que Osvaldo no puede hacer nada.
 
 Dar una recomendación es discutido. Hay quien prefiere mostrar las opciones neutras para no influir. En general nos parece mejor recomendar y decir por qué, porque Renata sabe cosas que Osvaldo no, y esconder la preferencia también es influir. La excepción es cuando la decisión depende de algo que solo él conoce, como cuánto le importa la fecha del dueño. Ahí conviene preguntar.
 
-La lección sobre qué hacer cuando algo cambia te pide escribir un aviso de estos con los datos de un piloto.
+En la lección sobre avisar un atraso vas a dar dos avisos de estos, en voz alta.
 
 > **Buen lugar para cortar.** Al volver, pensá en una mala noticia que hayas recibido tarde. ¿Qué habrías podido elegir si la hubieras sabido antes?
 
@@ -66,7 +66,7 @@ Después hay que separar tres situaciones que suelen venir mezcladas:
 
 Las tres merecen respuesta, y ninguna se resuelve sumando. Una regla sencilla ayuda: **si algo entra, se dice qué sale, qué fecha se mueve o qué riesgo crece**. Quien pide elige. «Lo puedo sumar. Entonces la prueba con los técnicos empieza dos semanas más tarde. ¿Qué preferís?». Osvaldo prefiere probar primero, y el pedido al proveedor queda anotado.
 
-En la lectura de apertura vimos que Ted Mabrey, de Palantir, defiende que el alcance se expanda, porque los problemas importantes aparecen una vez adentro. Se puede estar de acuerdo con él y usar esta misma regla. Lo que cambia es quién paga. Una empresa que apuesta a crecer con ese cliente puede decidir que pone más gente. Es una decisión de negocio, y no la debería tomar Renata sola un miércoles a la noche trabajando hasta tarde.
+En la lectura sobre el pedido vimos que Ted Mabrey, de Palantir, defiende que el alcance se expanda, porque los problemas importantes aparecen una vez adentro. Se puede estar de acuerdo con él y usar esta misma regla. Lo que cambia es quién paga. Una empresa que apuesta a crecer con ese cliente puede decidir que pone más gente. Es una decisión de negocio, y no la debería tomar Renata sola un miércoles a la noche trabajando hasta tarde.
 
 Así puede crecer un proyecto sin que nadie lo decida. Nadie dijo que sí. Alguien lo hizo de buena voluntad, salió bien, y a partir de entonces es lo normal.
 
@@ -102,7 +102,7 @@ Renata hace una cuenta más. Si la herramienta no sirviera para nada, ¿cuántas
 
 > «En 80 pedidos hubo 5 segundas visitas por repuesto; esperábamos unas 9, según el mes de toda la empresa. Puede ser la lista, la suerte o algo propio de esa zona o de esas semanas. No comparamos con otra zona. Los equipos viejos siguieron sin sugerencia. Proponemos usarla un mes en todas las zonas, mirar también los pedidos repetidos en siete días y los repuestos que vuelven sin usar, y decidir con la regla que ya acordamos: seguir solo si evita 15 visitas o más por mes».
 
-Usarla en todas las zonas tiene un costo que también se dice: no va a quedar ninguna para comparar. Si Osvaldo quiere saber cuánto se debe a la lista, conviene dejar una zona afuera ese mes y que esa espere.
+Usarla en todas las zonas tiene un costo que también se dice: no va a quedar ninguna para comparar. Si Osvaldo quiere saber cuánto se debe a la lista, conviene dejar una zona afuera ese mes y que esa espere. En ese caso hay que ajustar antes el umbral de 15, que se calculó para toda la empresa.
 
 Hay tres finales honestos:
 
@@ -144,7 +144,7 @@ También se vuelve con lo incómodo. Si la agenda fue difícil de conectar o la 
 
 Osvaldo pidió una IA para optimizar rutas. Terminó con una lista de repuestos ordenada por estante, que usan sobre todo los técnicos nuevos y que se va a cortar si no evita quince visitas por mes. La IA hace una parte chica y las rutas no se tocaron.
 
-Contado así suena a poco. En el camino hubo que descubrir que el problema era otro, unir tres sistemas, decidir qué no podía hacer el programa, dar una mala noticia y escuchar a alguien que no hablaba en las reuniones. De eso se trata el trabajo. Ahora te toca con otro cliente, en las prácticas de la sodería, y sin que nadie te cuente qué dijo Miriam.
+Contado así suena a poco. En el camino hubo que descubrir que el problema era otro, unir tres sistemas, decidir qué no podía hacer el programa, dar una mala noticia y escuchar a alguien que no hablaba en las reuniones. De eso se trata el trabajo. En las prácticas te toca a vos, con otros clientes y sin que nadie te cuente qué dijo Miriam.
 
 ## Para seguir leyendo
 
