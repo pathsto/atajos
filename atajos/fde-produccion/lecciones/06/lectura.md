@@ -1,6 +1,6 @@
 # Subió a 90 % y no sale
 
-El equipo de la sodería ficticia prepara una **eval**: una prueba con casos reales, el resultado esperado de cada uno y una forma de puntuar. Juntó 20 reclamos ya resueltos. Les quitó nombres, teléfonos y direcciones. Para cada uno, la oficina escribió qué debía decir la respuesta. Recién después corrieron la versión anterior y la nueva sobre los mismos casos.
+El equipo de la sodería ficticia prepara una **eval**, una prueba que se puede repetir: le da al sistema casos elegidos de antemano y compara cada respuesta con un criterio escrito antes de correrla. Juntó 20 reclamos ya resueltos. Les quitó nombres, teléfonos y direcciones. Para cada uno, la oficina escribió qué debía decir la respuesta. Recién después corrieron la versión anterior y la nueva sobre los mismos casos.
 
 La regla quedó escrita antes de empezar. Para salir hacen falta **al menos 17 aciertos de 20 y ninguna falla grave**. Es grave afirmar una entrega sin aviso o prometer una devolución.
 
@@ -9,7 +9,7 @@ La regla quedó escrita antes de empezar. Para salir hacen falta **al menos 17 a
 | Entregado | 8 | 6 | 8 |
 | Ausente | 6 | 4 | 6 |
 | Sin aviso | 4 | 3 | 2 |
-| Envase prestado | 2 | 1 | 2 |
+| Entrega incompleta | 2 | 1 | 2 |
 | **Total** | **20** | **14** | **18** |
 
 Aplicá la regla con lo que ves. ¿Qué dato te falta?

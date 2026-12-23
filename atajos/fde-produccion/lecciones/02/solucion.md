@@ -4,6 +4,6 @@
 
 **Máximo.** Si las cinco hubieran llevado 6 minutos, el cierre habría durado 30. Se ganarían hasta 30 minutos. Supone que contar en la misma unidad elimina las diferencias y no agrega trabajo. Es un techo para ese día, no una promesa.
 
-**Prueba barata.** Agregar a las dos planillas una columna con la unidad y anotar siempre sifones sueltos. Probarlo una semana y registrar cuánto lleva cada rendición. Si las diferencias siguen con la misma unidad en las dos planillas, la causa es otra y hay que volver a mirar.
+**Prueba barata.** Que el depósito y el repartidor anoten la unidad y cuenten siempre sifones sueltos. Probarlo una semana y registrar cuánto lleva cada rendición. Si las diferencias siguen aunque los dos cuenten en la misma unidad, la causa es otra y hay que volver a mirar.
 
 Otra respuesta sirve si su prueba puede salir mal y cuesta poco. Por ejemplo, contar una semana de diferencias y anotar la causa de cada una antes de cambiar nada. Pedir la app primero no sirve como prueba: si las dos partes siguen contando distinto, la app va a guardar la misma diferencia más rápido.

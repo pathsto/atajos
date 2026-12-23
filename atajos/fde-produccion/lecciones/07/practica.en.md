@@ -1,10 +1,10 @@
 ---
-original: a42bf9d63327
+original: 4a1bd11758a1
 ---
 The team at the fictional delivery business submits this note for the security review. The assistant reads orders and notices, and writes drafts that the office sends. The note sounds confident and contains **three errors**.
 
 1. The log stores order number, time, duration and result. Only support can read it.
-2. In a copy of the log we replaced each phone number with a code, and we keep the table linking them elsewhere. That removes the personal data, so anyone can see it.
+2. In a copy of the log we replaced each order number with a code, and we keep the table linking them elsewhere. That removes the personal data, so anyone can see it.
 3. The assistant’s account reads orders and notices. It can’t change them or see what customers owe.
 4. The office approves once, at the start of the shift, and that approval covers the morning’s messages.
 5. The instructions forbid deleting orders. For that reason the assistant can use the maintenance account too.

@@ -2,18 +2,20 @@
 
 Antes de elegir la herramienta, anotá qué tendrías que ver en la oficina para saber si ella tiene razón.
 
-## Mirá el trabajo {ejemplo}
+## Una mañana en la oficina {ejemplo}
 
-En una mañana entran 40 mensajes. Los pedidos y las consultas de precio se contestan en un minuto. Hay 8 reclamos por entregas que no llegaron, y cada uno lleva 9 minutos: hay que cruzar dos sistemas y llamar al repartidor.
+Entran 40 mensajes. Los pedidos y las consultas de precio se contestan en un minuto. Hay 8 reclamos por entregas que no llegaron, y cada uno lleva 9 minutos: hay que cruzar dos sistemas y llamar al repartidor.
 
 Los reclamos son uno de cada cinco mensajes y se llevan 72 de los 104 minutos de trabajo.
 
-## Ponele un número
+## Del relato a la medida
 
-La etapa de **discovery** sirve para entender el problema antes de construir. Preguntá quién hace la tarea hoy, cuánto tarda y qué pasa cuando sale mal. Después pedí verla: lo que se cuenta y lo que se hace pueden ser distintos.
+Esa mañana es parte del **discovery**, la etapa para entender qué pasa antes de construir. Pedí reconstruir el último reclamo: a qué hora entró, por qué manos pasó, dónde quedó esperando y cuándo salió la respuesta. Después mirá uno en vivo, porque el relato suele saltearse pasos.
 
-«Queremos un bot» describe una solución. «Quien reclama espera una mediana de 80 minutos» describe un problema que se puede volver a medir.
+Con las horas anotadas aparece una medida: quien reclama espera una **mediana** de 80 minutos. La mitad espera eso o más.
 
 ## Para llevarte {llevarte}
 
-==Escribí el problema sin nombrar la solución y agregale un número.== Anotá también qué parte de la historia todavía nadie midió.
+Imaginá el bot ya instalado. «Nos falta un bot» dejaría de ser cierto. «Quien reclama espera 80 minutos» podría seguir igual.
+
+==El problema es la frase que todavía podría ser cierta con la herramienta ya comprada.== Anotá al lado de dónde salió el número.

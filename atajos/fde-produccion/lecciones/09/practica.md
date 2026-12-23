@@ -1,4 +1,4 @@
-Poné una hora en el reloj. Podés repartirla así: 10 minutos para entender qué duele, 15 para las cuentas, 15 para la primera versión, 15 para decidir cómo medirla y qué la frena, y 5 para releer. Si algo te lleva más, anotá lo que falta y seguí.
+Poné una hora en el reloj. Podés repartirla en tres tramos: 25 minutos con los datos, 25 con tu apuesta y 10 para leer la hoja como si trabajaras en la secretaría y después como si fueras socio. Si algo te lleva más, anotá lo que falta y seguí.
 
 El club ficticio tiene 3 canchas y ofrece 4 turnos por noche, de 20 a 23, cinco noches por semana. La comisión dice: «Se nos vacían las canchas. Queremos una IA que las llene».
 

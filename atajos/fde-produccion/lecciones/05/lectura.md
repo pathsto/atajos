@@ -1,6 +1,6 @@
 # Tres respuestas malas, tres arreglos
 
-El asistente de la sodería ficticia recibe un reclamo, algunos datos y una instrucción. Devuelve un borrador que revisa una persona. Estos tres salieron mal.
+El asistente de la sodería ficticia recibe un reclamo, algunos datos y una instrucción. Devuelve un borrador que revisa una persona. Estos tres salieron mal. Son consultas de prueba, algunas fuera del **scope** (el alcance) de la primera versión.
 
 | Caso | Qué recibió el modelo | Qué escribió |
 |---|---|---|
@@ -14,15 +14,15 @@ Antes de leer la explicación, tapá la tercera columna. ¿En qué casos era pos
 
 En el **caso 1** estaba todo. Falló la forma. Se empieza por las instrucciones: un ejemplo de respuesta corta y un control que cuente palabras y rechace las largas.
 
-En el **caso 2** faltaba la lista de precios. Ninguna instrucción sobre el tono la hace aparecer. Una lista de una página se puede incluir entera. Si hubiera cientos de documentos, convendría **RAG** (generación aumentada por recuperación): buscar los fragmentos relevantes y entregárselos al modelo junto con la pregunta. Además, el modelo necesita permiso para decir «no lo sé».
+En el **caso 2** faltaba la lista de precios. Ninguna instrucción sobre el tono la hace aparecer. Una lista de una página se puede incluir entera. Con cientos de documentos no entra todo. Ahí conviene **RAG** (generación aumentada por recuperación): antes de cada respuesta, un buscador trae de la carpeta las pocas páginas que vienen al caso, y el modelo contesta con ellas a la vista.
 
 En el **caso 3** el dato estaba, pero viejo. Hace falta una **herramienta**: una consulta a la app en el momento de responder. Volver a copiar los avisos una vez por día repetiría la falla cada mañana.
 
 La guía de OpenAI sobre precisión separa los mismos dos ejes: lo que el modelo necesita saber y cómo se comporta. Recomienda empezar por el **prompt**, el texto con instrucciones y datos que recibe el modelo, y mirar por qué falló cada caso antes de elegir.
 
-## Cuándo pensar en ajuste fino
+## Cuándo pensar en fine-tuning
 
-El **ajuste fino** (fine-tuning) sigue entrenando un modelo con ejemplos de la tarea. Imaginá otra tarea: clasificar miles de mensajes por día con un criterio propio. Las instrucciones son claras, hay ejemplos y una prueba con casos reales muestra que las fallas de forma continúan. Ahí el ajuste fino puede ayudar a que el comportamiento sea más parejo. No sirve como lista de precios: habría que volver a entrenar cada vez que cambie uno.
+El **fine-tuning** (ajuste fino) sigue entrenando un modelo con ejemplos de la tarea. Imaginá otra tarea: redactar partes con un formato propio que el modelo sigue perdiendo, aunque ya se lo explicaste y le mostraste varios bien hechos. Ahí puede ayudar a que el formato salga más parejo. No sirve como lista de precios: habría que volver a entrenar cada vez que cambie uno.
 
 ## Cuando no hace falta un modelo
 

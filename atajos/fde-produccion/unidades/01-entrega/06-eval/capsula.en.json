@@ -1,12 +1,12 @@
 {
-  "original": "1c855934d4a5",
-  "titulo": "An eval before release",
+  "original": "6d6992518db8",
+  "titulo": "A rising average and a failure that stops it",
   "fuentes": {
     "evals": {
       "para_que": "What an eval is, how it’s scored and why to rerun cases that already worked."
     },
     "wilson": {
-      "para_que": "The Wilson method for the margin around a proportion measured in a sample."
+      "para_que": "The Wilson method for the margin around a proportion measured in a sample. Not under copyright in the United States."
     },
     "agent-evals": {
       "para_que": "To go further: how to evaluate an agent that uses tools. It was a draft on December 23, 2026."

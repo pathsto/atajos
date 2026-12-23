@@ -1,6 +1,6 @@
 {
-  "original": "d33a3e856518",
-  "titulo": "The security review starts on day one",
+  "original": "c88753ae03eb",
+  "titulo": "What harm it could do and who stops it",
   "fuentes": {
     "logs": {
       "para_que": "Which data shouldn’t be logged as is and how to protect logs."
@@ -12,7 +12,7 @@
       "para_que": "Why external content can alter a model and which limits reduce the harm."
     },
     "privilegio": {
-      "para_que": "The definition of least privilege."
+      "para_que": "The definition of least privilege. Not under copyright in the United States."
     },
     "seudonimos": {
       "para_que": "Why pseudonymised data that can be linked back to someone is still personal."
@@ -21,8 +21,8 @@
   "preguntas": {
     "seguridad": {
       "enunciado": "An assistant only needs to read orders. Its account can delete them too, and the instructions forbid it. What would you change and how would you check it?",
-      "explicacion": "The instruction guides the model but doesn’t take the permission away from the account. The limit has to hold even when the model gets it wrong.",
-      "respuesta_modelo": "I’d give it a read-only account. With it I’d try to delete a test order and expect a rejection, with the order intact."
+      "explicacion": "The instruction guides the model but doesn’t take the permission away from the account. Testing only the new account doesn’t show whether the old one is still within reach.",
+      "respuesta_modelo": "I’d give it a read-only account and take the old one away. From the assistant I’d try to sign in with the old one and to delete a test order. I expect two rejections and the order intact."
     }
   },
   "repaso": {

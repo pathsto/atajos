@@ -1,22 +1,21 @@
 ---
-original: 89037dd8b1f5
+original: c13ba6be3a45
 ---
-**Pieces.** A, B, C and G are in: 8 + 7 + 3 + 6 = **24 hours**. The manager’s condition makes G mandatory, G needs B and B needs A. That’s 21 hours. C fits in the remaining 3, and without C you couldn’t tell whether closing got shorter.
+**Pieces.** A, B, C and G are in: 8 + 7 + 3 + 6 = **24 hours**. The manager’s condition makes G mandatory, G needs B and B needs A. That’s 21 hours. C fits in the remaining 3 and records the times without relying on anyone’s memory.
 
-**Date.** 24 ÷ 6 = 4 working days. Starting Thursday the 3rd, you work Thursday, Friday, Monday and Tuesday: end of **Tuesday the 8th**. If the sheet arrives on Monday the 7th, end of **Thursday the 10th**.
+Keeping those 3 hours as a margin works too: deliver A, B and G and write the times down by hand. What can’t be missing is a way to measure.
 
-**One possible page**
+**Date.** 24 ÷ 6 = 4 working days. Starting Thursday the 3rd, you work Thursday, Friday, Monday and Tuesday: end of **Tuesday the 8th**. If the sheet arrives on Monday the 7th, end of **Thursday the 10th**. The 21-hour version finishes midway through those same days: Tuesday the 8th or Thursday the 10th.
 
-| Part | What was agreed |
-|---|---|
-| Problem | Closing took 60 minutes on one day. In the two checks that didn’t match, each side counted in a different unit |
-| Metric | Minutes from the start of the first check to the end of the last. Target to discuss: 40 or less |
-| Limit | Every mismatch stays visible. Nobody deletes one to finish sooner |
-| In | A, B, C and G |
-| Out | Photos of slips, dashboard, pay deductions |
-| Data and access | Loading sheet, provided by the depot |
-| Risks | Only one day measured. Mismatches may have other causes |
-| Date | Four working days after the sheet arrives |
+**One possible sheet**
+
+| Moment | Our part | The business’s part |
+|---|---|---|
+| To get started | Four working days, 24 hours of work | The depot hands over its loading sheet. The clock starts that day |
+| With each check | Convert crates into bottles, compare what went out, was delivered and came back, and record how long it took. That’s A, B and C | Two drivers try it before it’s used at the real closing. That’s G |
+| Never | Hide a mismatch | Delete a mismatch to finish sooner |
+| Not for now | Read slips from a photo, the monthly dashboard, pay deductions | Slips are entered as they are today |
+| To know if it worked | Measure from the start of the first check to the end of the last. One day it took 60 minutes. Target to discuss: 40 or less | Note the cause of each mismatch. We saw only two, both from the counting unit |
 
 Your target can differ if it comes from the data and you don’t present it as certain. Five checks of 6 minutes make a 30-minute closing, so nothing supports promising less than 30.
 

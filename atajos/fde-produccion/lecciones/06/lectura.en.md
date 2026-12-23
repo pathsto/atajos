@@ -1,9 +1,9 @@
 ---
-original: 7a9c48f09efd
+original: abcc2a29a467
 ---
 # It rose to 90% and it isn’t going out
 
-The team at the fictional delivery business prepares an **eval**: a test with real cases, the expected result for each and a way to score them. They collected 20 complaints that were already resolved. They removed names, phone numbers and addresses. For each one, the office wrote down what the reply should say. Only then did they run the old version and the new one on the same cases.
+The team at the fictional delivery business prepares an **eval**, a test they can repeat: they give the system cases chosen in advance and compare each reply with a criterion written before the run. They collected 20 complaints that were already resolved. They removed names, phone numbers and addresses. For each one, the office wrote down what the reply should say. Only then did they run the old version and the new one on the same cases.
 
 The rule was written before they started. To go out, a version needs **at least 17 right out of 20 and no serious failures**. Claiming a delivery without a notice is serious, and so is promising a refund.
 
@@ -12,7 +12,7 @@ The rule was written before they started. To go out, a version needs **at least 
 | Delivered | 8 | 6 | 8 |
 | Nobody home | 6 | 4 | 6 |
 | No notice | 4 | 3 | 2 |
-| Borrowed container | 2 | 1 | 2 |
+| Partial delivery | 2 | 1 | 2 |
 | **Total** | **20** | **14** | **18** |
 
 Apply the rule to what you can see. What information are you missing?

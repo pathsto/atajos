@@ -1,17 +1,19 @@
 ---
-original: df7c0e38ad1b
+original: 33011eeb8aeb
 ---
 **Fictional case.** A delivery business’s assistant drafts replies to complaints. One comes out far too long, another quotes an old price and another says an order is on its way when it has already arrived. Someone suggests: “We need to train the model.”
 
 Do all three failures have the same fix?
 
-## Look at what it received {ejemplo}
+## Paste the data in by hand {ejemplo}
 
-If the right data was in the input and the model misused it, try better **instructions** and examples in the **prompt** first.
+Take the reply with the old price. Add today’s list to what the model receives and try again.
 
-If it lacked a document, supply it. When there are many, **RAG** finds the useful passages and adds them before answering. If the data changes all the time, give it a **tool** to look it up.
+**If it gets it right,** the data was missing and has to arrive on its own. A **tool** looks it up at that moment. If it’s buried among hundreds of documents, **RAG** searches before replying and passes along the pages that apply.
 
-**Fine-tuning** trains the model on examples. Consider it later, for behavior that keeps failing despite good instructions.
+**If it still fails,** it had what it needed and misused it. Then you work on the **prompt**, the text with instructions and data that the model receives.
+
+**Fine-tuning** trains a model further on examples of the task. It’s no help with a price list: every increase would mean training again.
 
 ## Do you need a model?
 
@@ -19,4 +21,4 @@ Adding up a debt, comparing dates or always sending the same text is a job for c
 
 ## Takeaway {llevarte}
 
-==Before changing anything, read what the model received in the case that failed.== Paste in the missing data by hand: if it now gets it right, the data was the problem.
+==Before changing anything, read what the model received in the case that failed.== With that in front of you, ask whether you could have answered correctly.

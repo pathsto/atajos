@@ -1,22 +1,24 @@
 ---
-original: 12b01ce0b66e
+original: 6ca91c8525dd
 ---
-**Fictional case.** At a soda and water delivery business, people with a complaint wait a median of 80 minutes. The team already knows why. Now the owner adds: “While you’re at it, have it take orders, collect payments and send promotions.”
+**Fictional case.** At a soda and water delivery business, people with a complaint wait a median of 80 minutes: half of them wait that long or longer. The team already knows why. Now the owner adds: “While you’re at it, have it take orders, collect payments and send promotions.”
 
 What do you say without agreeing to everything or ruining the meeting?
 
-## One page {ejemplo}
+## A sheet with two sides {ejemplo}
 
-The **scope** is what this version covers and what it leaves out. It fits on one page: the problem, the metric, what’s in, what’s out, data and access, risks and the first date.
+The **scope** is the deal about what this version will do. Fold a sheet down the middle. Your part goes on one side and the customer’s on the other.
 
-“Out: taking orders” prevents an argument on delivery day. Write it down even if it seems obvious.
+Your side says: “We prepare the reply to each of the day’s complaints. We never say something arrived without a notice.” The business’s side says: “The office reads and sends. The manager gives access, and five working days start from that day.”
+
+An empty side warns you that someone doesn’t know their part yet.
 
 ## Three questions for every extra
 
-Does it move the agreed metric? Do we have the data and the permission? Can it be ready by the date with time left to test it?
+Does it move the agreed measure? Do we have the data and the permission? Can it be ready in time and still be tested?
 
-If any answer is no, it goes on a list for later. The date depends on other people too: “five working days after we get access” says more than “Friday.”
+If any answer is no, it goes on a list for later. “While you’re at it” nearly always takes hours from something else: show which.
 
 ## Takeaway {llevarte}
 
-==The first version is the smallest thing that can move the number.== What’s left out gets written down and agreed on too.
+==A scope is a deal: it says what you’ll do, what you won’t and what you need from the other side.== If one side changes, look at the other again.

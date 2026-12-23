@@ -20,7 +20,7 @@
       "idioma": "en",
       "tipo": "articulo",
       "revisado": null,
-      "por_que": "El origen del puesto en Palantir y cómo se parece a otros trabajos con clientes. Parte del artículo es paga."
+      "por_que": "El origen del puesto en Palantir y cómo se parece a otros trabajos con clientes. Es de agosto de 2025 y el autor lo abrió a todos en noviembre de 2026."
     },
     {
       "id": "palantir",
@@ -163,7 +163,7 @@
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "Separa lo que el modelo necesita saber de cómo se comporta, y cuándo usar prompt, RAG o ajuste fino."
+      "por_que": "Separa lo que el modelo necesita saber de cómo se comporta, y cuándo usar prompt, RAG o fine-tuning."
     },
     {
       "id": "simple",
@@ -207,7 +207,7 @@
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "El método de Wilson para el margen de una proporción medida en una muestra."
+      "por_que": "El método de Wilson para el margen de una proporción medida en una muestra. Sin copyright en Estados Unidos."
     },
     {
       "id": "agent-evals",
@@ -262,7 +262,7 @@
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "La definición de mínimo privilegio."
+      "por_que": "La definición de mínimo privilegio. Sin copyright en Estados Unidos."
     },
     {
       "id": "seudonimos",

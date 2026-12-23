@@ -1,5 +1,5 @@
 ---
-original: e1bdb2e0ad10
+original: c8f3869e3037
 ---
 | Order | Date | Jugs | Status | Backing |
 |---|---|---:|---|---|
@@ -9,7 +9,7 @@ original: e1bdb2e0ad10
 | P-204 | 2026-04-09 | 4 | Delivered | Confirmed, W-4 |
 | P-205 | 2026-04-09 | 2 | No notice | Unresolved |
 
-**Jugs.** The orders add up to 3 + 1 + 2 + 4 + 2 = **12**. According to the notices, 3 + 4 = 7 were delivered, plus one of C-15’s two orders. The total is between **8 and 9**. Adding up every spreadsheet row would give 15 ordered instead of 12.
+**Jugs.** The orders add up to 3 + 1 + 2 + 4 + 2 = **12**. According to the notices, 3 + 4 = 7 were delivered, plus one of C-15’s two orders. The total is between **8 and 9**. Adding up every spreadsheet row would give 15 jugs ordered instead of 12.
 
 **P-202 and P-203** are two separate orders from the same customer on the same day. W-2 could be either one. Picking one would be making up data.
 

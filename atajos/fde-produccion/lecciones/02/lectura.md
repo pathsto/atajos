@@ -14,7 +14,7 @@ Antes de seguir, elegí qué fila atacarías primero.
 
 Los pedidos son más de la mitad de los mensajes y suman 22 minutos. Las consultas suman 10. Los reclamos son 8 × 9 = 72 minutos. Sobre un total de 104, se llevan el 69 %.
 
-Un bot que contestara a la perfección precios y horarios ahorraría como mucho 10 minutos esa mañana. Podría lucirse en una demo y dejar igual a quien espera su bidón.
+Un bot que contestara a la perfección precios y horarios ahorraría como mucho 10 minutos esa mañana. Quien espera su bidón seguiría esperando lo mismo.
 
 ## Qué viste y qué te contaron
 
@@ -34,6 +34,6 @@ Ahora separá las frases por su respaldo:
 
 > Quien reclama una entrega espera una mediana de 80 minutos porque la oficina cruza a mano dos sistemas y llama al repartidor. Medimos una mañana. Falta saber si esa espera hace perder clientes.
 
-La frase no menciona ninguna herramienta. Deja abiertas varias salidas, incluso una sin IA: que las dos planillas se vean juntas. La guía de servicios del gobierno británico propone lo mismo cuando un equipo recibe una solución ya definida: cuestionarla y volver a formularla como un problema.
+Probala con el bot ya instalado. ¿Podría seguir siendo cierta? Sí, y por eso describe el problema. «Nos falta un bot» dejaría de ser cierta el primer día, aunque nadie esperara menos.
 
-Cinco preguntas sirven para casi cualquier visita. ¿Quién hace esto hoy? ¿Me mostrás el último caso? ¿Cuánto tardó? ¿Qué pasó cuando salió mal? ¿Quién tiene que estar de acuerdo para cambiarlo?
+La frase deja abiertas varias salidas, incluso una sin IA: que los dos registros se vean juntos. La guía de servicios del gobierno británico propone algo parecido cuando un equipo recibe una solución ya definida: cuestionarla y volver a formularla como un problema.

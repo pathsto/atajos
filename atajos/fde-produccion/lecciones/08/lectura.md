@@ -9,21 +9,19 @@ Antes de escribir, hacé las cuentas de cada salida.
 
 ## El mensaje
 
-> **La versión completa no llega el viernes 11.** El acceso a la app de reparto, que esperábamos esta semana, llega el lunes 14.
+> **Necesito que elijas mañana antes de las 12.** El viernes 11 no va a estar la versión completa. Hasta que esté, la oficina sigue consultando la app a mano.
 >
-> **Qué cambia para ustedes:** hasta entonces la oficina sigue consultando la app a mano.
+> **Si esperamos,** el viernes no tenés nada nuevo y la completa queda el martes 15.
 >
-> **Opción 1:** esperamos el acceso. Completa el martes 15.
+> **Si querés usar algo el viernes,** muestra las entregas hasta el día anterior y no sirve para un reclamo de hoy. Prepararlo corre la completa al miércoles 16.
 >
-> **Opción 2:** el viernes entregamos una versión con datos hasta el día anterior. No sirve para reclamos de hoy. Completa el miércoles 16.
->
-> **Recomiendo la 1.** Casi todos los reclamos son del mismo día. ¿Nos confirmás mañana antes de las 12?
+> Yo esperaría, porque casi todos los reclamos son del mismo día. El atraso viene del acceso a la app de reparto, que llega el lunes 14.
 
-Buscá en el mensaje el motivo, el impacto, las opciones y qué se le pide a la dueña. La opción 2 dice también su costo. Sin ese renglón, parecería gratis.
+El mensaje abre con lo que la dueña tiene que hacer. Cada salida dice qué se pierde: sin esa parte, la del viernes parecería gratis. La causa va al final, porque saberla no cambia lo que hay que elegir.
 
 ## El aviso de todas las semanas
 
-Cuatro preguntas alcanzan: ¿qué cambió para ustedes?, ¿cómo va el número?, ¿qué necesitamos y para cuándo?, ¿qué puede mover la fecha? Si el número empeoró, va igual, con lo que sabés de la causa.
+Empezá por el número acordado, mejore o empeore, y terminá con la decisión que necesitás del cliente. Mandalo también cuando no hay novedades.
 
 ## Un runbook corto
 
@@ -31,11 +29,11 @@ Un **runbook** es una guía para resolver una situación conocida sin llamar a q
 
 1. **Reconocerla.** El cartel aparece en dos reclamos seguidos.
 2. **Mientras tanto.** Contestar llamando al repartidor. No usar el último estado que quedó en pantalla.
-3. **Probar.** Abrir la app de reparto desde la oficina. Si tampoco abre, el problema es de la app: llamar a su soporte.
+3. **Probar.** Abrir la app de reparto desde la oficina. Si la app no abre, llamar a su soporte.
 4. **Si la app abre,** apretar «Reconectar» una vez y esperar dos minutos.
-5. **Comprobar.** Buscar un pedido que ya tenga un aviso de hoy y ver que coincida con la app.
-6. **Si sigue igual,** avisar a Raúl, responsable del sistema, con la hora y el número de pedido.
+5. **Comprobar.** Buscar en la app la entrega más reciente, posterior al corte, y ver que acá aparezca con la misma hora.
+6. **Si sigue igual,** avisar a Elsa, responsable del sistema, con la hora y el número de pedido.
 
-El paso 5 importa tanto como el 4. Que el cartel desaparezca no muestra que los datos sean los de hoy. Para saber si la guía sirve, dásela a alguien que no la escribió y mirá sin ayudar. Donde se traba, falta algo.
+El paso 5 importa tanto como el 4. Que el cartel desaparezca no muestra que hayan vuelto a entrar avisos. Para saber si la guía sirve, dásela a alguien que no la escribió y mirá sin ayudar. Donde se traba, falta algo.
 
 Para seguir con cortes, reintentos e informes de incidentes, está el atajo Fallar bien, un borrador que está en las fuentes.

@@ -1,9 +1,9 @@
 ---
-original: fa3733c2803e
+original: 468633c2d231
 ---
 # Six jugs that were really five
 
-The office at the fictional delivery business wants to know what happened to each order. The data lives in two places: a spreadsheet and an app that reports each delivery through a **webhook**, an automatic message one system sends another when something happens. The person who keeps the spreadsheet confirms that it uses day/month/year and that each real order has its own number. The person who runs the app confirms that it uses month/day/year.
+The office at the fictional delivery business wants to know what happened to each order. The records are in two places: a spreadsheet and an app that reports by **webhook**: as soon as someone marks a delivery, the app sends a message to the office’s system on its own. The person who keeps the spreadsheet confirms that it uses day/month/year and that each real order has its own number. The person who runs the app confirms that it uses month/day/year.
 
 **Orders, office spreadsheet**
 

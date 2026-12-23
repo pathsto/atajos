@@ -1,9 +1,9 @@
 {
-  "original": "589a6df806d6",
+  "original": "6c4bc7018d23",
   "titulo": "What a Forward Deployed Engineer does",
   "fuentes": {
     "pragmatic": {
-      "para_que": "How the role began at Palantir and how it resembles other customer-facing jobs. Part of the article is paid."
+      "para_que": "How the role began at Palantir and how it resembles other jobs that deal with customers. It’s from August 2025, and the author made it free in November 2026."
     },
     "palantir": {
       "para_que": "How the company that says it pioneered the role describes it. Read on December 23, 2026; postings change."
@@ -33,7 +33,7 @@
         "FDE, because of the code and what they answer for",
         "Solutions architect, because they work with a customer"
       ],
-      "explicacion": "It’s an FDE’s job under another title. What counts is who writes the code, where it runs and who answers for it afterward. Working with a customer or writing code, taken separately, shows up in several roles."
+      "explicacion": "It’s an FDE’s job under another title. They program on the customer’s side and are still in charge once the system is in use. Working with a customer or writing code, taken separately, shows up in several roles."
     }
   }
 }

@@ -1,7 +1,7 @@
 El equipo de la sodería ficticia presenta esta nota para la revisión de seguridad. El asistente lee pedidos y avisos, y redacta borradores que la oficina envía. La nota suena segura y tiene **tres errores**.
 
 1. El log guarda número de pedido, hora, duración y resultado. Solo lo lee soporte.
-2. En una copia del log cambiamos cada teléfono por un código, y guardamos aparte la tabla que los une. Así deja de tener datos personales y la puede ver cualquiera.
+2. En una copia del log cambiamos cada número de pedido por un código, y guardamos aparte la tabla que los une. Así deja de tener datos personales y la puede ver cualquiera.
 3. La cuenta del asistente lee pedidos y avisos. No puede modificarlos ni ver las deudas de los clientes.
 4. La oficina aprueba una vez, al empezar el turno, y esa aprobación vale para los envíos de la mañana.
 5. Las instrucciones prohíben borrar pedidos. Por eso el asistente puede usar también la cuenta de mantenimiento.

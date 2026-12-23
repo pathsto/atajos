@@ -6,7 +6,7 @@
 | P-204 | 2026-04-09 | 4 | Entregado | Confirmado, W-4 |
 | P-205 | 2026-04-09 | 2 | Sin aviso | Sin resolver |
 
-**Bidones.** Se pidieron 3 + 1 + 2 + 4 + 2 = **12**. Según los avisos se entregaron 3 + 4 = 7 y, además, uno de los dos pedidos de C-15. El total está entre **8 y 9**. Sumar todas las filas de la planilla daría 15 pedidos en vez de 12.
+**Bidones.** Se pidieron 3 + 1 + 2 + 4 + 2 = **12**. Según los avisos se entregaron 3 + 4 = 7 y, además, uno de los dos pedidos de C-15. El total está entre **8 y 9**. Sumar todas las filas de la planilla daría 15 bidones pedidos en vez de 12.
 
 **P-202 y P-203** son dos pedidos distintos del mismo cliente y el mismo día. W-2 puede ser cualquiera de los dos. Elegir uno sería inventar un dato.
 

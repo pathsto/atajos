@@ -1,5 +1,5 @@
 ---
-original: f41ef9a62919
+original: 5dfd1b08da5a
 ---
 # Forty messages in one morning
 
@@ -17,7 +17,7 @@ Before you go on, choose which row you’d tackle first.
 
 Orders make up more than half of the messages and add up to 22 minutes. Questions add up to 10. Complaints take 8 × 9 = 72 minutes. Out of a total of 104, that’s 69%.
 
-A bot that answered prices and hours perfectly would save at most 10 minutes that morning. It could shine in a demo and change nothing for someone waiting for their water.
+A bot that answered prices and hours perfectly would save at most 10 minutes that morning. Someone waiting for their water would wait just as long.
 
 ## What you saw and what you were told
 
@@ -37,6 +37,6 @@ Now sort the statements by what backs them up:
 
 > People complaining about a delivery wait a median of 80 minutes because the office checks two systems by hand and calls the driver. We measured one morning. We still don’t know whether that wait costs customers.
 
-The sentence names no tool. It leaves several ways out, including one with no AI: showing both sets of records side by side. The UK government’s service manual suggests the same when a team is handed a ready-made solution: question it and reframe it as a problem.
+Try it with the bot already installed. Could it still be true? Yes, and that’s why it describes the problem. “We don’t have a bot” would stop being true on day one, even if nobody waited any less.
 
-Five questions work on almost any visit. Who does this today? Can you show me the last case? How long did it take? What happened when it went wrong? Who has to agree before it changes?
+The sentence leaves several ways out, including one with no AI: showing both sets of records side by side. The UK government’s service manual suggests something similar when a team is handed a ready-made solution: question it and reframe it as a problem.

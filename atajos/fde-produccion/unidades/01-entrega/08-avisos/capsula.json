@@ -20,7 +20,7 @@
       "tipo": "opcion",
       "enunciado": "Hoy sabés que una entrega prometida para dentro de tres días se atrasa dos. ¿Qué mandás?",
       "opciones": [
-        "Hoy, el motivo, el impacto y dos opciones con fecha",
+        "Hoy, qué cambia y qué puede elegir, con fechas",
         "Hoy, un aviso de que hay demoras y más detalles luego",
         "El día prometido, la nueva fecha y una disculpa",
         "En el aviso semanal, una línea entre los riesgos"

@@ -1,5 +1,5 @@
 ---
-original: 72c8595c1175
+original: 4817da958856
 ---
 # Wednesday evening, before they ask
 
@@ -12,21 +12,19 @@ Before writing, do the math for each way out.
 
 ## The message
 
-> **The full version won’t be ready on Friday the 11th.** Access to the drivers’ app, which we expected this week, arrives on Monday the 14th.
+> **I need you to choose by noon tomorrow.** The full version won’t be ready on Friday the 11th. Until it is, the office keeps checking the app by hand.
 >
-> **What changes for you:** until then the office keeps checking the app by hand.
+> **If we wait,** you get nothing new on Friday and the full version is ready on Tuesday the 15th.
 >
-> **Option 1:** we wait for access. Full version on Tuesday the 15th.
+> **If you want something to use on Friday,** it shows deliveries up to the previous day and is no use for a complaint about today. Preparing it moves the full version to Wednesday the 16th.
 >
-> **Option 2:** on Friday we deliver a version with data up to the previous day. It’s no use for today’s complaints. Full version on Wednesday the 16th.
->
-> **I recommend option 1.** Almost all complaints are about the same day. Can you confirm by noon tomorrow?
+> I’d wait, because almost all complaints are about the same day. The delay comes from access to the drivers’ app, which arrives on Monday the 14th.
 
-Find the reason, the impact, the options and what the owner is being asked to do. Option 2 also states its cost. Without that line, it would look free.
+The message opens with what the owner has to do. Each way out says what you lose: without that part, Friday’s would look free. The cause goes last, because knowing it doesn’t change what she has to choose.
 
 ## The weekly update
 
-Four questions are enough: what changed for you, how is the number doing, what do we need and by when, and what could move the date? If the number got worse, it goes in anyway, with what you know about the cause.
+Open with the agreed number, better or worse, and end with the decision you need from the customer. Send it when there’s no news too.
 
 ## A short runbook
 
@@ -34,11 +32,11 @@ A **runbook** is a guide to resolving a known situation without calling whoever 
 
 1. **Recognize it.** The message appears on two complaints in a row.
 2. **In the meantime.** Answer by calling the driver. Don’t use the last status left on screen.
-3. **Check.** Open the drivers’ app from the office. If it won’t open either, the problem is in the app: call its support line.
+3. **Check.** Open the drivers’ app from the office. If the app won’t open, call its support line.
 4. **If the app opens,** press “Reconnect” once and wait two minutes.
-5. **Verify.** Look up an order that already has a notice from today and see that it matches the app.
-6. **If nothing changes,** tell Raúl, who is responsible for the system, with the time and the order number.
+5. **Verify.** Find the most recent delivery in the app, later than the outage, and see that it shows here with the same time.
+6. **If nothing changes,** tell Elsa, who is responsible for the system, with the time and the order number.
 
-Step 5 matters as much as step 4. The message going away doesn’t show that the data is today’s. To find out whether the guide works, give it to someone who didn’t write it and watch without helping. Wherever they get stuck, something’s missing.
+Step 5 matters as much as step 4. The message going away doesn’t show that notices are coming in again. To find out whether the guide works, give it to someone who didn’t write it and watch without helping. Wherever they get stuck, something’s missing.
 
 For more on outages, retries and incident reports, see the Failing well shortcut, a draft listed in the sources.

@@ -1,6 +1,6 @@
 {
   "id": "entrega/06",
-  "titulo": "Una eval antes de salir",
+  "titulo": "Un promedio que sube y una falla que frena",
   "version": "0.1.0",
   "estado": "borrador",
   "minutos": 3,
@@ -11,7 +11,7 @@
     },
     {
       "ref": "wilson",
-      "para_que": "El método de Wilson para el margen de una proporción medida en una muestra."
+      "para_que": "El método de Wilson para el margen de una proporción medida en una muestra. Sin copyright en Estados Unidos."
     },
     {
       "ref": "agent-evals",

@@ -1,6 +1,6 @@
 {
   "id": "entrega/03",
-  "titulo": "Una página de scope",
+  "titulo": "Un scope con dos lados",
   "version": "0.1.0",
   "estado": "borrador",
   "minutos": 2,
@@ -23,7 +23,7 @@
       "id": "scope",
       "tipo": "abierta",
       "enunciado": "La primera versión contesta reclamos y tiene cinco días de trabajo. El cliente pide sumar cobros. ¿Qué tres cosas revisás antes de responder?",
-      "respuesta_modelo": "Si mueve la métrica acordada, si tenemos los datos y el permiso, y si llega a la fecha con tiempo para probarlo.",
+      "respuesta_modelo": "Si mueve la medida acordada, si tenemos los datos y el permiso, y si llega a la fecha con tiempo para probarlo.",
       "explicacion": "Cobrar no acorta la espera de un reclamo y necesita otros permisos. Se anota para después o se le pregunta al cliente si cambió la prioridad."
     }
   ],

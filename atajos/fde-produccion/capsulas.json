@@ -2,7 +2,7 @@
   "id": "fde-produccion",
   "titulo": "FDE: del pedido a producción",
   "version": "0.1.0",
-  "descripcion": "¿Cómo llevás el pedido vago de un cliente a algo que funciona en su producción?",
+  "descripcion": "Un cliente pide «una IA». ¿Qué hacés desde ese día hasta que algo útil queda andando?",
   "repo": "pathsto/atajos",
   "idiomas": [
     "es",
@@ -30,12 +30,12 @@
         },
         {
           "numero": 2,
-          "titulo": "Del pedido al problema",
+          "titulo": "Una mañana para entender el pedido",
           "carpeta": "02-problema"
         },
         {
           "numero": 3,
-          "titulo": "Una página de scope",
+          "titulo": "Un scope con dos lados",
           "carpeta": "03-scope"
         },
         {
@@ -45,17 +45,17 @@
         },
         {
           "numero": 5,
-          "titulo": "¿Instrucciones, RAG, herramientas o ajuste fino?",
+          "titulo": "Qué le faltó al modelo",
           "carpeta": "05-modelo"
         },
         {
           "numero": 6,
-          "titulo": "Una eval antes de salir",
+          "titulo": "Un promedio que sube y una falla que frena",
           "carpeta": "06-eval"
         },
         {
           "numero": 7,
-          "titulo": "La revisión de seguridad empieza el primer día",
+          "titulo": "Qué daño puede causar y quién lo frena",
           "carpeta": "07-seguridad"
         },
         {
@@ -65,7 +65,7 @@
         },
         {
           "numero": 9,
-          "titulo": "Práctica final · Una hora con un pedido vago",
+          "titulo": "Práctica final · Las canchas vacías",
           "carpeta": "09-encargo",
           "tipo": "integracion"
         }

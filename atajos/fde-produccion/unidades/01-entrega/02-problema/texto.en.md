@@ -1,22 +1,24 @@
 ---
-original: d0a03e46d8ef
+original: 059bda8db6ea
 ---
 **Fictional case.** A small business delivers soda and jugs of water. The owner says: “We lose customers because we’re slow to answer. We want a bot.”
 
 Before picking a tool, write down what you’d need to see in the office to know whether she’s right.
 
-## Watch the work {ejemplo}
+## A morning in the office {ejemplo}
 
-On one morning 40 messages come in. Orders and price questions take a minute each to answer. There are 8 complaints about deliveries that never arrived, and each takes 9 minutes: someone has to check two systems and call the driver.
+There are 40 messages. Orders and price questions take a minute each to answer. There are 8 complaints about deliveries that never arrived, and each takes 9 minutes: someone has to check two systems and call the driver.
 
 Complaints are one message in five and take 72 of the 104 minutes of work.
 
-## Put a number on it
+## From story to measurement
 
-The **discovery** stage is for understanding the problem before building. Ask who does the task today, how long it takes and what happens when it goes wrong. Then ask to see it: what people describe and what they do can differ.
+That morning is part of **discovery**, the stage for understanding what’s going on before building. Ask them to reconstruct the last complaint: when it came in, whose hands it passed through, where it sat waiting and when the reply went out. Then watch a live one, because stories tend to skip steps.
 
-“We want a bot” describes a solution. “People with a complaint wait a median of 80 minutes” describes a problem you can measure again.
+Once the times are written down, a measurement appears: people with a complaint wait a **median** of 80 minutes. Half of them wait that long or longer.
 
 ## Takeaway {llevarte}
 
-==Write the problem without naming the solution and attach a number.== Note which part of the story nobody has measured yet, too.
+Imagine the bot is already installed. “We don’t have a bot” would stop being true. “People with a complaint wait 80 minutes” might not change at all.
+
+==The problem is the sentence that could still be true after buying the tool.== Next to it, note where the number came from.

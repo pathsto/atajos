@@ -1,19 +1,21 @@
-**Caso ficticio.** En una sodería, quien reclama una entrega espera una mediana de 80 minutos. El equipo ya sabe por qué. Ahora la dueña agrega: «De paso, que tome pedidos, cobre y mande promociones».
+**Caso ficticio.** En una sodería, quien reclama una entrega espera una mediana de 80 minutos: la mitad espera eso o más. El equipo ya sabe por qué. Ahora la dueña agrega: «De paso, que tome pedidos, cobre y mande promociones».
 
 ¿Qué le contestás sin decir que sí a todo ni arruinar la reunión?
 
-## Una página {ejemplo}
+## Una hoja con dos lados {ejemplo}
 
-El **scope** es el alcance: qué se hace en esta versión y qué queda afuera. Entra en una página con el problema, la métrica, lo que entra, lo que no, los datos y accesos, los riesgos y la primera fecha.
+El **scope** es el alcance: el trato sobre qué va a hacer esta versión. Doblá una hoja al medio. De un lado va tu parte y del otro, la del cliente.
 
-«No entra: tomar pedidos» evita una discusión el día de la entrega. Escribilo aunque parezca obvio.
+Tu lado dice: «Preparamos la respuesta a cada reclamo del día. Nunca decimos que algo llegó sin un aviso». El de la sodería dice: «La oficina lee y envía. El encargado da el acceso, y desde ese día corren cinco días hábiles».
+
+Un lado vacío avisa que alguien todavía no sabe lo que le toca.
 
 ## Tres preguntas para cada agregado
 
-¿Mueve la métrica acordada? ¿Tenemos los datos y el permiso? ¿Llega a la fecha con tiempo para probarlo?
+¿Mueve la medida acordada? ¿Tenemos los datos y el permiso? ¿Llega al plazo con tiempo para probarlo?
 
-Si alguna respuesta es no, queda anotado para después. La fecha también depende de otros: «cinco días hábiles desde que nos dan acceso» dice más que «el viernes».
+Si alguna respuesta es no, queda anotado para después. «De paso» casi siempre le saca horas a otra cosa: mostrá a cuál.
 
 ## Para llevarte {llevarte}
 
-==La primera versión es lo más chico que puede mover el número.== Lo que queda afuera también se escribe y se acuerda.
+==Un scope es un trato: dice qué hacés, qué no vas a hacer y qué necesitás del otro.== Si cambia un lado, volvé a mirar el otro.

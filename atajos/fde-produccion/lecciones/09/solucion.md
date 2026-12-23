@@ -16,17 +16,17 @@ Esta es una respuesta posible. La lista del final sirve para corregir la tuya, a
 
 **Riesgos.** Los teléfonos se anotaron para reservar: los uso solo para eso y no paso la lista a nadie. Liberar un turno por error deja a un grupo en la puerta: solo se libera con un «no» claro, y lo hace una persona.
 
-**Primera pregunta.** «Si alguien no contesta la confirmación, ¿el turno sigue siendo suyo?»
+**Primera pregunta.** «Cuando rechazan un pedido, ¿esa gente se arregla en otro lado o vendría si la llaman el día anterior?». De eso dependen los 120.000.
 
 ## Corregite
 
 - Distinguí los 6 turnos sin reserva de los 9 con ausencia. Son problemas distintos: los rechazados no querían las 23.
 - Los 120.000 aparecen como máximo y digo qué suponen. No usé los 14 rechazos como si todos se pudieran recuperar.
-- La primera versión entra en dos semanas y dice qué queda afuera.
+- La primera versión entra en dos semanas, dice qué queda afuera y cuánto trabajo le agrega a alguien.
 - Justifiqué usar o no usar un modelo por lo que hace falta, no porque lo pidieron.
 - Mi medida se compara con la semana pasada y puede salir mal.
-- Nombré una falla que frena la prueba y quién decide antes de quitarle un turno a alguien.
-- Separé lo que está en los datos de lo que supuse.
+- Nombré una falla que frena la prueba y dos riesgos para las personas o sus datos, cada uno con lo que haría.
+- Separé lo que está en los datos de lo que supuse, y mi pregunta para la comisión apunta a una de esas suposiciones.
 
 **Qué haría aceptable a otra respuesta.** Empezar con una seña ataca los 9 casos, incluso los 4 sin nadie anotado. Sirve si reconoce el temor del presidente, la prueba en una parte de los turnos y mide si bajan las reservas. Empezar por las 23 sirve si primero averigua si alguien quiere jugar a esa hora. Un asistente que conteste mensajes necesita explicar qué hace mejor que el texto fijo y qué pasa cuando entiende mal.
 

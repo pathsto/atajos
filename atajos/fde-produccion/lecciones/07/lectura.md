@@ -15,20 +15,20 @@ Cuando algo falla se reconstruye el caso con el **log**, el registro de lo que h
 
 La guía de OWASP sobre registros recomienda quitar, enmascarar o proteger los datos personales sensibles, y evaluar lo mismo con nombres, teléfonos y correos. El número de pedido también lleva a una persona si alguien puede consultar la planilla. Por eso el log tiene acceso limitado y fecha de borrado.
 
-## Qué puede tocar
+## La cuenta con la que entra
 
-El asistente necesita leer dos cosas: pedidos y avisos. Su cuenta recibe solo eso. Es el **mínimo privilegio**: dar únicamente los permisos que la tarea necesita. No escribe en la planilla, no ve las deudas y no envía mensajes.
+El asistente necesita leer dos cosas: pedidos y avisos. Su cuenta recibe solo eso. Es el **mínimo privilegio**: si la tarea se puede hacer sin un permiso, la cuenta no lo tiene. No escribe en la planilla, no ve las deudas y no envía mensajes.
 
-OWASP describe el riesgo de darle a un sistema con modelos más funciones, permisos o autonomía de los que necesita. También recomienda que una persona apruebe las acciones de mucho impacto. Acá, enviar, pagar y borrar quedan siempre en manos de alguien.
+OWASP describe el riesgo de darle a un sistema con modelos más funciones, permisos o autonomía de los que necesita. También recomienda que una persona apruebe las acciones de mucho impacto. Acá ningún mensaje sale sin que alguien lo lea, y el asistente no tiene permiso para modificar ni borrar.
 
-El texto que escribe un cliente es un dato que el sistema lee, nunca una orden. Marcarlo como contenido externo ayuda, pero no garantiza que el modelo lo trate así. Lo que limita el daño es que la cuenta no tenga permiso y que una persona mire antes de enviar.
+¿Y si un cliente escribe algo que el modelo toma por una indicación? Marcar ese texto como contenido externo ayuda, pero OWASP aclara que no se sabe si existe un método infalible. Entonces la pregunta útil es qué pasaría si el modelo le hiciera caso. En la sodería, a lo sumo saldría un borrador raro, y quien lo lee lo descarta.
 
-## Qué pasa cuando no responde
+## Diez segundos sin respuesta
 
-Se acuerda un tiempo de espera: 10 segundos. Si el modelo no contesta, la pantalla muestra el pedido y el último aviso con su hora, sin borrador. La oficina escribe la respuesta. Tarda más y sigue trabajando.
+Si el modelo no contesta en 10 segundos, la pantalla deja de esperar y muestra el pedido y el último aviso con su hora, sin borrador. La oficina escribe la respuesta. Tarda más y sigue trabajando.
 
 Si falla la consulta de avisos, la situación es otra. Falta el dato. La pantalla dice «No pudimos consultar los avisos» y la oficina llama al repartidor. Mostrar el último estado sin su hora haría pasar un dato viejo por actual.
 
-## Llevarlo a la revisión
+## Una prueba que otro pueda repetir
 
-Llevá cuatro renglones a quien revisa: datos, permisos, aprobaciones y fallas. Agregá una prueba por renglón. «Con la cuenta del asistente intentamos modificar un pedido de prueba y el sistema lo rechazó» sirve más que «el acceso es seguro».
+A quien revisa la seguridad mostrale el recorrido y, en cada lugar donde algo se frena, una prueba que pueda repetir. «Desde el asistente intentamos modificar un pedido de prueba y el sistema lo rechazó» sirve más que «el acceso es seguro».

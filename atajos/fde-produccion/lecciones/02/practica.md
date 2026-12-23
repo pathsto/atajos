@@ -11,6 +11,6 @@ En la misma sodería ficticia, la dueña hace otro pedido: «Necesitamos una app
 Entregá cuatro cosas:
 
 1. La hora a la que se fue cada repartidor y la hora de cierre.
-2. El problema en una o dos frases, con su número y sin nombrar una solución.
+2. El problema en una o dos frases que podrían seguir siendo ciertas con la app ya instalada. Incluí un número.
 3. Cuánto se acortaría el cierre, como máximo, si las dos diferencias no hubieran existido. Decí qué estás suponiendo.
 4. Una prueba barata para hacer antes de pensar en una app, y qué resultado te haría cambiar de idea.

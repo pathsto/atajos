@@ -1,9 +1,9 @@
 ---
-original: 5c6e05afbe50
+original: 55702e13d4e3
 ---
 # Three bad replies, three fixes
 
-The fictional delivery business’s assistant receives a complaint, some data and an instruction. It returns a draft that a person reviews. These three came out wrong.
+The fictional delivery business’s assistant receives a complaint, some data and an instruction. It returns a draft that a person reviews. These three came out wrong. They’re test questions, some outside the first version’s **scope**: what it was agreed to cover.
 
 | Case | What the model received | What it wrote |
 |---|---|---|
@@ -17,7 +17,7 @@ Before reading the explanation, cover the third column. In which cases could it 
 
 In **case 1** everything was there. The form failed. Start with the instructions: an example of a short reply and a check that counts words and rejects long ones.
 
-In **case 2** the price list was missing. No instruction about tone will make it appear. A one-page list can go in whole. With hundreds of documents, **RAG** (retrieval-augmented generation) would make sense: find the relevant passages and hand them to the model with the question. The model also needs permission to say “I don’t know.”
+In **case 2** the price list was missing. No instruction about tone will make it appear. A one-page list can go in whole. Hundreds of documents won’t all fit. That’s when **RAG** (retrieval-augmented generation) makes sense: before each reply, a search pulls from the folder the few pages that apply, and the model answers with them in view.
 
 In **case 3** the data was there, but stale. It takes a **tool**: a query to the app at the moment of replying. Copying the notices once a day would repeat the failure every morning.
 
@@ -25,7 +25,7 @@ OpenAI’s guide to accuracy separates the same two axes: what the model needs t
 
 ## When to consider fine-tuning
 
-**Fine-tuning** trains a model further on examples of the task. Picture a different task: classifying thousands of messages a day by your own criteria. The instructions are clear, there are examples and a test with real cases shows that failures of form continue. Fine-tuning may help make the behavior more consistent there. It doesn’t work as a price list: you’d have to train again every time a price changed.
+**Fine-tuning** trains a model further on examples of the task. Picture a different task: writing reports in a house format that the model keeps losing, even after you’ve explained it and shown it several good ones. Fine-tuning may help make the format more consistent there. It doesn’t work as a price list: you’d have to train again every time a price changed.
 
 ## When you don’t need a model
 

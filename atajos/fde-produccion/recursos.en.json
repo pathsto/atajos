@@ -1,5 +1,5 @@
 {
-  "original": "ba5a96a92521",
+  "original": "317492ca31a6",
   "recursos": {
     "cuaderno": {
       "titulo": "How to Become a Forward Deployed Engineer in 2027",
@@ -7,7 +7,7 @@
     },
     "pragmatic": {
       "titulo": "What are Forward Deployed Engineers, and why are they so in demand?",
-      "por_que": "How the role began at Palantir and how it resembles other customer-facing jobs. Part of the article is paid."
+      "por_que": "How the role began at Palantir and how it resembles other jobs that deal with customers. It’s from August 2025, and the author made it free in November 2026."
     },
     "palantir": {
       "titulo": "Forward Deployed Software Engineer · Job posting",
@@ -75,7 +75,7 @@
     },
     "wilson": {
       "titulo": "e-Handbook of Statistical Methods · 7.2.4.1 Confidence intervals",
-      "por_que": "The Wilson method for the margin around a proportion measured in a sample."
+      "por_que": "The Wilson method for the margin around a proportion measured in a sample. Not under copyright in the United States."
     },
     "agent-evals": {
       "titulo": "Agent Evals · Draft shortcut",
@@ -95,7 +95,7 @@
     },
     "privilegio": {
       "titulo": "Least privilege · Glossary",
-      "por_que": "The definition of least privilege."
+      "por_que": "The definition of least privilege. Not under copyright in the United States."
     },
     "seudonimos": {
       "titulo": "Regulation (EU) 2016/679 · Recital 26",

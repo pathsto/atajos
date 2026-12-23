@@ -6,7 +6,7 @@ Un atajo es un curso corto que responde una pregunta concreta. Podés leer una c
 
 **[Fallar bien](atajos/fallar-bien/INICIO.md)** · Borrador · ¿Cuánto puede fallar un servicio y qué podemos aprender cuando falla? Ocho cápsulas sobre Google SRE, Cloudflare, Netflix y Stripe.
 
-**[FDE: del pedido a producción](atajos/fde-produccion/INICIO.md)** · Borrador · ¿Cómo llevás el pedido vago de un cliente a algo que funciona en su producción? Nueve cápsulas con prácticas en papel sobre el trabajo de un Forward Deployed Engineer.
+**[FDE: del pedido a producción](atajos/fde-produccion/INICIO.md)** · Borrador · Un cliente pide «una IA». ¿Qué hacés desde ese día hasta que algo útil queda andando? Nueve cápsulas con prácticas en papel sobre el trabajo de un Forward Deployed Engineer.
 
 ## Cómo sumar un atajo
 

@@ -1,21 +1,20 @@
-# Lo que no entra también se firma
+# Una hoja, dos lados
 
-En la sodería ficticia, quien reclama una entrega espera una mediana de 80 minutos. La oficina cruza a mano su planilla de pedidos con los avisos de la app de reparto. El equipo propone un asistente que junte los dos datos y prepare un borrador de respuesta. Una persona lo revisa y lo envía.
+En la sodería ficticia, quien reclama una entrega espera una mediana de 80 minutos: la mitad espera eso o más. La oficina cruza a mano su planilla de pedidos con los avisos de la app de reparto. El equipo propone un asistente que junte los dos datos y prepare un borrador de respuesta. Una persona lo revisa y lo envía.
 
-Esta es la página que llevan a la reunión. Fija el **scope**, el alcance: qué se hace en esta versión y qué queda afuera.
+Esta es la hoja que llevan a la reunión. Fija el **scope**, el alcance: el trato sobre qué va a hacer esta versión. Tiene una columna para cada parte y sigue el orden en que van a pasar las cosas.
 
-| Parte | Lo acordado |
-|---|---|
-| Problema | Quien reclama espera una mediana de 80 minutos, medida en 8 reclamos de una mañana |
-| Métrica | Minutos desde el reclamo hasta la primera respuesta con el estado de la entrega. Meta: mediana de 20 o menos |
-| Límite | Ninguna respuesta afirma que algo se entregó si no hay un aviso que lo diga |
-| Entra | Reclamos de entregas del día, en una zona. Estado del pedido y borrador |
-| No entra | Tomar pedidos, cobrar, enviar sin revisión, promociones |
-| Datos y accesos | Lectura de la planilla de pedidos y de los avisos de reparto. Los da el encargado |
-| Riesgos | Avisos que faltan. Una sola mañana medida |
-| Primera fecha | Cinco días hábiles desde el acceso |
+| Momento | Nuestra parte | La parte de la sodería |
+|---|---|---|
+| Para empezar | Cinco días hábiles de trabajo | El encargado da permiso para leer la planilla de pedidos y los avisos de reparto. El plazo corre desde ese día |
+| Con cada reclamo | Juntar el pedido con su aviso y preparar un borrador. Solo entregas del día, en una zona | La oficina lee el borrador, lo corrige y lo envía |
+| Nunca | Decir que algo se entregó sin un aviso que lo diga | Enviar un borrador sin leerlo |
+| Por ahora no | Tomar pedidos, cobrar, mandar promociones | Eso sigue como hasta hoy |
+| Para saber si sirvió | Medir los minutos hasta la primera respuesta con el estado de la entrega. Hoy la mediana es de 80 y buscamos 20 o menos | Avisar si una mañana fue rara. Los 80 salen de 8 reclamos de una sola |
 
-Tapá la fila «Límite» y preguntate qué podría salir mal si solo existiera la métrica. La forma más rápida de contestar en 20 minutos es responder cualquier cosa. El límite dice qué daño no se acepta a cambio de velocidad.
+Tapá la fila «Nunca» y preguntate qué podría salir mal si solo existiera la meta de 20 minutos. La forma más rápida de cumplirla es responder cualquier cosa. Esa fila dice qué daño no se acepta a cambio de velocidad.
+
+Ahora mirá la columna de la derecha. Si el encargado la lee y dice «eso no lo puedo dar», el trato cambia antes de escribir una línea de código.
 
 ## De horas a una fecha
 
@@ -25,7 +24,7 @@ Escribir la dependencia le muestra al encargado qué retrasa la fecha. «El vier
 
 ## Contestar un agregado
 
-La dueña pide que el asistente también tome pedidos. Pasalo por las tres preguntas. No acorta la espera de los reclamos. Necesita permiso para escribir en la planilla. Suma trabajo que no está en las 30 horas. Una respuesta posible:
+La dueña pide que el asistente también tome pedidos. Hacele tres preguntas al agregado. ¿Mueve la medida? No, los reclamos esperan lo mismo. ¿Tenemos el permiso? Tampoco: hay que escribir en la planilla. ¿Llega al plazo? Es trabajo que no está en las 30 horas. Una respuesta posible:
 
 > Lo anoto para la siguiente versión. Si lo sumamos ahora, la primera fecha se corre y no baja la espera de los reclamos. ¿Preferís cambiar la prioridad?
 

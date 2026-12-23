@@ -1,19 +1,21 @@
 ---
-original: 7c26195b4487
+original: bb04d1e2c8a9
 ---
-**Fictional case.** A soda and water delivery business keeps orders in a spreadsheet. Drivers mark deliveries in an app that sends a **webhook**: an automatic message one system sends another when something happens.
+**Fictional case.** A soda and water delivery business keeps orders in a spreadsheet. Drivers mark deliveries in an app that reports by **webhook**: as soon as someone marks a delivery, the app sends a message to the office’s system on its own.
 
 The spreadsheet says 05/03/2026. The app says 03/05/2026. Is it the same day?
 
-## Four traps {ejemplo}
+## Ask the people who enter it {ejemplo}
 
-The office writes day/month and the app writes month/day: both dates are March 5. One notice arrived without an order number. One spreadsheet row is repeated. And the same notice came in twice.
+The office writes the day first. The app writes the month first. Both dates are March 5, and the numbers alone couldn’t tell you.
 
-Adding up rows without looking would give you extra jugs and deliveries that never happened.
+Further down there are two identical P-102 rows. Are they two orders? The office explains that it never reuses a number, so it’s one order entered twice.
+
+Both answers were in how people work, not in the table.
 
 ## Join without making things up
 
-Convert dates to a single format, such as 2026-03-05. Use the event number to process each notice once. When something is missing, propose a match and mark it as inferred.
+Write dates in a single way, such as 2026-03-05. Use the event number to process each notice once. If a notice doesn’t say which order it belongs to, propose a match and mark it as inferred.
 
 If two matches are possible, leave it unresolved and note whom to ask. An empty row warns you that something’s missing. A wrongly completed one doesn’t.
 

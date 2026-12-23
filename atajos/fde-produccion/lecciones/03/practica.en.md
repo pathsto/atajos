@@ -1,9 +1,9 @@
 ---
-original: 3b3fa307bfa5
+original: 45ca3a616508
 ---
-At the fictional delivery business, closing the depot for the day took 60 minutes. In the checks that didn’t match, the depot had counted crates and the driver had counted single siphon bottles. Only one day was measured. You need to agree on the first version of a check-in spreadsheet.
+At the fictional delivery business, closing the depot for the day took 60 minutes. In each check, the driver and the depot compare the containers that went out and came back. In the ones that didn’t match, the depot had counted crates and the driver had counted single siphon bottles. Only one day was measured. You need to agree on the first version of a spreadsheet for doing it.
 
-The team has **24 hours of work, at 6 a day**. The manager set one condition: nothing gets used at the real closing until two drivers have tried it.
+Another team is handling this. It has **24 hours of work, at 6 a day**. The manager set one condition: nothing gets used at the real closing until two drivers have tried it.
 
 | Piece | Hours | Notes |
 |---|---:|---|
@@ -19,5 +19,5 @@ The depot hands over its loading sheet first thing on Thursday, September 3. Wor
 
 1. Choose which pieces are in and add up the hours.
 2. Work out the first date. Work it out again if the sheet arrives first thing on Monday the 7th.
-3. Write the full page: problem, metric, limit, what’s in, what’s out, data and access, risks and date.
+3. Write the full sheet, with both columns and the same rows as the example.
 4. The owner says: “Swap the trial for the dashboard, it’s the same number of hours.” Reply in two or three sentences.

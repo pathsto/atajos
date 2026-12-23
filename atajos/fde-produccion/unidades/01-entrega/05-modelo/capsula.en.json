@@ -1,6 +1,6 @@
 {
-  "original": "5aaa744ceb48",
-  "titulo": "Instructions, RAG, tools or fine-tuning?",
+  "original": "07a8fce972d1",
+  "titulo": "What the model was missing",
   "fuentes": {
     "precision": {
       "para_que": "Separates what the model needs to know from how it behaves, and when to use prompting, RAG or fine-tuning."
@@ -18,8 +18,8 @@
       "opciones": [
         "Fine-tuning on yesterday’s correct answers",
         "An instruction telling it to use current data",
-        "A stock lookup at the moment of replying",
-        "RAG over the whole month’s nightly copies"
+        "RAG over the whole month’s nightly copies",
+        "A stock lookup at the moment of replying"
       ],
       "explicacion": "The data it receives is stale, so it has to be looked up at that moment. Asking for current data doesn’t supply it. Searching more old copies or training on them keeps the delay."
     }

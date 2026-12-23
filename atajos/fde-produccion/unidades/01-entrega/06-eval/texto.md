@@ -1,12 +1,12 @@
-**Caso ficticio.** El asistente de una sodería prepara respuestas para reclamos. El equipo cambió las instrucciones y dice: «Ahora anda mucho mejor». Probaron con tres mensajes.
+**Caso ficticio.** El asistente de una sodería escribía respuestas demasiado largas. El equipo cambió las instrucciones y ahora salen cortas. Esa misma tarde, un reclamo que antes se contestaba bien recibe otra respuesta: «tu pedido fue entregado». Nadie lo había entregado.
 
-¿Qué les pedirías antes de que lo use la oficina?
+¿Cómo podrían haberlo visto antes de hacer el cambio?
 
 ## Los mismos casos, dos veces {ejemplo}
 
-Una **eval** es una prueba con casos reales, el resultado esperado de cada uno y una forma de puntuar. Sacá los datos personales y escribí lo esperado antes de ver las respuestas.
+Una **eval** es una prueba que se puede repetir: le das al sistema casos elegidos de antemano y comparás cada respuesta con un criterio escrito antes de correrla. Sacá los datos personales de los casos.
 
-Con 20 casos, la versión anterior acierta 14 y la nueva, 18. Subió de 70 % a 90 %. Pero en un caso sin aviso de entrega, la nueva escribió «ya te lo entregamos».
+Con 20 casos, la versión anterior acierta 14 y la nueva, 18. Subió de 70 % a 90 %. Pero la entrega inventada está entre las dos fallas que quedan.
 
 ## Dos condiciones
 

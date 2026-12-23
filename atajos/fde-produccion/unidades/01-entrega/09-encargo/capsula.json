@@ -1,6 +1,6 @@
 {
   "id": "entrega/09",
-  "titulo": "Práctica final · Una hora con un pedido vago",
+  "titulo": "Práctica final · Las canchas vacías",
   "version": "0.1.0",
   "estado": "borrador",
   "minutos": 3,
@@ -26,8 +26,8 @@
     {
       "id": "encargo",
       "tipo": "abierta",
-      "enunciado": "Tenés una hora y un pedido vago de una organización que no conocés. ¿Qué cinco cosas tiene que tener tu hoja al terminar?",
-      "respuesta_modelo": "El problema con un número, la cuenta que muestra la parte más grande, una primera versión con lo que queda afuera, una forma de saber si funcionó y qué la frenaría, y la primera pregunta para el cliente.",
+      "enunciado": "Tenés una hora y un pedido vago de una organización que no conocés. ¿Qué tiene que tener tu hoja al terminar? Nombrá al menos cuatro partes.",
+      "respuesta_modelo": "El problema con un número, la cuenta que muestra la parte más grande, una primera versión con lo que queda afuera, una forma de saber si funcionó y qué la frenaría, los riesgos para las personas y la primera pregunta para el cliente.",
       "explicacion": "Si tu lista empieza por la herramienta, volvé un paso atrás. La hoja sirve cuando otra persona puede discutir lo que supusiste y comprobar tu propuesta."
     }
   ]

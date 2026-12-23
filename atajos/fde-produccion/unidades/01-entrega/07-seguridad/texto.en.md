@@ -1,25 +1,24 @@
 ---
-original: a491a97e9e8e
+original: 3329502dc4b4
 ---
-**Fictional case.** A delivery business’s assistant works well. In release week, someone opens the logs and finds customers’ phone numbers and addresses. The release stops.
+**Fictional case.** The manager of a delivery business wants the assistant running today and offers their own account. It can read orders and delete them too.
 
-Which question on day one would have prevented the surprise?
+Do you accept it?
 
-## Four questions {ejemplo}
+## Follow one complaint {ejemplo}
 
-- What personal data does it touch and what ends up in the **logs**, the system’s records?
-- What can it read and what can it change?
-- Who approves before it sends, pays or deletes?
-- What does the office see if the model doesn’t respond?
+Walk it from end to end. At each step note what data appears and where a copy stays, which permission reads it and who could stop a mistake. Do it again with the model down.
 
-Take the answers to whoever reviews security while the design is still cheap to change.
+Copies nobody needs, such as a phone number in the **logs** (the system’s records), come out now, while changing the design is cheap.
 
 ## Limits live outside the model
 
-**Least privilege** means granting only the permissions the task needs. If the assistant only reads orders, its account can’t delete them, even if the model makes a mistake or a message tries to steer it off course.
+The assistant only has to read orders. With the manager’s account, a mistake by the model could delete one. Ask for an account that can’t.
+
+This principle is called **least privilege**: if the task can be done without a permission, the account doesn’t have it.
 
 An instruction that says “don’t delete” guides. A permission that doesn’t exist prevents.
 
 ## Takeaway {llevarte}
 
-==Design as if the model will fail at some point.== Decide now what harm it couldn’t cause and who would stop it.
+==Suppose the model gets it wrong today: what stops it?== If the answer is “the instructions,” you’re still missing a limit.

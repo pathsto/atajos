@@ -1,5 +1,5 @@
 ---
-original: 824d65d68236
+original: bdc89d17e8e9
 ---
 At the same fictional business, the owner makes another request: “We need an app for the drivers. The depot is chaos every evening.” You stay for a day to watch closing time. These are your notes.
 
@@ -14,6 +14,6 @@ At the same fictional business, the owner makes another request: “We need an a
 Hand in four things:
 
 1. The time each driver left and the closing time.
-2. The problem in one or two sentences, with its number and without naming a solution.
+2. The problem in one or two sentences that could still be true with the app already installed. Include a number.
 3. The most that closing could be shortened if the two mismatches hadn’t happened. Say what you’re assuming.
 4. A cheap test to run before thinking about an app, and what result would change your mind.

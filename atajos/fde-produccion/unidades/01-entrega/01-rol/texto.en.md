@@ -1,27 +1,26 @@
 ---
-original: 28e3bf9601d7
+original: f7ce7f89c4e9
 ---
-**Fictional case.** The owner of a neighborhood soda and water delivery business writes to you: “We want an AI bot for WhatsApp.” Customers are waiting, drivers are on the road and two spreadsheets disagree. Who works out what’s needed and stays until it runs?
+**Fictional case.** The owner of a neighborhood soda and water delivery business writes to you: “We want an AI bot for WhatsApp.” The office keeps orders in a spreadsheet, drivers mark deliveries in an app, and the two disagree. She has already been shown three products. None of them can read that spreadsheet.
 
-That’s the job of a **Forward Deployed Engineer** (FDE): writing code alongside the customer, in the customer’s systems.
+Who writes the missing part? It could be someone whose job is **Forward Deployed Engineer** (FDE): software engineering done on the customer’s side.
 
-## Four similar jobs {ejemplo}
+## One meeting, four jobs {ejemplo}
 
-- **Product engineer:** builds something many customers will use.
-- **Solutions architect:** designs how the product fits a customer’s systems.
-- **Sales engineer:** provides technical backing during a sale.
-- **FDE:** takes on one customer’s problem, writes code and sees it into production.
+The company that sells the delivery app sends people to the business. The **sales engineer** shows the app running and answers technical questions before the purchase. The **solutions architect** draws how it would connect to the spreadsheet.
 
-These are tendencies. At some companies a solutions architect does almost the same work as an FDE.
+The **FDE** programs that connection for this business and looks after it once it’s in use. Back at the company, the **product engineer** changes the app for everyone who buys it.
 
-## Where it came from
+The split varies. At some companies a solutions architect does almost the same work as an FDE.
 
-Palantir created the role in the early 2010s and called it “Delta,” according to The Pragmatic Engineer. On December 23, 2026 we read postings from OpenAI and Anthropic that also ask for production systems built with customers.
+## What the postings say
 
-In September 2026 Fortune reported, using Lightcast data, that these postings grew more than 1,000% from January to August compared with the same months of 2025. That counts published postings. It doesn’t say how many people got a job.
+On December 23, 2026 we read postings from OpenAI and Anthropic. Both ask for systems built with customers and used in **production**, meaning in real work.
 
-Titles vary. In the description, look for who writes the code, where it runs and who answers for it after delivery.
+In September 2026 Fortune reported, using Lightcast data, that FDE postings grew more than 1,000% from January to August compared with the same months of 2025. Those are published postings: they don’t say how many people got a job.
+
+The role is older than that. Palantir created it in the early 2010s and called it “Delta,” according to The Pragmatic Engineer.
 
 ## Takeaway {llevarte}
 
-==An FDE answers for what works in a customer’s production.== In the exercises you’ll take the delivery business through that journey, from the request to the handover.
+==To recognize the job, ask who opens the code on the Monday after delivery.== In the exercises that Monday is yours: you’ll work with the delivery business from the first message until it can carry on without you.

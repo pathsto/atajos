@@ -1,5 +1,5 @@
 ---
-original: 68119dc1bb5f
+original: a29b04170b3e
 ---
 This is one possible answer. Use the list at the end to check yours, even if it took a different route.
 
@@ -19,17 +19,17 @@ This is one possible answer. Use the list at the end to check yours, even if it 
 
 **Risks.** Phone numbers were collected for bookings: I use them only for that and don’t share the list. Releasing a slot by mistake leaves a group at the door: a slot is released only on a clear “no,” and a person does it.
 
-**First question.** “If someone doesn’t reply to the confirmation, is the slot still theirs?”
+**First question.** “When you turn a request down, do people make other plans or would they come if you called the day before?” The 120,000 depends on that.
 
 ## Check your work
 
 - I told the 6 unbooked slots apart from the 9 no-shows. They’re different problems: the people turned down didn’t want 23:00.
 - The 120,000 appears as a maximum and I say what it assumes. I didn’t treat all 14 rejections as recoverable.
-- The first version fits in two weeks and says what’s out.
+- The first version fits in two weeks and says what’s out and how much work it adds for someone.
 - I justified using or not using a model by what’s needed, not because they asked for one.
 - My measure compares with last week and can come out badly.
-- I named a failure that stops the trial and who decides before taking a slot away from someone.
-- I separated what’s in the data from what I assumed.
+- I named a failure that stops the trial and two risks to people or their data, each with what I’d do.
+- I separated what’s in the data from what I assumed, and my question for the committee is about one of those assumptions.
 
 **What would make another answer acceptable.** Starting with a deposit tackles all 9 cases, including the 4 with nobody on the list. It works if it acknowledges the president’s fear, tries it on some of the slots and measures whether bookings drop. Starting with 23:00 works if it first finds out whether anyone wants to play at that time. An assistant that answers messages has to explain what it does better than the fixed text and what happens when it misunderstands.
 

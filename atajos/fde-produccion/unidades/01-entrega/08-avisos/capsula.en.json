@@ -1,5 +1,5 @@
 {
-  "original": "ecd79fa78305",
+  "original": "1ff91882ed93",
   "titulo": "Giving notice and leaving a runbook",
   "fuentes": {
     "runbooks": {
@@ -13,7 +13,7 @@
     "avisos": {
       "enunciado": "Today you learn that something promised for three days from now will be two days late. What do you send?",
       "opciones": [
-        "Today, the reason, the impact and two options with dates",
+        "Today, what changes and the choices, with dates",
         "Today, a note that there are delays, with details later",
         "On the promised day, the new date and an apology",
         "In the weekly update, one line among the risks"

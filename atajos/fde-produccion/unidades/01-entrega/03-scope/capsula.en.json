@@ -1,6 +1,6 @@
 {
-  "original": "43b82c0cf782",
-  "titulo": "A one-page scope",
+  "original": "3cb5c852dcee",
+  "titulo": "A scope with two sides",
   "fuentes": {
     "alpha": {
       "para_que": "Why a first version tests the riskiest part with the minimum needed."
@@ -16,7 +16,7 @@
     "scope": {
       "enunciado": "The first version answers complaints and has five days of work. The customer asks to add payments. Which three things do you check before replying?",
       "explicacion": "Collecting payments doesn’t shorten the wait for a complaint and needs other permissions. It goes on the list for later, or you ask the customer whether the priority has changed.",
-      "respuesta_modelo": "Whether it moves the agreed metric, whether we have the data and permission, and whether it can be ready by the date with time to test."
+      "respuesta_modelo": "Whether it moves the agreed measure, whether we have the data and permission, and whether it can be ready by the date with time to test."
     }
   },
   "repaso": {

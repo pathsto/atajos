@@ -1,22 +1,21 @@
-**Caso ficticio.** El asistente de una sodería anda bien. La semana de la salida, alguien abre los registros y encuentra teléfonos y direcciones de clientes. La salida se frena.
+**Caso ficticio.** El encargado de una sodería quiere que el asistente arranque hoy y ofrece su propia cuenta. Con ella se leen los pedidos y también se borran.
 
-¿Qué pregunta del primer día habría evitado esa sorpresa?
+¿La aceptás?
 
-## Cuatro preguntas {ejemplo}
+## Seguí un reclamo {ejemplo}
 
-- ¿Qué datos personales toca y cuáles quedan en los **logs**, los registros del sistema?
-- ¿Qué puede leer y qué puede modificar?
-- ¿Quién aprueba antes de enviar, pagar o borrar?
-- ¿Qué ve la oficina si el modelo no responde?
+Recorrelo de punta a punta. En cada paso anotá qué dato aparece y dónde queda copiado, con qué permiso se lee y qué persona podría frenar un error. Repetilo con el modelo caído.
 
-Llevá las respuestas a quien revisa la seguridad cuando todavía es barato cambiar el diseño.
+Las copias que nadie necesita, como un teléfono en los **logs** (los registros del sistema), se sacan ahora, cuando cambiar el diseño es barato.
 
 ## Los límites van fuera del modelo
 
-El **mínimo privilegio** es dar solo los permisos que la tarea necesita. Si el asistente solo lee pedidos, su cuenta no puede borrarlos, aunque el modelo se equivoque o un mensaje intente desviarlo.
+El asistente solo tiene que leer pedidos. Con la cuenta del encargado, una equivocación del modelo podría borrar uno. Pedí una cuenta que no pueda.
+
+Ese criterio se llama **mínimo privilegio**: si la tarea se puede hacer sin un permiso, la cuenta no lo tiene.
 
 Una instrucción que dice «no borres» orienta. Un permiso que no existe impide.
 
 ## Para llevarte {llevarte}
 
-==Diseñá suponiendo que alguna vez el modelo va a fallar.== Decidí ahora qué daño no podría causar y quién lo frenaría.
+==Suponé que el modelo se equivoca hoy: ¿qué lo frena?== Si la respuesta es «las instrucciones», todavía falta un límite.

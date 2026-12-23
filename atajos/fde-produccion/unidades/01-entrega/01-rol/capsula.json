@@ -7,7 +7,7 @@
   "fuentes": [
     {
       "ref": "pragmatic",
-      "para_que": "El origen del puesto en Palantir y cómo se parece a otros trabajos con clientes. Parte del artículo es paga."
+      "para_que": "El origen del puesto en Palantir y cómo se parece a otros trabajos con clientes. Es de agosto de 2025 y el autor lo abrió a todos en noviembre de 2026."
     },
     {
       "ref": "palantir",
@@ -46,7 +46,7 @@
         "Solutions architect, porque trabaja con un cliente"
       ],
       "correcta": 2,
-      "explicacion": "Es el trabajo de un FDE con otro título. Pesan quién escribe el código, dónde corre y quién responde después. Trabajar con un cliente o programar, por separado, aparece en varios puestos."
+      "explicacion": "Es el trabajo de un FDE con otro título. Programa del lado del cliente y sigue a cargo cuando el sistema ya se usa. Trabajar con un cliente o programar, por separado, aparece en varios puestos."
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "id": "entrega/05",
-  "titulo": "¿Instrucciones, RAG, herramientas o ajuste fino?",
+  "titulo": "Qué le faltó al modelo",
   "version": "0.1.0",
   "estado": "borrador",
   "minutos": 3,
   "fuentes": [
     {
       "ref": "precision",
-      "para_que": "Separa lo que el modelo necesita saber de cómo se comporta, y cuándo usar prompt, RAG o ajuste fino."
+      "para_que": "Separa lo que el modelo necesita saber de cómo se comporta, y cuándo usar prompt, RAG o fine-tuning."
     },
     {
       "ref": "simple",
@@ -24,12 +24,12 @@
       "tipo": "opcion",
       "enunciado": "Un asistente contesta bien sobre envíos, pero informa el stock de ayer porque recibe una copia nocturna. ¿Qué probás primero?",
       "opciones": [
-        "Ajuste fino con las respuestas correctas de ayer",
+        "Fine-tuning con las respuestas correctas de ayer",
         "Una instrucción que le pida usar datos actuales",
-        "Una consulta al stock en el momento de responder",
-        "RAG sobre las copias nocturnas de todo el mes"
+        "RAG sobre las copias nocturnas de todo el mes",
+        "Una consulta al stock en el momento de responder"
       ],
-      "correcta": 2,
+      "correcta": 3,
       "explicacion": "El dato que recibe está viejo, así que hay que consultarlo en el momento. Pedirle datos actuales no se los da. Buscar en más copias viejas o entrenar con ellas mantiene el atraso."
     }
   ],

@@ -1,7 +1,7 @@
 ---
-original: dabddcfeeeab
+original: afb84323dc0b
 ---
-Set a timer for one hour. You could split it like this: 10 minutes to understand what hurts, 15 for the numbers, 15 for the first version, 15 to decide how to measure it and what stops it, and 5 to reread. If something takes longer, note what’s missing and move on.
+Set a timer for one hour. You could split it into three stretches: 25 minutes with the data, 25 with your bet and 10 to read your page as if you worked at the front desk, then as if you were a member. If something takes longer, note what’s missing and move on.
 
 The fictional club has 3 courts and offers 4 slots a night, from 20:00 to 23:00, five nights a week. The committee says: “Our courts are sitting empty. We want an AI to fill them.”
 

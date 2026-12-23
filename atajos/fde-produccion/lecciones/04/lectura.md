@@ -1,6 +1,6 @@
 # Seis bidones que eran cinco
 
-La oficina de la sodería ficticia quiere saber qué pasó con cada pedido. Los datos están en dos lugares: una planilla y una app que avisa cada entrega por **webhook**, un mensaje automático que un sistema le manda a otro cuando pasa algo. Quien lleva la planilla confirma que escribe día/mes/año y que cada pedido real tiene un número propio. Quien administra la app confirma que usa mes/día/año.
+La oficina de la sodería ficticia quiere saber qué pasó con cada pedido. Los datos están en dos lugares: una planilla y una app que avisa por **webhook**: apenas alguien marca una entrega, la app le manda sola un mensaje al sistema de la oficina. Quien lleva la planilla confirma que escribe día/mes/año y que cada pedido real tiene un número propio. Quien administra la app confirma que usa mes/día/año.
 
 **Pedidos, planilla de la oficina**
 

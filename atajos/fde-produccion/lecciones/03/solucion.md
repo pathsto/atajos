@@ -1,19 +1,18 @@
-**Piezas.** Entran A, B, C y G: 8 + 7 + 3 + 6 = **24 horas**. La condición del encargado obliga a incluir G, que necesita B, que necesita A. Son 21 horas. En las 3 que quedan entra C, y sin C no se podría saber si el cierre se acortó.
+**Piezas.** Entran A, B, C y G: 8 + 7 + 3 + 6 = **24 horas**. La condición del encargado obliga a incluir G, que necesita B, que necesita A. Son 21 horas. En las 3 que quedan entra C, que registra los tiempos sin depender de que alguien se acuerde.
 
-**Fecha.** 24 ÷ 6 = 4 días hábiles. Desde el jueves 3 se trabaja jueves, viernes, lunes y martes: fin del **martes 8**. Si la hoja llega el lunes 7, fin del **jueves 10**.
+También sirve dejar esas 3 horas como margen, entregar A, B y G y anotar los tiempos a mano. Lo que no puede faltar es una forma de medir.
 
-**Una página posible**
+**Fecha.** 24 ÷ 6 = 4 días hábiles. Desde el jueves 3 se trabaja jueves, viernes, lunes y martes: fin del **martes 8**. Si la hoja llega el lunes 7, fin del **jueves 10**. La variante de 21 horas termina a mitad de esos mismos días: el martes 8 o el jueves 10.
 
-| Parte | Lo acordado |
-|---|---|
-| Problema | El cierre llevó 60 minutos un día. En las dos rendiciones que no coincidían, cada parte contó en una unidad distinta |
-| Métrica | Minutos desde el inicio de la primera rendición hasta el fin de la última. Meta para conversar: 40 o menos |
-| Límite | Toda diferencia queda a la vista. Nadie la borra para cerrar antes |
-| Entra | A, B, C y G |
-| No entra | Foto de remitos, tablero, descuentos en el pago |
-| Datos y accesos | Hoja de carga, a cargo del depósito |
-| Riesgos | Un solo día medido. Puede haber diferencias por otras causas |
-| Fecha | Cuatro días hábiles desde que llega la hoja |
+**Una hoja posible**
+
+| Momento | Nuestra parte | La parte de la sodería |
+|---|---|---|
+| Para empezar | Cuatro días hábiles, 24 horas de trabajo | El depósito entrega su hoja de carga. El plazo corre desde ese día |
+| Con cada rendición | Convertir cajones en sifones, comparar salida, entrega y vuelta, y registrar cuánto llevó. Son A, B y C | Dos repartidores la prueban antes de usarla en el cierre real. Es G |
+| Nunca | Ocultar una diferencia | Borrar una diferencia para cerrar antes |
+| Por ahora no | Leer remitos con una foto, el tablero mensual, los descuentos en el pago | Los remitos se siguen cargando como hoy |
+| Para saber si sirvió | Medir desde el inicio de la primera rendición hasta el fin de la última. Un día llevó 60 minutos. Meta para conversar: 40 o menos | Anotar la causa de cada diferencia. Solo vimos dos, las dos por la unidad de conteo |
 
 Tu meta puede ser otra si sale de los datos y no la presentás como segura. Con cinco rendiciones de 6 minutos el cierre sería de 30, así que prometer menos de 30 no tiene respaldo.
 

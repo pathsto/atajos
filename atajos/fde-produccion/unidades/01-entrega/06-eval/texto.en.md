@@ -1,15 +1,15 @@
 ---
-original: aaa554f499ac
+original: 3f7e63534ce9
 ---
-**Fictional case.** A delivery business’s assistant drafts replies to complaints. The team changed the instructions and says: “It works much better now.” They tried three messages.
+**Fictional case.** A delivery business’s assistant wrote replies that were too long. The team changed the instructions and now they’re short. That same afternoon, a complaint that used to be answered well gets a different reply: “your order was delivered.” Nobody had delivered it.
 
-What would you ask for before the office uses it?
+How could they have seen it before making the change?
 
 ## The same cases, twice {ejemplo}
 
-An **eval** is a test with real cases, the expected result for each and a way to score them. Remove personal data and write down what you expect before seeing the replies.
+An **eval** is a test you can repeat: you give the system cases chosen in advance and compare each reply with a criterion written before the run. Remove personal data from the cases.
 
-Out of 20 cases, the old version gets 14 right and the new one 18. It went from 70% to 90%. But in one case with no delivery notice, the new version wrote “we’ve already delivered it.”
+Out of 20 cases, the old version gets 14 right and the new one 18. It went from 70% to 90%. But the made-up delivery is one of the two failures left.
 
 ## Two conditions
 
