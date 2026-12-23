@@ -1,0 +1,24 @@
+{
+  "original": "06eda173e149",
+  "preguntas": {
+    "respaldos": {
+      "enunciado": "Name the three kinds of backing and say which one lets you state a delivery to the customer.",
+      "respuesta_modelo": "Confirmed, inferred and unresolved. Only the confirmed one.",
+      "explicacion": "With an inferred one you ask whether they got it. With an unresolved one you say you’re checking."
+    },
+    "bicicletas": {
+      "enunciado": "A fictional repair shop has two bikes from the same customer. One is recorded as repaired, with its number. Another “repaired” notice comes in for that customer, with no number. What backing do you give the second bike?",
+      "opciones": [
+        "Confirmed, because the notice is for that customer",
+        "Unresolved, because it has no number",
+        "Inferred, because only one is possible"
+      ],
+      "explicacion": "The first one already has its confirmed repair, so only one is possible. It’s still a deduction: before telling the customer, someone looks at the bike."
+    },
+    "ausente": {
+      "enunciado": "An order is recorded as “nobody home” at 09:20. At 15:00 a delivery with no number comes in for the same customer. Why don’t you rule that order out?",
+      "respuesta_modelo": "Because the driver may have come back in the afternoon.",
+      "explicacion": "“Nobody home” tells you what happened at 09:20 and doesn’t prevent a later delivery."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "dos-transacciones",
+      "tipo": "abierta",
+      "enunciado": "Guardaste el evento en una transacción y la visita a pagar en otra. Se corta la luz en el medio. ¿Qué pasa cuando volvés a correr la importación?",
+      "respuesta_modelo": "El programa ve que el evento ya está y lo saltea. La visita no se paga nunca y ningún error lo muestra.",
+      "explicacion": "Las dos escrituras van en la misma transacción."
+    },
+    {
+      "id": "gimnasio",
+      "tipo": "opcion",
+      "enunciado": "Un gimnasio ficticio importa los ingresos de sus socios. Una tabla dice cuándo entró cada uno por última vez. Otra suma un punto por ingreso. ¿Cuál podés borrar y rehacer sin preocuparte por los repetidos?",
+      "opciones": [
+        "La de la última entrada",
+        "La de los puntos",
+        "Las dos por igual"
+      ],
+      "correcta": 0,
+      "explicacion": "La de la última entrada: se calcula entera a partir de los ingresos y una copia no cambia el resultado. La de puntos acumula, así que cada ingreso tiene que contar una sola vez. Si se guardan todos los ingresos sin repetir, los puntos también se pueden recalcular."
+    },
+    {
+      "id": "correo",
+      "tipo": "abierta",
+      "enunciado": "Alguien manda un correo adentro de `with con:`. La línea siguiente falla. ¿Qué se deshace y qué no?",
+      "respuesta_modelo": "Se deshace lo que se escribió en la base. El correo ya salió.",
+      "explicacion": "La base no guardó que el correo salió, así que la próxima corrida puede mandarlo otra vez."
+    }
+  ]
+}

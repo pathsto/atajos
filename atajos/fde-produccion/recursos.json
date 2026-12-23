@@ -296,6 +296,50 @@
       "tipo": "curso",
       "revisado": null,
       "por_que": "Para seguir: cuánto puede fallar un servicio, postmortems y reintentos. Era un borrador el 23 de diciembre de 2026."
+    },
+    {
+      "id": "python-random",
+      "titulo": "random — Generate pseudo-random numbers",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/3/library/random.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Proyecto, datos: por qué un script con semilla fija da los mismos archivos a todos."
+    },
+    {
+      "id": "python-sqlite",
+      "titulo": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/3/library/sqlite3.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Proyecto, lección 3: qué confirma y qué deshace `with con:` cuando hay un error."
+    },
+    {
+      "id": "sqlite-upsert",
+      "titulo": "UPSERT",
+      "autor": "SQLite",
+      "url": "https://www.sqlite.org/lang_upsert.html",
+      "licencia": "dominio-publico",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Proyecto, lección 3: cómo pedir que una inserción no haga nada si la clave ya estaba."
+    },
+    {
+      "id": "consentimiento",
+      "titulo": "Getting informed consent for user research",
+      "autor": "GOV.UK Service Manual",
+      "url": "https://www.gov.uk/service-manual/user-research/getting-users-consent-for-research",
+      "licencia": "OGL-UK-3.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Proyecto, lección 8: qué explicarle a una persona antes de usar sus datos en una investigación."
     }
   ]
 }

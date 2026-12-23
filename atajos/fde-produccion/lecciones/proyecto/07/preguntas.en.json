@@ -1,0 +1,24 @@
+{
+  "original": "e3da4851a82f",
+  "preguntas": {
+    "cuatro-preguntas": {
+      "enunciado": "Without looking, write down in order the four questions the README answers.",
+      "respuesta_modelo": "What the problem was, what changed, what went wrong and what you’d do next.",
+      "explicacion": "Starting with the problem tells someone who doesn’t program why they should keep reading."
+    },
+    "ochenta": {
+      "enunciado": "A fictional README says: “We cut waiting time by 80%.” What three things do you ask whoever wrote it?",
+      "respuesta_modelo": "How long the wait was before, how long after, and over how many cases from what period.",
+      "explicacion": "If nobody measured the after, the sentence comes out."
+    },
+    "no-abre": {
+      "enunciado": "The demo starts and the program won’t open. What do you do with your five minutes?",
+      "opciones": [
+        "Look for the error until it opens",
+        "Say so and carry on with the saved output",
+        "Skip straight to what you’d do next"
+      ],
+      "explicacion": "You say so, open the saved output and carry on with the same plan. Hunting for the error in front of everyone uses up the time for the hard case and for what went wrong."
+    }
+  }
+}

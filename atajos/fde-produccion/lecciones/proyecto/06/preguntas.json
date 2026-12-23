@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "campo-nuevo",
+      "tipo": "abierta",
+      "enunciado": "El mes que viene alguien agrega el campo `domicilio` a los datos que recibe el registro. ¿Qué pasa con una lista de campos permitidos? ¿Y con una de prohibidos?",
+      "respuesta_modelo": "Con la de permitidos no se guarda, porque nadie lo agregó a la lista.",
+      "explicacion": "Con la de prohibidos queda guardado hasta que alguien se dé cuenta."
+    },
+    {
+      "id": "atrapar-todo",
+      "tipo": "abierta",
+      "enunciado": "El programa atrapa cualquier error y muestra «sin respuesta». ¿Qué deja de ver Elsa?",
+      "respuesta_modelo": "Los errores del propio programa.",
+      "explicacion": "Va a esperar que vuelva un modelo que quizá anda bien, y nadie va a buscar la causa."
+    },
+    {
+      "id": "consultas",
+      "tipo": "opcion",
+      "enunciado": "Un consultorio ficticio atendió 400 consultas con 500 llamadas a un modelo, a 2 pesos cada una. ¿Cuánto costó cada consulta?",
+      "opciones": [
+        "2,50 pesos",
+        "2,00 pesos",
+        "1,60 pesos"
+      ],
+      "correcta": 0,
+      "explicacion": "500 × 2 = 1000 pesos. 1000 ÷ 400 = **2,50 pesos** por consulta. Las 100 llamadas de más también se pagaron."
+    }
+  ]
+}

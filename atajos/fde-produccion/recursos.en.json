@@ -1,5 +1,5 @@
 {
-  "original": "317492ca31a6",
+  "original": "3ee69cf7c9e7",
   "recursos": {
     "cuaderno": {
       "titulo": "How to Become a Forward Deployed Engineer in 2027",
@@ -108,6 +108,22 @@
     "fallar-bien": {
       "titulo": "Failing well · Draft shortcut",
       "por_que": "To go further: how much a service can fail, postmortems and retries. It was a draft on December 23, 2026."
+    },
+    "python-random": {
+      "titulo": "random — Generate pseudo-random numbers",
+      "por_que": "Project, data: why a script with a fixed seed gives everyone the same files."
+    },
+    "python-sqlite": {
+      "titulo": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+      "por_que": "Project, lesson 3: what `with con:` commits and what it rolls back when there’s an error."
+    },
+    "sqlite-upsert": {
+      "titulo": "UPSERT",
+      "por_que": "Project, lesson 3: how to make an insert do nothing if the key was already there."
+    },
+    "consentimiento": {
+      "titulo": "Getting informed consent for user research",
+      "por_que": "Project, lesson 8: what to explain to a person before using their data in research."
     }
   }
 }

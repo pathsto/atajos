@@ -20,4 +20,20 @@ Reservá entre 20 y 45 minutos por paso y una hora para el final. Es una estimac
 8. [Avisar a tiempo y dejar un runbook](./unidades/01-entrega/08-avisos/texto.md) · [Pregunta](./unidades/01-entrega/08-avisos/capsula.json)
 9. [Práctica final · Las canchas vacías](./unidades/01-entrega/09-encargo/texto.md) · [Pregunta](./unidades/01-entrega/09-encargo/capsula.json)
 
+## Proyecto: del reclamo a la respuesta
+
+**Borrador** · Acá sí se escribe código. En nueve lecciones y varias sesiones armás un asistente para la sodería ficticia: junta sus datos, propone respuestas y espera a que una persona las apruebe. Necesitás Python 3.11 o más nuevo y saber escribir una función. No se instala nada ni se crean cuentas.
+
+Empezá por la [guía del proyecto](./proyecto/LEEME.md). Reservá entre 1 y 3 horas por lección y entre 4 y 6 para la última. Es una estimación: todavía no la medimos.
+
+1. Mirar los datos y escribir el número: [Lectura](./lecciones/proyecto/01/lectura.md) · [Práctica](./lecciones/proyecto/01/practica.md) · [Solución](./lecciones/proyecto/01/solucion.md) · [Preguntas](./lecciones/proyecto/01/preguntas.json)
+2. Cada pedido con su respaldo: [Lectura](./lecciones/proyecto/02/lectura.md) · [Práctica](./lecciones/proyecto/02/practica.md) · [Solución](./lecciones/proyecto/02/solucion.md) · [Preguntas](./lecciones/proyecto/02/preguntas.json)
+3. Correr dos veces sin duplicar: [Lectura](./lecciones/proyecto/03/lectura.md) · [Práctica](./lecciones/proyecto/03/practica.md) · [Solución](./lecciones/proyecto/03/solucion.md) · [Preguntas](./lecciones/proyecto/03/preguntas.json)
+4. Un borrador espera una firma: [Lectura](./lecciones/proyecto/04/lectura.md) · [Práctica](./lecciones/proyecto/04/practica.md) · [Solución](./lecciones/proyecto/04/solucion.md) · [Preguntas](./lecciones/proyecto/04/preguntas.json)
+5. Comparar dos versiones y frenar: [Lectura](./lecciones/proyecto/05/lectura.md) · [Práctica](./lecciones/proyecto/05/practica.md) · [Solución](./lecciones/proyecto/05/solucion.md) · [Preguntas](./lecciones/proyecto/05/preguntas.json)
+6. Que funcione cuando no estás: [Lectura](./lecciones/proyecto/06/lectura.md) · [Práctica](./lecciones/proyecto/06/practica.md) · [Solución](./lecciones/proyecto/06/solucion.md) · [Preguntas](./lecciones/proyecto/06/preguntas.json)
+7. Una página y cinco minutos: [Lectura](./lecciones/proyecto/07/lectura.md) · [Práctica](./lecciones/proyecto/07/practica.md) · [Solución](./lecciones/proyecto/07/solucion.md) · [Preguntas](./lecciones/proyecto/07/preguntas.json)
+8. Un negocio de verdad: [Lectura](./lecciones/proyecto/08/lectura.md) · [Práctica](./lecciones/proyecto/08/practica.md) · [Solución](./lecciones/proyecto/08/solucion.md) · [Preguntas](./lecciones/proyecto/08/preguntas.json)
+9. Segundo caso, sin guía: [Lectura](./lecciones/proyecto/09/lectura.md) · [Práctica](./lecciones/proyecto/09/practica.md) · [Solución](./lecciones/proyecto/09/solucion.md) · [Preguntas](./lecciones/proyecto/09/preguntas.json)
+
 [Fuentes y enlaces](recursos.json)

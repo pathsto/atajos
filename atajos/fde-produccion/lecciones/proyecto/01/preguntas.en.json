@@ -1,0 +1,25 @@
+{
+  "original": "3a7702782170",
+  "preguntas": {
+    "dos-datos": {
+      "enunciado": "What two things does `espera` return, and what gets lost if you report only the first?",
+      "respuesta_modelo": "The median for the messages that got an answer, and how many were left unanswered.",
+      "explicacion": "With the median alone, the complaint nobody answered disappears, and it’s the worst one of the week."
+    },
+    "turnos": {
+      "enunciado": "A fictional vet’s office gives you appointments with dates like 04/11/2026. Your program reads all of them with no errors. Do you know it read them correctly?",
+      "opciones": [
+        "Yes, because a misread date would give an error",
+        "No, because it may be swapping day and month",
+        "Yes, if they all fall in the right year",
+        "No, because each appointment’s time is missing"
+      ],
+      "explicacion": "You know they’re possible dates: it could be November 4 or April 11. Ask whoever enters them and check with an appointment whose day you already know."
+    },
+    "ahorro": {
+      "enunciado": "The owner reads “median of 85 minutes” and says: “So the bot saves us 85 minutes per complaint.” What do you answer?",
+      "respuesta_modelo": "That 85 minutes is how long the customer waited, not how long the office worked.",
+      "explicacion": "We don’t know yet where that time goes or how much of it can be avoided."
+    }
+  }
+}

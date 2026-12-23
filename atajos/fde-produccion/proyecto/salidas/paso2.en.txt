@@ -1,0 +1,15 @@
+ORDERS BY BACKING
+  confirmed     nobody home      6
+  confirmed     delivered       46
+  inferred      delivered        1
+  unresolved    to confirm       2
+  unresolved    no notice        5
+ONES TO LOOK AT
+  P-311  unresolved    no notice      -      -
+  P-323  inferred      delivered      E-515  2026-10-06 11:20
+  P-327  unresolved    no notice      -      -
+  P-333  unresolved    to confirm     -      -
+  P-334  unresolved    to confirm     -      -
+  P-336  unresolved    no notice      -      -
+  P-339  unresolved    no notice      -      -
+  P-355  unresolved    no notice      -      -

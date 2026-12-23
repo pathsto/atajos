@@ -1,0 +1,48 @@
+# Viernes a la tarde, sin modelo
+
+- **Qué necesitás:** los pasos 1 a 4 completos.
+- **Qué queda hecho:** el asistente entero con tu código, un registro sin datos personales y un runbook que otra persona pudo seguir.
+- **Tiempo:** entre 2 y 3 horas, sin medir.
+
+El asistente funciona mientras lo mirás. El lunes lo va a usar la oficina sin vos. Elsa, que queda a cargo, tiene tres dudas: qué va a poder ver después, qué hace si se cae el modelo y cuánto va a pagar.
+
+## Qué va a poder ver
+
+Una línea por cada vez que se le pidió un borrador al modelo:
+
+```text
+{"momento": "2026-10-06 14:30", "mensaje": "M-17", "pedido": "P-320", "version": "v1", "resultado": "ok", "tokens_entrada": 335, "tokens_salida": 27}
+```
+
+Contando líneas, Elsa sabe cuántos reclamos quedaron sin borrador y si pasa más con una versión que con otra. Si uno le llama la atención, busca M-17 en el sistema de mensajes, donde ya se controla quién entra.
+
+En ese reclamo el cliente escribió otro teléfono dentro del texto: «Llamame al 000-555-0199». Guardar el mensaje completo habría copiado un dato personal que no estaba en ninguna columna.
+
+Hay dos formas de armar esa línea. Una lista de campos **prohibidos** saca nombre, teléfono y texto, y deja pasar la dirección que alguien agregue el mes que viene. Una lista de campos **permitidos** deja afuera lo que no conoce. Los mensajes de error también quedan afuera: suelen traer adentro el dato que falló.
+
+El número de pedido todavía lleva a una persona si alguien puede consultar la planilla. El registro necesita acceso limitado y fecha de borrado.
+
+## Qué hace si se cae
+
+El programa espera 10 segundos como máximo. Ese es el **timeout**. Si el modelo tarda más o no hay conexión, la pantalla muestra el estado y la hora, sin borrador, y la oficina escribe.
+
+```text
+MODELO CAÍDO
+  sin respuesta   16
+  Lo que ve la oficina: P-303, entregado, 2026-10-05 10:05
+```
+
+La parte más útil, unir los dos sistemas, no depende del modelo. Se atrapan solo esas dos fallas. Un `KeyError` es un error tuyo y, si lo escondés detrás de «sin respuesta», nadie lo va a arreglar.
+
+## Cuánto va a pagar
+
+```text
+SEMANA NORMAL
+  ok              15
+  sin respuesta    1
+  costo: 25,45 pesos; 1,59 por reclamo; 0,42 por pedido
+```
+
+El **token** es la unidad en que los proveedores cobran el texto que entra y sale. Acá los tokens y los precios son inventados. La cuenta es la real: se suman todas las llamadas, incluso las de borradores que nadie usó. La que no contestó figura en 0 porque no sabemos cuánto consumió, así que 25,45 es un mínimo.
+
+El costo por pedido divide por los 60 pedidos de la semana. Es el que la dueña puede comparar con lo que gana en cada uno. Decí siempre por qué dividiste.

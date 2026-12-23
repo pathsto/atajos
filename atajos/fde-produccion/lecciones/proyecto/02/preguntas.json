@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "respaldos",
+      "tipo": "abierta",
+      "enunciado": "Nombrá los tres respaldos y decí con cuál le podés asegurar una entrega al cliente.",
+      "respuesta_modelo": "Confirmado, inferido y sin resolver. Solo con el confirmado.",
+      "explicacion": "Con el inferido preguntás si lo recibió. Con el que está sin resolver decís que lo estás averiguando."
+    },
+    {
+      "id": "bicicletas",
+      "tipo": "opcion",
+      "enunciado": "Un taller ficticio tiene dos bicicletas de la misma clienta. Una figura reparada, con su número. Llega otro aviso de «reparada», sin número, para esa clienta. ¿Qué respaldo le ponés a la segunda bicicleta?",
+      "opciones": [
+        "Confirmado, porque el aviso es de esa clienta",
+        "Sin resolver, porque no trae número",
+        "Inferido, porque queda una sola posible"
+      ],
+      "correcta": 2,
+      "explicacion": "La primera ya tiene su reparación confirmada, así que queda una sola posible. Sigue siendo una deducción: antes de avisarle a la clienta, alguien mira la bicicleta."
+    },
+    {
+      "id": "ausente",
+      "tipo": "abierta",
+      "enunciado": "Un pedido figura «ausente» a las 09:20. A las 15:00 entra una entrega sin número para el mismo cliente. ¿Por qué no lo sacás de los posibles?",
+      "respuesta_modelo": "Porque el repartidor pudo volver a la tarde.",
+      "explicacion": "«Ausente» cuenta lo que pasó a las 09:20 y no impide una entrega posterior."
+    }
+  ]
+}

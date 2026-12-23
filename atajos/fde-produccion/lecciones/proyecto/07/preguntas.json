@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "cuatro-preguntas",
+      "tipo": "abierta",
+      "enunciado": "Sin mirar, escribí en orden las cuatro preguntas que contesta el README.",
+      "respuesta_modelo": "Qué problema había, qué cambió, qué falló y qué harías después.",
+      "explicacion": "Empezar por el problema le permite a quien no programa saber por qué seguir leyendo."
+    },
+    {
+      "id": "ochenta",
+      "tipo": "abierta",
+      "enunciado": "Un README ficticio dice: «Redujimos la espera un 80 %». ¿Qué tres cosas le preguntás a quien lo escribió?",
+      "respuesta_modelo": "Cuánto se esperaba antes, cuánto después y sobre cuántos casos de qué período.",
+      "explicacion": "Si nadie midió el después, la frase se saca."
+    },
+    {
+      "id": "no-abre",
+      "tipo": "opcion",
+      "enunciado": "Empieza la demo y el programa no abre. ¿Qué hacés con los cinco minutos?",
+      "opciones": [
+        "Buscar el error hasta que abra",
+        "Decirlo y seguir con la salida guardada",
+        "Pasar directo a lo que harías después"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo decís, abrís la salida guardada y seguís con el mismo recorrido. Buscar el error delante de todos se lleva el tiempo del caso difícil y de lo que falló."
+    }
+  ]
+}

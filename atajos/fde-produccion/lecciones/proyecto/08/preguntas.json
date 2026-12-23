@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "permiso",
+      "tipo": "abierta",
+      "enunciado": "¿Qué cinco cosas tiene que decir el permiso?",
+      "respuesta_modelo": "Quién lo da, qué datos vas a ver, para qué, hasta cuándo y cómo se cancela.",
+      "explicacion": "Con esas cinco, cualquiera de las dos partes puede saber después qué se acordó."
+    },
+    {
+      "id": "historias",
+      "tipo": "abierta",
+      "enunciado": "Un consultorio odontológico ficticio quiere empezar por las historias de sus pacientes. ¿Qué le proponés?",
+      "respuesta_modelo": "Otro problema para empezar. Por ejemplo, cuántas llamadas quedan sin atender por día, contadas sin nombres.",
+      "explicacion": "Las historias son datos de salud: antes hay que hablar con alguien que conozca las normas."
+    },
+    {
+      "id": "prendida",
+      "tipo": "opcion",
+      "enunciado": "La demo gustó, nadie del negocio quiere hacerse cargo y te piden dejarla prendida «por unos días». ¿Qué hacés?",
+      "opciones": [
+        "La dejo prendida con una fecha de corte",
+        "La dejo prendida y la miro yo desde casa",
+        "La apago y anoto qué falta para retomarla"
+      ],
+      "correcta": 2,
+      "explicacion": "No la dejo prendida. Si algo falla, nadie sabría apagarla ni a quién avisar. Se termina como demo y les dejo por escrito qué haría falta para retomarla."
+    }
+  ]
+}

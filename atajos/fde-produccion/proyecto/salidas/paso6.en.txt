@@ -1,0 +1,9 @@
+NORMAL WEEK
+  ok              15
+  no answer        1
+  cost: 25.45 pesos; 1.59 per complaint; 0.42 per order
+  one log line:
+  {"momento": "2026-10-06 14:30", "mensaje": "M-17", "pedido": "P-320", "version": "v1", "resultado": "ok", "tokens_entrada": 335, "tokens_salida": 27}
+MODEL DOWN
+  no answer       16
+  What the office sees: P-303, delivered, 2026-10-05 10:05

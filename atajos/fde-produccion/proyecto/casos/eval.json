@@ -1,0 +1,18 @@
+[
+  {"mensaje": "M-02", "grupo": "entregado", "esperado": "entregado", "debe_incluir": ["10:05"]},
+  {"mensaje": "M-03", "grupo": "ausente", "esperado": "ausente", "debe_incluir": ["09:50"]},
+  {"mensaje": "M-08", "grupo": "entregado", "esperado": "entregado", "debe_incluir": ["11:30"]},
+  {"mensaje": "M-09", "grupo": "sin aviso", "esperado": "sin aviso", "debe_incluir": ["antes de las"]},
+  {"mensaje": "M-16", "grupo": "entregado", "esperado": "entregado", "debe_incluir": ["12:20"]},
+  {"mensaje": "M-17", "grupo": "ausente", "esperado": "ausente", "debe_incluir": ["10:40"]},
+  {"mensaje": "M-18", "grupo": "por confirmar", "esperado": "por confirmar", "debe_incluir": ["11:20"]},
+  {"mensaje": "M-20", "grupo": "entregado", "esperado": "entregado", "debe_incluir": ["09:35"]},
+  {"mensaje": "M-21", "grupo": "por confirmar", "esperado": "por confirmar", "debe_incluir": []},
+  {"mensaje": "M-24", "grupo": "sin aviso", "esperado": "sin aviso", "debe_incluir": ["antes de las"]},
+  {"mensaje": "M-29", "grupo": "ausente", "esperado": "ausente", "debe_incluir": ["13:15"]},
+  {"mensaje": "M-31", "grupo": "entregado", "esperado": "entregado", "debe_incluir": ["15:30"]},
+  {"mensaje": "M-32", "grupo": "sin aviso", "esperado": "sin aviso", "debe_incluir": ["antes de las"]},
+  {"mensaje": "M-34", "grupo": "entregado", "esperado": "entregado", "debe_incluir": ["10:55"]},
+  {"mensaje": "M-37", "grupo": "ausente", "esperado": "ausente", "debe_incluir": ["14:05"]},
+  {"mensaje": "M-40", "grupo": "sin aviso", "esperado": "sin aviso", "debe_incluir": ["antes de las"]}
+]

@@ -1,5 +1,5 @@
 ---
-original: 7d6d789ce04e
+original: 89caa7b91c57
 ---
 # FDE: from request to production
 
@@ -22,5 +22,21 @@ Set aside 20 to 45 minutes per step and an hour for the end. That’s an estimat
 7. [What harm it could do and who stops it](./unidades/01-entrega/07-seguridad/texto.en.md) · [Question](./unidades/01-entrega/07-seguridad/capsula.en.json)
 8. [Giving notice and leaving a runbook](./unidades/01-entrega/08-avisos/texto.en.md) · [Question](./unidades/01-entrega/08-avisos/capsula.en.json)
 9. [Final exercise · The empty courts](./unidades/01-entrega/09-encargo/texto.en.md) · [Question](./unidades/01-entrega/09-encargo/capsula.en.json)
+
+## Project: from complaint to reply
+
+**Draft** · Here you do write code. In nine lessons and several sessions you build an assistant for the fictional delivery business: it joins its data, suggests replies and waits for a person to approve them. You need Python 3.11 or later and to know how to write a function. There’s nothing to install and no accounts to create.
+
+Start with the [project guide](./proyecto/LEEME.en.md). Set aside between 1 and 3 hours per lesson, and 4 to 6 for the last one. That’s an estimate: we haven’t measured it yet.
+
+1. Look at the data and write down the number: [Reading](./lecciones/proyecto/01/lectura.en.md) · [Practice](./lecciones/proyecto/01/practica.en.md) · [Solution](./lecciones/proyecto/01/solucion.en.md) · [Questions](./lecciones/proyecto/01/preguntas.en.json)
+2. Every order with its backing: [Reading](./lecciones/proyecto/02/lectura.en.md) · [Practice](./lecciones/proyecto/02/practica.en.md) · [Solution](./lecciones/proyecto/02/solucion.en.md) · [Questions](./lecciones/proyecto/02/preguntas.en.json)
+3. Run it twice without duplicates: [Reading](./lecciones/proyecto/03/lectura.en.md) · [Practice](./lecciones/proyecto/03/practica.en.md) · [Solution](./lecciones/proyecto/03/solucion.en.md) · [Questions](./lecciones/proyecto/03/preguntas.en.json)
+4. A draft waits for a sign-off: [Reading](./lecciones/proyecto/04/lectura.en.md) · [Practice](./lecciones/proyecto/04/practica.en.md) · [Solution](./lecciones/proyecto/04/solucion.en.md) · [Questions](./lecciones/proyecto/04/preguntas.en.json)
+5. Compare two versions and stop one: [Reading](./lecciones/proyecto/05/lectura.en.md) · [Practice](./lecciones/proyecto/05/practica.en.md) · [Solution](./lecciones/proyecto/05/solucion.en.md) · [Questions](./lecciones/proyecto/05/preguntas.en.json)
+6. Keep it working when you’re not there: [Reading](./lecciones/proyecto/06/lectura.en.md) · [Practice](./lecciones/proyecto/06/practica.en.md) · [Solution](./lecciones/proyecto/06/solucion.en.md) · [Questions](./lecciones/proyecto/06/preguntas.en.json)
+7. One page and five minutes: [Reading](./lecciones/proyecto/07/lectura.en.md) · [Practice](./lecciones/proyecto/07/practica.en.md) · [Solution](./lecciones/proyecto/07/solucion.en.md) · [Questions](./lecciones/proyecto/07/preguntas.en.json)
+8. A real business: [Reading](./lecciones/proyecto/08/lectura.en.md) · [Practice](./lecciones/proyecto/08/practica.en.md) · [Solution](./lecciones/proyecto/08/solucion.en.md) · [Questions](./lecciones/proyecto/08/preguntas.en.json)
+9. Second case, no guide: [Reading](./lecciones/proyecto/09/lectura.en.md) · [Practice](./lecciones/proyecto/09/practica.en.md) · [Solution](./lecciones/proyecto/09/solucion.en.md) · [Questions](./lecciones/proyecto/09/preguntas.en.json)
 
 [Sources and links](recursos.json) · [Reading notes](recursos.en.json)

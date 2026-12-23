@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "quien-empeoro",
+      "tipo": "abierta",
+      "enunciado": "v2 mejoró en todos los grupos o quedó igual. ¿Dónde se veía que había empeorado para alguien?",
+      "respuesta_modelo": "En la lista de casos que cambiaron: M-40 pasó de acierto a grave.",
+      "explicacion": "En su grupo, otros dos casos mejoraron y lo taparon."
+    },
+    {
+      "id": "sin-contestar",
+      "tipo": "opcion",
+      "enunciado": "Una versión recibe 10 casos, no contesta 2 y acierta los otros 8. ¿Informás 8 de 8 u 8 de 10?",
+      "opciones": [
+        "8 de 8",
+        "8 de 10",
+        "10 de 10"
+      ],
+      "correcta": 1,
+      "explicacion": "8 de 10. A esas dos personas tampoco les sirvió. Con 8 de 8, una versión que contesta solo lo fácil parecería perfecta."
+    },
+    {
+      "id": "casos-usados",
+      "tipo": "abierta",
+      "enunciado": "Un equipo ficticio corrige sus instrucciones mirando 20 casos hasta que acierta los 20. ¿Qué le falta para decidir?",
+      "respuesta_modelo": "Probar con casos que no haya mirado al corregir.",
+      "explicacion": "Los 20 muestran que esos errores se arreglaron. No dicen cómo le va con uno nuevo."
+    }
+  ]
+}

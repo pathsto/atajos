@@ -1,0 +1,15 @@
+CORRIDA 1: 55 avisos nuevos, 4 repetidos
+  pedidos           60
+  eventos           55
+  visitas_a_pagar    7
+  situacion         60
+CORRIDA 2: 0 avisos nuevos, 59 repetidos
+  pedidos           60
+  eventos           55
+  visitas_a_pagar    7
+  situacion         60
+  ¿Quedó todo igual? sí
+RECLAMOS: 16
+  confirmado        10
+  inferido           1
+  sin resolver       5

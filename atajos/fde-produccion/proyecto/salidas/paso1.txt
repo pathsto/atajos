@@ -1,0 +1,12 @@
+PLANILLA
+  63 filas, 60 pedidos distintos, 3 filas repetidas
+  sin bidones: 2   sin zona: 1
+  05/10/2026 -> 2026-10-05
+AVISOS DE LA APP
+  59 avisos, 55 eventos distintos, 4 repetidos
+  sin número de pedido: 2
+  10/05/2026 -> 2026-10-05
+MENSAJES           cantidad  mediana (min)  sin respuesta
+  reclamo                16             85              1
+  pedido                 14             25              0
+  consulta               10             28              0

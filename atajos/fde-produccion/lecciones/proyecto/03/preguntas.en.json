@@ -1,0 +1,24 @@
+{
+  "original": "9ee732786d2e",
+  "preguntas": {
+    "dos-transacciones": {
+      "enunciado": "You saved the event in one transaction and the visit to pay in another. The power goes out in between. What happens when you run the import again?",
+      "respuesta_modelo": "The program sees that the event is already there and skips it. The visit never gets paid and no error shows it.",
+      "explicacion": "Both writes go in the same transaction."
+    },
+    "gimnasio": {
+      "enunciado": "A fictional gym imports its members’ check-ins. One table says when each person last came in. Another adds one point per check-in. Which one can you delete and rebuild without worrying about duplicates?",
+      "opciones": [
+        "The last check-in one",
+        "The points one",
+        "Both, equally"
+      ],
+      "explicacion": "The last check-in one: it’s calculated in full from the check-ins and a copy doesn’t change the result. The points one accumulates, so each check-in has to count only once. If you store every check-in without duplicates, you can recalculate the points too."
+    },
+    "correo": {
+      "enunciado": "Someone sends an email inside `with con:`. The next line fails. What gets undone and what doesn’t?",
+      "respuesta_modelo": "Whatever was written to the database gets undone. The email already went out.",
+      "explicacion": "The database didn’t record that the email went out, so the next run may send it again."
+    }
+  }
+}
