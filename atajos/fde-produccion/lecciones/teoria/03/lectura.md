@@ -79,7 +79,7 @@ GOV.UK sigue una idea parecida para los servicios públicos. En la etapa que lla
 
 Mucho de lo anterior descansa en que Miriam mire. ¿Cuánto se puede confiar en eso?
 
-Menos de lo que parece. Una revisión de 74 estudios publicada en 2012 en una revista de informática médica describe el **sesgo de automatización**: la gente tiende a aceptar lo que propone un sistema aunque tenga a la vista razones para dudar, y empeora con apuro y mucho trabajo. De ese estudio leímos solo el resumen. Ben Green revisó 41 políticas públicas que exigían supervisión humana sobre algoritmos y concluyó que las personas no logran hacer ese control como se espera. Agrega algo incómodo: poner a alguien a aprobar puede dar una seguridad falsa y servir para echarle la culpa.
+Menos de lo que parece. Una revisión de 74 estudios publicada en 2012 en una revista de informática médica describe el **sesgo de automatización**: la gente tiende a aceptar lo que propone un sistema aunque tenga a la vista razones para dudar, y empeora con apuro y mucho trabajo. Ben Green revisó 41 políticas públicas que exigían supervisión humana sobre algoritmos y concluyó que las personas no logran hacer ese control como se espera. Agrega algo incómodo: poner a alguien a aprobar puede dar una seguridad falsa y servir para echarle la culpa. De los dos trabajos leímos solo el resumen.
 
 No significa que haya que sacar a Miriam. Significa que su revisión se diseña:
 

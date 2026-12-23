@@ -1,5 +1,5 @@
 ---
-original: edf7a76ecf89
+original: 9df01100cb51
 ---
 # Working when you’re not there
 
@@ -82,7 +82,7 @@ GOV.UK follows a similar idea for public services. In the phase it calls beta, i
 
 Much of the above rests on Miriam looking. How far can you rely on that?
 
-Less than it seems. A review of 74 studies published in 2012 in a medical informatics journal describes **automation bias**: people tend to accept what a system proposes even with reasons for doubt in plain sight, and it gets worse with haste and a heavy workload. We read only the abstract of that study. Ben Green reviewed 41 public policies that required human oversight of algorithms, and concluded that people don’t manage to perform that check as expected. He adds something uncomfortable: putting someone there to approve can give a false sense of security and help shift the blame.
+Less than it seems. A review of 74 studies published in 2012 in a medical informatics journal describes **automation bias**: people tend to accept what a system proposes even with reasons for doubt in plain sight, and it gets worse with haste and a heavy workload. Ben Green reviewed 41 public policies that required human oversight of algorithms, and concluded that people don’t manage to perform that check as expected. He adds something uncomfortable: putting someone there to approve can give a false sense of security and help shift the blame. We read only the abstract of both papers.
 
 This doesn’t mean Miriam should be taken out. It means her review gets designed:
 
