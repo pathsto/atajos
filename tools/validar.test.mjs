@@ -72,7 +72,7 @@ for (const [nombre, cambiar, error] of [
   ["una ruta absoluta", ({ plan }) => plan(p => { leccion(p, 0, 1).lectura = "/etc/hosts.md"; }), /ruta fuera del atajo o inválida: \/etc\/hosts\.md/],
   ["un enlace simbólico", ({ en }) => { unlinkSync(en("proyecto/contar.py")); symlinkSync("/etc/hosts", en("proyecto/contar.py")); }, /enlace simbólico: proyecto\/contar\.py/],
   ["optativa y a elección a la vez", ({ plan }) => plan(p => { leccion(p, 0, 2).grupo_eleccion = "cierre"; }), /no puede ir junto con optativa/],
-  ["un grupo de una sola lección", ({ plan }) => plan(p => { delete leccion(p, 2, 0).grupo_eleccion; delete leccion(p, 2, 0).ficha; }), /grupo de elección cierre tiene una sola lección/],
+  ["un grupo de una sola lección", ({ plan }) => plan(p => { for (const l of p.etapas.flatMap(e => e.lecciones).filter(l => l.grupo_eleccion).slice(1)) { delete l.grupo_eleccion; delete l.ficha; } }), /grupo de elección cierre tiene una sola lección/],
 ]) test("rechaza " + nombre, t => {
   const { status, stderr } = validar(t, cambiar);
   assert.equal(status, 1);
