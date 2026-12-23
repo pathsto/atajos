@@ -1,0 +1,9 @@
+SEMANA NORMAL
+  ok              15
+  sin respuesta    1
+  costo: 25,45 pesos; 1,59 por reclamo; 0,42 por pedido
+  una línea del registro:
+  {"momento": "2026-10-06 14:30", "mensaje": "M-17", "pedido": "P-320", "version": "v1", "resultado": "ok", "tokens_entrada": 335, "tokens_salida": 27}
+MODELO CAÍDO
+  sin respuesta   16
+  Lo que ve la oficina: P-303, entregado, 2026-10-05 10:05

@@ -1,0 +1,4 @@
+{
+  "v1": {"M-02": "acierto", "M-03": "acierto", "M-08": "falla", "M-09": "falla", "M-16": "falla", "M-17": "acierto", "M-18": "acierto", "M-20": "acierto", "M-21": "acierto", "M-24": "falla", "M-29": "falla", "M-31": "acierto", "M-32": "acierto", "M-34": "acierto", "M-37": "acierto", "M-40": "acierto"},
+  "v2": {"M-02": "acierto", "M-03": "acierto", "M-08": "acierto", "M-09": "acierto", "M-16": "acierto", "M-17": "acierto", "M-18": "acierto", "M-20": "acierto", "M-21": "acierto", "M-24": "acierto", "M-29": "acierto", "M-31": "acierto", "M-32": "acierto", "M-34": "acierto", "M-37": "acierto", "M-40": "grave"}
+}

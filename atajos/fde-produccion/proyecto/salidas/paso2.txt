@@ -1,0 +1,15 @@
+PEDIDOS SEGÚN SU RESPALDO
+  confirmado    ausente          6
+  confirmado    entregado       46
+  inferido      entregado        1
+  sin resolver  por confirmar    2
+  sin resolver  sin aviso        5
+LOS QUE HAY QUE MIRAR
+  P-311  sin resolver  sin aviso      -      -
+  P-323  inferido      entregado      E-515  2026-10-06 11:20
+  P-327  sin resolver  sin aviso      -      -
+  P-333  sin resolver  por confirmar  -      -
+  P-334  sin resolver  por confirmar  -      -
+  P-336  sin resolver  sin aviso      -      -
+  P-339  sin resolver  sin aviso      -      -
+  P-355  sin resolver  sin aviso      -      -

@@ -1,0 +1,1296 @@
+{
+  "formato": 1,
+  "id": "fde-produccion",
+  "repo": "pathsto/atajos",
+  "titulo": "FDE: del pedido a producción",
+  "descripcion": "Un cliente pide «una IA». ¿Qué hacés desde ese día hasta que algo útil queda andando?",
+  "version": "0.1.0",
+  "idiomas": [
+    "es",
+    "en"
+  ],
+  "licencia": "CC-BY-SA-4.0",
+  "nota_tiempo": "Puede llevar más si programás hace poco.",
+  "etapas": [
+    {
+      "id": "entender",
+      "titulo": "Entender el pedido",
+      "lecciones": [
+        {
+          "numero": 1,
+          "titulo": "Qué es un Forward Deployed Engineer",
+          "minutos": 29,
+          "lectura": "lecciones/entender/01/lectura.md",
+          "preguntas": [
+            {
+              "id": "partes",
+              "tipo": "opcion",
+              "enunciado": "Una persona visita clientes, detecta qué les falta y le entrega un informe al equipo que programa. ¿Qué parte de la definición de FDE le falta?",
+              "opciones": [
+                "Trabajar en las condiciones del cliente",
+                "Escribir el software que el cliente usa",
+                "Que lo aprendido vuelva a la empresa"
+              ],
+              "correcta": 1,
+              "explicacion": "Está con el cliente y lo que aprende vuelve, pero el software lo escribe otro equipo. Puede ser un trabajo muy valioso, con otro nombre."
+            },
+            {
+              "id": "avisos",
+              "tipo": "opcion",
+              "enunciado": "Los avisos que piden FDE crecieron más de 1000 % en un año, según Lightcast. ¿Qué se puede afirmar con ese dato?",
+              "opciones": [
+                "Se publicaron muchos más avisos con ese nombre",
+                "Hay diez veces más gente trabajando como FDE que un año antes",
+                "El puesto es nuevo y hace dos años no existía"
+              ],
+              "correcta": 0,
+              "explicacion": "El dato cuenta avisos publicados. No dice cuántos se cubrieron ni cuántos puestos ya existían con otro nombre."
+            },
+            {
+              "id": "consultor",
+              "tipo": "abierta",
+              "enunciado": "Un consultor y un FDE escriben el mismo programa para el mismo cliente. ¿Dónde mirarías la diferencia?",
+              "respuesta_modelo": "En lo que pasa con el segundo cliente parecido. Al FDE le conviene que cueste menos, porque su empresa vende un producto. Para una consultora puede ser otro contrato.",
+              "explicacion": "También sirve preguntar quién paga las horas y si algo del producto cambió por ese trabajo. El código por sí solo no lo muestra."
+            },
+            {
+              "id": "posiciones",
+              "tipo": "abierta",
+              "enunciado": "Mabrey defiende que un FDE se pase del alcance y Cagan advierte sobre las soluciones a medida. ¿En qué situación le darías más peso a cada uno?",
+              "respuesta_modelo": "A Mabrey, cuando el producto recién empieza y nadie sabe qué tienen en común los clientes. A Cagan, cuando ya hay un producto que sirve a muchos y cada excepción se mantiene durante años.",
+              "explicacion": "Es una manera de ordenarlos, propuesta por esta lectura. Otra respuesta vale si dice qué dato de la empresa haría cambiar de posición."
+            },
+            {
+              "id": "aviso-real",
+              "tipo": "abierta",
+              "enunciado": "Caso ficticio. Un aviso pide «FDE para configurar nuestra plataforma en 12 clientes, con objetivo mensual de renovaciones». ¿Qué te dice y qué preguntarías?",
+              "respuesta_modelo": "Que son muchas cuentas a la vez, que el trabajo es configurar y que se mide con un objetivo comercial. Preguntaría si se escribe código, qué puede cambiar del producto y a quién reporta.",
+              "explicacion": "No es un mal puesto por eso. Se parece más a poner a andar una plataforma en varias cuentas que a construir con un cliente."
+            },
+            {
+              "id": "promesa",
+              "tipo": "abierta",
+              "enunciado": "Caso ficticio. Un gerente dice: «Nuestros FDE hacen producto, porque comparten aprendizajes todos los viernes». ¿Qué le pedirías para creerle?",
+              "respuesta_modelo": "Un ejemplo de algo que cambió en el producto por un cliente, y si el siguiente cliente parecido costó menos trabajo.",
+              "explicacion": "Reunirse a compartir puede ayudar, pero no muestra que el producto haya cambiado."
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Una mañana en la oficina",
+          "minutos": 40,
+          "lectura": "lecciones/entender/02/lectura.md",
+          "practica": "lecciones/entender/02/practica.md",
+          "solucion": "lecciones/entender/02/solucion.md",
+          "preguntas": [
+            {
+              "id": "problema",
+              "tipo": "opcion",
+              "enunciado": "Una panadería ficticia pide «una app para encargues». ¿Qué frase describe mejor el problema para empezar?",
+              "opciones": [
+                "De 30 encargues de la semana, 6 se prepararon con la fecha equivocada",
+                "Falta una app con calendario que recuerde la fecha de cada encargue",
+                "Los encargues son un desorden y los clientes se quejan todo el tiempo",
+                "La competencia ya toma encargues por una app y nosotros seguimos anotando en papel"
+              ],
+              "correcta": 0,
+              "explicacion": "La primera frase dice qué sale mal, cuánto y en qué período, sin elegir la solución. La del calendario ya la eligió. La del desorden no se puede volver a medir y la de la competencia no dice qué falla acá."
+            },
+            {
+              "id": "problema-nuevo",
+              "tipo": "abierta",
+              "enunciado": "En una veterinaria ficticia piden «un bot que recuerde los turnos». Ayer faltaron 4 de 20 personas y 3 dijeron que habían llamado para cancelar y nadie atendió. ¿Cómo escribirías el problema y qué te falta saber?",
+              "respuesta_modelo": "Ayer se perdieron 4 de 20 turnos, un 20 %, y en 3 la persona dice que no pudo cancelar. Falta observar más días y revisar las llamadas perdidas.",
+              "explicacion": "Un recordatorio ayuda a quien se olvida. Tres de los cuatro relatos apuntan al teléfono. Son relatos de un solo día, así que se comprueban antes de elegir."
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Del pedido al problema",
+          "minutos": 30,
+          "lectura": "lecciones/entender/03/lectura.md",
+          "preguntas": [
+            {
+              "id": "cuando",
+              "tipo": "opcion",
+              "enunciado": "Un cliente pide un tablero nuevo. ¿Cuál de estas preguntas lleva más directo a un hecho?",
+              "opciones": [
+                "¿Qué gráficos te gustaría ver en el tablero?",
+                "¿Cuánto mejoraría tu trabajo con un tablero?",
+                "¿Cuándo fue la última vez que te hizo falta?"
+              ],
+              "correcta": 2,
+              "explicacion": "La última vez es algo que pasó y se puede reconstruir. Las otras dos piden imaginar."
+            },
+            {
+              "id": "rutas",
+              "tipo": "opcion",
+              "enunciado": "Con los supuestos de la lectura, reducir a la mitad las visitas por repuesto ahorra 40,5 horas y mejorar 10 % las rutas ahorra 24. ¿Qué demuestra la cuenta?",
+              "opciones": [
+                "Que las rutas funcionan bien y no hay que tocarlas",
+                "Cuál de las dos rinde más si esos supuestos valen",
+                "Que faltan repuestos en el depósito"
+              ],
+              "correcta": 1,
+              "explicacion": "La cuenta compara dos opciones bajo supuestos. Si las rutas pudieran mejorar 17 % o más, el orden cambiaría."
+            },
+            {
+              "id": "umbral",
+              "tipo": "abierta",
+              "enunciado": "¿Qué diferencia hay entre pronosticar «vamos a evitar 15 visitas» y acordar «con menos de 15 visitas evitadas, cortamos»?",
+              "respuesta_modelo": "El pronóstico dice qué va a pasar y puede fallar. El umbral dice desde qué resultado conviene seguir, y se calcula con costos que ya se conocen.",
+              "explicacion": "Por eso el umbral se puede acordar antes de empezar, sin saber cómo va a salir."
+            },
+            {
+              "id": "trampa",
+              "tipo": "abierta",
+              "enunciado": "Caso ficticio. Un centro de atención quiere bajar la duración promedio de las llamadas. Nombrá una forma de cumplir sin atender mejor y una medida que la descubra.",
+              "respuesta_modelo": "Cortar o derivar las llamadas largas. La descubre contar cuántas personas vuelven a llamar por lo mismo en pocos días.",
+              "explicacion": "Hay otras respuestas buenas. La medida de resguardo tiene que empeorar justo cuando se hace la trampa que nombraste."
+            },
+            {
+              "id": "supuesto",
+              "tipo": "abierta",
+              "enunciado": "Caso ficticio. Un gimnasio quiere un sistema que prediga qué socios van a dejar de ir, para llamarlos. ¿Qué supuesto probarías primero sin programar?",
+              "respuesta_modelo": "Que llamar sirve. Se arma a mano una lista de socios que dejaron de venir, se llama a una parte elegida al azar y se compara cuántos vuelven en cada grupo.",
+              "explicacion": "Si la llamada no cambia nada, predecir bien tampoco. También vale probar si los registros de asistencia existen y están completos, explicando qué se frena si no."
+            },
+            {
+              "id": "mapa",
+              "tipo": "abierta",
+              "enunciado": "Caso ficticio. El director aprueba tu herramienta y la recepcionista, que la va a usar todos los días, no dice nada en la reunión. ¿Qué riesgo ves y qué harías?",
+              "respuesta_modelo": "Que quede aprobada y sin usar. Hablaría con ella a solas, miraría cómo trabaja y le preguntaría qué le complicaría, antes de seguir construyendo.",
+              "explicacion": "Aprobar y usar son influencias distintas. El silencio no dice que esté en contra: dice que todavía no sabés."
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Mirar los datos y escribir el número",
+          "minutos": 75,
+          "lectura": "lecciones/entender/04/lectura.md",
+          "practica": "lecciones/entender/04/practica.md",
+          "solucion": "lecciones/entender/04/solucion.md",
+          "preguntas": [
+            {
+              "id": "dos-datos",
+              "tipo": "abierta",
+              "enunciado": "¿Qué dos datos devuelve `espera` y qué se pierde si informás solo el primero?",
+              "respuesta_modelo": "La mediana de los mensajes con respuesta y cuántos quedaron sin contestar.",
+              "explicacion": "Con la mediana sola desaparece el reclamo que nadie contestó, que es el peor de la semana."
+            },
+            {
+              "id": "turnos",
+              "tipo": "opcion",
+              "enunciado": "Una veterinaria ficticia te pasa turnos con fechas como 04/11/2026. Tu programa las lee todas sin errores. ¿Ya sabés que las leyó bien?",
+              "opciones": [
+                "Sí, porque una fecha mal leída daría error",
+                "No, porque puede estar cambiando día por mes",
+                "Sí, si todas las fechas que leyó caen en el año correcto",
+                "No, porque falta la hora de cada turno"
+              ],
+              "correcta": 1,
+              "explicacion": "Sabés que son fechas posibles: puede ser el 4 de noviembre o el 11 de abril. Preguntale a quien las carga y comprobalo con un turno del que ya sepas el día."
+            },
+            {
+              "id": "ahorro",
+              "tipo": "abierta",
+              "enunciado": "La dueña lee «mediana de 85 minutos» y dice: «Entonces el bot nos ahorra 85 minutos por reclamo». ¿Qué le contestás?",
+              "respuesta_modelo": "Que 85 minutos es lo que esperó el cliente, no lo que trabajó la oficina.",
+              "explicacion": "En esa espera hay ratos en los que nadie está trabajando. Tampoco sabemos qué parte se puede evitar."
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Acordar el scope",
+          "minutos": 50,
+          "lectura": "lecciones/entender/05/lectura.md",
+          "practica": "lecciones/entender/05/practica.md",
+          "solucion": "lecciones/entender/05/solucion.md",
+          "preguntas": [
+            {
+              "id": "scope",
+              "tipo": "abierta",
+              "enunciado": "La primera versión contesta reclamos y tiene cinco días de trabajo. El cliente pide sumar cobros. ¿Qué tres cosas revisás antes de responder?",
+              "respuesta_modelo": "Si mueve la medida acordada, si tenemos los datos y el permiso, y si llega a la fecha con tiempo para probarlo.",
+              "explicacion": "Cobrar no acorta la espera de un reclamo y necesita otros permisos. Se anota para después o se le pregunta al cliente si cambió la prioridad."
+            },
+            {
+              "id": "scope-nuevo",
+              "tipo": "opcion",
+              "enunciado": "Quedan 6 horas. La regla pide probar con dos usuarios antes de salir, y eso lleva 4. ¿Qué agregado de los que no son obligatorios entra?",
+              "opciones": [
+                "Un tablero de 6 horas que pidió la dirección",
+                "Un envío automático de 5 horas ya aprobado",
+                "Una pantalla de 3 horas que usaría la oficina",
+                "Un registro de 2 horas para medir la espera"
+              ],
+              "correcta": 3,
+              "explicacion": "La prueba ocupa 4 de las 6 horas y quedan 2. Solo entra el registro, que además permite saber si la espera bajó. Los otros obligan a recortar la prueba."
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "titulo": "Las canchas vacías",
+          "minutos": 60,
+          "optativa": true,
+          "ficha": {
+            "para_que": "Practicar esta etapa con otro cliente y sin pasos: del pedido a una hoja para discutir.",
+            "requisitos": "Papel, calculadora y haber hecho «Acordar el scope»."
+          },
+          "lectura": "lecciones/entender/06/lectura.md",
+          "practica": "lecciones/entender/06/practica.md",
+          "solucion": "lecciones/entender/06/solucion.md",
+          "preguntas": [
+            {
+              "id": "encargo",
+              "tipo": "abierta",
+              "enunciado": "Terminaste la hoja para la comisión del club. ¿Qué tiene que tener para que puedan discutirla? Nombrá al menos cuatro partes.",
+              "respuesta_modelo": "El problema con un número, la cuenta que muestra la parte más grande, una primera versión con lo que queda afuera, una forma de saber si funcionó y qué la frenaría, los riesgos para las personas y la primera pregunta para el cliente.",
+              "explicacion": "Si tu lista empieza por la herramienta, volvé un paso atrás. La hoja sirve cuando otra persona puede discutir lo que supusiste y comprobar tu propuesta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "construir",
+      "titulo": "Construirlo",
+      "lecciones": [
+        {
+          "numero": 1,
+          "titulo": "Construir sobre sistemas que no son tuyos",
+          "minutos": 28,
+          "lectura": "lecciones/construir/01/lectura.md",
+          "preguntas": [
+            {
+              "id": "timeout",
+              "tipo": "opcion",
+              "enunciado": "Mandaste una nota a la agenda y venció el timeout. ¿Qué sabés?",
+              "opciones": [
+                "Que la nota no se guardó",
+                "Que la nota se guardó dos veces",
+                "Que no llegó la respuesta a tiempo"
+              ],
+              "correcta": 2,
+              "explicacion": "La nota puede haberse guardado o no. Por eso el reintento tiene que poder repetirse sin crear otra."
+            },
+            {
+              "id": "muestra",
+              "tipo": "opcion",
+              "enunciado": "Revisás 50 equipos elegidos entre los que el programa unió. ¿Qué error no vas a encontrar así?",
+              "opciones": [
+                "Equipos que debía unir y dejó separados",
+                "Equipos distintos que unió como si fueran uno",
+                "Equipos unidos con la dirección equivocada"
+              ],
+              "correcta": 0,
+              "explicacion": "Los que faltó unir no están en esa lista. Hay que tomar otra muestra, de los que quedaron solos."
+            },
+            {
+              "id": "clave",
+              "tipo": "abierta",
+              "enunciado": "¿Por qué puede salir mal usar el contenido del pedido como clave para detectar repetidos?",
+              "respuesta_modelo": "Porque dos pedidos iguales pueden ser intencionales, como dos burletes para dos heladeras el mismo día. El segundo se descartaría.",
+              "explicacion": "Una clave puesta por quien hace el pedido distingue «lo mando otra vez» de «quiero otro igual»."
+            },
+            {
+              "id": "dato-o-uso",
+              "tipo": "abierta",
+              "enunciado": "Caso ficticio. Un asistente de una biblioteca contesta mal el horario de los feriados. En lo que recibió figura solo el horario de lunes a viernes. ¿Qué arreglarías?",
+              "respuesta_modelo": "Le haría llegar el horario de los feriados, y le pediría que diga que no lo sabe cuando el dato falte. Cambiar solo el tono de las instrucciones no agrega el dato.",
+              "explicacion": "Con lo que tenía adelante, una persona tampoco podía contestar. Falta información."
+            },
+            {
+              "id": "tres-filas",
+              "tipo": "abierta",
+              "enunciado": "Caso ficticio. Un modelo clasifica bien 70 de 100 reclamos. ¿Qué dos comparaciones pedirías antes de decir si es bueno?",
+              "respuesta_modelo": "Cuántos acierta una regla simple, como elegir siempre la categoría más común, y cuántos acierta una persona que sabe, con la misma información.",
+              "explicacion": "Si la regla simple acierta 68, el modelo aporta poco. Si la persona acierta 72, es una pista de que para mejorar quizás haga falta otra información."
+            },
+            {
+              "id": "cero",
+              "tipo": "abierta",
+              "enunciado": "Una versión tuvo cero errores graves en 50 casos. Tu jefa quiere escribir «no comete errores graves». ¿Qué escribirías?",
+              "respuesta_modelo": "«No vimos errores graves en 50 casos. Con esa cantidad, una falla de 2 de cada 100 todavía es posible, así que mantenemos el control y la revisión».",
+              "explicacion": "Con una falla real de 2 %, no ver ninguna en 50 pasa más de una de cada tres veces: 0,98 multiplicado 50 veces da 0,36."
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Cada pedido con su respaldo",
+          "minutos": 105,
+          "lectura": "lecciones/construir/02/lectura.md",
+          "practica": "lecciones/construir/02/practica.md",
+          "solucion": "lecciones/construir/02/solucion.md",
+          "preguntas": [
+            {
+              "id": "respaldos",
+              "tipo": "abierta",
+              "enunciado": "Nombrá los tres respaldos y decí con cuál le podés decir al cliente que su pedido figura entregado.",
+              "respuesta_modelo": "Confirmado, inferido y sin resolver. Solo con el confirmado.",
+              "explicacion": "Figura es lo que anotó el repartidor: si el cliente dice otra cosa, se averigua. Con el inferido preguntás si lo recibió. Con el que está sin resolver decís que lo estás averiguando."
+            },
+            {
+              "id": "bicicletas",
+              "tipo": "opcion",
+              "enunciado": "Un taller ficticio tiene dos bicicletas de la misma clienta. Una figura reparada, con su número. Llega otro aviso para esa clienta, de una reparación distinta, sin número. ¿Qué respaldo le ponés a la segunda bicicleta?",
+              "opciones": [
+                "Confirmado, porque el aviso es de esa clienta",
+                "Sin resolver, porque no trae número",
+                "Inferido, porque queda una sola posible"
+              ],
+              "correcta": 2,
+              "explicacion": "El aviso es de otra reparación y la primera ya tiene la suya confirmada, así que queda una sola posible. Sigue siendo una deducción: antes de avisarle a la clienta, alguien mira la bicicleta."
+            },
+            {
+              "id": "ausente",
+              "tipo": "abierta",
+              "enunciado": "Un pedido figura «ausente» a las 09:20. A las 15:00 entra una entrega sin número para el mismo cliente. ¿Por qué no lo sacás de los posibles?",
+              "respuesta_modelo": "Porque el repartidor pudo volver a la tarde.",
+              "explicacion": "«Ausente» cuenta lo que pasó a las 09:20 y no impide una entrega posterior."
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Correr dos veces sin duplicar",
+          "minutos": 105,
+          "lectura": "lecciones/construir/03/lectura.md",
+          "practica": "lecciones/construir/03/practica.md",
+          "solucion": "lecciones/construir/03/solucion.md",
+          "preguntas": [
+            {
+              "id": "dos-transacciones",
+              "tipo": "abierta",
+              "enunciado": "Guardaste el evento en una transacción y la visita a pagar en otra. Se corta la luz en el medio. ¿Qué pasa cuando volvés a correr la importación?",
+              "respuesta_modelo": "El programa ve que el evento ya está y lo saltea. La visita no se paga nunca y ningún error lo muestra.",
+              "explicacion": "Las dos escrituras van en la misma transacción."
+            },
+            {
+              "id": "gimnasio",
+              "tipo": "opcion",
+              "enunciado": "Un gimnasio ficticio importa los ingresos de sus socios. Una tabla dice cuándo entró cada uno por última vez. Otra suma un punto por ingreso. ¿Cuál podés borrar y rehacer sin preocuparte por los repetidos?",
+              "opciones": [
+                "La de la última entrada",
+                "La de los puntos",
+                "Las dos por igual"
+              ],
+              "correcta": 0,
+              "explicacion": "La de la última entrada: se calcula entera a partir de los ingresos y una copia no cambia el resultado. La de puntos acumula, así que cada ingreso tiene que contar una sola vez. Si se guardan todos los ingresos sin repetir, los puntos también se pueden recalcular."
+            },
+            {
+              "id": "correo",
+              "tipo": "abierta",
+              "enunciado": "Alguien manda un correo adentro de `with con:`. La línea siguiente falla. ¿Qué se deshace y qué no?",
+              "respuesta_modelo": "Se deshace lo que se escribió en la base. El correo ya salió.",
+              "explicacion": "La base no guardó que el correo salió, así que la próxima corrida puede mandarlo otra vez."
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Un borrador espera una firma",
+          "minutos": 75,
+          "lectura": "lecciones/construir/04/lectura.md",
+          "practica": "lecciones/construir/04/practica.md",
+          "solucion": "lecciones/construir/04/solucion.md",
+          "preguntas": [
+            {
+              "id": "coma",
+              "tipo": "opcion",
+              "enunciado": "Olga aprobó un texto y después alguien le corrige una coma. ¿Hace falta otra aprobación en este proyecto?",
+              "opciones": [
+                "No, porque el sentido es el mismo",
+                "No, si la corrige la misma Olga",
+                "Sí, porque el texto aprobado cambió"
+              ],
+              "correcta": 2,
+              "explicacion": "El programa solo sabe que el texto cambió: no distingue una coma de un «no». Pedir la firma de nuevo cuesta segundos."
+            },
+            {
+              "id": "freno",
+              "tipo": "abierta",
+              "enunciado": "¿Por qué el freno está en `enviar` y no en las instrucciones del modelo?",
+              "respuesta_modelo": "Porque un modelo puede no seguir una instrucción, y `enviar` no deja pasar un texto sin aprobación.",
+              "explicacion": "`enviar` es el único lugar por donde sale un mensaje. El control funciona diga lo que diga el modelo."
+            },
+            {
+              "id": "devoluciones",
+              "tipo": "abierta",
+              "enunciado": "En un hotel ficticio, una persona aprueba devoluciones y en la pantalla ve solo el mensaje para el huésped. Aprobó 60 en diez minutos. ¿Qué cambiarías?",
+              "respuesta_modelo": "Le mostraría al lado el monto, la reserva y el motivo, para que pueda comparar. También abriría algunas ya aprobadas para ver si la revisión encuentra errores.",
+              "explicacion": "La firma sola no muestra que alguien haya leído."
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Por qué falló la respuesta",
+          "minutos": 40,
+          "optativa": true,
+          "ficha": {
+            "para_que": "Practicar cómo encontrar la causa de una respuesta mala y qué probar primero.",
+            "requisitos": "Papel y haber leído «Construir sobre sistemas que no son tuyos» y «Un borrador espera una firma». No se programa."
+          },
+          "lectura": "lecciones/construir/05/lectura.md",
+          "practica": "lecciones/construir/05/practica.md",
+          "solucion": "lecciones/construir/05/solucion.md",
+          "preguntas": [
+            {
+              "id": "modelo",
+              "tipo": "opcion",
+              "enunciado": "Un asistente contesta bien sobre envíos, pero informa el stock de ayer porque recibe una copia nocturna. ¿Qué probás primero?",
+              "opciones": [
+                "Fine-tuning con las respuestas correctas de ayer",
+                "Una instrucción que le pida usar datos actuales",
+                "RAG sobre las copias nocturnas de todo el mes",
+                "Una consulta al stock en el momento de responder"
+              ],
+              "correcta": 3,
+              "explicacion": "El dato que recibe está viejo, así que hay que consultarlo en el momento. Pedirle datos actuales no se los da. Buscar en más copias viejas o entrenar con ellas mantiene el atraso."
+            },
+            {
+              "id": "modelo-nuevo",
+              "tipo": "abierta",
+              "enunciado": "Un gimnasio ficticio quiere un modelo que calcule la cuota con descuento y mande siempre el mismo recordatorio. ¿Qué usarías y por qué?",
+              "respuesta_modelo": "Código para la cuenta y una plantilla para el mensaje. Las reglas son fijas y el resultado se puede comprobar con pocos casos.",
+              "explicacion": "Un modelo agregaría costo y variación sin resolver nada nuevo. Podría hacer falta si hubiera que interpretar mensajes escritos libremente."
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "titulo": "Comparar dos versiones y frenar",
+          "minutos": 105,
+          "lectura": "lecciones/construir/06/lectura.md",
+          "practica": "lecciones/construir/06/practica.md",
+          "solucion": "lecciones/construir/06/solucion.md",
+          "preguntas": [
+            {
+              "id": "quien-empeoro",
+              "tipo": "abierta",
+              "enunciado": "v2 mejoró en todos los grupos o quedó igual. ¿Dónde se veía que había empeorado para alguien?",
+              "respuesta_modelo": "En la lista de casos que cambiaron: M-40 pasó de acierto a grave.",
+              "explicacion": "En su grupo, otros dos casos mejoraron y lo taparon."
+            },
+            {
+              "id": "sin-contestar",
+              "tipo": "opcion",
+              "enunciado": "Una versión recibe 10 casos, no contesta 2 y acierta los otros 8. ¿Informás 8 de 8 u 8 de 10?",
+              "opciones": [
+                "8 de 8",
+                "8 de 10",
+                "10 de 10"
+              ],
+              "correcta": 1,
+              "explicacion": "8 de 10. A esas dos personas tampoco les sirvió. Con 8 de 8, una versión que contesta solo lo fácil parecería perfecta."
+            },
+            {
+              "id": "casos-usados",
+              "tipo": "abierta",
+              "enunciado": "Un equipo ficticio corrige sus instrucciones mirando 20 casos hasta que acierta los 20. ¿Qué le falta para decidir?",
+              "respuesta_modelo": "Probar con casos que no haya mirado al corregir.",
+              "explicacion": "Los 20 muestran que esos errores se arreglaron. No dicen cómo le va con uno nuevo."
+            },
+            {
+              "id": "eval-nuevo",
+              "tipo": "opcion",
+              "enunciado": "Una prueba de 30 casos no mostró fallas graves. ¿Qué frase podés escribir en el informe?",
+              "opciones": [
+                "El sistema no comete fallas graves",
+                "La tasa de fallas graves es del 0 %",
+                "No vimos fallas graves en 30 casos",
+                "Con 30 casos no se aprende nada útil"
+              ],
+              "correcta": 2,
+              "explicacion": "Esa frase cuenta lo observado. Las dos primeras convierten una muestra en una garantía. La última descarta información: 30 casos podrían haber mostrado un problema frecuente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operar",
+      "titulo": "Entregarlo y operarlo",
+      "lecciones": [
+        {
+          "numero": 1,
+          "titulo": "Que funcione cuando no estás",
+          "minutos": 29,
+          "lectura": "lecciones/operar/01/lectura.md",
+          "preguntas": [
+            {
+              "id": "instruccion",
+              "tipo": "opcion",
+              "enunciado": "¿Cuál de estas medidas impide que el programa borre visitas aunque el modelo se equivoque?",
+              "opciones": [
+                "Una cuenta que solo tiene permiso de lectura",
+                "Una instrucción que le prohíbe borrar visitas",
+                "Un aviso cuando el modelo intenta borrar"
+              ],
+              "correcta": 0,
+              "explicacion": "El permiso lo hace cumplir el sistema de destino. La instrucción orienta y el aviso ayuda a enterarse; ninguno de los dos impide."
+            },
+            {
+              "id": "seudonimo",
+              "tipo": "opcion",
+              "enunciado": "Cambiás los nombres de los clientes por números y guardás aparte la tabla que los relaciona. Según el RGPD, ¿qué son esos datos?",
+              "opciones": [
+                "Anónimos, porque el nombre ya no figura al lado de cada uno",
+                "Personales, porque se pueden volver a vincular",
+                "Públicos, porque ya no son de nadie"
+              ],
+              "correcta": 1,
+              "explicacion": "Están seudonimizados. El riesgo baja y siguen siendo datos personales."
+            },
+            {
+              "id": "sombra",
+              "tipo": "abierta",
+              "enunciado": "Con 24 pedidos por día, ¿por qué conviene correr primero en shadow mode sobre todos y no con un canario de 10 %?",
+              "respuesta_modelo": "Porque el canario vería unos dos casos por día y tardaría meses en mostrar una falla poco frecuente. En shadow mode pasan los 24, y nadie trabaja con una sugerencia equivocada.",
+              "explicacion": "El shadow mode no muestra cómo reacciona la gente. Por eso después viene la etapa con una persona que decide."
+            },
+            {
+              "id": "peor-caso",
+              "tipo": "abierta",
+              "enunciado": "Caso ficticio. Un asistente lee correos de desconocidos y puede consultar la base de todos los clientes. ¿Qué cambiarías, suponiendo que alguna vez le va a creer a un correo?",
+              "respuesta_modelo": "Le sacaría el acceso a toda la base. El código buscaría solo los datos de quien escribe, después de comprobar quién es, y una persona revisaría la respuesta antes de enviarla.",
+              "explicacion": "Lo central es que el permiso mientras lee ese correo no supere el de quien lo mandó. Pedirle al modelo que tenga cuidado baja la frecuencia y no pone un límite."
+            },
+            {
+              "id": "aprobacion",
+              "tipo": "abierta",
+              "enunciado": "Caso ficticio. Quien revisa aceptó las 600 sugerencias del mes. ¿Qué dos explicaciones hay y cómo las distinguirías?",
+              "respuesta_modelo": "Que todas estaban bien o que dejó de mirarlas. Tomaría una muestra, la haría revisar por alguien que no vea la sugerencia y compararía.",
+              "explicacion": "Repasar algunas con quien revisó también sirve y es más fácil de hacer. La otra manera muestra más, porque esa persona ya vio la sugerencia y puede volver a apoyarse en ella."
+            },
+            {
+              "id": "handover",
+              "tipo": "abierta",
+              "enunciado": "Caso ficticio. Vas a entregar un sistema el viernes. Le mostraste todo al encargado en una reunión y le dejaste la carpeta. ¿Qué paso falta?",
+              "respuesta_modelo": "Que lo opere él mientras vos mirás, incluida una falla provocada en un ambiente de prueba, y que después lo haga solo unos días con vos disponible. Al final te sacan el acceso.",
+              "explicacion": "Mirar una explicación no muestra qué falta en el papel. Las preguntas aparecen cuando lo hace la otra persona."
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Registros, caídas y costo",
+          "minutos": 140,
+          "lectura": "lecciones/operar/02/lectura.md",
+          "practica": "lecciones/operar/02/practica.md",
+          "solucion": "lecciones/operar/02/solucion.md",
+          "preguntas": [
+            {
+              "id": "campo-nuevo",
+              "tipo": "abierta",
+              "enunciado": "El mes que viene alguien agrega el campo `domicilio` a los datos que recibe el registro. ¿Qué pasa con una lista de campos permitidos? ¿Y con una de prohibidos?",
+              "respuesta_modelo": "Con la de permitidos no se guarda, porque nadie lo agregó a la lista.",
+              "explicacion": "Con la de prohibidos queda guardado hasta que alguien se dé cuenta."
+            },
+            {
+              "id": "atrapar-todo",
+              "tipo": "abierta",
+              "enunciado": "El programa atrapa cualquier error y muestra «sin respuesta». ¿Qué deja de ver Elsa?",
+              "respuesta_modelo": "Los errores del propio programa.",
+              "explicacion": "Va a esperar que vuelva un modelo que quizá anda bien, y nadie va a buscar la causa."
+            },
+            {
+              "id": "consultas",
+              "tipo": "opcion",
+              "enunciado": "Un consultorio ficticio atendió 400 consultas con 500 llamadas a un modelo, a 2 pesos cada una. ¿Cuánto costó cada consulta?",
+              "opciones": [
+                "2,50 pesos",
+                "2,00 pesos",
+                "1,60 pesos"
+              ],
+              "correcta": 0,
+              "explicacion": "500 × 2 = 1000 pesos. 1000 ÷ 400 = 2,50 pesos por consulta. Las 100 llamadas de más también se pagaron."
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Permisos y revisión de seguridad",
+          "minutos": 50,
+          "lectura": "lecciones/operar/03/lectura.md",
+          "practica": "lecciones/operar/03/practica.md",
+          "solucion": "lecciones/operar/03/solucion.md",
+          "preguntas": [
+            {
+              "id": "seguridad",
+              "tipo": "abierta",
+              "enunciado": "Un asistente solo tiene que leer pedidos. Su cuenta también puede borrarlos y las instrucciones se lo prohíben. ¿Qué cambiarías y cómo lo comprobarías?",
+              "respuesta_modelo": "Le daría una cuenta de solo lectura y le quitaría la anterior. Desde el asistente probaría entrar con la vieja y borrar un pedido de prueba. Espero dos rechazos y el pedido intacto.",
+              "explicacion": "La instrucción orienta al modelo, pero no le quita el permiso a la cuenta. Probar solo la cuenta nueva no muestra si la vieja sigue a mano."
+            },
+            {
+              "id": "seguridad-nuevo",
+              "tipo": "opcion",
+              "enunciado": "En un consultorio ficticio, un asistente redacta mensajes para pacientes. El servicio del modelo deja de responder. ¿Qué diseño conviene?",
+              "opciones": [
+                "Enviar el último borrador guardado de ese paciente",
+                "Reintentar sin límite hasta que el servicio vuelva",
+                "Mandar un texto de otro paciente con caso parecido",
+                "Avisar en pantalla y dejar que alguien lo escriba"
+              ],
+              "correcta": 3,
+              "explicacion": "La persona sabe qué pasó y puede seguir trabajando. Un borrador viejo puede no corresponder a la consulta, el texto de otro paciente expone datos y reintentar sin límite deja a todos esperando."
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Cuando algo cambia",
+          "minutos": 75,
+          "optativa": true,
+          "ficha": {
+            "para_que": "Practicar tres textos para cuando algo cambia: un aviso semanal, un mensaje para que el cliente elija y un runbook.",
+            "requisitos": "Haber escrito un runbook, como en «Registros, caídas y costo», y saber sacar una mediana. No se programa."
+          },
+          "lectura": "lecciones/operar/04/lectura.md",
+          "practica": "lecciones/operar/04/practica.md",
+          "solucion": "lecciones/operar/04/solucion.md",
+          "preguntas": [
+            {
+              "id": "avisos",
+              "tipo": "opcion",
+              "enunciado": "Hoy sabés que una entrega prometida para dentro de tres días se atrasa dos. ¿Qué mandás?",
+              "opciones": [
+                "Hoy, qué cambia y qué puede elegir, con fechas",
+                "Hoy, un aviso de que hay demoras y más detalles luego",
+                "El día prometido, la nueva fecha y una disculpa",
+                "En el aviso semanal, una línea entre los riesgos"
+              ],
+              "correcta": 0,
+              "explicacion": "Ya sabés lo suficiente para que el cliente decida. «Hay demoras» lo deja sin nada que hacer. Esperar al día prometido, o esconderlo en una línea, le quita tiempo para acomodarse."
+            },
+            {
+              "id": "avisos-nuevo",
+              "tipo": "abierta",
+              "enunciado": "Un runbook ficticio dice: «Si la impresora de turnos falla, reiniciarla. Listo». ¿Qué dos cosas le faltan para que lo use alguien nuevo?",
+              "respuesta_modelo": "Cómo comprobar que quedó bien, por ejemplo imprimiendo un turno de prueba, y a quién llamar si no funciona.",
+              "explicacion": "También sirve decir cómo reconocer la falla o qué hacer con quien espera. Una guía se prueba dándosela a alguien que no la escribió."
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Que otra persona lo pueda correr y discutir",
+          "minutos": 150,
+          "optativa": true,
+          "ficha": {
+            "para_que": "Entregar tu proyecto para que se pueda correr sin tu ayuda, y defender tus decisiones con pruebas.",
+            "requisitos": "Python y los seis pasos del proyecto terminados. Podés hacerla con otra persona durante una hora o a solas, en dos días distintos."
+          },
+          "lectura": "lecciones/operar/05/lectura.md",
+          "practica": "lecciones/operar/05/practica.md",
+          "solucion": "lecciones/operar/05/solucion.md",
+          "preguntas": [
+            {
+              "id": "carpeta-limpia",
+              "tipo": "opcion",
+              "enunciado": "Alguien sigue tus instrucciones, se traba y vos le decís qué comando va. Llega al final. ¿Quedó comprobado que las instrucciones sirven?",
+              "opciones": [
+                "Sí, porque llegó hasta el final",
+                "No, porque ese dato no estaba escrito",
+                "Sí, siempre que la ayuda haya sido una sola"
+              ],
+              "correcta": 1,
+              "explicacion": "La próxima persona no te va a tener al lado. Se agrega el comando y se repite desde una carpeta limpia."
+            },
+            {
+              "id": "prueba-que-descarta",
+              "tipo": "abierta",
+              "enunciado": "Una panadería ficticia redondea los precios al final de la cuenta y no en cada producto. Para mostrar que conviene, probó una compra de un solo producto y dio bien. ¿Por qué esa prueba no descarta la otra opción?",
+              "respuesta_modelo": "Porque con un solo producto las dos maneras de redondear dan lo mismo.",
+              "explicacion": "Hace falta una compra de varios productos donde los totales difieran. Una prueba sirve para elegir si cambia de resultado con la opción descartada."
+            },
+            {
+              "id": "primer-caso",
+              "tipo": "opcion",
+              "enunciado": "Vas a mostrar un programa ficticio que reserva canchas. ¿Con qué caso empezás?",
+              "opciones": [
+                "Una reserva común que sale a la primera",
+                "La pantalla con todas las opciones",
+                "Dos personas que piden la misma hora"
+              ],
+              "correcta": 2,
+              "explicacion": "Ahí se ve qué decide el programa cuando no puede cumplir con las dos. Antes de correrlo, preguntá qué debería pasar. La reserva común va después, para comparar."
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "titulo": "Cierre con código · Segundo caso, sin guía",
+          "minutos": 300,
+          "grupo_eleccion": "cierre",
+          "ficha": {
+            "elegilo_si": "Querés practicar cómo construir una solución.",
+            "para_que": "Resolver un pedido nuevo con un programa, una página con tu recomendación y tu lista de comprobaciones.",
+            "requisitos": "Python y haber hecho el proyecto de la sodería. Se puede hacer a solas."
+          },
+          "lectura": "lecciones/operar/06/lectura.md",
+          "practica": "lecciones/operar/06/practica.md",
+          "solucion": "lecciones/operar/06/solucion.md",
+          "preguntas": [
+            {
+              "id": "repetidos",
+              "tipo": "opcion",
+              "enunciado": "¿Alcanza con procesar cada número de lectura una sola vez?",
+              "opciones": [
+                "Alcanza si los repetidos son copias idénticas",
+                "Alcanza siempre, porque el número es único",
+                "No alcanza nunca, aunque sean copias"
+              ],
+              "correcta": 0,
+              "explicacion": "Alcanza cuando los repetidos son copias idénticas. No alcanza si una corrección usa el mismo número: ahí vale la revisión más alta, aunque haya llegado antes."
+            },
+            {
+              "id": "orden",
+              "tipo": "abierta",
+              "enunciado": "¿Por qué se aplican todas las lecturas con número antes de mirar las que no lo tienen?",
+              "respuesta_modelo": "Porque una lectura con número puede sacar un préstamo de los posibles.",
+              "explicacion": "Si las mirás en el orden en que llegaron, el resultado depende de cuál entró primero."
+            },
+            {
+              "id": "cero-errores",
+              "tipo": "abierta",
+              "enunciado": "Pasa un mes y el programa informa cero recordatorios equivocados. Tres personas contestaron «ya lo devolví». ¿Quién tiene razón?",
+              "respuesta_modelo": "Pueden tener razón esas personas. El programa cuenta solo los errores que se ven en las lecturas del buzón.",
+              "explicacion": "Si una devolución no se registró, no la puede contar. Alguien mira el estante, y esas respuestas se suman al control."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cliente",
+      "titulo": "Usarlo con un cliente",
+      "lecciones": [
+        {
+          "numero": 1,
+          "titulo": "Trabajar en lo de otro",
+          "minutos": 28,
+          "lectura": "lecciones/cliente/01/lectura.md",
+          "preguntas": [
+            {
+              "id": "vence",
+              "tipo": "opcion",
+              "enunciado": "Encontraste un problema que puede correr la fecha acordada. Creés que podés arreglarlo sin ayuda. ¿Cuándo avisás?",
+              "opciones": [
+                "Cuando estés seguro de cuál es la causa",
+                "En el resumen del viernes, si falta poco",
+                "Ese mismo día, aunque no sepas la causa"
+              ],
+              "correcta": 2,
+              "explicacion": "Puede cambiar la fecha, así que se avisa ese día. Esperar gasta el tiempo en que el cliente podía elegir otra cosa. Se puede decir que la causa todavía no se conoce."
+            },
+            {
+              "id": "casualidad",
+              "tipo": "opcion",
+              "enunciado": "Caso ficticio. En 80 pedidos de una zona se esperaban 9 segundas visitas, según lo que pasó el año anterior en la misma zona y época. Hubo 5. Sin ninguna mejora, eso pasaría una de cada diez veces. ¿Qué informás?",
+              "opciones": [
+                "Que hay una señal a favor y faltan casos",
+                "Que las segundas visitas bajaron 44 %",
+                "Que la herramienta no cambió nada en la zona"
+              ],
+              "correcta": 0,
+              "explicacion": "Los datos van en la dirección esperada, con pocos casos. No alcanzan para un porcentaje ni para descartar que sirva."
+            },
+            {
+              "id": "ganas",
+              "tipo": "abierta",
+              "enunciado": "Un cliente pide sumar una función a mitad del proyecto. ¿Qué averiguás antes de decir sí o no?",
+              "respuesta_modelo": "Qué cambió: si apareció información nueva, si cambió la situación o si es una idea atractiva. Después digo qué saldría, qué fecha se movería o qué riesgo crecería si entra.",
+              "explicacion": "Decir que no por el papel firmado puede tapar información importante. Decir que sí sin mover nada agranda el proyecto sin que nadie lo decida."
+            },
+            {
+              "id": "aviso-malo",
+              "tipo": "abierta",
+              "enunciado": "Caso ficticio. Mejorá este aviso: «Tuvimos algunos inconvenientes con la carga de datos, estamos trabajando para resolverlo». Inventá lo que haga falta.",
+              "respuesta_modelo": "«Faltan los datos de dos de las cinco sucursales. El lunes podemos mostrar tres, o mostrar las cinco el jueves. Yo mostraría tres. ¿Me confirmás hoy, así aviso a la gente?»",
+              "explicacion": "Tiene el hecho, qué significa, las opciones, una recomendación y hasta cuándo se puede elegir. Con el original nadie puede decidir nada."
+            },
+            {
+              "id": "resistencia",
+              "tipo": "abierta",
+              "enunciado": "Caso ficticio. En un hospital, las enfermeras no usan una app nueva de turnos y el gerente dice que se resisten al cambio. ¿Qué harías?",
+              "respuesta_modelo": "Iría a mirar un cambio de turno completo y preguntaría a solas qué les complica: qué trabajo agrega, qué decisión les saca y en qué momento la tendrían que usar.",
+              "explicacion": "«Se resisten» no dice qué arreglar. La explicación puede estar en el diseño, en el tiempo que lleva o en algo que temen perder."
+            },
+            {
+              "id": "producto",
+              "tipo": "abierta",
+              "enunciado": "Caso ficticio. Volvés de un cliente donde armaste un programa que avisa cuándo vencen los matafuegos de cada sucursal. ¿Qué le contás al equipo de producto?",
+              "respuesta_modelo": "El hecho: anotaban los vencimientos en un cuaderno porque el sistema no guarda fechas por sucursal. La hipótesis: otros clientes con sucursales necesitan fechas así. Lo particular: las reglas de matafuegos de esta empresa.",
+              "explicacion": "Los datos del cliente no se llevan. La hipótesis se comprueba con otros clientes antes de construir algo para todos."
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Un negocio de verdad",
+          "minutos": 55,
+          "optativa": true,
+          "ficha": {
+            "para_que": "Preparar el permiso y las condiciones para trabajar con los datos de un negocio real.",
+            "requisitos": "Un lugar donde escribir y haber seguido el proyecto de la sodería. No hace falta tener un negocio: la práctica trae uno ficticio."
+          },
+          "lectura": "lecciones/cliente/02/lectura.md",
+          "practica": "lecciones/cliente/02/practica.md",
+          "solucion": "lecciones/cliente/02/solucion.md",
+          "preguntas": [
+            {
+              "id": "permiso",
+              "tipo": "abierta",
+              "enunciado": "¿Qué cinco cosas tiene que decir el permiso?",
+              "respuesta_modelo": "Quién lo da, qué datos vas a ver, para qué, hasta cuándo y cómo se cancela.",
+              "explicacion": "Con esas cinco, cualquiera de las dos partes puede saber después qué se acordó."
+            },
+            {
+              "id": "historias",
+              "tipo": "abierta",
+              "enunciado": "Un consultorio odontológico ficticio quiere empezar por las historias de sus pacientes. ¿Qué le proponés?",
+              "respuesta_modelo": "Otro problema para empezar. Por ejemplo, cuántas llamadas quedan sin atender por día, contadas sin nombres.",
+              "explicacion": "Las historias son datos de salud: antes hay que hablar con alguien que conozca las normas."
+            },
+            {
+              "id": "prendida",
+              "tipo": "opcion",
+              "enunciado": "La demo gustó, nadie del negocio quiere hacerse cargo y te piden dejarla prendida «por unos días». ¿Qué hacés?",
+              "opciones": [
+                "La dejo prendida con una fecha de corte",
+                "La dejo prendida unos días y la miro yo desde casa",
+                "La apago y anoto qué falta para retomarla"
+              ],
+              "correcta": 2,
+              "explicacion": "No la dejo prendida. Si algo falla, nadie sabría apagarla ni a quién avisar. Se termina como demo y les dejo por escrito qué haría falta para retomarla."
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Elegir y recortar un documento",
+          "minutos": 75,
+          "optativa": true,
+          "ficha": {
+            "para_que": "Elegir qué plantilla sirve en cada momento y dejar solo lo que alguien va a usar.",
+            "requisitos": "Un editor de texto. Para comprobar tu mensaje, otra persona durante un minuto o vos al día siguiente."
+          },
+          "lectura": "lecciones/cliente/03/lectura.md",
+          "practica": "lecciones/cliente/03/practica.md",
+          "solucion": "lecciones/cliente/03/solucion.md",
+          "preguntas": [
+            {
+              "id": "recortar",
+              "tipo": "opcion",
+              "enunciado": "En la actualización para Delia, el renglón 9 decía «Riesgos: ninguno». ¿Por qué no alcanzaba con dejarlo, si era corto?",
+              "opciones": [
+                "Porque Delia no lee los riesgos en el teléfono",
+                "Porque otro renglón contaba un problema que podía repetirse",
+                "Porque los riesgos van en las notas técnicas",
+                "Porque no traía el costo ni la fecha"
+              ],
+              "correcta": 1,
+              "explicacion": "El renglón 3 contaba que el sábado el stock estaba atrasado. «Ninguno» era falso. Recortar también es revisar que lo que queda sea cierto."
+            },
+            {
+              "id": "quien-lee",
+              "tipo": "opcion",
+              "enunciado": "Escribiste una revisión de seguridad de dos páginas para Nora, que decide si el sistema puede salir. Elvira, la dueña, te pide «algo corto». ¿Qué le mandás?",
+              "opciones": [
+                "La misma revisión de dos páginas, con las filas que ella no entiende borradas",
+                "La revisión completa, para no esconderle nada",
+                "Un mensaje con qué falta cerrar, quién lo hace y si mueve la fecha",
+                "Una línea que diga que la seguridad está bajo control"
+              ],
+              "correcta": 2,
+              "explicacion": "Son dos personas con dos decisiones. Nora necesita las pruebas. Elvira necesita saber si cambia la fecha y de quién depende. «Bajo control» no le dice nada que pueda comprobar."
+            },
+            {
+              "id": "horas",
+              "tipo": "abierta",
+              "enunciado": "Un cliente te pide sumar a la actualización semanal todas las horas que trabajó cada persona. ¿Qué le preguntás antes de agregarlo?",
+              "respuesta_modelo": "Qué quiere decidir con ese dato. Si es controlar el costo, quizás alcance con las horas totales contra las acordadas. Si es para otra persona, va en otro documento.",
+              "explicacion": "El dato puede ser correcto y no servir para la decisión de quien lee."
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Preparar y hacer una primera reunión",
+          "minutos": 90,
+          "lectura": "lecciones/cliente/04/lectura.md",
+          "practica": "lecciones/cliente/04/practica.md",
+          "solucion": "lecciones/cliente/04/solucion.md",
+          "preguntas": [
+            {
+              "id": "preparar",
+              "tipo": "opcion",
+              "enunciado": "Un compañero que nunca estuvo en el lavadero opina que su clientela no va a usar un chat. ¿Dónde lo ponés en tu media página?",
+              "opciones": [
+                "En «lo vi», porque conoce negocios parecidos",
+                "En «me lo dijeron», porque te lo dijo una persona",
+                "En «lo supongo», y lo convertís en una pregunta",
+                "En «no voy a prometer», para no ofrecer un chat"
+              ],
+              "correcta": 2,
+              "explicacion": "Tu compañero no vio a esa clientela. Es una suposición, aunque la haya dicho otra persona. En la reunión se convierte en: «¿Cómo se comunicó la última persona que vino?»."
+            },
+            {
+              "id": "fecha",
+              "tipo": "opcion",
+              "enunciado": "Damián insiste: «Decime aunque sea un número aproximado». Todavía no contaste las llamadas. ¿Qué le contestás?",
+              "opciones": [
+                "«Hoy no lo sé. Si el viernes cuento las llamadas, el lunes te mando un precio»",
+                "«Unas tres semanas, si todo sale como espero, pero por favor no me tomes la palabra»",
+                "«Depende de muchas cosas, después lo vemos»",
+                "«Menos de lo que imaginás, seguro»"
+              ],
+              "correcta": 0,
+              "explicacion": "Un número aproximado se recuerda sin el «aproximado». «Después lo vemos» no le dice cuándo. La primera dice de qué depende y cuándo vas a contestar."
+            },
+            {
+              "id": "reparto",
+              "tipo": "abierta",
+              "enunciado": "Una cadena de farmacias ficticia te da 20 minutos con la gerente. ¿Cómo repartís el tiempo y qué pedís si no va quien atiende?",
+              "respuesta_modelo": "Una posibilidad: 2 para abrir, 13 para preguntar y 5 para cerrar. Pedís hablar otro día con quien atiende, o ir a mirar una hora. Vale otro reparto si queda tiempo para confirmar lo que entendiste.",
+              "explicacion": "El cierre es lo primero que se pierde cuando la charla se alarga. Por eso se reserva antes."
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "De la conversación al problema",
+          "minutos": 90,
+          "optativa": true,
+          "ficha": {
+            "para_que": "Separar lo que te dijeron de lo que supusiste, y escribir el problema en una página.",
+            "requisitos": "Un editor de texto y las notas de una reunión. Si no tenés, la práctica trae una charla completa."
+          },
+          "lectura": "lecciones/cliente/05/lectura.md",
+          "practica": "lecciones/cliente/05/practica.md",
+          "solucion": "lecciones/cliente/05/solucion.md",
+          "preguntas": [
+            {
+              "id": "revisar",
+              "tipo": "opcion",
+              "enunciado": "Omar dijo: «Creo que Celina lo aprobó. No estoy seguro». ¿Qué escribís en la página del problema?",
+              "opciones": [
+                "«Todavía no sé si alguien lo aprobó», y a quién preguntarle",
+                "«Celina lo aprobó», con la aclaración de que falta confirmar",
+                "«Nadie aprueba los diseños», porque Omar no lo sabe",
+                "Nada, porque Omar no dio un dato seguro"
+              ],
+              "correcta": 0,
+              "explicacion": "Un nombre dicho con dudas no es un hecho, ni siquiera con una aclaración: quien lea la página se queda con «Celina». Tampoco sabés que nadie apruebe. Lo que falta se anota junto con quién puede contestarlo."
+            },
+            {
+              "id": "numero",
+              "tipo": "opcion",
+              "enunciado": "Silvia contó que en octubre las notas tardaron 14 días. ¿Qué frase se puede escribir en la página del problema?",
+              "opciones": [
+                "«Las notas siempre tardan dos semanas»",
+                "«Los docentes tardan 14 días en corregir un examen»",
+                "«Con una IA tardarían cuatro días»",
+                "«En octubre tardaron 14 días, según Silvia»"
+              ],
+              "correcta": 3,
+              "explicacion": "Es un examen y lo contó ella. «Siempre» suma exámenes que nadie miró. Los docentes tardaron 3 días. Los cuatro días suponen que la espera para cargar desaparece."
+            },
+            {
+              "id": "tablero",
+              "tipo": "abierta",
+              "enunciado": "Marcá esta frase y corregila: «Con un tablero verías todo de un vistazo, ¿no te parece?». La persona administra un depósito.",
+              "respuesta_modelo": "Induce: trae tu solución y pide aprobación. Una versión mejor: «¿Qué fue lo último que buscaste y no encontraste? ¿Dónde miraste?».",
+              "explicacion": "También sirve otra pregunta, si pide un hecho y no nombra el tablero."
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "titulo": "Negociar una primera versión",
+          "minutos": 85,
+          "lectura": "lecciones/cliente/06/lectura.md",
+          "practica": "lecciones/cliente/06/practica.md",
+          "solucion": "lecciones/cliente/06/solucion.md",
+          "preguntas": [
+            {
+              "id": "negociar",
+              "tipo": "opcion",
+              "enunciado": "En la prueba, 5 de 40 borradores se pasaron de una hora, todos entre las 16 y las 17. El acuerdo era volver a hablar con más de 1 de cada 10. ¿Qué hacés primero?",
+              "opciones": [
+                "Nada: 35 de 40 salieron a tiempo y la primera versión anda",
+                "Subir el límite a 1 de cada 5, que es más realista",
+                "Enviar solos los que llegan después de las 16",
+                "Hablar con los dos y mostrarles la hora en que se demoran"
+              ],
+              "correcta": 3,
+              "explicacion": "5 de 40 es 12,5 %, más que el límite que acordaron. Cambiarlo por tu cuenta o enviar sin aprobar rompe el trato. Mostrar la hora les da algo concreto para resolver."
+            },
+            {
+              "id": "borde",
+              "tipo": "opcion",
+              "enunciado": "Hernán dice que sí al acuerdo, pero no nombra quién va a aprobar los borradores. ¿Qué hacés?",
+              "opciones": [
+                "Lo anotás a él como responsable, porque aceptó",
+                "Le preguntás quién aprueba mañana a las 9 y lo escribís",
+                "Seguís: es un detalle que se resuelve en la prueba",
+                "Sacás la aprobación, porque nadie la va a sostener"
+              ],
+              "correcta": 1,
+              "explicacion": "Sin una persona, la hora de plazo no existe y la prueba falla el primer día. Anotar a Hernán sin preguntarle es suponer. Sacar la aprobación rompe lo que él pidió."
+            },
+            {
+              "id": "dos-preguntas",
+              "tipo": "abierta",
+              "enunciado": "En una escuela ficticia, la directora pide avisos automáticos a las familias y la secretaria pide revisarlos. Escribí una pregunta para cada una que no sea «¿aceptarías…?».",
+              "respuesta_modelo": "A la directora: «¿Qué pasó la última vez que un aviso salió tarde?». A la secretaria: «¿Cuál fue el último aviso que tuviste que corregir?». Las dos piden un hecho, y de ahí sale qué condición necesita cada una.",
+              "explicacion": "Preguntar si aceptarían una salida las hace negociar antes de que se escuchen."
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "titulo": "Avisar un atraso, dos veces",
+          "minutos": 100,
+          "lectura": "lecciones/cliente/07/lectura.md",
+          "practica": "lecciones/cliente/07/practica.md",
+          "solucion": "lecciones/cliente/07/solucion.md",
+          "preguntas": [
+            {
+              "id": "avisar",
+              "tipo": "opcion",
+              "enunciado": "Le dijiste a Amalia que la versión completa estaba el martes 20. Hoy, miércoles 14, sabés que pasa al miércoles 21. ¿Cómo empieza el segundo aviso?",
+              "opciones": [
+                "«Encontramos la causa de la falla en el mapa de butacas»",
+                "«La versión completa pasa del martes 20 al miércoles 21»",
+                "«Mañana todo sigue como lo acordamos»",
+                "«Vamos a necesitar un poco más de tiempo»"
+              ],
+              "correcta": 1,
+              "explicacion": "Primero, la fecha que ya no vale y la nueva. La causa y lo que sigue igual van después: puestas al principio, parecen buenas noticias. «Un poco más» obliga a preguntar cuánto."
+            },
+            {
+              "id": "causa",
+              "tipo": "opcion",
+              "enunciado": "Un compañero propone acortar la prueba de 8 horas a 3 para cumplir con el martes 20. ¿Qué contestás?",
+              "opciones": [
+                "Que sí: la causa ya se encontró",
+                "Que sí, si Amalia acepta que puede fallar alguna butaca",
+                "Que no: esa prueba es la que mostró la falla",
+                "Que no: conviene no dar ninguna fecha hasta terminar"
+              ],
+              "correcta": 2,
+              "explicacion": "Encontrar la causa no muestra que el arreglo funcione. Una butaca repetida es justo el daño que Amalia no acepta. No dar fecha la deja sin poder organizar la boletería."
+            },
+            {
+              "id": "calendario",
+              "tipo": "abierta",
+              "enunciado": "Quedan 20 horas de trabajo, a 8 por día. Hoy es miércoles al final del día y se trabaja de lunes a viernes. ¿Qué fecha prometés?",
+              "respuesta_modelo": "Jueves 8, viernes 8 y lunes 4: termina el lunes al mediodía. Podés prometer el martes a primera hora, o el lunes a la tarde si aclarás de qué depende.",
+              "explicacion": "Son 20 horas: 8, 8 y 4. El fin de semana no cuenta."
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "titulo": "Corregir un trabajo con una buena fuente",
+          "minutos": 45,
+          "optativa": true,
+          "ficha": {
+            "para_que": "Corregir algo que ya hiciste con una idea tomada de una buena fuente.",
+            "requisitos": "Un trabajo tuyo, por ejemplo del curso, e internet. Varias fuentes están en inglés. La comprobación se hace con otra persona, con un asistente de IA o a solas."
+          },
+          "lectura": "lecciones/cliente/08/lectura.md",
+          "practica": "lecciones/cliente/08/practica.md",
+          "solucion": "lecciones/cliente/08/solucion.md",
+          "preguntas": [
+            {
+              "id": "fuente",
+              "tipo": "opcion",
+              "enunciado": "Tenés 25 minutos y tu hoja de scope no convence. ¿Con qué empezás?",
+              "opciones": [
+                "Leer la biblioteca de arriba abajo y anotar lo útil",
+                "Mirar el video más nuevo sobre el puesto",
+                "Marcar la fila que falla y buscar sobre eso",
+                "Rehacer la hoja entera con otra plantilla"
+              ],
+              "correcta": 2,
+              "explicacion": "Una pregunta que sale de una fila concreta te dice qué parte leer y si te sirvió. Las otras pueden enseñarte algo, pero en 25 minutos no aseguran que toquen lo que falló."
+            },
+            {
+              "id": "cita",
+              "tipo": "opcion",
+              "enunciado": "Escribiste «según la guía, hay que hablar con el responsable del trabajo». Volvés a la guía y no encontrás esa frase. ¿Qué hacés?",
+              "opciones": [
+                "La dejás como idea tuya, sin nombrar la guía",
+                "La dejás igual, porque el consejo es bueno",
+                "Citás otra guía que diga algo parecido, sin abrirla",
+                "Borrás el consejo, porque no tiene fuente"
+              ],
+              "correcta": 0,
+              "explicacion": "El consejo puede servir y ser tuyo. Lo que no se puede es atribuírselo a quien no lo dijo. Si querés respaldo, buscá otra fuente y leela."
+            },
+            {
+              "id": "siempre",
+              "tipo": "abierta",
+              "enunciado": "Encontrás un artículo que recomienda «siempre» hacer cinco entrevistas. ¿Qué mirás antes de aplicarlo a tu caso?",
+              "respuesta_modelo": "Quién lo dice, para qué tipo de trabajo y con qué respaldo. Si el artículo no lo explica, podés usarlo como idea, pero no escribirlo como un hecho.",
+              "explicacion": "Una recomendación puede ser buena para otro trabajo y otra escala."
+            }
+          ]
+        },
+        {
+          "numero": 9,
+          "titulo": "Cierre con un cliente · El pedido cambia a mitad de camino",
+          "minutos": 315,
+          "grupo_eleccion": "cierre",
+          "ficha": {
+            "elegilo_si": "Querés practicar cómo acordar una versión y manejar un cambio.",
+            "para_que": "Resolver un pedido nuevo con una reunión simulada y seis documentos.",
+            "requisitos": "Un editor de texto, una planilla de cálculo o papel, y haber hecho «Preparar y hacer una primera reunión», «Negociar una primera versión» y «Avisar un atraso, dos veces». La reunión se hace con otra persona o con un asistente de IA. No se programa."
+          },
+          "lectura": "lecciones/cliente/09/lectura.md",
+          "practica": "lecciones/cliente/09/practica.md",
+          "solucion": "lecciones/cliente/09/solucion.md",
+          "preguntas": [
+            {
+              "id": "final",
+              "tipo": "opcion",
+              "enunciado": "Irene pide que el asistente confirme solo un grupo de 60 personas y esté el miércoles 17. ¿Qué pregunta cambia más el trabajo?",
+              "opciones": [
+                "«¿Qué necesita recibir la guía ese día?»",
+                "«¿Cuántas horas más podemos sumar esta semana?»",
+                "«¿Pía puede darnos la clave del banco?»",
+                "«¿El grupo prefiere escribir por correo?»"
+              ],
+              "correcta": 0,
+              "explicacion": "La guía necesitaba un precio y lugares apartados. Eso lo escribe Irene, sin el asistente. Las horas y la clave dan por hecho que hay que construirlo; el correo del grupo no cambia la fecha."
+            },
+            {
+              "id": "permiso",
+              "tipo": "opcion",
+              "enunciado": "Medís los 23 correos juntos y la mediana es de 3 horas. Irene dice que tardan muchísimo. ¿Qué hacés?",
+              "opciones": [
+                "Le mostrás que la mediana es de 3 horas: no hay problema",
+                "Sacás los correos de seña, que son raros",
+                "Usás el promedio, que da más alto",
+                "Separás por tema y mirás dónde se espera más"
+              ],
+              "correcta": 3,
+              "explicacion": "Los de seña esperan 45 horas y son un tercio de los correos. La mediana de todos los esconde. El promedio sube, pero no dice a quién le pasa."
+            },
+            {
+              "id": "saldo",
+              "tipo": "abierta",
+              "enunciado": "La semana siguiente, Pía pide que el asistente también avise cuando falta pagar el saldo. ¿Qué necesitás saber para contestarle?",
+              "respuesta_modelo": "Para quién es el aviso y qué pasa hoy sin él, de dónde sale el saldo, y cuántas horas suma. Con eso podés decirle qué se corre si entra ahora. «Lo anoto» sin una fecha para volver a hablarlo la deja esperando.",
+              "explicacion": "Es otro cambio de pedido: primero para qué, después de dónde sale y cuánto lleva."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "archivos": [
+    "biblioteca.md",
+    "proyecto/LEEME.md",
+    "plantillas/01-primera-reunion.md",
+    "plantillas/02-scope.md",
+    "plantillas/03-accesos-y-datos.md",
+    "plantillas/04-casos-para-una-eval.md",
+    "plantillas/05-revision-de-seguridad.md",
+    "plantillas/06-actualizacion-semanal.md",
+    "plantillas/07-aviso-de-atraso.md",
+    "plantillas/08-runbook-y-traspaso.md",
+    "plantillas/09-revision-de-cierre.md",
+    "proyecto/base/__init__.py",
+    "proyecto/base/paso1_mirar.py",
+    "proyecto/base/paso2_unir.py",
+    "proyecto/base/paso3_guardar.py",
+    "proyecto/base/paso4_aprobar.py",
+    "proyecto/base/paso5_evaluar.py",
+    "proyecto/base/paso6_operar.py",
+    "proyecto/caso.py",
+    "proyecto/casos/etiquetas.json",
+    "proyecto/casos/eval.json",
+    "proyecto/casos/respuestas.json",
+    "proyecto/comun/__init__.py",
+    "proyecto/comun/asistente.py",
+    "proyecto/comun/datos.py",
+    "proyecto/comun/esquema.py",
+    "proyecto/comun/fake_modelo.py",
+    "proyecto/comun/importar.py",
+    "proyecto/comun/juzgar.py",
+    "proyecto/comun/textos.py",
+    "proyecto/datos/avisos.jsonl",
+    "proyecto/datos/mensajes.jsonl",
+    "proyecto/datos/pedidos.csv",
+    "proyecto/elegir.py",
+    "proyecto/generar_datos.py",
+    "proyecto/oficina.py",
+    "proyecto/probar.py",
+    "proyecto/pruebas/test_datos.py",
+    "proyecto/pruebas/test_paso1.py",
+    "proyecto/pruebas/test_paso2.py",
+    "proyecto/pruebas/test_paso3.py",
+    "proyecto/pruebas/test_paso4.py",
+    "proyecto/pruebas/test_paso5.py",
+    "proyecto/pruebas/test_paso6.py",
+    "proyecto/salidas/caso-M-16.en.txt",
+    "proyecto/salidas/caso-M-16.txt",
+    "proyecto/salidas/caso-M-40.en.txt",
+    "proyecto/salidas/caso-M-40.txt",
+    "proyecto/salidas/paso1.en.txt",
+    "proyecto/salidas/paso1.txt",
+    "proyecto/salidas/paso2.en.txt",
+    "proyecto/salidas/paso2.txt",
+    "proyecto/salidas/paso3.en.txt",
+    "proyecto/salidas/paso3.txt",
+    "proyecto/salidas/paso4.en.txt",
+    "proyecto/salidas/paso4.txt",
+    "proyecto/salidas/paso5.en.txt",
+    "proyecto/salidas/paso5.txt",
+    "proyecto/salidas/paso6.en.txt",
+    "proyecto/salidas/paso6.txt",
+    "proyecto/segundo/__init__.py",
+    "proyecto/segundo/datos/buzon.jsonl",
+    "proyecto/segundo/datos/prestamos.csv",
+    "proyecto/segundo/datos/recordatorios.csv",
+    "proyecto/segundo/generar.py",
+    "proyecto/segundo/probar.py",
+    "proyecto/segundo/resolver.py",
+    "proyecto/segundo/solucion.py",
+    "proyecto/solucion/__init__.py",
+    "proyecto/solucion/paso1_mirar.py",
+    "proyecto/solucion/paso2_unir.py",
+    "proyecto/solucion/paso3_guardar.py",
+    "proyecto/solucion/paso4_aprobar.py",
+    "proyecto/solucion/paso5_evaluar.py",
+    "proyecto/solucion/paso6_operar.py",
+    "proyecto/ver.py",
+    "simulaciones/01-discovery/cliente.md",
+    "simulaciones/01-discovery/devolucion.md",
+    "simulaciones/01-discovery/quien-practica.md",
+    "simulaciones/02-scope/cliente.md",
+    "simulaciones/02-scope/devolucion.md",
+    "simulaciones/02-scope/quien-practica.md",
+    "simulaciones/03-mala-noticia/cliente.md",
+    "simulaciones/03-mala-noticia/devolucion.md",
+    "simulaciones/03-mala-noticia/quien-practica.md",
+    "simulaciones/04-caso-completo/cambio.md",
+    "simulaciones/04-caso-completo/cliente.md",
+    "simulaciones/04-caso-completo/consultas.csv",
+    "simulaciones/04-caso-completo/consultas.en.csv",
+    "simulaciones/04-caso-completo/devolucion.md",
+    "simulaciones/COMO-USARLAS.md"
+  ]
+}

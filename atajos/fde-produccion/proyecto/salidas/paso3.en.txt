@@ -1,0 +1,15 @@
+RUN 1: 55 new notices, 4 repeated
+  pedidos           60
+  eventos           55
+  visitas_a_pagar    7
+  situacion         60
+RUN 2: 0 new notices, 59 repeated
+  pedidos           60
+  eventos           55
+  visitas_a_pagar    7
+  situacion         60
+  Is everything the same? yes
+COMPLAINTS: 16
+  confirmed         10
+  inferred           1
+  unresolved         5

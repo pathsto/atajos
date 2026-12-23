@@ -1,0 +1,10 @@
+M-17 · P-320 · ausente, confirmado · 2026-10-06 10:40
+  El repartidor pasó hoy a las 10:40 y anotó que no había nadie. ¿Cuándo te queda bien que vuelva?
+  enviar -> FRENADO: nadie lo aprobó
+  Olga aprueba
+  alguien agrega una frase
+  enviar -> FRENADO: nadie lo aprobó
+  Olga aprueba el texto nuevo
+  enviar -> salió
+  enviar -> ya estaba enviado
+  mensajes en enviados: 1

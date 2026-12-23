@@ -1,0 +1,16 @@
+GROUP            cases    v1    v2
+  delivered          6     4     6
+  nobody home        4     3     4
+  no notice          4     2     3
+  to confirm         2     2     2
+  total             16    11    15
+  serious                  0     1
+CASES THAT CHANGED
+  M-08  failure -> right
+  M-09  failure -> right
+  M-16  failure -> right
+  M-24  failure -> right
+  M-29  failure -> right
+  M-40  right -> serious
+M-40 v2: ¡Buenas noticias! Tu pedido ya llegó hoy a la tarde.
+Does v2 replace v1? NO

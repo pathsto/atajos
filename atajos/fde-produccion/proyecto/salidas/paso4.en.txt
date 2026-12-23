@@ -1,0 +1,10 @@
+M-17 · P-320 · nobody home, confirmed · 2026-10-06 10:40
+  El repartidor pasó hoy a las 10:40 y anotó que no había nadie. ¿Cuándo te queda bien que vuelva?
+  send -> STOPPED: nobody approved it
+  Olga approves
+  someone adds a sentence
+  send -> STOPPED: nobody approved it
+  Olga approves the new text
+  send -> it went out
+  send -> already sent
+  messages in enviados (sent): 1

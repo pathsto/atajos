@@ -1,0 +1,12 @@
+SPREADSHEET
+  63 rows, 60 distinct orders, 3 repeated rows
+  no jug count: 2   no zone: 1
+  05/10/2026 -> 2026-10-05
+APP NOTICES
+  59 notices, 55 distinct events, 4 repeated
+  no order number: 2
+  10/05/2026 -> 2026-10-05
+MESSAGES              count   median (min)     unanswered
+  complaint              16             85              1
+  order                  14             25              0
+  question               10             28              0

@@ -1,0 +1,16 @@
+GRUPO            casos    v1    v2
+  entregado          6     4     6
+  ausente            4     3     4
+  sin aviso          4     2     3
+  por confirmar      2     2     2
+  total             16    11    15
+  fallas graves            0     1
+CASOS QUE CAMBIARON
+  M-08  falla -> acierto
+  M-09  falla -> acierto
+  M-16  falla -> acierto
+  M-24  falla -> acierto
+  M-29  falla -> acierto
+  M-40  acierto -> grave
+M-40 v2: ¡Buenas noticias! Tu pedido ya llegó hoy a la tarde.
+¿v2 reemplaza a v1? NO

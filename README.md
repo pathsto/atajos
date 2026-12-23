@@ -2,9 +2,11 @@
 
 [English](README.en.md) · [Paths To](https://pathsto.org)
 
-Un atajo es un curso corto que responde una pregunta concreta. Podés leer una cápsula suelta, practicar con un caso o seguir el recorrido completo. Cada cápsula incluye una pregunta para contestar de memoria.
+Un atajo es un curso corto que responde una pregunta concreta. Podés leer una parte suelta, practicar con un caso o seguir el recorrido completo. Hay preguntas para contestar de memoria.
 
 **[Fallar bien](atajos/fallar-bien/INICIO.md)** · ¿Cuánto puede fallar un servicio y qué podemos aprender cuando falla? Ocho cápsulas sobre Google SRE, Cloudflare, Netflix y Stripe. Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
+
+**[FDE: del pedido a producción](atajos/fde-produccion/INICIO.md)** · Un cliente pide «una IA». ¿Qué hacés desde ese día hasta que algo útil queda andando? Un curso corto sobre el trabajo de un Forward Deployed Engineer: entender un pedido, construir un asistente, entregarlo y trabajar con el cliente. Unas 25 horas con un cierre; lo optativo suma unas 10 más. Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
 
 ## Cómo sumar un atajo
 

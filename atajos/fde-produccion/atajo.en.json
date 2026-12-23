@@ -1,0 +1,836 @@
+{
+  "original": "9bedf43e86b7",
+  "titulo": "FDE: from request to production",
+  "descripcion": "A customer asks for “an AI.” What do you do from that day until something useful is up and running?",
+  "nota_tiempo": "It may take longer if you’re new to programming.",
+  "etapas": {
+    "entender": {
+      "titulo": "Understanding the request",
+      "lecciones": {
+        "1": {
+          "titulo": "What a Forward Deployed Engineer is",
+          "preguntas": {
+            "partes": {
+              "enunciado": "Someone visits customers, spots what they’re missing and hands a report to the team that programs. Which part of the definition of an FDE is absent?",
+              "opciones": [
+                "Working under the customer’s conditions",
+                "Writing the software the customer uses",
+                "Having what’s learned return to the company"
+              ],
+              "explicacion": "They’re with the customer, and what they learn goes back, but another team writes the software. It can be very valuable work, under another name."
+            },
+            "avisos": {
+              "enunciado": "Postings asking for FDEs grew more than 1,000% in a year, according to Lightcast. What can you state from that figure?",
+              "opciones": [
+                "Many more postings with that name were published",
+                "Ten times more people are working as FDEs than a year earlier",
+                "The job is new and didn’t exist two years ago"
+              ],
+              "explicacion": "The figure counts published postings. It doesn’t say how many were filled or how many of those jobs already existed under another name."
+            },
+            "consultor": {
+              "enunciado": "A consultant and an FDE write the same program for the same customer. Where would you look for the difference?",
+              "respuesta_modelo": "At what happens with the second similar customer. An FDE is better off if it costs less, because their company sells a product. For a consulting firm it may be another contract.",
+              "explicacion": "It also helps to ask who pays for the hours and whether anything in the product changed because of that work. The code alone doesn’t show it."
+            },
+            "posiciones": {
+              "enunciado": "Mabrey defends an FDE going past the scope, and Cagan warns about custom solutions. In which situation would you give more weight to each?",
+              "respuesta_modelo": "To Mabrey, when the product is just starting and nobody knows what customers have in common. To Cagan, when there’s already a product that serves many and each exception gets maintained for years.",
+              "explicacion": "It’s one way of ordering them, suggested by this reading. Another answer holds if it says which fact about the company would make you change position."
+            },
+            "aviso-real": {
+              "enunciado": "Fictional case. A posting asks for an “FDE to configure our platform at 12 customers, with a monthly renewals target.” What does it tell you, and what would you ask?",
+              "respuesta_modelo": "That it’s many accounts at once, that the work is configuring and that it’s measured by a commercial target. I’d ask whether you write code, what you can change in the product and who you report to.",
+              "explicacion": "That doesn’t make it a bad job. It’s closer to getting a platform running at several accounts than to building with one customer."
+            },
+            "promesa": {
+              "enunciado": "Fictional case. A manager says: “Our FDEs do product, because they share learnings every Friday.” What would you ask for before believing it?",
+              "respuesta_modelo": "An example of something that changed in the product because of a customer, and whether the next similar customer took less work.",
+              "explicacion": "Meeting to share can help, but it doesn’t show that the product changed."
+            }
+          }
+        },
+        "2": {
+          "titulo": "A morning at the office",
+          "preguntas": {
+            "problema": {
+              "enunciado": "A fictional bakery asks for “an app for special orders.” Which sentence best describes the problem to start from?",
+              "opciones": [
+                "Of the week’s 30 special orders, 6 were prepared for the wrong date",
+                "There’s no app with a calendar to remember each order’s date",
+                "Special orders are a mess and customers complain all the time",
+                "The competition takes orders through an app and we still write them down on paper"
+              ],
+              "explicacion": "The first sentence says what goes wrong, how much and over what period, without choosing the solution. The calendar one has already chosen it. The mess can’t be measured again, and the competition one doesn’t say what fails here."
+            },
+            "problema-nuevo": {
+              "enunciado": "A fictional vet clinic asks for “a bot that reminds people of appointments.” Yesterday 4 of 20 people missed theirs, and 3 said they had called to cancel and nobody answered. How would you write the problem and what do you still need to know?",
+              "explicacion": "A reminder helps people who forget. Three of the four accounts point to the phone. They’re accounts from a single day, so check them before choosing.",
+              "respuesta_modelo": "Yesterday 4 of 20 appointments were lost, 20%, and in 3 the person says they couldn’t cancel. I need to observe more days and check the missed calls."
+            }
+          }
+        },
+        "3": {
+          "titulo": "From the request to the problem",
+          "preguntas": {
+            "cuando": {
+              "enunciado": "A customer asks for a new dashboard. Which of these questions leads most directly to a fact?",
+              "opciones": [
+                "Which charts would you like to see on it?",
+                "How much would a dashboard improve your work?",
+                "When was the last time you needed one?"
+              ],
+              "explicacion": "The last time is something that happened and can be reconstructed. The other two ask people to imagine."
+            },
+            "rutas": {
+              "enunciado": "Under the reading’s assumptions, halving the visits caused by parts saves 40.5 hours and improving the routes by 10% saves 24. What does the sum show?",
+              "opciones": [
+                "That the routes work well and should be left alone",
+                "Which one pays off more if the assumptions hold",
+                "That the storeroom is short of parts"
+              ],
+              "explicacion": "The sum compares two options under assumptions. If the routes could improve by 17% or more, the order would change."
+            },
+            "umbral": {
+              "enunciado": "What’s the difference between forecasting “we’ll avoid 15 visits” and agreeing “with fewer than 15 visits avoided, we stop”?",
+              "respuesta_modelo": "The forecast says what will happen and may be wrong. The threshold says from which result it’s worth going on, and is calculated with costs already known.",
+              "explicacion": "That’s why the threshold can be agreed before starting, without knowing how things will turn out."
+            },
+            "trampa": {
+              "enunciado": "Fictional case. A call center wants to lower the average length of its calls. Name one way of hitting the target without serving people better, and a measure that would expose it.",
+              "respuesta_modelo": "Hanging up on long calls or passing them on. Counting how many people call back about the same thing within a few days exposes it.",
+              "explicacion": "There are other good answers. The guardrail metric has to get worse exactly when someone uses the trick you named."
+            },
+            "supuesto": {
+              "enunciado": "Fictional case. A gym wants a system that predicts which members are about to stop coming, so it can call them. Which assumption would you test first, without programming?",
+              "respuesta_modelo": "That calling works. Make a list by hand of members who’ve stopped coming, call a part of them chosen at random and compare how many return in each group.",
+              "explicacion": "If the call changes nothing, predicting well won’t either. Testing whether attendance records exist and are complete is also valid, if you explain what stops when they aren’t."
+            },
+            "mapa": {
+              "enunciado": "Fictional case. The director approves your tool, and the receptionist, who’ll use it every day, says nothing in the meeting. What risk do you see, and what would you do?",
+              "respuesta_modelo": "That it ends up approved and unused. I’d talk to the receptionist in private, watch how they work and ask what it would make harder, before going on building.",
+              "explicacion": "Approving and using are different kinds of influence. Silence doesn’t say they’re against it: it says you don’t know yet."
+            }
+          }
+        },
+        "4": {
+          "titulo": "Look at the data and write down the number",
+          "preguntas": {
+            "dos-datos": {
+              "enunciado": "What two things does `espera` return, and what gets lost if you report only the first?",
+              "respuesta_modelo": "The median for the messages that got an answer, and how many were left unanswered.",
+              "explicacion": "With the median alone, the complaint nobody answered disappears, and it’s the worst one of the week."
+            },
+            "turnos": {
+              "enunciado": "A fictional vet’s office gives you appointments with dates like 04/11/2026. Your program reads all of them with no errors. Do you know it read them correctly?",
+              "opciones": [
+                "Yes, because a misread date would give an error",
+                "No, because it may be swapping day and month",
+                "Yes, if all the dates it read fall in the right year",
+                "No, because each appointment’s time is missing"
+              ],
+              "explicacion": "You know they’re possible dates: it could be November 4 or April 11. Ask whoever enters them and check with an appointment whose day you already know."
+            },
+            "ahorro": {
+              "enunciado": "The owner reads “median of 85 minutes” and says: “So the bot saves us 85 minutes per complaint.” What do you answer?",
+              "respuesta_modelo": "That 85 minutes is how long the customer waited, not how long the office worked.",
+              "explicacion": "During part of that wait nobody is working on it. We also don’t know how much of it can be avoided."
+            }
+          }
+        },
+        "5": {
+          "titulo": "Agreeing on the scope",
+          "preguntas": {
+            "scope": {
+              "enunciado": "The first version answers complaints and has five days of work. The customer asks to add payments. Which three things do you check before replying?",
+              "explicacion": "Collecting payments doesn’t shorten the wait for a complaint and needs other permissions. It goes on the list for later, or you ask the customer whether the priority has changed.",
+              "respuesta_modelo": "Whether it moves the agreed measure, whether we have the data and permission, and whether it can be ready by the date with time to test."
+            },
+            "scope-nuevo": {
+              "enunciado": "There are 6 hours left. The rule requires a trial with two users before release, which takes 4. Which optional extra fits?",
+              "opciones": [
+                "A 6-hour dashboard that management asked for",
+                "A 5-hour automatic message that’s been approved",
+                "A 3-hour screen that the office would use",
+                "A 2-hour log for measuring the wait"
+              ],
+              "explicacion": "The trial takes 4 of the 6 hours, leaving 2. Only the log fits, and it also lets you tell whether the wait went down. The others would mean cutting the trial."
+            }
+          }
+        },
+        "6": {
+          "titulo": "The empty courts",
+          "ficha": {
+            "para_que": "Practice this stage with another customer and no steps: from the request to a page to discuss.",
+            "requisitos": "Paper, a calculator and having done “Agreeing on the scope.”"
+          },
+          "preguntas": {
+            "encargo": {
+              "enunciado": "You’ve finished the page for the club’s committee. What does it need so they can discuss it? Name at least four parts.",
+              "explicacion": "If your list starts with the tool, take a step back. The page is useful when someone else can question your assumptions and check your proposal.",
+              "respuesta_modelo": "The problem with a number, the calculation that shows the biggest part, a first version with what’s left out, a way to know whether it worked and what would stop it, the risks to people, and the first question for the customer."
+            }
+          }
+        }
+      }
+    },
+    "construir": {
+      "titulo": "Building it",
+      "lecciones": {
+        "1": {
+          "titulo": "Building on systems that aren’t yours",
+          "preguntas": {
+            "timeout": {
+              "enunciado": "You sent a note to the schedule and the timeout ran out. What do you know?",
+              "opciones": [
+                "That the note wasn’t saved",
+                "That the note was saved twice",
+                "That no answer came in time"
+              ],
+              "explicacion": "The note may or may not have been saved. That’s why the retry has to be repeatable without creating another."
+            },
+            "muestra": {
+              "enunciado": "You check 50 units chosen from the ones the program joined. Which error won’t you find this way?",
+              "opciones": [
+                "Units it should have joined and left apart",
+                "Different units it joined as if they were one",
+                "Units that were joined with the wrong address"
+              ],
+              "explicacion": "The ones it failed to join aren’t on that list. You have to take another sample, from those left on their own."
+            },
+            "clave": {
+              "enunciado": "Why can it go wrong to use the content of the request as the key for detecting repeats?",
+              "respuesta_modelo": "Because two identical requests can be intentional, like two door seals for two refrigerators on the same day. The second would be thrown away.",
+              "explicacion": "A key supplied by whoever makes the request tells “I’m sending it again” apart from “I want another one the same.”"
+            },
+            "dato-o-uso": {
+              "enunciado": "Fictional case. A library’s assistant gets the holiday opening hours wrong. What it received contains only the Monday-to-Friday hours. What would you fix?",
+              "respuesta_modelo": "I’d get the holiday hours to it, and ask it to say it doesn’t know when a fact is missing. Changing only the tone of the instructions doesn’t add the fact.",
+              "explicacion": "With what was in front of it, a person couldn’t have answered either. Information is missing."
+            },
+            "tres-filas": {
+              "enunciado": "Fictional case. A model classifies 70 out of 100 complaints correctly. Which two comparisons would you ask for before saying whether it’s good?",
+              "respuesta_modelo": "How many a simple rule gets right, such as always choosing the most common category, and how many a knowledgeable person gets right with the same information.",
+              "explicacion": "If the simple rule gets 68, the model adds little. If the person gets 72, it’s a hint that improving may take other information."
+            },
+            "cero": {
+              "enunciado": "A version had zero serious errors in 50 cases. Your manager wants to write “it makes no serious errors.” What would you write?",
+              "respuesta_modelo": "“We saw no serious errors in 50 cases. With that number, a failure of 2 in every 100 is still possible, so we’re keeping the check and the review.”",
+              "explicacion": "With a real failure rate of 2%, seeing none in 50 happens more than one time in three: 0.98 multiplied 50 times gives 0.36."
+            }
+          }
+        },
+        "2": {
+          "titulo": "Every order with its backing",
+          "preguntas": {
+            "respaldos": {
+              "enunciado": "Name the three kinds of backing and say which one lets you tell the customer their order is on record as delivered.",
+              "respuesta_modelo": "Confirmed, inferred and unresolved. Only the confirmed one.",
+              "explicacion": "On record means what the driver wrote down: if the customer says otherwise, you look into it. With an inferred one you ask whether they got it. With an unresolved one you say you’re checking."
+            },
+            "bicicletas": {
+              "enunciado": "A fictional repair shop has two bikes from the same customer. One is recorded as repaired, with its number. Another notice comes in for that customer, for a different repair, with no number. What backing do you give the second bike?",
+              "opciones": [
+                "Confirmed, because the notice is for that customer",
+                "Unresolved, because it has no number",
+                "Inferred, because only one is possible"
+              ],
+              "explicacion": "The notice is for another repair and the first bike already has its own confirmed, so only one is possible. It’s still a deduction: before telling the customer, someone looks at the bike."
+            },
+            "ausente": {
+              "enunciado": "An order is recorded as “nobody home” at 09:20. At 15:00 a delivery with no number comes in for the same customer. Why don’t you rule that order out?",
+              "respuesta_modelo": "Because the driver may have come back in the afternoon.",
+              "explicacion": "“Nobody home” tells you what happened at 09:20 and doesn’t prevent a later delivery."
+            }
+          }
+        },
+        "3": {
+          "titulo": "Run it twice without duplicates",
+          "preguntas": {
+            "dos-transacciones": {
+              "enunciado": "You saved the event in one transaction and the visit to pay in another. The power goes out in between. What happens when you run the import again?",
+              "respuesta_modelo": "The program sees that the event is already there and skips it. The visit never gets paid and no error shows it.",
+              "explicacion": "Both writes go in the same transaction."
+            },
+            "gimnasio": {
+              "enunciado": "A fictional gym imports its members’ check-ins. One table says when each person last came in. Another adds one point per check-in. Which one can you delete and rebuild without worrying about duplicates?",
+              "opciones": [
+                "The last check-in one",
+                "The points one",
+                "Both, equally"
+              ],
+              "explicacion": "The last check-in one: it’s calculated in full from the check-ins and a copy doesn’t change the result. The points one accumulates, so each check-in has to count only once. If you store every check-in without duplicates, you can recalculate the points too."
+            },
+            "correo": {
+              "enunciado": "Someone sends an email inside `with con:`. The next line fails. What gets undone and what doesn’t?",
+              "respuesta_modelo": "Whatever was written to the database gets undone. The email already went out.",
+              "explicacion": "The database didn’t record that the email went out, so the next run may send it again."
+            }
+          }
+        },
+        "4": {
+          "titulo": "A draft waits for a sign-off",
+          "preguntas": {
+            "coma": {
+              "enunciado": "Olga approved a text and then someone fixes a comma. Does this project need another approval?",
+              "opciones": [
+                "No, because the meaning is the same",
+                "No, if Olga is the one who fixes it",
+                "Yes, because the approved text changed"
+              ],
+              "explicacion": "The program only knows that the text changed: it can’t tell a comma from a “not”. Asking for the sign-off again takes seconds."
+            },
+            "freno": {
+              "enunciado": "Why does the stop live in `enviar` and not in the model’s instructions?",
+              "respuesta_modelo": "Because a model may not follow an instruction, and `enviar` doesn’t let an unapproved text through.",
+              "explicacion": "`enviar` is the only way a message goes out. The check works whatever the model says."
+            },
+            "devoluciones": {
+              "enunciado": "At a fictional hotel, a person approves refunds and the screen shows only the message to the guest. They approved 60 in ten minutes. What would you change?",
+              "respuesta_modelo": "I’d show the amount, the booking and the reason next to it, so they can compare. I’d also open some of the approved ones to see whether the review catches mistakes.",
+              "explicacion": "A sign-off alone doesn’t show that anyone read it."
+            }
+          }
+        },
+        "5": {
+          "titulo": "Why the reply failed",
+          "ficha": {
+            "para_que": "Practice finding the cause of a bad reply and deciding what to try first.",
+            "requisitos": "Paper, and having read “Building on systems that aren’t yours” and “A draft waits for a sign-off.” No programming."
+          },
+          "preguntas": {
+            "modelo": {
+              "enunciado": "An assistant answers shipping questions well but reports yesterday’s stock because it receives a nightly copy. What do you try first?",
+              "opciones": [
+                "Fine-tuning on yesterday’s correct answers",
+                "An instruction telling it to use current data",
+                "RAG over the whole month’s nightly copies",
+                "A stock lookup at the moment of replying"
+              ],
+              "explicacion": "The data it receives is stale, so it has to be looked up at that moment. Asking for current data doesn’t supply it. Searching more old copies or training on them keeps the delay."
+            },
+            "modelo-nuevo": {
+              "enunciado": "A fictional gym wants a model to calculate the discounted fee and always send the same reminder. What would you use and why?",
+              "explicacion": "A model would add cost and variation without solving anything new. It might be needed to interpret freely written messages.",
+              "respuesta_modelo": "Code for the calculation and a template for the message. The rules are fixed and a few cases are enough to check the result."
+            }
+          }
+        },
+        "6": {
+          "titulo": "Compare two versions and stop one",
+          "preguntas": {
+            "quien-empeoro": {
+              "enunciado": "v2 got better in every group or stayed the same. Where could you see that it had got worse for someone?",
+              "respuesta_modelo": "In the list of cases that changed: M-40 went from right to serious.",
+              "explicacion": "In its group, two other cases improved and hid it."
+            },
+            "sin-contestar": {
+              "enunciado": "A version gets 10 cases, doesn’t answer 2 and gets the other 8 right. Do you report 8 out of 8 or 8 out of 10?",
+              "opciones": [
+                "8 out of 8",
+                "8 out of 10",
+                "10 out of 10"
+              ],
+              "explicacion": "8 out of 10. It was no use to those two people either. With 8 out of 8, a version that only answers the easy ones would look perfect."
+            },
+            "casos-usados": {
+              "enunciado": "A fictional team fixes its instructions while looking at 20 cases until all 20 come out right. What’s missing before they decide?",
+              "respuesta_modelo": "Trying cases they didn’t look at while fixing.",
+              "explicacion": "The 20 show that those errors were fixed. They don’t tell you how it does on a new one."
+            },
+            "eval-nuevo": {
+              "enunciado": "A test of 30 cases showed no serious failures. Which sentence can you write in the report?",
+              "opciones": [
+                "The system makes no serious failures",
+                "The serious failure rate is 0%",
+                "We saw no serious failures in 30 cases",
+                "Nothing useful can be learned from 30 cases"
+              ],
+              "explicacion": "That sentence reports what was observed. The first two turn a sample into a guarantee. The last throws away information: 30 cases could have revealed a frequent problem."
+            }
+          }
+        }
+      }
+    },
+    "operar": {
+      "titulo": "Handing it over and running it",
+      "lecciones": {
+        "1": {
+          "titulo": "Working when you’re not there",
+          "preguntas": {
+            "instruccion": {
+              "enunciado": "Which of these measures prevents the program from deleting visits even if the model gets it wrong?",
+              "opciones": [
+                "An account that only has read permission",
+                "An instruction forbidding it to delete visits",
+                "An alert when the model tries to delete"
+              ],
+              "explicacion": "The permission is enforced by the system on the receiving end. The instruction steers and the alert helps you find out; neither prevents it."
+            },
+            "seudonimo": {
+              "enunciado": "You replace customers’ names with numbers and keep the table that links them somewhere else. Under the GDPR, what is that data?",
+              "opciones": [
+                "Anonymous, because the name no longer appears next to them",
+                "Personal, because it can be linked back",
+                "Public, because it’s no longer anyone’s"
+              ],
+              "explicacion": "It’s pseudonymized. The risk goes down, and it’s still personal data."
+            },
+            "sombra": {
+              "enunciado": "With 24 requests a day, why run in shadow mode on all of them first and not with a 10% canary?",
+              "respuesta_modelo": "Because the canary would see about two cases a day and take months to show an infrequent failure. In shadow mode all 24 go through, and nobody works from a wrong suggestion.",
+              "explicacion": "Shadow mode doesn’t show how people react. That’s why the step with a person deciding comes next."
+            },
+            "peor-caso": {
+              "enunciado": "Fictional case. An assistant reads emails from strangers and can query the database of every customer. What would you change, assuming that sooner or later it’ll believe an email?",
+              "respuesta_modelo": "I’d take away its access to the whole database. The code would fetch only the sender’s data, after checking who they are, and a person would review the answer before it’s sent.",
+              "explicacion": "The key point is that permissions while reading that email don’t go beyond those of whoever sent it. Asking the model to be careful lowers the frequency and sets no limit."
+            },
+            "aprobacion": {
+              "enunciado": "Fictional case. A reviewer accepted all 600 of the month’s suggestions. What two explanations are there, and how would you tell them apart?",
+              "respuesta_modelo": "That they were all right, or that the reviewer stopped looking. I’d take a sample, have someone review it without seeing the suggestion and compare.",
+              "explicacion": "Going over a few with the reviewer is also useful, and easier to do. The other way shows more, because the reviewer has already seen the suggestion and may lean on it again."
+            },
+            "handover": {
+              "enunciado": "Fictional case. You’re handing over a system on Friday. You showed everything to the person in charge in a meeting and left them the folder. Which step is missing?",
+              "respuesta_modelo": "Having them operate it while you watch, including a failure caused on purpose in a test environment, and then do it alone for a few days with you available. At the end, your access is removed.",
+              "explicacion": "Watching an explanation doesn’t show what’s missing on paper. The questions come up when the other person does it."
+            }
+          }
+        },
+        "2": {
+          "titulo": "Logs, outages and cost",
+          "preguntas": {
+            "campo-nuevo": {
+              "enunciado": "Next month someone adds a `domicilio` (address) field to the data the log receives. What happens with a list of allowed fields? And with a list of forbidden ones?",
+              "respuesta_modelo": "With the allowed list it isn’t saved, because nobody added it.",
+              "explicacion": "With the forbidden list it gets saved until someone notices."
+            },
+            "atrapar-todo": {
+              "enunciado": "The program catches every error and shows “no answer”. What does Elsa stop seeing?",
+              "respuesta_modelo": "The program’s own mistakes.",
+              "explicacion": "She’ll wait for a model that may be working fine, and nobody will look for the cause."
+            },
+            "consultas": {
+              "enunciado": "A fictional clinic handled 400 inquiries with 500 calls to a model, at 2 pesos each. How much did each inquiry cost?",
+              "opciones": [
+                "2.50 pesos",
+                "2.00 pesos",
+                "1.60 pesos"
+              ],
+              "explicacion": "500 × 2 = 1,000 pesos. 1,000 ÷ 400 = 2.50 pesos per inquiry. The 100 extra calls were paid for too."
+            }
+          }
+        },
+        "3": {
+          "titulo": "Permissions and security review",
+          "preguntas": {
+            "seguridad": {
+              "enunciado": "An assistant only needs to read orders. Its account can delete them too, and the instructions forbid it. What would you change and how would you check it?",
+              "explicacion": "The instruction guides the model but doesn’t take the permission away from the account. Testing only the new account doesn’t show whether the old one is still within reach.",
+              "respuesta_modelo": "I’d give it a read-only account and take the old one away. From the assistant I’d try to sign in with the old one and to delete a test order. I expect two rejections and the order intact."
+            },
+            "seguridad-nuevo": {
+              "enunciado": "At a fictional clinic, an assistant drafts messages to patients. The model service stops responding. Which design works best?",
+              "opciones": [
+                "Send the last draft saved for that patient",
+                "Retry without limit until the service returns",
+                "Send another patient’s text from a similar case",
+                "Say so on screen and let someone write it"
+              ],
+              "explicacion": "The person knows what happened and can keep working. An old draft may not fit the question, another patient’s text exposes data and endless retries leave everyone waiting."
+            }
+          }
+        },
+        "4": {
+          "titulo": "When something changes",
+          "ficha": {
+            "para_que": "Practice three texts for when something changes: a weekly update, a message so the customer can choose, and a runbook.",
+            "requisitos": "Having written a runbook, as in “Logs, outages and cost,” and knowing how to find a median. No programming."
+          },
+          "preguntas": {
+            "avisos": {
+              "enunciado": "Today you learn that something promised for three days from now will be two days late. What do you send?",
+              "opciones": [
+                "Today, what changes and the choices, with dates",
+                "Today, a note that there are delays, with details later",
+                "On the promised day, the new date and an apology",
+                "In the weekly update, one line among the risks"
+              ],
+              "explicacion": "You already know enough for the customer to decide. “There are delays” leaves them with nothing to act on. Waiting for the promised day, or burying it in one line, takes away time to adjust."
+            },
+            "avisos-nuevo": {
+              "enunciado": "A fictional runbook says: “If the ticket printer fails, restart it. Done.” What two things are missing for someone new to use it?",
+              "explicacion": "How to recognize the failure or what to do about people waiting are good answers too. You test a guide by giving it to someone who didn’t write it.",
+              "respuesta_modelo": "How to check that it worked, for example by printing a test ticket, and whom to call if it doesn’t."
+            }
+          }
+        },
+        "5": {
+          "titulo": "Someone else can run it and argue with it",
+          "ficha": {
+            "para_que": "Hand over your project so it can be run without your help, and defend your decisions with tests.",
+            "requisitos": "Python and all six project steps finished. You can do it with another person for an hour, or on your own over two different days."
+          },
+          "preguntas": {
+            "carpeta-limpia": {
+              "enunciado": "Someone follows your instructions, gets stuck and you tell them which command to use. They reach the end. Does that show the instructions work?",
+              "opciones": [
+                "Yes, because they reached the end",
+                "No, because that wasn’t written down",
+                "Yes, as long as you only helped them once"
+              ],
+              "explicacion": "The next person won’t have you beside them. You add the command and repeat from a clean folder."
+            },
+            "prueba-que-descarta": {
+              "enunciado": "A fictional bakery rounds prices at the end of the bill and not on each item. To show it’s better, they tried a purchase with a single item and it came out right. Why doesn’t that test rule out the other option?",
+              "respuesta_modelo": "Because with a single item both ways of rounding give the same result.",
+              "explicacion": "It takes a purchase of several items where the totals differ. A test helps you choose if its result changes with the option you ruled out."
+            },
+            "primer-caso": {
+              "enunciado": "You’re going to show a fictional program that books sports courts. Which case do you start with?",
+              "opciones": [
+                "An ordinary booking that works first time",
+                "The screen with all the options",
+                "Two people asking for the same time"
+              ],
+              "explicacion": "That’s where you see what the program decides when it can’t satisfy both. Before you run it, ask what should happen. The ordinary booking comes next, to compare."
+            }
+          }
+        },
+        "6": {
+          "titulo": "Final project in code · Second case, no guide",
+          "ficha": {
+            "elegilo_si": "You want to practice building a solution.",
+            "para_que": "Solve a new request with a program, a page with your recommendation and your list of checks.",
+            "requisitos": "Python and having done the delivery business project. You can do it on your own."
+          },
+          "preguntas": {
+            "repetidos": {
+              "enunciado": "Is it enough to process each reading number only once?",
+              "opciones": [
+                "It’s enough if the repeats are identical copies",
+                "It’s always enough, because the number is unique",
+                "It’s never enough, even with copies"
+              ],
+              "explicacion": "It’s enough when the repeats are identical copies. It isn’t if a correction uses the same number: then the highest revision counts, even if it arrived earlier."
+            },
+            "orden": {
+              "enunciado": "Why do you apply all the readings with a number before looking at the ones without?",
+              "respuesta_modelo": "Because a reading with a number can rule out one of the possible loans.",
+              "explicacion": "If you look at them in the order they arrived, the result depends on which came in first."
+            },
+            "cero-errores": {
+              "enunciado": "A month goes by and the program reports zero wrong reminders. Three people replied “I already returned it”. Who’s right?",
+              "respuesta_modelo": "They may be. The program only counts mistakes that show up in the box’s readings.",
+              "explicacion": "If a return wasn’t recorded, it can’t count it. Someone checks the shelf, and those replies become part of the check."
+            }
+          }
+        }
+      }
+    },
+    "cliente": {
+      "titulo": "Using it with a customer",
+      "lecciones": {
+        "1": {
+          "titulo": "Working in someone else’s place",
+          "preguntas": {
+            "vence": {
+              "enunciado": "You found a problem that could move the agreed date. You think you can fix it without help. When do you say so?",
+              "opciones": [
+                "Once you’re certain what the cause is",
+                "In Friday’s summary, if it’s close",
+                "That same day, even without knowing the cause"
+              ],
+              "explicacion": "It could change the date, so you say so that day. Waiting uses up the time in which the customer could have chosen something else. You can say the cause isn’t known yet."
+            },
+            "casualidad": {
+              "enunciado": "Fictional case. In 80 requests from one area, 9 second visits were expected, based on what happened the year before in the same area and season. There were 5. With no improvement at all, that would happen one time in ten. What do you report?",
+              "opciones": [
+                "That there’s a sign in favor, from few cases",
+                "That second visits went down by 44%",
+                "That the tool changed nothing in the area"
+              ],
+              "explicacion": "The data points the way you’d hoped, with few cases. It isn’t enough for a percentage, or to rule out that it works."
+            },
+            "ganas": {
+              "enunciado": "A customer asks to add a feature halfway through the project. What do you find out before saying yes or no?",
+              "respuesta_modelo": "What changed: whether new information appeared, the situation changed or it’s an attractive idea. Then I say what would go out, which date would move or which risk would grow if it comes in.",
+              "explicacion": "Saying no because of the signed paper can cover up important information. Saying yes without moving anything makes the project bigger without anyone deciding it."
+            },
+            "aviso-malo": {
+              "enunciado": "Fictional case. Improve this warning: “We’ve had some issues with the data upload and are working to resolve them.” Make up whatever you need.",
+              "respuesta_modelo": "“Data is missing for two of the five branches. On Monday we can show three, or show all five on Thursday. I’d show three. Can you confirm today, so I can let people know?”",
+              "explicacion": "It has the fact, what it means, the options, a recommendation and until when they can choose. With the original, nobody can decide anything."
+            },
+            "resistencia": {
+              "enunciado": "Fictional case. At a hospital, nurses aren’t using a new shift app, and the manager says they’re resisting change. What would you do?",
+              "respuesta_modelo": "I’d go and watch a whole shift change and ask in private what makes things harder: what work it adds, which decision it takes away and at what moment they’d have to use it.",
+              "explicacion": "“They’re resisting” doesn’t say what to fix. The explanation may be in the design, in the time it takes or in something they’re afraid of losing."
+            },
+            "producto": {
+              "enunciado": "Fictional case. You’re back from a customer where you built a program that warns when each branch’s fire extinguishers expire. What do you tell the product team?",
+              "respuesta_modelo": "The fact: they wrote the expiry dates in a notebook because the system doesn’t store dates per branch. The hypothesis: other customers with branches need dates like that. What’s particular: this company’s fire extinguisher rules.",
+              "explicacion": "The customer’s data doesn’t come along. The hypothesis gets checked with other customers before building something for everyone."
+            }
+          }
+        },
+        "2": {
+          "titulo": "A real business",
+          "ficha": {
+            "para_que": "Prepare the permission and the conditions for working with a real business’s data.",
+            "requisitos": "Somewhere to write, and having followed the delivery business project. You don’t need a business: the practice brings a fictional one."
+          },
+          "preguntas": {
+            "permiso": {
+              "enunciado": "What five things does the permission have to say?",
+              "respuesta_modelo": "Who gives it, what data you’ll see, what for, until when and how it’s cancelled.",
+              "explicacion": "With those five, either side can check later what was agreed."
+            },
+            "historias": {
+              "enunciado": "A fictional dental office wants to start with its patients’ records. What do you suggest?",
+              "respuesta_modelo": "A different problem to start with. For example, how many calls go unanswered each day, counted without names.",
+              "explicacion": "The records are health data: first you’d have to talk to someone who knows the rules."
+            },
+            "prendida": {
+              "enunciado": "They liked the demo, nobody at the business wants to take charge and they ask you to leave it on “for a few days”. What do you do?",
+              "opciones": [
+                "Leave it on with an end date",
+                "Leave it on for a few days and watch it from home",
+                "Turn it off and note what’s missing to resume"
+              ],
+              "explicacion": "I don’t leave it on. If something fails, nobody would know how to turn it off or whom to tell. It ends as a demo and I leave them a note of what it would take to pick it up again."
+            }
+          }
+        },
+        "3": {
+          "titulo": "Choosing and trimming a document",
+          "ficha": {
+            "para_que": "Choose which template helps at each point and keep only what someone will use.",
+            "requisitos": "A text editor. To check your message, another person for a minute, or you the next day."
+          },
+          "preguntas": {
+            "recortar": {
+              "enunciado": "In the update for Delia, row 9 said “Risks: none.” Why wasn’t it fine to leave it, given that it was short?",
+              "opciones": [
+                "Because Delia doesn’t read risks on her phone",
+                "Because another row described a problem that could happen again",
+                "Because risks belong in the technical notes",
+                "Because it didn’t give the cost or the date"
+              ],
+              "explicacion": "Row 3 said that on Saturday the stock was out of date. “None” was false. Trimming also means checking that what’s left is true."
+            },
+            "quien-lee": {
+              "enunciado": "You wrote a two-page security review for Nora, who decides whether the system can go out. Elvira, the owner, asks for “something short.” What do you send her?",
+              "opciones": [
+                "The same two-page review, after deleting every row you think she won’t understand",
+                "The complete review, so you’re not hiding anything",
+                "A message with what’s left to close, who does it and whether it moves the date",
+                "One line saying that security is under control"
+              ],
+              "explicacion": "They’re two people with two decisions. Nora needs the tests. Elvira needs to know whether the date changes and who it depends on. “Under control” tells her nothing she can check."
+            },
+            "horas": {
+              "enunciado": "A customer asks you to add every person’s working hours to the weekly update. What do you ask before you add them?",
+              "respuesta_modelo": "What they want to decide with that information. If it’s to keep an eye on cost, total hours against the agreed ones may be enough. If it’s for someone else, it goes in another document.",
+              "explicacion": "The information can be correct and still not help the reader decide."
+            }
+          }
+        },
+        "4": {
+          "titulo": "Preparing and holding a first meeting",
+          "preguntas": {
+            "preparar": {
+              "enunciado": "A colleague who has never been to the laundry thinks its customers won’t use a chat. Where do you put that on your half page?",
+              "opciones": [
+                "Under “I saw it,” because they know similar businesses",
+                "Under “I was told,” because a person told you",
+                "Under “I’m guessing,” and you turn it into a question",
+                "Under “I won’t promise,” so you don’t offer a chat"
+              ],
+              "explicacion": "Your colleague hasn’t seen those customers. It’s a guess, even if someone else said it. In the meeting it becomes: “How did the last person who came get in touch?”"
+            },
+            "fecha": {
+              "enunciado": "Damián insists: “Give me at least a rough number.” You haven’t counted the calls yet. What do you answer?",
+              "opciones": [
+                "“I don’t know today. If I count the calls on Friday, I’ll send you a price on Monday”",
+                "“About three weeks, if everything goes the way I expect, but please don’t hold me to it”",
+                "“It depends on a lot of things, we’ll see later”",
+                "“Less than you imagine, for sure”"
+              ],
+              "explicacion": "People remember a rough number without the “rough.” “We’ll see later” doesn’t say when. The first one says what it depends on and when you’ll answer."
+            },
+            "reparto": {
+              "enunciado": "A fictional pharmacy chain gives you 20 minutes with the manager. How do you split the time, and what do you ask for if nobody from the counter is there?",
+              "respuesta_modelo": "One option: 2 to open, 13 to ask and 5 to close. You ask to talk to someone from the counter another day, or to go and watch for an hour. Another split works if there’s time left to confirm what you understood.",
+              "explicacion": "The close is the first thing to go when a meeting runs long. That’s why you set it aside first."
+            }
+          }
+        },
+        "5": {
+          "titulo": "From the conversation to the problem",
+          "ficha": {
+            "para_que": "Separate what you were told from what you assumed, and write the problem on one page.",
+            "requisitos": "A text editor and the notes from a meeting. If you have none, the practice brings a complete conversation."
+          },
+          "preguntas": {
+            "revisar": {
+              "enunciado": "Omar said, “I think Celina approved it. I’m not sure.” What do you write on the problem page?",
+              "opciones": [
+                "“I don’t know yet whether anyone approved it,” and whom to ask",
+                "“Celina approved it,” with a note that it needs confirming",
+                "“Nobody approves the designs,” because Omar doesn’t know",
+                "Nothing, because Omar didn’t give a certain fact"
+              ],
+              "explicacion": "A name given with doubts isn’t a fact, even with a note: whoever reads the page remembers “Celina.” You don’t know that nobody approves either. Write down what’s missing along with who can answer it."
+            },
+            "numero": {
+              "enunciado": "Silvia said that in October results took 14 days. Which sentence can go on the problem page?",
+              "opciones": [
+                "“Results always take two weeks”",
+                "“Teachers take 14 days to finish marking an exam”",
+                "“With an AI it would take four days”",
+                "“In October they took 14 days, according to Silvia”"
+              ],
+              "explicacion": "It’s one exam and she’s the one who said it. “Always” adds exams nobody looked at. Teachers took 3 days. The four days assume the wait for entering results goes away."
+            },
+            "tablero": {
+              "enunciado": "Mark this sentence and correct it: “With a dashboard you’d see everything at a glance, don’t you think?” The person runs a warehouse.",
+              "respuesta_modelo": "It leads: it carries your solution and asks for approval. A better version: “What was the last thing you looked for and couldn’t find? Where did you look?”",
+              "explicacion": "Another question works too, if it asks for a fact and doesn’t name the dashboard."
+            }
+          }
+        },
+        "6": {
+          "titulo": "Negotiating a first version",
+          "preguntas": {
+            "negociar": {
+              "enunciado": "In the trial, 5 of 40 drafts ran over an hour, all between 4 and 5 p.m. The agreement was to talk again above 1 in 10. What do you do first?",
+              "opciones": [
+                "Nothing: 35 of 40 went out in time and the first version works",
+                "Raise the limit to 1 in 5, which is more realistic",
+                "Send the ones that arrive after 4 without approval",
+                "Talk to both and show them the hour when they get stuck"
+              ],
+              "explicacion": "5 of 40 is 12.5%, more than the limit they agreed on. Changing it on your own or sending without approval breaks the deal. Showing the hour gives them something specific to solve."
+            },
+            "borde": {
+              "enunciado": "Hernán says yes to the agreement but doesn’t name who will approve the drafts. What do you do?",
+              "opciones": [
+                "Put him down as responsible, since he agreed",
+                "Ask him who approves tomorrow at 9 and write it down",
+                "Move on: it’s a detail to sort out in the trial",
+                "Remove the approval, since nobody will keep it going"
+              ],
+              "explicacion": "Without a person, the one-hour limit doesn’t exist and the trial fails on the first day. Putting Hernán down without asking is guessing. Removing the approval breaks what he asked for."
+            },
+            "dos-preguntas": {
+              "enunciado": "At a fictional school, the principal wants automatic notices to families and the secretary wants to check them. Write a question for each that isn’t “Would you accept…?”",
+              "respuesta_modelo": "To the principal: “What happened the last time a notice went out late?” To the secretary: “What was the last notice you had to correct?” Both ask for a fact, and from there you learn what condition each one needs.",
+              "explicacion": "Asking whether they’d accept a way out makes them negotiate before they’ve heard each other."
+            }
+          }
+        },
+        "7": {
+          "titulo": "Announcing a delay, twice",
+          "preguntas": {
+            "avisar": {
+              "enunciado": "You told Amalia the full version would be there on Tuesday the 20th. Today, Wednesday the 14th, you know it moves to Wednesday the 21st. How does the second notice open?",
+              "opciones": [
+                "“We found the cause of the failure in the seat map”",
+                "“The full version moves from the 20th to the 21st”",
+                "“Tomorrow everything goes on as agreed”",
+                "“We’re going to need a little more time”"
+              ],
+              "explicacion": "First, the date that no longer holds and the new one. The cause and what stays the same come later: placed first, they look like good news. “A little more” forces her to ask how much."
+            },
+            "causa": {
+              "enunciado": "A colleague suggests cutting the 8-hour test to 3 to make Tuesday the 20th. What do you answer?",
+              "opciones": [
+                "Yes: the cause has already been found",
+                "Yes, if Amalia accepts that a seat may fail",
+                "No: that test is the one that showed the failure",
+                "No: it’s better to give no date until it’s finished"
+              ],
+              "explicacion": "Finding the cause doesn’t show that the fix works. A double-booked seat is exactly the harm Amalia won’t accept. Giving no date leaves her unable to organize the box office."
+            },
+            "calendario": {
+              "enunciado": "There are 20 hours of work left, at 8 a day. It’s the end of Wednesday and you work Monday to Friday. What date do you promise?",
+              "respuesta_modelo": "Thursday 8, Friday 8 and Monday 4: it ends at midday on Monday. You can promise first thing on Tuesday, or Monday afternoon if you say what it depends on.",
+              "explicacion": "That’s 20 hours: 8, 8 and 4. The weekend doesn’t count."
+            }
+          }
+        },
+        "8": {
+          "titulo": "Correcting your work with a good source",
+          "ficha": {
+            "para_que": "Correct something you’ve already made with one idea from a good source.",
+            "requisitos": "A piece of your own work, for example from this course, and internet access. Some sources are in Spanish. You can do the check with another person, with an AI assistant or on your own."
+          },
+          "preguntas": {
+            "fuente": {
+              "enunciado": "You have 25 minutes and your scope sheet isn’t convincing. Where do you start?",
+              "opciones": [
+                "Read the library from top to bottom and note what’s useful",
+                "Watch the newest video about the role",
+                "Mark the row that fails and search on that",
+                "Redo the whole sheet with another template"
+              ],
+              "explicacion": "A question that comes from a specific row tells you which part to read and whether it helped. The others may teach you something, but in 25 minutes there’s no guarantee they touch what failed."
+            },
+            "cita": {
+              "enunciado": "You wrote “according to the guide, you should talk to whoever is responsible for the work.” You go back to the guide and can’t find that. What do you do?",
+              "opciones": [
+                "Keep it as your own idea, without naming the guide",
+                "Leave it as it is, because the advice is good",
+                "Cite another guide that says something similar, without opening it",
+                "Delete the advice, because it has no source"
+              ],
+              "explicacion": "The advice can be useful and be yours. What you can’t do is attribute it to someone who didn’t say it. If you want backing, look for another source and read it."
+            },
+            "siempre": {
+              "enunciado": "You find an article that recommends “always” doing five interviews. What do you check before applying it to your case?",
+              "respuesta_modelo": "Who says so, for what kind of work and with what backing. If the article doesn’t explain, you can use it as an idea, but not write it down as a fact.",
+              "explicacion": "A recommendation can be good for other work at another scale."
+            }
+          }
+        },
+        "9": {
+          "titulo": "Final project with a customer · The request changes halfway",
+          "ficha": {
+            "elegilo_si": "You want to practice agreeing on a version and handling a change.",
+            "para_que": "Solve a new request with a simulated meeting and six documents.",
+            "requisitos": "A text editor, a spreadsheet or paper, and having done “Preparing and holding a first meeting,” “Negotiating a first version” and “Announcing a delay, twice.” You hold the meeting with another person or with an AI assistant. No programming."
+          },
+          "preguntas": {
+            "final": {
+              "enunciado": "Irene wants the assistant to confirm a group of 60 on its own and to be there on Wednesday the 17th. Which question changes the work the most?",
+              "opciones": [
+                "“What does the guide need to receive that day?”",
+                "“How many more hours can we add this week?”",
+                "“Can Pía give us the bank password?”",
+                "“Does the group prefer to write by email?”"
+              ],
+              "explicacion": "The guide needed a price and spots set aside. Irene can write that, without the assistant. The hours and the password assume it has to be built; the group’s email doesn’t change the date."
+            },
+            "permiso": {
+              "enunciado": "You measure the 23 emails together and the median is 3 hours. Irene says they take forever. What do you do?",
+              "opciones": [
+                "Show her the median is 3 hours: there’s no problem",
+                "Take out the deposit emails, which are unusual",
+                "Use the average, which comes out higher",
+                "Split by topic and see where people wait longest"
+              ],
+              "explicacion": "Deposit emails wait 45 hours and are a third of the total. The overall median hides them. The average goes up, but it doesn’t say who it happens to."
+            },
+            "saldo": {
+              "enunciado": "The following week, Pía asks for the assistant to flag unpaid balances too. What do you need to know to answer her?",
+              "respuesta_modelo": "Who the notice is for and what happens today without it, where the balance comes from, and how many hours it adds. With that you can tell her what slips if it goes in now. “I’ll note it” without a date to talk again leaves her waiting.",
+              "explicacion": "It’s another change of request: first what it’s for, then where it comes from and how long it takes."
+            }
+          }
+        }
+      }
+    }
+  }
+}
