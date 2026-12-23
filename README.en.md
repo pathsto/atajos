@@ -4,7 +4,7 @@
 
 A shortcut is a short course built around a specific question. Read a single part, practise with a case or follow the whole sequence. There are questions to answer from memory.
 
-**[Failing well](atajos/fallar-bien/INICIO.en.md)** · How much failure can a service tolerate, and what can we learn when it breaks? Eight lessons covering Google SRE, Cloudflare, Netflix and Stripe. Published. No one has reviewed it in full yet; if you find a mistake, let us know.
+**[Failing well](atajos/fallar-bien/INICIO.en.md)** · How much failure can a service tolerate, and what can we learn when it breaks? Eight lessons covering Google SRE, Cloudflare, Netflix and Stripe. Published. No one has reviewed it yet; if you find a mistake, let us know.
 
 **[FDE: from request to production](atajos/fde-produccion/INICIO.en.md)** · A customer asks for “an AI.” What do you do from that day until something useful is up and running? A short course on the work of a Forward Deployed Engineer: understanding a request, building an assistant, handing it over and working with the customer. About 25 hours with one final project; the optional parts add about 10 more. Published. No one has reviewed it yet; if you find a mistake, let us know.
 
@@ -20,15 +20,18 @@ A shortcut is a short course built around a specific question. Read a single par
 
 For [continuous reading](https://github.com/pathsto/app/blob/a19d44c22afc0ba5a5301e432aeedab7cfd725ee/docs/capsulas.md#lectura-continua-por-unidad-piloto-de-atajos), place a single `lecciones.json` next to `capsulas.json` for both languages. Each exercise needs a solution in a separate file. Catalogue validation fails if the manifest is invalid or if any reading, exercise or solution lacks an English translation with a valid, up-to-date fingerprint.
 
+Validation also accepts a shortcut with stages and lessons in a single plan, `atajo.json`. Before adding one to the index, check the [guide (in Spanish)](https://github.com/pathsto/app/blob/main/docs/atajos.md) to see whether the site shows it yet. That plan replaces `capsulas.json`, `lecciones.json` and `unidades/`. Each directory has only one of the two plans.
+
 ## Local validation
 
 With Node.js 24, run the following from the repository root using a sibling checkout of the app.
 
 ```sh
 git clone https://github.com/pathsto/app.git ../app
-git -C ../app checkout a19d44c22afc0ba5a5301e432aeedab7cfd725ee
+git -C ../app checkout 3658669eed4dff44ad0601e9c08788a38c0b113b
 (cd ../app && npm ci --workspaces=false --omit=dev --ignore-scripts --no-audit --no-fund)
 node tools/validar.mjs ../app
+APP=../app node --test tools/validar.test.mjs
 node ../app/tools/traducir.mjs atajos/fallar-bien
 ```
 

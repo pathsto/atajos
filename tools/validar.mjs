@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -22,6 +22,14 @@ function comprobarTextos(original, ingles, ruta) {
     comprobarTextos(valor, ingles[clave], ruta + "." + clave);
 }
 
+// Cada carpeta tiene un solo plan: capsulas.json o atajo.json. Los nombres salen de la app.
+const PLANES = ["capsulas.json", "atajo.json"];
+function planDe(dir) {
+  const hay = PLANES.filter(nombre => existsSync(join(dir, nombre)));
+  assert.equal(hay.length, 1, dir + ": " + (hay.length ? "tiene " + hay.join(" y ") + "; dejá uno solo" : "falta el plan, " + PLANES.join(" o ")));
+  return hay[0];
+}
+
 const indice = json("atajos.json");
 const en = json("atajos.en.json");
 const huella = huellaMd(JSON.stringify(indice));
@@ -36,17 +44,21 @@ for (const a of indice.atajos) {
   assert.equal(a.carpeta, a.id);
   assert(["borrador", "publicado"].includes(a.estado), a.id);
   const dir = resolve("atajos", a.carpeta);
-  const plan = json(join(dir, "capsulas.json"));
-  assert.equal(plan.id, a.id);
-  assert.equal(plan.repo, "pathsto/atajos");
-  assert.equal(plan.licencia, "CC-BY-SA-4.0");
-  assert.deepEqual(plan.idiomas, ["es", "en"]);
-  assert.equal(plan.titulo, a.titulo);
-  assert.equal(json(join(dir, "capsulas.en.json")).titulo, en.atajos[a.id].titulo);
+  const archivoPlan = planDe(dir);
+  const plan = json(join(dir, archivoPlan));
+  assert.equal(plan.id, a.id, dir + ": el plan dice el id " + plan.id);
+  assert.equal(plan.repo, "pathsto/atajos", dir + ": repo");
+  assert.equal(plan.licencia, "CC-BY-SA-4.0", dir + ": la licencia tiene que ser CC-BY-SA-4.0 y dice " + plan.licencia);
+  assert.deepEqual(plan.idiomas, ["es", "en"], dir + ": idiomas");
+  assert.equal(plan.titulo, a.titulo, dir + ": el título no es el del índice");
+  assert.equal(json(join(dir, archivoPlan.replace(".json", ".en.json"))).titulo, en.atajos[a.id].titulo, dir + ": el título en inglés no es el del índice");
+  for (const ruta of readdirSync(dir, { recursive: true }))
+    if (/\.en\.(md|json)$/.test(ruta)) assert(existsSync(join(dir, ruta.replace(/\.en\.(md|json)$/, ".$1"))), join(dir, ruta) + ": falta el original de esta traducción");
   const { errores, avisos, traducciones } = validarContenido(dir, plan.repo, new Map());
   for (const aviso of avisos) console.warn(aviso);
   assert(!errores.length, errores.join("\n"));
-  for (const unidad of plan.unidades)
+  // En atajo.json todas las lecciones están escritas: lo exige el esquema de la app.
+  for (const unidad of plan.unidades ?? [])
     for (const pieza of unidad.capsulas) assert(pieza.carpeta, pieza.titulo);
 
   for (const unidad of traducciones) {

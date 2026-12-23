@@ -4,7 +4,7 @@
 
 Un atajo es un curso corto que responde una pregunta concreta. Podés leer una parte suelta, practicar con un caso o seguir el recorrido completo. Hay preguntas para contestar de memoria.
 
-**[Fallar bien](atajos/fallar-bien/INICIO.md)** · ¿Cuánto puede fallar un servicio y qué podemos aprender cuando falla? Ocho cápsulas sobre Google SRE, Cloudflare, Netflix y Stripe. Publicado. Ninguna persona lo revisó completo todavía; si encontrás un error, avisanos.
+**[Fallar bien](atajos/fallar-bien/INICIO.md)** · ¿Cuánto puede fallar un servicio y qué podemos aprender cuando falla? Ocho cápsulas sobre Google SRE, Cloudflare, Netflix y Stripe. Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
 
 **[FDE: del pedido a producción](atajos/fde-produccion/INICIO.md)** · Un cliente pide «una IA». ¿Qué hacés desde ese día hasta que algo útil queda andando? Un curso corto sobre el trabajo de un Forward Deployed Engineer: entender un pedido, construir un asistente, entregarlo y trabajar con el cliente. Unas 25 horas con un cierre; lo optativo suma unas 10 más. Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
 
@@ -20,15 +20,18 @@ Un atajo es un curso corto que responde una pregunta concreta. Podés leer una p
 
 Si agregás [lectura continua](https://github.com/pathsto/app/blob/a19d44c22afc0ba5a5301e432aeedab7cfd725ee/docs/capsulas.md#lectura-continua-por-unidad-piloto-de-atajos), poné un único `lecciones.json` junto a `capsulas.json` para ambos idiomas. Cada práctica necesita su solución en otro archivo. La validación del catálogo falla si el manifiesto es inválido o si alguna lectura, práctica o solución carece de traducción al inglés con una huella válida y al día.
 
+La validación también acepta un atajo con etapas y lecciones en un solo plan, `atajo.json`. Antes de sumar uno al índice, fijate en la [guía](https://github.com/pathsto/app/blob/main/docs/atajos.md) si el sitio ya lo muestra. Ese plan reemplaza a `capsulas.json`, `lecciones.json` y `unidades/`. Cada carpeta lleva uno solo de los dos planes.
+
 ## Validación local
 
 Con Node.js 24, desde la raíz del repo y con una copia de la app en una carpeta hermana, ejecutá lo siguiente.
 
 ```sh
 git clone https://github.com/pathsto/app.git ../app
-git -C ../app checkout a19d44c22afc0ba5a5301e432aeedab7cfd725ee
+git -C ../app checkout 3658669eed4dff44ad0601e9c08788a38c0b113b
 (cd ../app && npm ci --workspaces=false --omit=dev --ignore-scripts --no-audit --no-fund)
 node tools/validar.mjs ../app
+APP=../app node --test tools/validar.test.mjs
 node ../app/tools/traducir.mjs atajos/fallar-bien
 ```
 
