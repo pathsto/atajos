@@ -21,7 +21,7 @@ If you don’t program, you can follow a selection of lessons, about 18 hours lo
 
 1. The first stage, without lesson 4.
 2. From “Building it,” lesson 1 and the readings of lessons 4 and 6.
-3. From “Handing it over and running it,” lesson 1, the reading of lesson 2 and lesson 3.
+3. From “Handing it over and running it,” lesson 1, the reading of lesson 2, and lessons 3 and 4.
 4. The fourth stage and the final project with a customer.
 
 You can skip over the code in those readings. The final project with a customer doesn’t use it.
