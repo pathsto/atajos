@@ -1,5 +1,5 @@
 {
-  "original": "c2e27e336500",
+  "original": "1d4c4bb28fdd",
   "recursos": {
     "cuaderno": {
       "titulo": "How to Become a Forward Deployed Engineer in 2027",
@@ -344,50 +344,6 @@
     "retirar": {
       "titulo": "Retiring your service",
       "por_que": "How to turn off a service while thinking about the people who used it."
-    },
-    "ideas-a-agentes": {
-      "titulo": "How Anthropic’s engineers turn ideas into AI agents",
-      "por_que": "Criteria agreed on before building, a test alongside the real process and a named person responsible. It’s the experience of a company that sells models, with large customers. Read on December 23, 2026."
-    },
-    "ruta-fde": {
-      "titulo": "Claude Forward Deployed Engineer · Learning path",
-      "por_que": "Which topics Anthropic’s training for its partner companies covers. We saw only the public page, without enrolling."
-    },
-    "metodo-entrega": {
-      "titulo": "Delivery Methodology",
-      "por_que": "How it suggests preparing in-house champions and agreeing on what result to show at 30 days. It’s training for selling and installing its product. We saw only the public page."
-    },
-    "ia-o-no": {
-      "titulo": "Assessing if artificial intelligence is the right solution",
-      "por_que": "What to look at before choosing AI, and whether to build, buy or reuse. It’s from 2019 and assumes you’ll train a model."
-    },
-    "necesidades": {
-      "titulo": "User Needs + Defining Success, People + AI Guidebook",
-      "por_que": "When a rule is enough and when AI adds something for the person using it."
-    },
-    "sombra": {
-      "titulo": "Shadow mode deployments",
-      "por_que": "Off, on or in shadow: what each one teaches, told from work with models in production. It’s from 2020."
-    },
-    "prueba-silenciosa": {
-      "titulo": "The silent trial: the bridge between bench-to-bedside clinical AI applications",
-      "por_que": "A model that did well in development and failed in a silent trial. It’s a single case, from one hospital."
-    },
-    "atajos-salud": {
-      "titulo": "Workarounds in Electronic Health Record Systems and the Revised Sociotechnical Electronic Health Record Workaround Analysis Framework: Scoping Review",
-      "por_que": "Why health workers get around a system and what effects that has. It gathers 62 studies; other sectors would need to check it."
-    },
-    "mcp-spec": {
-      "titulo": "Model Context Protocol · Specification 2026-07-28",
-      "por_que": "The messages the MCP lesson uses. Versions change: check the date."
-    },
-    "mcp-python": {
-      "titulo": "MCP Python SDK · Running your server",
-      "por_que": "The official SDK for real work. The lesson’s example comes from here; we haven’t run it."
-    },
-    "mcp-anuncio": {
-      "titulo": "Introducing the Model Context Protocol",
-      "por_que": "Why it was created and who published it. It’s the 2024 announcement from the company that made it."
     }
   }
 }

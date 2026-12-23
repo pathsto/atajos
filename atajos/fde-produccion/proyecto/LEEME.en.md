@@ -1,5 +1,5 @@
 ---
-original: 714e6e837660
+original: 0448f35c3a1a
 ---
 # The project: from complaint to reply
 
@@ -33,8 +33,6 @@ You fill in the functions in `base/`. Each one says what it has to return. The f
 | `python3 oficina.py --persona Olga --en` | The whole assistant. It needs steps 1, 2, 3, 4 and 6 |
 | `python3 oficina.py --reiniciar --en` | Deletes what the assistant saved |
 | `python3 segundo/probar.py` | The tests for the second case |
-| `python3 conectar/cliente.py --en` | Optional: the messages in an MCP connection. It doesn’t need your steps |
-| `python3 conectar/probar.py` | The tests for that connection |
 
 `--en` shows the on-screen text in English. Without it, everything is in Spanish.
 
@@ -87,8 +85,7 @@ The code and the data use Spanish names, because the business writes in Spanish.
 | `casos/` | The eval cases, the written answers and their labels |
 | `pruebas/` | The tests for each step |
 | `segundo/` | Another case, with other data, to solve without a guide |
-| `conectar/` | An MCP server for learning and its client, for [Connecting the assistant with MCP](../lecciones/construir/07/lectura.en.md) |
-| `salidas/` | What `ver.py` and `conectar/cliente.py` print, in case you can’t run them. The English ones end in `.en.txt` |
+| `salidas/` | What `ver.py` prints with the solution, in case you can’t run it. The English ones end in `.en.txt` |
 | `mi-salida/` | The database and log that `oficina.py` leaves. Git ignores it |
 | `mi_prueba.py` | You create it in step 5. Git ignores it |
 
