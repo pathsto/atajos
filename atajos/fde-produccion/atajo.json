@@ -11,6 +11,7 @@
   ],
   "licencia": "CC-BY-SA-4.0",
   "nota_tiempo": "Puede llevar más si programás hace poco.",
+  "nota_rapida": "Si ya programás y usaste SQL.",
   "etapas": [
     {
       "id": "entender",

@@ -1,4 +1,4 @@
-Esta ruta saltea «Una mañana en la oficina». Para seguir, imaginá que pasaste esa mañana al lado de quien contesta los mensajes de una sodería ficticia. La dueña pide un bot para WhatsApp. Esto es lo que te llevaste:
+El recorrido rápido saltea «Una mañana en la oficina». Para seguir, imaginá que pasaste esa mañana al lado de quien contesta los mensajes de una sodería ficticia. La dueña pide un bot para WhatsApp. Esto es lo que te llevaste:
 
 - **Lo que viste.** Para contestar un reclamo, la oficina busca el pedido en su planilla y la entrega en la app de los repartidores. Si no coinciden, llama por teléfono.
 - **Lo que mediste.** Hubo ocho reclamos. La mediana de espera fue de **80 minutos**: la mitad esperó eso o más.

@@ -3,6 +3,7 @@
   "titulo": "Forward Deployed Engineer: from request to production",
   "descripcion": "A customer asks for “an AI.” Learn to work out what they need, build an assistant that works and get it running with their team.",
   "nota_tiempo": "It may take longer if you’re new to programming.",
+  "nota_rapida": "If you already code and have used SQL.",
   "etapas": {
     "entender": {
       "titulo": "Understanding the request",

@@ -1,7 +1,7 @@
 ---
-original: 15a293a39fb7
+original: af2a8cf32505
 ---
-This route skips “A morning at the office.” To carry on, imagine you spent that morning next to the person who answers messages at a fictional soda and water delivery business. The owner is asking for a WhatsApp bot. This is what you came away with:
+The quick path skips “A morning at the office.” To carry on, imagine you spent that morning next to the person who answers messages at a fictional soda and water delivery business. The owner is asking for a WhatsApp bot. This is what you came away with:
 
 - **What you saw.** To answer a complaint, the office looks up the order in its spreadsheet and the delivery in the delivery app. If they disagree, it makes a phone call.
 - **What you measured.** There were eight complaints. The median wait was **80 minutes**: half of them waited that long or longer.
