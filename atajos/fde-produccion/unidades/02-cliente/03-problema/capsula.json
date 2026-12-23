@@ -1,0 +1,32 @@
+{
+  "id": "cliente/03",
+  "titulo": "De la conversación al problema",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "preguntar",
+      "para_que": "De 5:58 a 14:37: por qué no presentar tu idea y qué preguntas evitar. Tiene transcripción."
+    },
+    {
+      "ref": "discovery",
+      "para_que": "Cómo convertir una solución pedida en un problema y estimar cuánto cuesta."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "revisar",
+      "tipo": "opcion",
+      "enunciado": "Omar dijo: «Creo que Celina lo aprobó. No estoy seguro». ¿Qué escribís en la página del problema?",
+      "opciones": [
+        "«Todavía no sé si alguien lo aprobó», y a quién preguntarle",
+        "«Celina lo aprobó», con la aclaración de que falta confirmar",
+        "«Nadie aprueba los diseños», porque Omar no lo sabe",
+        "Nada, porque Omar no dio un dato seguro"
+      ],
+      "correcta": 0,
+      "explicacion": "Un nombre dicho con dudas no es un hecho, ni siquiera con una aclaración: quien lea la página se queda con «Celina». Tampoco sabés que nadie apruebe. Lo que falta se anota junto con quién puede contestarlo."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "original": "92fdee876280",
+  "titulo": "Final exercise · The request changes halfway",
+  "fuentes": {
+    "discovery": {
+      "para_que": "How to reframe a requested solution as a problem and estimate what it costs."
+    },
+    "autonomia": {
+      "para_que": "Limit functions and permissions, and require human approval for high-impact actions."
+    }
+  },
+  "preguntas": {
+    "final": {
+      "enunciado": "Irene wants the assistant to confirm a group of 60 on its own and to be there on Wednesday the 17th. Which question changes the work the most?",
+      "opciones": [
+        "“What does the guide need to receive that day?”",
+        "“How many more hours can we add this week?”",
+        "“Can Pía give us the bank password?”",
+        "“Does the group prefer to write by email?”"
+      ],
+      "explicacion": "The guide needed a price and spots set aside. Irene can write that, without the assistant. The hours and the password assume it has to be built; the group’s email doesn’t change the date."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "original": "1711fb52767a",
+  "titulo": "Announcing a delay, twice",
+  "fuentes": {
+    "informar": {
+      "para_que": "What to tell people who aren’t fixing an incident while it’s happening. It’s about people inside the same company."
+    }
+  },
+  "preguntas": {
+    "avisar": {
+      "enunciado": "You told Amalia the full version would be there on Tuesday the 20th. Today, Wednesday the 14th, you know it moves to Wednesday the 21st. How does the second notice open?",
+      "opciones": [
+        "“We found the cause of the failure in the seat map”",
+        "“The full version moves from the 20th to the 21st”",
+        "“Tomorrow everything goes on as agreed”",
+        "“We’re going to need a little more time”"
+      ],
+      "explicacion": "First, the date that no longer holds and the new one. The cause and what stays the same come later: placed first, they look like good news. “A little more” forces her to ask how much."
+    }
+  }
+}

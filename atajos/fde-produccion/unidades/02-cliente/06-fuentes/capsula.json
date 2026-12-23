@@ -1,0 +1,88 @@
+{
+  "id": "cliente/06",
+  "titulo": "Corregir un trabajo con una buena fuente",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "kepler",
+      "para_que": "De 4:51 a 12:33: un pedido de un tablero, con 47 páginas de requisitos, termina en una alerta, después de preguntar para qué usaban los datos. Tiene transcripción."
+    },
+    {
+      "ref": "preguntar",
+      "para_que": "De 5:58 a 14:37: por qué no presentar tu idea y qué preguntas evitar. Tiene transcripción."
+    },
+    {
+      "ref": "entrevista",
+      "para_que": "Para preparar y registrar una entrevista. Son 12 páginas en español."
+    },
+    {
+      "ref": "investigacion",
+      "para_que": "Ordena hipótesis, técnicas, tareas y responsables cuando hay varias personas para entrevistar. En español."
+    },
+    {
+      "ref": "limites",
+      "para_que": "Decidir primero cuánto tiempo vale un problema y después achicar la solución."
+    },
+    {
+      "ref": "cursor",
+      "para_que": "De 16:41 a 20:03: hablar con quien es responsable del trabajo, acordar contra qué se compara y documentar. Habla alguien de la empresa que vende el producto."
+    },
+    {
+      "ref": "medir",
+      "para_que": "Cómo pensar y armar una eval. La versión en español es una traducción automática y el original está en inglés."
+    },
+    {
+      "ref": "agentica",
+      "para_que": "Páginas 27 a 29 y 63 a 67: autonomía, aprobación humana y acciones que no se pueden deshacer. Sigue las reglas europeas."
+    },
+    {
+      "ref": "informar",
+      "para_que": "Qué contar durante un incidente a quienes no lo están arreglando. Habla de personas de la propia empresa."
+    },
+    {
+      "ref": "postmortem",
+      "para_que": "Compara un informe malo y uno bueno del mismo corte."
+    },
+    {
+      "ref": "playbook",
+      "para_que": "Prácticas de equipos que programan junto a clientes. Conviene empezar por «Envisioning and Problem Formulation»."
+    },
+    {
+      "ref": "agent-evals",
+      "para_que": "Para seguir: cómo evaluar un agente que usa herramientas. Era un borrador el 23 de diciembre de 2026."
+    },
+    {
+      "ref": "langchain",
+      "para_que": "Para seguir: construir con herramientas y pedir aprobación. Era un borrador el 23 de diciembre de 2026."
+    },
+    {
+      "ref": "fallar-bien",
+      "para_que": "Para seguir: cuánto puede fallar un servicio, postmortems y reintentos. Era un borrador el 23 de diciembre de 2026."
+    },
+    {
+      "ref": "con-agentes",
+      "para_que": "Para seguir: pedir, revisar y entregar trabajo hecho con agentes. Era un borrador el 23 de diciembre de 2026."
+    },
+    {
+      "ref": "escritura",
+      "para_que": "Para seguir: escribir para quien decide y para quien arregla. Era un borrador el 23 de diciembre de 2026."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "fuente",
+      "tipo": "opcion",
+      "enunciado": "Tenés 25 minutos y tu hoja de scope no convence. ¿Con qué empezás?",
+      "opciones": [
+        "Leer la biblioteca de arriba abajo y anotar lo útil",
+        "Mirar el video más nuevo sobre el puesto",
+        "Marcar la fila que falla y buscar sobre eso",
+        "Rehacer la hoja entera con otra plantilla"
+      ],
+      "correcta": 2,
+      "explicacion": "Una pregunta que sale de una fila concreta te dice qué parte leer y si te sirvió. Las otras pueden enseñarte algo, pero en 25 minutos no aseguran que toquen lo que falló."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "preguntas": [
+    {
+      "id": "fuente",
+      "tipo": "opcion",
+      "enunciado": "Tenés 25 minutos y tu hoja de scope no convence. ¿Con qué empezás?",
+      "opciones": [
+        "Leer la biblioteca de arriba abajo y anotar lo útil",
+        "Mirar el video más nuevo sobre el puesto",
+        "Marcar la fila que falla y buscar sobre eso",
+        "Rehacer la hoja entera con otra plantilla"
+      ],
+      "correcta": 2,
+      "explicacion": "Una pregunta que sale de una fila concreta te dice qué parte leer y si te sirvió. Las otras pueden enseñarte algo, pero en 25 minutos no aseguran que toquen lo que falló."
+    },
+    {
+      "id": "cita",
+      "tipo": "opcion",
+      "enunciado": "Escribiste «según la guía, hay que hablar con el responsable del trabajo». Volvés a la guía y no encontrás esa frase. ¿Qué hacés?",
+      "opciones": [
+        "La dejás como idea tuya, sin nombrar la guía",
+        "La dejás igual, porque el consejo es bueno",
+        "Citás otra guía que diga algo parecido, sin abrirla",
+        "Borrás el consejo, porque no tiene fuente"
+      ],
+      "correcta": 0,
+      "explicacion": "El consejo puede servir y ser tuyo. Lo que no se puede es atribuírselo a quien no lo dijo. Si querés respaldo, buscá otra fuente y leela."
+    },
+    {
+      "id": "siempre",
+      "tipo": "abierta",
+      "enunciado": "Encontrás un artículo que recomienda «siempre» hacer cinco entrevistas. ¿Qué mirás antes de aplicarlo a tu caso?",
+      "respuesta_modelo": "Quién lo dice, para qué tipo de trabajo y con qué respaldo. Si el artículo no lo explica, podés usarlo como idea, pero no escribirlo como un hecho.",
+      "explicacion": "Una recomendación puede ser buena para otro trabajo y otra escala."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "original": "ac85b7ea69df",
+  "titulo": "From the conversation to the problem",
+  "fuentes": {
+    "preguntar": {
+      "para_que": "From 5:58 to 14:37: why not to introduce your idea and which questions to avoid. Includes a transcript."
+    },
+    "discovery": {
+      "para_que": "How to reframe a requested solution as a problem and estimate what it costs."
+    }
+  },
+  "preguntas": {
+    "revisar": {
+      "enunciado": "Omar said, “I think Celina approved it. I’m not sure.” What do you write on the problem page?",
+      "opciones": [
+        "“I don’t know yet whether anyone approved it,” and whom to ask",
+        "“Celina approved it,” with a note that it needs confirming",
+        "“Nobody approves the designs,” because Omar doesn’t know",
+        "Nothing, because Omar didn’t give a certain fact"
+      ],
+      "explicacion": "A name given with doubts isn’t a fact, even with a note: whoever reads the page remembers “Celina.” You don’t know that nobody approves either. Write down what’s missing along with who can answer it."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "original": "edba6c9e9f12",
+  "titulo": "Choosing and trimming a document",
+  "fuentes": {
+    "playbook": {
+      "para_que": "Practices from teams that write code alongside customers. Start with “Envisioning and Problem Formulation.”"
+    }
+  },
+  "preguntas": {
+    "recortar": {
+      "enunciado": "In the update for Delia, row 9 said “Risks: none.” Why wasn’t it fine to leave it, given that it was short?",
+      "opciones": [
+        "Because Delia doesn’t read risks on her phone",
+        "Because another row described a problem that could happen again",
+        "Because risks belong in the technical notes",
+        "Because it didn’t give the cost or the date"
+      ],
+      "explicacion": "Row 3 said that on Saturday the stock was out of date. “None” was false. Trimming also means checking that what’s left is true."
+    }
+  }
+}

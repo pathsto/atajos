@@ -70,6 +70,51 @@
           "tipo": "integracion"
         }
       ]
+    },
+    {
+      "id": "cliente",
+      "numero": 2,
+      "titulo": "Usarlo con un cliente de verdad",
+      "icono": "flechas",
+      "color": "verde",
+      "capsulas": [
+        {
+          "numero": 1,
+          "titulo": "Elegir y recortar un documento",
+          "carpeta": "01-documento"
+        },
+        {
+          "numero": 2,
+          "titulo": "Preparar y hacer una primera reunión",
+          "carpeta": "02-reunion"
+        },
+        {
+          "numero": 3,
+          "titulo": "De la conversación al problema",
+          "carpeta": "03-problema"
+        },
+        {
+          "numero": 4,
+          "titulo": "Negociar una primera versión",
+          "carpeta": "04-negociar"
+        },
+        {
+          "numero": 5,
+          "titulo": "Avisar un atraso, dos veces",
+          "carpeta": "05-atraso"
+        },
+        {
+          "numero": 6,
+          "titulo": "Corregir un trabajo con una buena fuente",
+          "carpeta": "06-fuentes"
+        },
+        {
+          "numero": 7,
+          "titulo": "Práctica final · El pedido cambia a mitad de camino",
+          "carpeta": "07-final",
+          "tipo": "integracion"
+        }
+      ]
     }
   ]
 }

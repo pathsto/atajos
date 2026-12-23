@@ -1,5 +1,5 @@
 {
-  "original": "38efca1613ff",
+  "original": "e1fd576249e6",
   "recursos": {
     "cuaderno": {
       "titulo": "How to Become a Forward Deployed Engineer in 2027",
@@ -124,6 +124,62 @@
     "consentimiento": {
       "titulo": "Getting informed consent for user research",
       "por_que": "Project, lesson 9: what to explain to someone taking part in research before using their data. It isn’t about the permission a business gives."
+    },
+    "kepler": {
+      "titulo": "How Forward Deployed Engineering is done at Kepler (2026)",
+      "por_que": "From 4:51 to 12:33: a request for a dashboard, with 47 pages of requirements, ends up as an alert, after asking what the data was used for. Includes a transcript."
+    },
+    "preguntar": {
+      "titulo": "How To Talk To Users (2022)",
+      "por_que": "From 5:58 to 14:37: why not to introduce your idea and which questions to avoid. Includes a transcript."
+    },
+    "entrevista": {
+      "titulo": "Entrevista. Guía práctica (2022)",
+      "por_que": "For preparing and recording an interview. 12 pages, in Spanish."
+    },
+    "investigacion": {
+      "titulo": "Plan de investigación",
+      "por_que": "Organizes hypotheses, techniques, tasks and who does what when there are several people to interview. In Spanish."
+    },
+    "limites": {
+      "titulo": "Set Boundaries · Shape Up, chapter 3",
+      "por_que": "Deciding first how much time a problem is worth, then shrinking the solution."
+    },
+    "cursor": {
+      "titulo": "Forward Deployed Engineering at Cursor (2026)",
+      "por_que": "From 16:41 to 20:03: talking to whoever is responsible for the work, agreeing on what to compare against and documenting. The speaker works for the company that sells the product."
+    },
+    "medir": {
+      "titulo": "AI Evals (2026)",
+      "por_que": "How to think about and put together an eval. The Spanish version is a machine translation; the original is in English."
+    },
+    "agentica": {
+      "titulo": "Inteligencia artificial agéntica desde la perspectiva de protección de datos (2026)",
+      "por_que": "Pages 27 to 29 and 63 to 67: autonomy, human approval and actions that can’t be undone. It follows European rules. In Spanish."
+    },
+    "informar": {
+      "titulo": "Stakeholder Comms Guide",
+      "por_que": "What to tell people who aren’t fixing an incident while it’s happening. It’s about people inside the same company."
+    },
+    "postmortem": {
+      "titulo": "Postmortem Culture · The Site Reliability Workbook, chapter 10",
+      "por_que": "Compares a bad and a good report of the same outage."
+    },
+    "playbook": {
+      "titulo": "Code With Engineering Playbook",
+      "por_que": "Practices from teams that write code alongside customers. Start with “Envisioning and Problem Formulation.”"
+    },
+    "langchain": {
+      "titulo": "LangChain with a store agent · Draft shortcut",
+      "por_que": "To go further: building with tools and asking for approval. It was a draft on December 23, 2026."
+    },
+    "con-agentes": {
+      "titulo": "Working with agents · Draft path",
+      "por_que": "To go further: requesting, reviewing and handing over work done with agents. It was a draft on December 23, 2026."
+    },
+    "escritura": {
+      "titulo": "Technical writing and communication · Draft stage",
+      "por_que": "To go further: writing for those who decide and those who fix. It was a draft on December 23, 2026."
     }
   }
 }

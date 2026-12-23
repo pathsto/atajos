@@ -1,0 +1,23 @@
+# El pedido cambia a mitad de camino
+
+Un camping ficticio te pide un asistente para sus correos. Vas a entender el problema con datos, acordar una versión y empezar. Entonces llega un mensaje que cambia lo acordado.
+
+**Necesitás:** un editor de texto, una planilla de cálculo o papel, las [plantillas](../../../plantillas/02-scope.md) que elijas y una persona o un asistente de IA para la reunión. Hacé antes las reuniones simuladas 1 a 3: acá vas a necesitar lo que practicaste en ellas.
+**Al terminar tenés:** una carpeta con seis documentos que otra persona podría usar para seguir el trabajo sin vos.
+**Tiempo:** entre cinco horas y cinco horas y media, en tres sesiones. Es una estimación nuestra; todavía no la medimos.
+
+| Sesión | Qué dejás hecho |
+|---|---|
+| 1. Antes de construir | `problema.md`, `scope.md`, `accesos.md` |
+| 2. El cambio | La reunión y `acuerdo-2.md` |
+| 3. Antes de irte | `eval.md`, `runbook.md` |
+
+Esta vez no hay pasos ni huecos. La práctica te da los hechos y lo que tenés que entregar. Cuáles plantillas usar, qué preguntar y qué dejar afuera lo decidís vos.
+
+## Cómo saber si está bien
+
+Al final de la práctica hay criterios que se pueden comprobar. Hay más de una salida buena: importa que las cuentas cierren, que cada dato tenga de dónde salió y que nadie quede esperando algo que no va a pasar.
+
+## Si te trabás
+
+Volvé al documento anterior. Un scope que no cierra suele venir de un problema sin número, y un mensaje que no sale, de una cuenta que falta. Si estuviste 30 minutos sin avanzar, mirá solo la parte de la solución de esa sesión y seguí con sus datos. Sigue siendo tu trabajo desde ahí.

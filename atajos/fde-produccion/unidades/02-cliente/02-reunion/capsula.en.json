@@ -1,0 +1,24 @@
+{
+  "original": "c090785dcfb0",
+  "titulo": "Preparing and holding a first meeting",
+  "fuentes": {
+    "entrevista": {
+      "para_que": "For preparing and recording an interview. 12 pages, in Spanish."
+    },
+    "preguntar": {
+      "para_que": "From 5:58 to 14:37: why not to introduce your idea and which questions to avoid. Includes a transcript."
+    }
+  },
+  "preguntas": {
+    "preparar": {
+      "enunciado": "A colleague who has never been to the laundry thinks its customers won’t use a chat. Where do you put that on your half page?",
+      "opciones": [
+        "Under “I saw it,” because they know similar businesses",
+        "Under “I was told,” because a person told you",
+        "Under “I’m guessing,” and you turn it into a question",
+        "Under “I won’t promise,” so you don’t offer a chat"
+      ],
+      "explicacion": "Your colleague hasn’t seen those customers. It’s a guess, even if someone else said it. In the meeting it becomes: “How did the last person who came get in touch?”"
+    }
+  }
+}

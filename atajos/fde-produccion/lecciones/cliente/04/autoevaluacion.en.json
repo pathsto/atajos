@@ -1,0 +1,30 @@
+{
+  "original": "aa29cd4f62a7",
+  "preguntas": {
+    "negociar": {
+      "enunciado": "In the trial, 5 of 40 drafts ran over an hour, all between 4 and 5 p.m. The agreement was to talk again above 1 in 10. What do you do first?",
+      "opciones": [
+        "Nothing: 35 of 40 went out in time and the first version works",
+        "Raise the limit to 1 in 5, which is more realistic",
+        "Send the ones that arrive after 4 without approval",
+        "Talk to both and show them the hour when they get stuck"
+      ],
+      "explicacion": "5 of 40 is 12.5%, more than the limit they agreed on. Changing it on your own or sending without approval breaks the deal. Showing the hour gives them something specific to solve."
+    },
+    "borde": {
+      "enunciado": "Hernán says yes to the agreement but doesn’t name who will approve the drafts. What do you do?",
+      "opciones": [
+        "Put him down as responsible, since he agreed",
+        "Ask him who approves tomorrow at 9 and write it down",
+        "Move on: it’s a detail to sort out in the trial",
+        "Remove the approval, since nobody will keep it going"
+      ],
+      "explicacion": "Without a person, the one-hour limit doesn’t exist and the trial fails on the first day. Putting Hernán down without asking is guessing. Removing the approval breaks what he asked for."
+    },
+    "dos-preguntas": {
+      "enunciado": "At a fictional school, the principal wants automatic notices to families and the secretary wants to check them. Write a question for each that isn’t “Would you accept…?”",
+      "respuesta_modelo": "To the principal: “What happened the last time a notice went out late?” To the secretary: “What was the last notice you had to correct?” Both ask for a fact, and from there you learn what condition each one needs.",
+      "explicacion": "Asking whether they’d accept a way out makes them negotiate before they’ve heard each other."
+    }
+  }
+}

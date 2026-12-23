@@ -1,0 +1,66 @@
+{
+  "original": "c65180b6caae",
+  "titulo": "Correcting your work with a good source",
+  "fuentes": {
+    "kepler": {
+      "para_que": "From 4:51 to 12:33: a request for a dashboard, with 47 pages of requirements, ends up as an alert, after asking what the data was used for. Includes a transcript."
+    },
+    "preguntar": {
+      "para_que": "From 5:58 to 14:37: why not to introduce your idea and which questions to avoid. Includes a transcript."
+    },
+    "entrevista": {
+      "para_que": "For preparing and recording an interview. 12 pages, in Spanish."
+    },
+    "investigacion": {
+      "para_que": "Organizes hypotheses, techniques, tasks and who does what when there are several people to interview. In Spanish."
+    },
+    "limites": {
+      "para_que": "Deciding first how much time a problem is worth, then shrinking the solution."
+    },
+    "cursor": {
+      "para_que": "From 16:41 to 20:03: talking to whoever is responsible for the work, agreeing on what to compare against and documenting. The speaker works for the company that sells the product."
+    },
+    "medir": {
+      "para_que": "How to think about and put together an eval. The Spanish version is a machine translation; the original is in English."
+    },
+    "agentica": {
+      "para_que": "Pages 27 to 29 and 63 to 67: autonomy, human approval and actions that can’t be undone. It follows European rules. In Spanish."
+    },
+    "informar": {
+      "para_que": "What to tell people who aren’t fixing an incident while it’s happening. It’s about people inside the same company."
+    },
+    "postmortem": {
+      "para_que": "Compares a bad and a good report of the same outage."
+    },
+    "playbook": {
+      "para_que": "Practices from teams that write code alongside customers. Start with “Envisioning and Problem Formulation.”"
+    },
+    "agent-evals": {
+      "para_que": "To go further: how to evaluate an agent that uses tools. It was a draft on December 23, 2026."
+    },
+    "langchain": {
+      "para_que": "To go further: building with tools and asking for approval. It was a draft on December 23, 2026."
+    },
+    "fallar-bien": {
+      "para_que": "To go further: how much a service can fail, postmortems and retries. It was a draft on December 23, 2026."
+    },
+    "con-agentes": {
+      "para_que": "To go further: requesting, reviewing and handing over work done with agents. It was a draft on December 23, 2026."
+    },
+    "escritura": {
+      "para_que": "To go further: writing for those who decide and those who fix. It was a draft on December 23, 2026."
+    }
+  },
+  "preguntas": {
+    "fuente": {
+      "enunciado": "You have 25 minutes and your scope sheet isn’t convincing. Where do you start?",
+      "opciones": [
+        "Read the library from top to bottom and note what’s useful",
+        "Watch the newest video about the role",
+        "Mark the row that fails and search on that",
+        "Redo the whole sheet with another template"
+      ],
+      "explicacion": "A question that comes from a specific row tells you which part to read and whether it helped. The others may teach you something, but in 25 minutes there’s no guarantee they touch what failed."
+    }
+  }
+}
