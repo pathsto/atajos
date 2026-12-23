@@ -1,7 +1,7 @@
 ---
-original: e5412b8bf5b9
+original: de47eaaecd14
 ---
-# Working when you’re not there
+# What a finished system still needs
 
 This reading is about what it takes for a system to be truly used and to keep running afterwards: what it can touch, what data it sees, how it’s released little by little, how you know it failed and who ends up with it. By the end you’ll be able to look at a system that’s ready to deliver and point out what’s missing.
 

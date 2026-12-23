@@ -1,4 +1,4 @@
-# Trabajar en lo de otro
+# Por qué fracasan herramientas que funcionan
 
 Esta lectura trata de la parte del oficio que no se ve en el código: que te crean, dar malas noticias a tiempo, cambiar de plan sin romper el acuerdo, lograr que algo se use y saber irse. Al terminar vas a poder explicar por qué fracasan herramientas que funcionan bien, y qué se puede hacer antes de que pase.
 

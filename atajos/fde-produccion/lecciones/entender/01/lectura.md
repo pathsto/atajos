@@ -1,4 +1,4 @@
-# Qué es un Forward Deployed Engineer
+# Un caso: Renata y las heladeras
 
 Esta lectura explica qué es un Forward Deployed Engineer (FDE), de dónde salió el puesto y qué problemas trae. Al terminar vas a poder leer un aviso de trabajo y decir qué parte de este oficio pide, y también reconocer cuándo el nombre tapa otra cosa.
 

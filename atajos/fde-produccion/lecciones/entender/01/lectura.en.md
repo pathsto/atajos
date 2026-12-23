@@ -1,7 +1,7 @@
 ---
-original: 1415fcb0225a
+original: cc464d75e889
 ---
-# What a Forward Deployed Engineer is
+# A case: Renata and the refrigerators
 
 This reading explains what a Forward Deployed Engineer (FDE) is, where the job came from and what problems it brings. By the end you’ll be able to read a job posting and say which part of this work it’s asking for, and to notice when the name is covering for something else.
 
