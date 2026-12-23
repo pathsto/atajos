@@ -35,6 +35,6 @@ APP=../app node --test tools/validar.test.mjs
 node ../app/tools/traducir.mjs atajos/fallar-bien
 ```
 
-The last command reports the course fingerprints. The validator reports the new index fingerprint when the index changes. It also checks directories, source references and English coverage. GitHub Actions runs validation on every PR and on pushes to `main`.
+The last command reports the course fingerprints. The validator reports the new index fingerprint when the index changes. It also checks directories, source references and English coverage. GitHub Actions runs validation on every PR and on pushes to `main`. On every PR it also builds the site with the app from `main` and fails if a page is over the size limit.
 
 Original material is available under [CC BY-SA 4.0](LICENSE). Linked works retain their own licences. For Google’s SRE book and workbook (CC BY-NC-ND 4.0), we explain concepts in our own words and link to the originals.
