@@ -1,5 +1,5 @@
 ---
-original: a5f745e4b06b
+original: df3af69c247d
 ---
 # FDE: from request to production
 
@@ -17,7 +17,7 @@ For the part with code you need Python 3.11 or newer, a terminal and some experi
 
 Two lessons expect you to have used `INSERT`, `SELECT` and `UPDATE` in SQL. If you never have, practice them before “Run it twice without duplicates,” or copy steps 3 and 4 from `solucion/` and carry on.
 
-If you don’t program, you can follow a selection of lessons, about 15 hours long. You follow it from the course plan: what you do is saved, but the site won’t mark the shortcut as finished. These are the lessons:
+If you don’t program, you can follow a selection of lessons, about 15 hours long without the optional ones. You follow it from the course plan: what you do is saved, but the site won’t mark the shortcut as finished. These are the lessons:
 
 1. The first stage, without lesson 4.
 2. From “Building it,” lesson 1 and the readings of lessons 4 and 6.

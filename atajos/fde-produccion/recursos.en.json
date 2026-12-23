@@ -1,5 +1,5 @@
 {
-  "original": "4b00437afe0a",
+  "original": "1d4c4bb28fdd",
   "recursos": {
     "cuaderno": {
       "titulo": "How to Become a Forward Deployed Engineer in 2027",
@@ -78,8 +78,8 @@
       "por_que": "The Wilson method for the margin around a proportion measured in a sample. Not under copyright in the United States."
     },
     "agent-evals": {
-      "titulo": "Agent Evals · Draft shortcut",
-      "por_que": "To go further: how to evaluate an agent that uses tools. It was a draft on December 23, 2026."
+      "titulo": "Agent Evals · Shortcut",
+      "por_que": "To go further: how to evaluate an agent that uses tools. No one has reviewed it yet: it may contain mistakes."
     },
     "logs": {
       "titulo": "Logging Cheat Sheet",
@@ -107,7 +107,7 @@
     },
     "fallar-bien": {
       "titulo": "Failing well · Shortcut",
-      "por_que": "To go further: how much a service can fail, postmortems and retries."
+      "por_que": "To go further: how much a service can fail, postmortems and retries. No one has reviewed it yet: it may contain mistakes."
     },
     "python-random": {
       "titulo": "random — Generate pseudo-random numbers",
@@ -170,16 +170,16 @@
       "por_que": "Practices from teams that write code alongside customers. Start with “Envisioning and Problem Formulation.”"
     },
     "langchain": {
-      "titulo": "LangChain with a store agent · Draft shortcut",
-      "por_que": "To go further: building with tools and asking for approval. It was a draft on December 23, 2026."
+      "titulo": "LangChain with a store agent · Shortcut",
+      "por_que": "To go further: building with tools and asking for approval. No one has reviewed it yet: it may contain mistakes."
     },
     "con-agentes": {
-      "titulo": "Working with agents · Draft path",
-      "por_que": "To go further: requesting, reviewing and handing over work done with agents. It was a draft on December 23, 2026."
+      "titulo": "Working with agents · Path",
+      "por_que": "To go further: requesting, reviewing and handing over work done with agents. No one has reviewed it yet: it may contain mistakes."
     },
     "escritura": {
-      "titulo": "Technical writing and communication · Draft stage",
-      "por_que": "To go further: writing for those who decide and those who fix. It was a draft on December 23, 2026."
+      "titulo": "Technical writing and communication · Stage",
+      "por_que": "To go further: writing for those who decide and those who fix. No one has reviewed it yet: it may contain mistakes."
     },
     "mabrey": {
       "titulo": "Sorry, that isn’t an FDE (2024)",

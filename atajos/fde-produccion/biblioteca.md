@@ -35,15 +35,15 @@ Cuatro se pueden leer en español. Los tres videos están en inglés y su transc
 
 ## Cómo seguir en Paths To
 
-Todo lo que sigue era un borrador el 23 de diciembre de 2026, salvo que se aclare.
+Ninguna persona los revisó todavía: pueden tener errores.
 
-| Paso | Contenido | Estado |
-|---|---|---|
-| Medir | [Agent Evals](https://pathsto.org/atajos/evals-agentes/) | Borrador, 18 partes |
-| Construir, dar herramientas y pedir aprobación | [LangChain con un agente de tienda](https://pathsto.org/atajos/langchain/) | Borrador, 48 partes |
-| Operar y aprender de una falla | [Fallar bien](https://pathsto.org/atajos/fallar-bien/) | Publicado, 8 partes |
-| Pedir, revisar y entregar trabajo hecho con agentes | [Trabajar con agentes](https://pathsto.org/working-with-agents/) | Borrador, 32 clases |
-| Escribir para quien decide y para quien arregla | [Escritura y comunicación técnica](https://pathsto.org/ciberseguridad/tramos/escritura/) | Borrador, 8 clases |
-| Cuidar datos y permisos | [Ciberseguridad](https://pathsto.org/ciberseguridad/) | La introducción tiene 5 clases publicadas y 11 en borrador |
+| Paso | Contenido |
+|---|---|
+| Medir | [Agent Evals](https://pathsto.org/atajos/evals-agentes/) |
+| Construir, dar herramientas y pedir aprobación | [LangChain con un agente de tienda](https://pathsto.org/atajos/langchain/) |
+| Operar y aprender de una falla | [Fallar bien](https://pathsto.org/atajos/fallar-bien/) |
+| Pedir, revisar y entregar trabajo hecho con agentes | [Trabajar con agentes](https://pathsto.org/working-with-agents/) |
+| Escribir para quien decide y para quien arregla | [Escritura y comunicación técnica](https://pathsto.org/ciberseguridad/tramos/escritura/) |
+| Cuidar datos y permisos | [Ciberseguridad](https://pathsto.org/ciberseguridad/), la introducción |
 
 Si no sabés por dónde seguir, elegí el paso en el que tu última conversación o entrega se trabó.

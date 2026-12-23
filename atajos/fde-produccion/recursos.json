@@ -211,14 +211,14 @@
     },
     {
       "id": "agent-evals",
-      "titulo": "Agent Evals · Atajo en borrador",
+      "titulo": "Agent Evals · Atajo",
       "autor": "Paths To",
       "url": "https://github.com/pathsto/shortcuts_agent_evals",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
       "tipo": "curso",
       "revisado": null,
-      "por_que": "Para seguir: cómo evaluar un agente que usa herramientas. Era un borrador el 23 de diciembre de 2026."
+      "por_que": "Para seguir: cómo evaluar un agente que usa herramientas. Ninguna persona lo revisó todavía: puede tener errores."
     },
     {
       "id": "logs",
@@ -295,7 +295,7 @@
       "idioma": "es",
       "tipo": "curso",
       "revisado": null,
-      "por_que": "Para seguir: cuánto puede fallar un servicio, postmortems y reintentos."
+      "por_que": "Para seguir: cuánto puede fallar un servicio, postmortems y reintentos. Ninguna persona lo revisó todavía: puede tener errores."
     },
     {
       "id": "python-random",
@@ -467,36 +467,36 @@
     },
     {
       "id": "langchain",
-      "titulo": "LangChain con un agente de tienda · Atajo en borrador",
+      "titulo": "LangChain con un agente de tienda · Atajo",
       "autor": "Paths To",
       "url": "https://pathsto.org/atajos/langchain/",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
       "tipo": "curso",
       "revisado": null,
-      "por_que": "Para seguir: construir con herramientas y pedir aprobación. Era un borrador el 23 de diciembre de 2026."
+      "por_que": "Para seguir: construir con herramientas y pedir aprobación. Ninguna persona lo revisó todavía: puede tener errores."
     },
     {
       "id": "con-agentes",
-      "titulo": "Trabajar con agentes · Camino en borrador",
+      "titulo": "Trabajar con agentes · Camino",
       "autor": "Paths To",
       "url": "https://pathsto.org/working-with-agents/",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
       "tipo": "curso",
       "revisado": null,
-      "por_que": "Para seguir: pedir, revisar y entregar trabajo hecho con agentes. Era un borrador el 23 de diciembre de 2026."
+      "por_que": "Para seguir: pedir, revisar y entregar trabajo hecho con agentes. Ninguna persona lo revisó todavía: puede tener errores."
     },
     {
       "id": "escritura",
-      "titulo": "Escritura y comunicación técnica · Tramo en borrador",
+      "titulo": "Escritura y comunicación técnica · Tramo",
       "autor": "Paths To",
       "url": "https://pathsto.org/ciberseguridad/tramos/escritura/",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
       "tipo": "curso",
       "revisado": null,
-      "por_que": "Para seguir: escribir para quien decide y para quien arregla. Era un borrador el 23 de diciembre de 2026."
+      "por_que": "Para seguir: escribir para quien decide y para quien arregla. Ninguna persona lo revisó todavía: puede tener errores."
     },
     {
       "id": "mabrey",

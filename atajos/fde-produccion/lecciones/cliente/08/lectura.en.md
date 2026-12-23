@@ -1,5 +1,5 @@
 ---
-original: 0ead5c606ec6
+original: 319b332e6d4f
 ---
 # Choose by the step that got stuck
 
@@ -29,18 +29,16 @@ There’s no video in Spanish on the list. The ones we found promoted services o
 
 ## What’s next on Paths To
 
-Status on December 23, 2026:
+No one has reviewed them yet: they may contain mistakes.
 
-| Step | Content | Status |
-|---|---|---|
-| Measuring | Agent Evals shortcut | Draft |
-| Building and asking for approval | LangChain with a store agent shortcut | Draft |
-| Operating and learning from a failure | Failing well shortcut | Published |
-| Requesting, reviewing and handing over with agents | Working with agents path | Draft |
-| Writing for those who decide | Technical writing and communication stage | Draft |
-| Looking after data and permissions | Cybersecurity path, the introduction | 5 published classes, 11 drafts |
-
-A draft can change and contain mistakes.
+| Step | Content |
+|---|---|
+| Measuring | Agent Evals shortcut |
+| Building and asking for approval | LangChain with a store agent shortcut |
+| Operating and learning from a failure | Failing well shortcut |
+| Requesting, reviewing and handing over with agents | Working with agents path |
+| Writing for those who decide | Technical writing and communication stage |
+| Looking after data and permissions | Cybersecurity path, the introduction |
 
 ## Two possible routes
 

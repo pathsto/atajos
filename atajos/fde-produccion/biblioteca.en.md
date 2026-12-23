@@ -1,5 +1,5 @@
 ---
-original: c72ca2b52157
+original: 2ceefeef5ee2
 ---
 # Annotated library
 
@@ -38,15 +38,15 @@ Four can be read in Spanish. The three videos are in English and you can read th
 
 ## What’s next on Paths To
 
-Everything below was a draft on December 23, 2026, unless noted.
+No one has reviewed them yet: they may contain mistakes.
 
-| Step | Content | Status |
-|---|---|---|
-| Measuring | [Agent Evals](https://pathsto.org/atajos/evals-agentes/) | Draft, 18 parts |
-| Building, giving tools and asking for approval | [LangChain with a store agent](https://pathsto.org/atajos/langchain/) | Draft, 48 parts |
-| Operating and learning from a failure | [Failing well](https://pathsto.org/atajos/fallar-bien/) | Published, 8 parts |
-| Requesting, reviewing and handing over work done with agents | [Working with agents](https://pathsto.org/working-with-agents/) | Draft, 32 classes |
-| Writing for those who decide and those who fix | [Technical writing and communication](https://pathsto.org/ciberseguridad/tramos/escritura/) | Draft, 8 classes |
-| Looking after data and permissions | [Cybersecurity](https://pathsto.org/ciberseguridad/) | The introduction has 5 published classes and 11 drafts |
+| Step | Content |
+|---|---|
+| Measuring | [Agent Evals](https://pathsto.org/atajos/evals-agentes/) |
+| Building, giving tools and asking for approval | [LangChain with a store agent](https://pathsto.org/atajos/langchain/) |
+| Operating and learning from a failure | [Failing well](https://pathsto.org/atajos/fallar-bien/) |
+| Requesting, reviewing and handing over work done with agents | [Working with agents](https://pathsto.org/working-with-agents/) |
+| Writing for those who decide and those who fix | [Technical writing and communication](https://pathsto.org/ciberseguridad/tramos/escritura/) |
+| Looking after data and permissions | [Cybersecurity](https://pathsto.org/ciberseguridad/), the introduction |
 
 If you don’t know where to go next, choose the step where your last conversation or delivery got stuck.

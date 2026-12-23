@@ -26,18 +26,16 @@ No hay un video en español en la lista. Los que encontramos promocionaban servi
 
 ## Cómo seguir en Paths To
 
-Estado al 23 de diciembre de 2026:
+Ninguna persona los revisó todavía: pueden tener errores.
 
-| Paso | Contenido | Estado |
-|---|---|---|
-| Medir | Atajo Agent Evals | Borrador |
-| Construir y pedir aprobación | Atajo LangChain con un agente de tienda | Borrador |
-| Operar y aprender de una falla | Atajo Fallar bien | Publicado |
-| Pedir, revisar y entregar con agentes | Camino Trabajar con agentes | Borrador |
-| Escribir para quien decide | Tramo Escritura y comunicación técnica | Borrador |
-| Cuidar datos y permisos | Camino Ciberseguridad, la introducción | 5 clases publicadas, 11 en borrador |
-
-Un borrador puede cambiar y tener errores.
+| Paso | Contenido |
+|---|---|
+| Medir | Atajo Agent Evals |
+| Construir y pedir aprobación | Atajo LangChain con un agente de tienda |
+| Operar y aprender de una falla | Atajo Fallar bien |
+| Pedir, revisar y entregar con agentes | Camino Trabajar con agentes |
+| Escribir para quien decide | Tramo Escritura y comunicación técnica |
+| Cuidar datos y permisos | Camino Ciberseguridad, la introducción |
 
 ## Dos caminos posibles
 

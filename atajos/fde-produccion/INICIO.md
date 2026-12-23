@@ -14,7 +14,7 @@ Para la parte con código necesitás Python 3.11 o más nuevo, una terminal y ha
 
 Dos lecciones piden haber usado `INSERT`, `SELECT` y `UPDATE` en SQL. Si nunca los usaste, practicalos antes de «Correr dos veces sin duplicar» o copiá los pasos 3 y 4 de `solucion/` y seguí.
 
-Si no programás, podés seguir una selección de lecciones, de unas 15 horas. Se sigue desde el plan: lo que hagas queda guardado, pero el sitio no marca el atajo como terminado. Son estas:
+Si no programás, podés seguir una selección de lecciones, de unas 15 horas sin las optativas. Se sigue desde el plan: lo que hagas queda guardado, pero el sitio no marca el atajo como terminado. Son estas:
 
 1. La primera etapa, sin la lección 4.
 2. De «Construirlo», la lección 1 y las lecturas de la 4 y la 6.
