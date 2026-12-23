@@ -23,6 +23,6 @@ Quedate con la costumbre. Después de convertir un dato, mirá un valor converti
 
 **A.** Todas las fechas de la planilla son `05/10`, `06/10` y así hasta `09/10`. Ninguna empieza con un número mayor que 12, así que la regla las lee como mes/día: 10 de mayo, 10 de junio. Se equivoca en las 63 filas y no avisa. La regla solo acierta cuando el dato no es ambiguo.
 
-**B.** «Contestamos 4 de 6 pedidos, con una mediana de 25 minutos. Los otros 2 ya esperan hace más de 40.» Los dos que faltan van a quedar después del 40, sea cual sea su tiempo. Ordenados, el tercero es 30 y el cuarto es 40: la mediana de los seis es (30 + 40) ÷ 2 = **35 minutos**. En este caso ya se conoce exactamente, aunque nadie les haya contestado.
+**B.** «Contestamos 4 de 6 pedidos, con una mediana de 25 minutos. Los otros 2 ya esperan hace más de 40.» Los dos que faltan van a quedar después del 40, sea cual sea su tiempo. Ordenados, el tercero es 30 y el cuarto es 40: la mediana de los seis es (30 + 40) ÷ 2 = **35 minutos**. Sí se puede saber, aunque nadie les haya contestado: los dos valores del medio ya están.
 
 **C.** Una respuesta posible: «Esa semana, quien reclamó y tuvo respuesta esperó una mediana de 85 minutos. De 16 reclamos, uno quedó sin contestar. No sabemos todavía en qué se va ese tiempo». También vale marcar que es una sola semana o que no sabemos si alguien dejó de comprar. No vale nombrar una herramienta.

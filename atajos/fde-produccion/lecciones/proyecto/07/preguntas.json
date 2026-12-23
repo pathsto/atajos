@@ -1,30 +1,35 @@
 {
   "preguntas": [
     {
-      "id": "cuatro-preguntas",
-      "tipo": "abierta",
-      "enunciado": "Sin mirar, escribí en orden las cuatro preguntas que contesta el README.",
-      "respuesta_modelo": "Qué problema había, qué cambió, qué falló y qué harías después.",
-      "explicacion": "Empezar por el problema le permite a quien no programa saber por qué seguir leyendo."
-    },
-    {
-      "id": "ochenta",
-      "tipo": "abierta",
-      "enunciado": "Un README ficticio dice: «Redujimos la espera un 80 %». ¿Qué tres cosas le preguntás a quien lo escribió?",
-      "respuesta_modelo": "Cuánto se esperaba antes, cuánto después y sobre cuántos casos de qué período.",
-      "explicacion": "Si nadie midió el después, la frase se saca."
-    },
-    {
-      "id": "no-abre",
+      "id": "carpeta-limpia",
       "tipo": "opcion",
-      "enunciado": "Empieza la demo y el programa no abre. ¿Qué hacés con los cinco minutos?",
+      "enunciado": "Alguien sigue tus instrucciones, se traba y vos le decís qué comando va. Llega al final. ¿Quedó comprobado que las instrucciones sirven?",
       "opciones": [
-        "Buscar el error hasta que abra",
-        "Decirlo y seguir con la salida guardada",
-        "Pasar directo a lo que harías después"
+        "Sí, porque llegó hasta el final",
+        "No, porque ese dato no estaba escrito",
+        "Sí, si la ayuda fue una sola"
       ],
       "correcta": 1,
-      "explicacion": "Lo decís, abrís la salida guardada y seguís con el mismo recorrido. Buscar el error delante de todos se lleva el tiempo del caso difícil y de lo que falló."
+      "explicacion": "La próxima persona no te va a tener al lado. Se agrega el comando y se repite desde una carpeta limpia."
+    },
+    {
+      "id": "prueba-que-descarta",
+      "tipo": "abierta",
+      "enunciado": "Una panadería ficticia redondea los precios al final de la cuenta y no en cada producto. Para mostrar que conviene, probó una compra de un solo producto y dio bien. ¿Por qué esa prueba no descarta la otra opción?",
+      "respuesta_modelo": "Porque con un solo producto las dos maneras de redondear dan lo mismo.",
+      "explicacion": "Hace falta una compra de varios productos donde los totales difieran. Una prueba sirve para elegir si cambia de resultado con la opción descartada."
+    },
+    {
+      "id": "primer-caso",
+      "tipo": "opcion",
+      "enunciado": "Vas a mostrar un programa ficticio que reserva canchas. ¿Con qué caso empezás?",
+      "opciones": [
+        "Una reserva común que sale a la primera",
+        "La pantalla con todas las opciones",
+        "Dos personas que piden la misma hora"
+      ],
+      "correcta": 2,
+      "explicacion": "Ahí se ve qué decide el programa cuando no puede cumplir con las dos. Antes de correrlo, preguntá qué debería pasar. La reserva común va después, para comparar."
     }
   ]
 }

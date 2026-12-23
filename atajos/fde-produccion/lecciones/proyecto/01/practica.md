@@ -21,6 +21,6 @@ En `fecha_app`, cambiá el formato para leer día/mes. Antes de correr nada, esc
 
 **A.** Alguien propone detectar solo el formato: «Si el primer número es mayor que 12, es el día. Si no, es el mes». ¿Qué pasa con la planilla de esta semana?
 
-**B.** Un taller de bicicletas ficticio midió cuánto tarda en contestar presupuestos, en minutos: 10, 20, 30 y 40. Otros dos pedidos siguen sin respuesta y ya llevan más de 40 minutos esperando. El taller informa: «La mediana es de 25 minutos». Escribí el informe completo. ¿Cuál es la mediana mínima posible si contás los seis?
+**B.** Un taller de bicicletas ficticio midió cuánto tarda en contestar presupuestos, en minutos: 10, 20, 30 y 40. Otros dos pedidos siguen sin respuesta y ya llevan más de 40 minutos esperando. El taller informa: «La mediana es de 25 minutos». Escribí el informe completo. ¿Cuál es la mediana si contás los seis? ¿Podés saberla?
 
 **C.** Escribí en dos frases el problema de la sodería con lo que sabés hasta acá. Agregá una cosa que todavía no sabés.

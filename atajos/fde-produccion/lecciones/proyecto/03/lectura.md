@@ -1,6 +1,6 @@
 # La misma corrida, dos veces
 
-- **Qué necesitás:** los pasos 1 y 2 completos, y haber usado alguna vez `INSERT` y `SELECT` en SQL.
+- **Qué necesitás:** los pasos 1 y 2 completos, y haber usado alguna vez `INSERT`, `SELECT` y `UPDATE` en SQL.
 - **Qué queda hecho:** una base SQLite que podés volver a cargar sin que cambie, y la frase del problema con su causa.
 - **Tiempo:** entre 90 minutos y 2 horas, sin medir.
 
@@ -40,3 +40,5 @@ Una transacción cubre tablas de la misma base. No alcanza a un mensaje de Whats
 ## Lo que se rehace y lo que se acumula
 
 La tabla `situacion`, con el estado de cada pedido, se borra y se arma entera en cada corrida a partir de `eventos`. Por eso no importa en qué orden llegaron. `visitas_a_pagar` acumula de a una, y ahí cada aviso tiene que contar una sola vez.
+
+Para seguir: la documentación de `sqlite3` de Python explica cómo confirma y deshace `with con:`, y la de UPSERT de SQLite, qué hace `ON CONFLICT`. Los enlaces están en las [fuentes](../../../recursos.json).

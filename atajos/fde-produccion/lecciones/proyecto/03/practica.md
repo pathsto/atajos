@@ -1,8 +1,8 @@
 # Primera parte: tu código
 
 1. Mirá las tablas en [esquema.py](../../../proyecto/comun/esquema.py).
-2. Completá `guardar_pedidos` y `procesar` en `base/paso3_guardar.py`.
-3. Corré `python3 probar.py 3`. Una de las cuatro pruebas corta la escritura en el medio y vuelve a procesar el aviso. Si falla solo esa, tus dos escrituras no están en la misma transacción.
+2. Completá `guardar_pedidos` en `base/paso3_guardar.py` y corré `python3 probar.py 3`: una de las cuatro pruebas ya tiene que pasar. Es un buen lugar para cortar.
+3. Completá `procesar` y volvé a correr las pruebas. Una de las cuatro pruebas corta la escritura en el medio y vuelve a procesar el aviso. Si falla solo esa, tus dos escrituras no están en la misma transacción.
 4. Corré `python3 ver.py 3`, que importa todo dos veces y compara las tablas.
 
 **Corte.** Con las cuatro pruebas en verde, podés seguir otro día.

@@ -1,7 +1,7 @@
 # Primera parte: tu código
 
-1. Completá `sin_repetir` en `base/paso2_unir.py`. Corré `python3 probar.py 2`: dos de las siete pruebas ya tienen que pasar.
-2. Completá `unir`. Hacelo en tres vueltas y corré las pruebas después de cada una: primero los avisos con número, después los pedidos sin aviso y al final los avisos sin número.
+1. Completá `sin_repetir` en `base/paso2_unir.py`. Corré `python3 probar.py 2`: dos de las siete pruebas ya tienen que pasar. Es un buen lugar para cortar.
+2. Completá `unir`. Hacelo en tres vueltas y corré las pruebas después de cada una: primero los avisos con número, después los pedidos sin aviso y al final los avisos sin número. Después de la segunda vuelta pasan tres. Las otras cuatro necesitan los avisos sin número.
 3. Corré `python3 ver.py 2`, que usa también tu paso 1. Antes, anotá cuántos pedidos esperás que queden sin confirmar.
 
 Si `ver.py` da un total distinto de 60 pedidos, revisá que `unir` devuelva una fila por pedido, incluso cuando no hay ningún aviso.

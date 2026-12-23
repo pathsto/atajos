@@ -1,5 +1,5 @@
 ---
-original: 5489abe9964a
+original: b16bb2b41ce3
 ---
 # The code
 
@@ -17,6 +17,8 @@ def enviar(con, borrador):
         if copiado == 0 and not con.execute("SELECT 1 FROM enviados WHERE borrador = ?", (borrador,)).fetchone():
             raise SinAprobar(borrador)
 ```
+
+`with con:` commits each change. Without it, the program says “Sent” and the message is gone the next time you open it.
 
 The condition `aprobado_por IS NOT NULL` is in the same statement that copies the text. Reading the draft first, checking the sign-off and then inserting also passes the tests. The complete file is [paso4_aprobar.py](../../../proyecto/solucion/paso4_aprobar.py).
 

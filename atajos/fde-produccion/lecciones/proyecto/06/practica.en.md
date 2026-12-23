@@ -1,9 +1,9 @@
 ---
-original: 454557fd786d
+original: be37e2753a4d
 ---
 # Part one: your code
 
-1. Fill in `linea_de_registro` (log line), `pedir_borrador` (ask for a draft) and `costo` (cost) in `base/paso6_operar.py`.
+1. Before you open the tests, list the fields you’d keep and note what Elsa uses each one for. If you can’t find a use, drop it. Compare with the line in the reading, then fill in `linea_de_registro` (log line), `pedir_borrador` (ask for a draft) and `costo` (cost) in `base/paso6_operar.py`.
 2. Run `python3 probar.py 6` and then `python3 ver.py 6 --en`.
 3. Run `python3 probar.py`. With all six steps complete it has to end in `OK`.
 
@@ -19,13 +19,17 @@ python3 oficina.py --persona "Your name" --en
 python3 oficina.py --persona "Your name" --modelo-caido --en
 ```
 
-In the second run, handle three complaints and quit with `q`. In the third, the new ones won’t have a draft: answer one by hand.
+In the second run, handle three complaints and quit with `q`. In the third, the first one still shows the draft that was saved: skip it with `s`. The next ones don’t have one: answer one by hand. The first is M-16, delivered at 12:20: “I saw some jugs at the door, are they mine?”
 
 5. Open `mi-salida/registro.jsonl` and look for names, phone numbers or customers’ words. There shouldn’t be any.
+
+6. Run it again with `--modelo-caido`, skip two complaints and quit. How many `sin respuesta` (no answer) lines are there now, and how many different complaints?
 
 # Part three: break it on purpose
 
 In `casos/respuestas.json`, change v1’s `"M-17"` key to `"M-99"` and run `ver.py 6`. Then, in `pedir_borrador`, catch `Exception` instead of the two failures and run it again. Which of the two versions would you rather have in production? Restore both files.
+
+**Stopping point.** For what comes next you need another person for a while. You can leave it until you find someone.
 
 # Part four: no steps
 

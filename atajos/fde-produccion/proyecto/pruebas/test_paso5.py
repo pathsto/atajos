@@ -29,6 +29,9 @@ class Paso5(unittest.TestCase):
     def test_la_falla_grave_frena_aunque_suba_el_promedio(self):
         self.assertFalse(self.p.sale(resultado(6), resultado(9, ["M-9"])))
 
+    def test_menos_graves_que_la_actual_tampoco_alcanza(self):
+        self.assertFalse(self.p.sale(resultado(6, ["M-8", "M-9"]), resultado(8, ["M-9"])))
+
     def test_sin_graves_alcanza_con_no_empeorar(self):
         self.assertTrue(self.p.sale(resultado(6), resultado(7)))
         self.assertTrue(self.p.sale(resultado(6), resultado(6)))

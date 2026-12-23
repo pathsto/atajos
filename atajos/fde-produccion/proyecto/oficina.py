@@ -14,6 +14,7 @@ import argparse
 import json
 import os
 import sys
+from datetime import datetime
 
 from comun.asistente import armar_prompt, situacion_del_mensaje
 from comun.datos import RAIZ, leer_jsonl
@@ -50,7 +51,8 @@ def borrador_de(con, mensaje, situacion, modelo):
     r = paso(6).pedir_borrador(modelo, armar_prompt(mensaje, situacion, modelo.version), mensaje["mensaje"])
     # Se pasa todo a propósito: linea_de_registro decide qué queda.
     # EN: Everything is passed on purpose: linea_de_registro decides what stays.
-    anotar({**mensaje, **r, "momento": mensaje["recibido"], "pedido": situacion["pedido"], "version": modelo.version})
+    ahora = datetime.now().strftime("%Y-%m-%d %H:%M")
+    anotar({**mensaje, **r, "momento": ahora, "pedido": situacion["pedido"], "version": modelo.version})
     return (crear(con, mensaje, situacion, r["texto"]), r["texto"]) if r["texto"] else (None, None)
 
 

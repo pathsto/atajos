@@ -6,7 +6,7 @@ Este archivo es la referencia. Las explicaciones, las consignas y las soluciones
 
 ## Qué hace falta
 
-Python 3.11 o más nuevo y una terminal. No se instala nada: usa la biblioteca estándar, que incluye SQLite.
+Python 3.11 o más nuevo, una terminal y haber escrito programas cortos con funciones, listas y diccionarios. La primera lección dice qué más se usa. No se instala nada: usa la biblioteca estándar, que incluye SQLite.
 
 ```sh
 git clone https://github.com/pathsto/atajos.git
@@ -51,6 +51,7 @@ Son varias sesiones. Entre una y otra no se pierde nada: tu código queda en `ba
 | `segundo/` | Otro caso, con otros datos, para resolver sin guía |
 | `salidas/` | Lo que imprime `ver.py` con la solución, por si no podés correrlo |
 | `mi-salida/` | La base y el registro que deja `oficina.py`. Git no la guarda |
+| `mi_prueba.py` | Lo creás vos en el paso 5. Git no lo guarda |
 
 ## Qué es inventado
 

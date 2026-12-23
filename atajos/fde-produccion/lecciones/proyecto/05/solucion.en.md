@@ -1,5 +1,5 @@
 ---
-original: b7451923d3f7
+original: 8b78ad6228eb
 ---
 # The code
 
@@ -22,6 +22,14 @@ def sale(actual, nueva):
 ```
 
 `total` comes from the cases and not from the answers. That way, if a version doesn’t answer, the denominator doesn’t shrink. It’s in [paso5_evaluar.py](../../../proyecto/solucion/paso5_evaluar.py).
+
+**Your test.** The case that stops the wrong rule has serious failures in both versions, and fewer in the new one:
+
+```python
+assert sale(r(6, ["M-1", "M-2"]), r(8, ["M-2"])) is False
+```
+
+If the current version has zero serious failures, “none” and “no more than the current one” give the same answer and the test can’t tell them apart. For the other case you could use, for example, a version that gets fewer right or has a different total.
 
 Comparing totals catches the most common slip. Two different tests with the same number of cases would get past it. Storing the case numbers too would be safer.
 

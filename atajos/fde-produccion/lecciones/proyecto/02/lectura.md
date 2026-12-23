@@ -10,9 +10,11 @@ El programa podría asignarle la entrega al primero. Quedaría una tabla sin hue
 
 | Respaldo | Cuándo | Qué se le puede decir al cliente |
 |---|---|---|
-| Confirmado | Un aviso trae ese número de pedido | El estado y la hora |
+| Confirmado | Un aviso trae ese número de pedido | Lo que anotó el repartidor y la hora. Si el cliente dice otra cosa, se averigua |
 | Inferido | Un aviso sin número y un solo pedido posible | «Figura una entrega. ¿La recibiste?» |
 | Sin resolver | Varios pedidos posibles, o ningún aviso | Que lo estamos averiguando |
+
+«Confirmado» quiere decir que el aviso es de ese pedido. No prueba que el pedido haya llegado: M-03 escribió «estuve en casa y nadie tocó timbre», y su aviso confirmado dice «ausente».
 
 ## Cuáles son los pedidos posibles
 

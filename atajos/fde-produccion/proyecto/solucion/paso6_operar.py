@@ -5,14 +5,15 @@ CAMPOS = ("momento", "mensaje", "pedido", "version", "resultado", "tokens_entrad
 
 def linea_de_registro(datos):
     """datos es un dict con todo lo que el programa tiene a mano, también nombre, teléfono, texto y
-    el error. Devolvé otro solo con lo que puede ir al registro: momento, mensaje, pedido, version,
-    resultado, tokens_entrada y tokens_salida, los que estén. Mañana alguien puede sumar un campo
-    con datos personales: tampoco tiene que pasar.
+    el error. Devolvé otro solo con lo que puede ir al registro. Con esa línea hay que poder
+    encontrar el caso, saber cuándo se llamó, con qué versión y si contestó, y calcular el costo.
+    Nada más. Mañana alguien puede sumar un campo con datos personales: tampoco tiene que pasar.
 
     EN: datos is a dict with everything the program has at hand, including name, phone, text and
-    error. Return another with only what may go in the log: momento, mensaje, pedido, version,
-    resultado, tokens_entrada and tokens_salida, whichever are present. Someone may add a field with
-    personal data tomorrow: that one must not get through either.
+    error. Return another with only what may go in the log. From that line it must be possible to
+    find the case, know when the call was made, with which version and whether it answered, and work
+    out the cost. Nothing else. Someone may add a field with personal data tomorrow: that one must
+    not get through either.
     """
     return {c: datos[c] for c in CAMPOS if c in datos}
 

@@ -1,25 +1,23 @@
-# El encargo
+# Contestale al kiosco
 
-Entregá tres cosas:
+El mensaje completo dice: «Te paso mi celular con todos los chats de clientes y vas viendo. El sistema dejalo prendido, total yo no entiendo nada». Escribí:
 
-1. **`segundo/resolver.py`**, con `python3 segundo/probar.py` en verde.
-2. **Una página para la coordinadora**: el problema con su número, tu recomendación sobre el bot, a quién escribirle hoy, a quién no y qué haría falta para seguir.
-3. **Tu lista de comprobaciones**: qué rompiste a propósito, qué esperabas y qué pasó. Por lo menos tres.
+1. Qué le contestás sobre los chats.
+2. El permiso, en cinco renglones.
+3. Qué tiene que pasar para que algo quede prendido.
 
-No abras `segundo/solucion.py` ni la solución de esta página hasta tener las tres. Si te trabás más de media hora en lo mismo, leé el nombre de la prueba que falla y buscá en qué paso de la sodería apareció una decisión parecida.
+# Revisá una planilla
 
-**Un buen lugar para cortar** es cuando las pruebas pasan. La página se escribe mejor otro día.
+El kiosco te manda esta muestra y dice que ya la limpió:
 
-# Con qué se corrige
+| Código | Barrio | Fecha | Mensaje |
+|---|---|---|---|
+| K-014 | Barrio Inventado | 03/11 | No me trajeron las pilas para el audífono de mi mamá |
+| K-015 | Barrio Inventado | 03/11 | Avisame al 000-555-0142 cuando llegue |
+| K-014 | Barrio Inventado | 05/11 | Otra vez lo mismo |
 
-Se puede comprobar mirando tu entrega:
+El dueño guarda aparte una lista con el nombre de cada código. Marcá qué sigue siendo un dato personal o puede llevar a una persona. Después escribí qué columnas pedirías para medir cuánto se tarda en resolver cada reclamo.
 
-- Las 12 pruebas pasan sin cambiar el archivo de pruebas ni los datos.
-- El número del problema sale de los archivos, y decís de cuántos casos y de qué período es.
-- Nadie con un préstamo sin resolver aparece en la lista para recordar.
-- La recomendación dice si hace falta un modelo y por qué.
-- Nombraste una falla grave y qué la frena.
-- Hay una persona que aprueba o envía, y dice quién es.
-- El texto del recordatorio no acusa a nadie de algo que los datos no prueban.
-- Separaste lo que viste en los datos de lo que supusiste.
-- Tu programa se puede correr dos veces y da lo mismo.
+# Con un negocio de verdad
+
+Si tenés a quién preguntarle, mandá el permiso y pedí una sola cosa: que te cuenten cómo resolvieron los últimos cinco casos, sin nombres y sin mostrarte la pantalla. No construyas nada todavía. Si nadie acepta, seguí con otro caso ficticio: el proyecto no depende de esto.

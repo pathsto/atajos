@@ -1,3 +1,6 @@
+---
+original: cc4b1c57889f
+---
 # The project: from complaint to reply
 
 An assistant for the office of a fictional soda and water delivery business. It reads the order spreadsheet and the delivery app’s notices, says what is known about each complaint, prepares a draft and waits for a person to approve it. It runs on your computer, with no accounts, no keys and no network.
@@ -6,7 +9,7 @@ This file is the reference. The explanations, the instructions and the worked so
 
 ## What you need
 
-Python 3.11 or newer and a terminal. There’s nothing to install: it uses the standard library, which includes SQLite.
+Python 3.11 or newer, a terminal and having written short programs with functions, lists and dictionaries. The first lesson says what else you’ll use. There’s nothing to install: it uses the standard library, which includes SQLite.
 
 ```sh
 git clone https://github.com/pathsto/atajos.git
@@ -73,6 +76,7 @@ The code and the data use Spanish names, because the business writes in Spanish.
 | `segundo/` | Another case, with other data, to solve without a guide |
 | `salidas/` | What `ver.py` prints with the solution, in case you can’t run it. The English ones end in `.en.txt` |
 | `mi-salida/` | The database and log that `oficina.py` leaves. Git ignores it |
+| `mi_prueba.py` | You create it in step 5. Git ignores it |
 
 ## What’s made up
 

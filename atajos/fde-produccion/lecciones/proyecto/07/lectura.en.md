@@ -1,35 +1,47 @@
 ---
-original: 37a40fa3b000
+original: 34282aeef303
 ---
-# One page and five minutes
+# Someone else can run it and argue with it
 
-Tomorrow you’re showing the assistant to someone who doesn’t program. They won’t read your six files. They’ll read one page and, with luck, give you five minutes.
+You hand the folder to someone and write: “Run the office.” They copy what they see in the folder and get this:
 
-- **What you need:** all six steps complete. If you’re missing one, use the output saved in `salidas/`.
-- **What you’ll have done:** a one-page README and a five-minute demo rehearsed against the clock.
-- **Time:** between 90 minutes and 2 hours, not measured.
+```text
+$ python3 oficina.py --en
+Missing --persona: someone has to sign off on every message.
+```
 
-## The page
+The program did the right thing. Your instructions were missing something that was obvious to you. In this lesson you hand it to someone who only has what’s written down.
 
-The README answers four questions, in this order.
+- **What you need:** all six steps complete and another person for an hour. If there’s nobody, do it yourself another day, in a clean folder.
+- **What you’ll have done:** instructions someone followed without help, a log of three decisions and a demonstration that starts with a case that gets stopped.
+- **Time:** between 2 and 3 hours, not measured.
 
-| Question | What goes there | What spoils it |
+## Watch without helping
+
+The other person reads out loud what they’re about to do. You don’t touch the keyboard or answer questions. Write down every time they hesitate:
+
+| Where they got stuck | What the text said | What I changed |
 |---|---|---|
-| What was the problem? | Who had it and the number you measured | Starting with the tools |
-| What changed? | What you checked, with the command to repeat it | A number nobody measured |
-| What went wrong? | What didn’t work and what you did | “Everything worked” |
-| What would you do next? | The next thing and why it comes first | A wish list |
+| Opening the office | “Run the office” | The whole command, with `--persona "Your name"` |
 
-It also says how to run it and what’s fictional. Saying so up front takes nothing away from it. What makes people distrust you is finding out on their own.
+The fix goes in the instructions, not in the conversation. Then you start again from a clean folder, because the old one already has files created and steps done.
 
-The easiest number to make up without meaning to is the improvement. You measured how long people waited before. You didn’t measure how long they wait with the assistant, because nobody has used it. What you can claim is how many complaints had their answer in the systems.
+## Decisions people can argue with
 
-## The five minutes
+Whoever receives the project will ask why you didn’t do it another way. A decision log answers three things: what you chose, what you ruled out and with which test.
 
-1. **The problem.** The sentence with its number.
-2. **An easy case.** Open `oficina.py` and approve a confirmed one.
-3. **A hard case.** M-21, the customer with two orders. Show that the system doesn’t pick one.
-4. **What went wrong.** v2 got more right and didn’t go out. Read its answer to M-40.
-5. **What you’d do next,** and a question for whoever is listening.
+| Decision | Option ruled out | Test that ruled it out |
+|---|---|---|
+| A notice that could belong to two orders stays unresolved | Assigning it to the first one in the spreadsheet | With that option, `ver.py 2` shows P-333 as delivered and no notice says so. `test_dos_pedidos_posibles_no_se_elige` fails |
 
-Rehearse with a clock and run `--reiniciar` before you start. If something doesn’t work on the day, `salidas/` has what each step prints.
+A test rules out an option only if that option **gives a different result**. If both give the same one, it’s no use for choosing, even if it passes.
+
+## Start with what gets stopped
+
+A message that goes out fine looks like any program that sends messages. What you built shows when something doesn’t go out. These three cases end up stopped:
+
+- `python3 ver.py 4 --en`: a draft nobody signed off.
+- `python3 ver.py 5 --en`: a version that gets more right and doesn’t replace the current one.
+- `python3 caso.py M-21 --version v1 --en`: a customer with two orders and only one delivery.
+
+Before you run the one you pick, explain the situation and ask: “What should the program do?” Run it and compare. Only then show one that goes out, so the difference is visible. At the end, let the other person choose which case to try.

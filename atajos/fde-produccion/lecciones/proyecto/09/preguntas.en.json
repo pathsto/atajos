@@ -1,24 +1,24 @@
 {
-  "original": "3e0e0926dcff",
+  "original": "4d9afa7a6fdf",
   "preguntas": {
-    "repetidos": {
-      "enunciado": "Is it enough to process each reading number only once?",
+    "permiso": {
+      "enunciado": "What five things does the permission have to say?",
+      "respuesta_modelo": "Who gives it, what data you’ll see, what for, until when and how it’s cancelled.",
+      "explicacion": "With those five, either side can check later what was agreed."
+    },
+    "historias": {
+      "enunciado": "A fictional dental office wants to start with its patients’ records. What do you suggest?",
+      "respuesta_modelo": "A different problem to start with. For example, how many calls go unanswered each day, counted without names.",
+      "explicacion": "The records are health data: first you’d have to talk to someone who knows the rules."
+    },
+    "prendida": {
+      "enunciado": "They liked the demo, nobody at the business wants to take charge and they ask you to leave it on “for a few days”. What do you do?",
       "opciones": [
-        "It’s enough if the repeats are identical copies",
-        "It’s always enough, because the number is unique",
-        "It’s never enough, even with copies"
+        "Leave it on with an end date",
+        "Leave it on and watch it from home",
+        "Turn it off and note what’s missing to resume"
       ],
-      "explicacion": "It’s enough when the repeats are identical copies. It isn’t if a correction uses the same number: then the highest revision counts, even if it arrived earlier."
-    },
-    "orden": {
-      "enunciado": "Why do you apply all the readings with a number before looking at the ones without?",
-      "respuesta_modelo": "Because a reading with a number can rule out one of the possible loans.",
-      "explicacion": "If you look at them in the order they arrived, the result depends on which came in first."
-    },
-    "cero-errores": {
-      "enunciado": "A month goes by and the program reports zero wrong reminders. Three people replied “I already returned it”. Who’s right?",
-      "respuesta_modelo": "They may be. The program only counts mistakes that show up in the box’s readings.",
-      "explicacion": "If a return wasn’t recorded, it can’t count it. Someone checks the shelf, and those replies become part of the check."
+      "explicacion": "I don’t leave it on. If something fails, nobody would know how to turn it off or whom to tell. It ends as a demo and I leave them a note of what it would take to pick it up again."
     }
   }
 }

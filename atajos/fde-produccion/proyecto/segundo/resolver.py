@@ -13,7 +13,8 @@ resolver(carpeta, hoy) lee prestamos.csv, buzon.jsonl y recordatorios.csv de esa
   },
   "a_recordar": [préstamos pendientes que ya vencieron, en el orden de la planilla],
   "a_revisar":  [préstamos sin resolver, en el orden de la planilla],
-  "recordatorios_equivocados": [los enviados a quien ya había devuelto, según una lectura confirmada],
+  "recordatorios_equivocados": [números de recordatorio, como "R-301", en el orden del archivo:
+                                los enviados después de una devolución confirmada],
 }
 
 hoy es una fecha, como "2026-11-16". Vence al terminar el día que dice la planilla.
@@ -23,8 +24,8 @@ above. estado (status) is "devuelto" (returned), "pendiente" (outstanding) or "s
 (unresolved). respaldo (backing) is "confirmado" or "inferido" if returned, None otherwise. devuelto
 is the local time or None. tarde (late) is True or False if returned, None otherwise. a_recordar:
 outstanding loans already overdue. a_revisar: unresolved loans. Both in spreadsheet order.
-recordatorios_equivocados: reminders sent to someone who had already returned the tool, according to
-a confirmed reading. hoy (today) is a date. A loan is due at the end of the day in the spreadsheet.
+recordatorios_equivocados: reminder numbers, such as "R-301", in file order: those sent after a
+confirmed return. hoy (today) is a date. A loan is due at the end of the day in the spreadsheet.
 """
 
 

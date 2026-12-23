@@ -1,5 +1,5 @@
 ---
-original: 0978029727f5
+original: 05a0608230e5
 ---
 # Part one: get it running
 
@@ -24,6 +24,6 @@ In `fecha_app`, change the format so it reads day/month. Before you run anything
 
 **A.** Someone suggests detecting the format automatically: “If the first number is greater than 12, it’s the day. If not, it’s the month.” What happens with this week’s spreadsheet?
 
-**B.** A fictional bicycle repair shop measured how long it takes to answer quote requests, in minutes: 10, 20, 30 and 40. Two other requests are still unanswered and have already been waiting for more than 40 minutes. The shop reports: “Our median is 25 minutes.” Write the full report. What’s the lowest possible median if you count all six?
+**B.** A fictional bicycle repair shop measured how long it takes to answer quote requests, in minutes: 10, 20, 30 and 40. Two other requests are still unanswered and have already been waiting for more than 40 minutes. The shop reports: “Our median is 25 minutes.” Write the full report. What’s the median if you count all six? Can you know it?
 
 **C.** Write the delivery business’s problem in two sentences with what you know so far. Add one thing you don’t know yet.

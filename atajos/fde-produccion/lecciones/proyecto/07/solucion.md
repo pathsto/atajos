@@ -1,31 +1,43 @@
-# Los tres errores
+# Las tres pruebas que no prueban
 
-**Frase 3.** Nadie midió la espera con el asistente. Que el borrador esté listo no dice cuánto tarda la oficina en abrirlo, ni qué pasa con los 6 reclamos que necesitan una pregunta o una llamada. *Corrección:* «No medimos la espera con el asistente. Para eso haría falta un piloto».
+**La 2.** Guardar en dos transacciones también deja todo igual en la segunda corrida: si no se corta nada, las dos opciones dan lo mismo. *Serviría* cortar el programa entre una escritura y la otra. Es lo que hace `test_un_corte_en_el_medio_no_pierde_la_visita`: con dos transacciones, la visita se pierde.
 
-**Frase 6.** La eval son 16 casos con un fake model. Que no haya aparecido una falla grave no muestra que no pueda ocurrir. Además, 5 de los 16 borradores estaban incompletos. *Corrección:* «No tuvo fallas graves en 16 casos. Una persona lee y aprueba cada envío».
+**La 3.** Ese resultado favorece a la opción descartada. *Serviría* mostrar M-40: v2 dice que llegó un pedido sin ningún aviso, y la regla, escrita antes, no admite fallas graves.
 
-**Frase 7.** 1,59 es el costo por **reclamo**: 25,45 ÷ 16. Por pedido son 25,45 ÷ 60 = **0,42**. *Corrección:* cambiar el número o cambiar por qué se divide.
+**La 4.** Una lista de prohibidos que saque nombre, teléfono y texto tampoco deja nombres ni teléfonos hoy. La diferencia aparece cuando alguien agrega un campo. *Serviría* pasarle a `linea_de_registro` un campo que nadie previó, como hace `test_un_campo_que_nadie_previo_no_pasa`.
 
-La 1 dice de dónde sale la mediana y cuántos reclamos hubo, así que se ve que falta uno. La 2 habla de lo que estaba marcado y no promete que alcance para contestar. La 5 cuenta la versión que falló con su motivo. La 8 es cierta, y convendría agregar que el número de pedido permite llegar a una persona, por lo que el acceso se limita.
+La 1 sirve porque, si se conservara la firma, el mensaje saldría con la frase agregada. La 5 compara las dos opciones y muestra dónde cambia el resultado.
 
-# Una página posible
+# Unas instrucciones posibles
 
-> **Respuestas a reclamos de entrega** · Proyecto de práctica con datos ficticios y un fake model.
+> **Qué es.** Un programa de práctica para la oficina de una sodería ficticia. Los clientes, los pedidos y las respuestas son inventados. No envía nada: anota en una base.
 >
-> **El problema.** En una semana, los 15 reclamos que tuvieron respuesta esperaron una mediana de 85 minutos. Uno quedó sin contestar. En 10 de 16, el repartidor ya había marcado qué pasó, en un sistema que la oficina consulta a mano.
+> **Antes.** Hace falta Python 3.11 o más nuevo. En la terminal, `python3 --version` tiene que mostrar 3.11 o un número mayor.
 >
-> **Qué hace.** Une la planilla con los avisos, marca cada pedido como confirmado, inferido o sin resolver, propone una respuesta y espera a que una persona la apruebe. Se puede volver a importar sin duplicar. Si el modelo no contesta, la oficina ve el estado igual.
+> **1.** Abrí la terminal en esta carpeta, la que tiene `oficina.py`.
 >
-> **Qué falló.** La versión nueva de las respuestas subió de 11 a 15 aciertos sobre 16 y le dijo a alguien que su pedido había llegado, sin ningún aviso. No la usé. A mí me falló leer las fechas de la app como día/mes: no dio error, y la entrega sin número dejó de encontrar su pedido.
+> **2.** Corré `python3 probar.py`. La última línea dice `OK`.
 >
-> **Qué haría después.** Volver a mirar el estado justo antes de enviar, porque un aviso puede entrar después de la aprobación. Y medir la espera en un piloto.
+> **3.** Corré `python3 oficina.py --persona "Tu nombre"`. Aparece el reclamo M-02 con su estado y un borrador.
 >
-> **Correrlo.** Python 3.11 o más nuevo, sin instalar nada: `python3 probar.py` y `python3 oficina.py --persona "Tu nombre"`.
+> **4.** Compará la hora del borrador con la del estado. Si coinciden, escribí `a` y Enter. Dice «Enviado. Aprobó» y tu nombre.
+>
+> **5.** Escribí `q` y Enter para salir. Dice «Enviados en total: 1».
+>
+> **Para empezar de cero:** `python3 oficina.py --reiniciar`.
 
-La tuya sirve si cada número se puede volver a obtener con un comando, si «qué falló» cuenta algo concreto y si alguien que no conoce el proyecto entiende el problema en la primera frase.
+Trabas que suelen aparecer: la terminal está abierta en otra carpeta; falta `--persona`; `probar.py` dice que hay pruebas esperando código, porque se copió una `base/` sin completar; o la oficina no muestra M-02, porque ya se había enviado en esa copia.
 
-# «¿Ya lo podemos prender el lunes?»
+# Una decisión posible
 
-Una respuesta posible: «Para que la oficina vea el estado de cada pedido al lado del reclamo, podemos empezar una prueba con una zona. Para enviar respuestas todavía falta: las que viste las escribimos nosotros, no un modelo. Antes hay que elegir uno, correr los 16 casos y otros nuevos, y que alguien de ustedes se haga cargo».
+| Decisión | Opción descartada | Prueba que la descartó |
+|---|---|---|
+| Un caso sin respuesta cuenta como falla | Saltearlo | Con tres casos y una sola respuesta, `evaluar` da 1 de 3. Salteando, da 1 de 1. `ver.py 5` no servía: ahí todos tienen respuesta |
 
-La tuya sirve si separa lo que funciona de lo que no se probó y si dice qué falta, con alguien a cargo.
+Las tuyas pueden ser otras. Revisá si alguien podría defender la opción que descartaste. «Que funcione» contra «que no funcione» no es una decisión.
+
+# Una demostración posible
+
+«Olga todavía no firmó este borrador y alguien aprieta enviar. ¿Qué debería pasar?». Corrés `ver.py 4` y leen juntos la primera línea `FRENADO`. Después siguen hasta «salió», con la firma puesta.
+
+Si te preguntan «¿ya lo podemos prender el lunes?», una respuesta posible es: «Para ver el estado al lado de cada reclamo, podemos empezar con una zona. Las respuestas las escribimos nosotros: con un modelo de verdad no lo probé. Haría falta correr la eval con ese modelo y que alguien de ustedes se haga cargo».

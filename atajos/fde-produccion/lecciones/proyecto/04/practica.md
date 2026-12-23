@@ -1,9 +1,9 @@
 # Primera parte: tu código
 
 1. Completá `aprobar`, `editar` y `enviar` en `base/paso4_aprobar.py`.
-2. Corré `python3 probar.py 4` y después `python3 ver.py 4`.
+2. Corré `python3 probar.py 4` y después `python3 ver.py 4`. Si falla solo `test_lo_guardado_sigue_al_volver_a_abrir`, falta confirmar el cambio en la base: el envío desaparecería al cerrar el programa.
 
-**Corte.** Con las cinco pruebas en verde, podés seguir otro día.
+**Corte.** Con las seis pruebas en verde, podés seguir otro día.
 
 # Segunda parte: hacer de oficina
 

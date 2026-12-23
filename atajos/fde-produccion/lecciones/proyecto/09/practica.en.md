@@ -1,28 +1,26 @@
 ---
-original: 3a3636b22e26
+original: 1ba96fb90a67
 ---
-# The assignment
+# Answer the shop
 
-Hand in three things:
+The complete message says: “I’ll give you my phone with all the customer chats and you can look through it. Leave the system on, I don’t understand any of it anyway.” Write:
 
-1. **`segundo/resolver.py`**, with `python3 segundo/probar.py` passing.
-2. **One page for the coordinator**: the problem with its number, your recommendation about the bot, whom to write to today, whom not to, and what it would take to go further.
-3. **Your list of checks**: what you broke on purpose, what you expected and what happened. At least three.
+1. What you answer about the chats.
+2. The permission, in five lines.
+3. What has to happen before anything is left on.
 
-Don’t open `segundo/solucion.py` or this page’s solution until you have all three. If you’re stuck on the same thing for more than half an hour, read the name of the failing test and look for the delivery-business step where a similar decision came up.
+# Check a spreadsheet
 
-**A good place to stop** is when the tests pass. The page is easier to write another day.
+The shop sends you this sample and says it’s already been cleaned:
 
-# How it’s checked
+| Code | Neighborhood | Date | Message |
+|---|---|---|---|
+| K-014 | Made-up Neighborhood | Nov 3 | You didn’t bring the batteries for my mother’s hearing aid |
+| K-015 | Made-up Neighborhood | Nov 3 | Let me know on 000-555-0142 when it arrives |
+| K-014 | Made-up Neighborhood | Nov 5 | Same thing again |
 
-You can check all of this by looking at what you handed in:
+The owner keeps a separate list with the name for each code. Mark what is still personal data or can lead to a person. Then write which columns you’d ask for to measure how long each complaint takes to resolve.
 
-- All 12 tests pass without changing the test file or the data.
-- The number in the problem comes from the files, and you say how many cases it covers and what period.
-- Nobody with an unresolved loan appears on the list to remind.
-- The recommendation says whether a model is needed and why.
-- You named a serious failure and what stops it.
-- There’s a person who approves or sends, and it says who.
-- The reminder text doesn’t accuse anyone of something the data doesn’t prove.
-- You separated what you saw in the data from what you assumed.
-- Your program can be run twice and gives the same result.
+# With a real business
+
+If you have someone to ask, send the permission and ask for just one thing: that they tell you how they resolved the last five cases, without names and without showing you the screen. Don’t build anything yet. If nobody accepts, carry on with another fictional case: the project doesn’t depend on this.

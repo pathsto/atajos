@@ -17,6 +17,10 @@ def pedir_borrador(modelo, prompt, clave, timeout=10):
 
 Un texto vacío cuenta como «sin respuesta» y conserva sus tokens, porque esa llamada sí informó cuánto consumió. `costo` está en [paso6_operar.py](../../../proyecto/solucion/paso6_operar.py).
 
+**La lista de campos.** `mensaje` y `pedido` llevan al caso. `momento` dice cuándo falló. `version` y `resultado` permiten contar. Los tokens dan el costo. Si anotaste otro campo, tiene que servir para una pregunta que esos siete no contesten. El teléfono o el nombre no pasan esa prueba: el número de mensaje ya lleva hasta ahí.
+
+**Contar reclamos.** Si seguiste los pasos y saliste en el reclamo siguiente, quedan 4 líneas `sin respuesta` de 3 reclamos: M-16, M-17 dos veces y M-18. Cuentan las que se mostraron, aunque las hayas salteado.
+
 # Rompelo a propósito
 
 Con las dos fallas esperadas, el programa se detiene y dice `KeyError: 'M-17'`. Con `Exception`, termina y muestra esto:

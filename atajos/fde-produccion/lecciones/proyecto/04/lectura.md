@@ -1,6 +1,6 @@
 # El borrador no sale solo
 
-- **Qué necesitás:** los pasos 1, 2 y 3 completos.
+- **Qué necesitás:** los pasos 1, 2 y 3 completos, y haber usado alguna vez `INSERT`, `SELECT` y `UPDATE` en SQL.
 - **Qué queda hecho:** `paso4_aprobar.py` con sus pruebas en verde y cuatro reclamos atendidos por vos.
 - **Tiempo:** entre 60 y 90 minutos, sin medir.
 

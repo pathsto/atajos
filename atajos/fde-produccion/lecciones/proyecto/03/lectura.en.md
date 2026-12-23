@@ -1,9 +1,9 @@
 ---
-original: 8c57542e5090
+original: 6e82fde0ee6e
 ---
 # The same run, twice
 
-- **What you need:** steps 1 and 2 complete, and having used `INSERT` and `SELECT` in SQL before.
+- **What you need:** steps 1 and 2 complete, and having used `INSERT`, `SELECT` and `UPDATE` in SQL before.
 - **What you’ll have done:** a SQLite database you can load again without it changing, and the problem sentence with its cause.
 - **Time:** between 90 minutes and 2 hours, not measured.
 
@@ -43,3 +43,5 @@ A transaction covers tables in the same database. It doesn’t reach a WhatsApp 
 ## What gets rebuilt and what adds up
 
 The `situacion` table, with the status of each order, is deleted and rebuilt from `eventos` on every run. That’s why the order of arrival doesn’t matter. `visitas_a_pagar` adds up one at a time, and there each notice has to count only once.
+
+To go further: Python’s `sqlite3` documentation explains how `with con:` commits and rolls back, and SQLite’s UPSERT page explains what `ON CONFLICT` does. The links are in the [sources](../../../recursos.json).

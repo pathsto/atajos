@@ -1,8 +1,8 @@
-# «Necesitamos un bot»
+# ¿Cuánto tardamos en contestar?
 
 La dueña de una sodería ficticia dice que tardan en contestar los reclamos y que quiere un bot. No sabe cuánto tardan. Te da acceso a los archivos de una semana. Antes de construir algo, tu trabajo es devolverle una frase con un número que se pueda volver a calcular.
 
-- **Qué necesitás:** Python 3.11 o más nuevo, saber escribir una función y usar una terminal.
+- **Qué necesitás:** Python 3.11 o más nuevo, saber usar una terminal y haber escrito programas cortos con funciones, listas, diccionarios y `for`. También vas a usar `raise`, `try` y `with`. Prueba rápida: si podés recorrer una lista de diccionarios y contar cuántos tienen `"tipo": "reclamo"`, podés empezar.
 - **Qué queda hecho:** el proyecto corriendo en tu computadora, `paso1_mirar.py` con sus pruebas en verde y el problema escrito con su número.
 - **Tiempo:** entre 60 y 90 minutos. Es una estimación que todavía no medimos.
 
@@ -55,4 +55,4 @@ def fecha_planilla(texto):
     return datetime.strptime(texto, "%d/%m/%Y").strftime("%Y-%m-%d")
 ```
 
-La primera es **decir el formato** en vez de pedirle a una función que lo adivine. La segunda es **dejar que falle**: con «31/02/2026», `strptime` lanza `ValueError` y el programa se detiene en la fila que está mal. Las otras dos funciones las escribís vos con el mismo criterio.
+La primera es **decir el formato** en vez de pedirle a una función que lo adivine. La segunda es **dejar que falle**: con «31/02/2026», `strptime` lanza `ValueError` y el programa se detiene en la fila que está mal. Las otras dos funciones las escribís vos con el mismo criterio. Para `espera` te sirven dos cosas: restar dos fechas de `strptime` da una duración, y `statistics.median` calcula la mediana.

@@ -2,9 +2,23 @@
 
 1. Leé dos o tres casos en [eval.json](../../../proyecto/casos/eval.json) y sus respuestas en [respuestas.json](../../../proyecto/casos/respuestas.json).
 2. Antes de programar, tapá las respuestas y puntuá a mano cinco de v2: acierto, falla o grave. Compará con [etiquetas.json](../../../proyecto/casos/etiquetas.json).
-3. Completá `evaluar` y `sale` en `base/paso5_evaluar.py`. La función que pone la nota ya está hecha.
-4. Corré `python3 probar.py 5` y después `python3 ver.py 5`. El resultado tiene que coincidir con el de la lectura. Si tu total da 15 en vez de 16, revisá qué hacés con un caso que no tiene respuesta.
-5. Abrí dos casos que fallaron y mirá qué había recibido el modelo:
+3. Completá `evaluar` en `base/paso5_evaluar.py`. La función que pone la nota ya está hecha.
+4. Antes de escribir `sale`, escribí tus propias pruebas. Creá `mi_prueba.py` al lado de `probar.py` y empezá así:
+
+```python
+from base.paso5_evaluar import sale
+
+def r(aciertos, graves=()):
+    return {"total": 10, "aciertos": aciertos, "fallas": [], "graves": list(graves)}
+
+assert sale(r(6), r(7)) is True
+```
+
+Sumá dos casos. Uno tiene que fallar si alguien acepta una versión con menos graves que la actual. El otro lo elegís vos, mirando la regla.
+
+5. Completá `sale` y corré `python3 mi_prueba.py`. Después cambiala para que acepte «no más graves que la actual» y volvé a correrlo: si no se queja, tu prueba no alcanza. Dejala bien.
+6. Corré `python3 probar.py 5` y después `python3 ver.py 5`. El resultado tiene que coincidir con el de la lectura. Si falla `test_un_caso_sin_respuesta_no_desaparece`, estás salteando los casos sin respuesta. `ver.py` no lo muestra, porque acá todos tienen.
+7. Abrí dos casos que fallaron y mirá qué había recibido el modelo:
 
 ```sh
 python3 caso.py M-16 --version v1
@@ -13,7 +27,7 @@ python3 caso.py M-40 --version v2
 
 En cada uno, contestá si el dato que hacía falta estaba. El comando usa tus pasos 1, 2 y 3. Si no los tenés, sumá `--solucion`.
 
-**Corte.** Con las siete pruebas en verde, podés seguir otro día.
+**Corte.** Con las ocho pruebas en verde, podés seguir otro día.
 
 # Segunda parte: engañá a la eval
 

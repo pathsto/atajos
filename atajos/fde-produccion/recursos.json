@@ -302,7 +302,7 @@
       "titulo": "random — Generate pseudo-random numbers",
       "autor": "Python Software Foundation",
       "url": "https://docs.python.org/3/library/random.html",
-      "licencia": "sin-licencia-abierta",
+      "licencia": "PSF-2.0",
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
@@ -313,7 +313,7 @@
       "titulo": "sqlite3 — DB-API 2.0 interface for SQLite databases",
       "autor": "Python Software Foundation",
       "url": "https://docs.python.org/3/library/sqlite3.html",
-      "licencia": "sin-licencia-abierta",
+      "licencia": "PSF-2.0",
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
@@ -339,7 +339,7 @@
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "Proyecto, lección 8: qué explicarle a una persona antes de usar sus datos en una investigación."
+      "por_que": "Proyecto, lección 9: qué explicarle a quien participa de una investigación antes de usar sus datos. No habla del permiso que da un negocio."
     }
   ]
 }

@@ -20,6 +20,14 @@ def sale(actual, nueva):
 
 `total` sale de los casos y no de las respuestas. Así, si una versión no contesta, el denominador no se achica. Está en [paso5_evaluar.py](../../../proyecto/solucion/paso5_evaluar.py).
 
+**Tu prueba.** El caso que frena la regla equivocada tiene graves en las dos versiones, y menos en la nueva:
+
+```python
+assert sale(r(6, ["M-1", "M-2"]), r(8, ["M-2"])) is False
+```
+
+Si la actual tiene cero graves, «ninguna» y «no más que la actual» contestan lo mismo y la prueba no distingue nada. Para el otro caso sirven, por ejemplo, una versión con menos aciertos o con otro total.
+
 Comparar los totales detecta el descuido más común. Dos pruebas distintas con la misma cantidad de casos lo pasarían. Guardar también los números de caso sería más seguro.
 
 # Los dos casos abiertos

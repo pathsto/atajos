@@ -1,11 +1,11 @@
 ---
-original: ddd3ed20741e
+original: a2cb661a6c0e
 ---
-# “We need a bot”
+# How long do we take to answer?
 
 The owner of a fictional soda and water delivery business says they take too long to answer complaints and that she wants a bot. She doesn’t know how long they take. She gives you access to one week of files. Before you build anything, your job is to give her back a sentence with a number that anyone can calculate again.
 
-- **What you need:** Python 3.11 or newer, knowing how to write a function and use a terminal.
+- **What you need:** Python 3.11 or later, knowing how to use a terminal and having written short programs with functions, lists, dictionaries and `for`. You’ll also use `raise`, `try` and `with`. Quick check: if you can go through a list of dictionaries and count how many have `"tipo": "reclamo"`, you can start.
 - **What you’ll have done:** the project running on your computer, `paso1_mirar.py` with its tests passing, and the problem written down with its number.
 - **Time:** between 60 and 90 minutes. That’s an estimate we haven’t measured yet.
 
@@ -58,4 +58,4 @@ def fecha_planilla(texto):
     return datetime.strptime(texto, "%d/%m/%Y").strftime("%Y-%m-%d")
 ```
 
-The first is to **state the format** instead of asking a function to guess it. The second is to **let it fail**: with “31/02/2026”, `strptime` raises `ValueError` and the program stops at the row that’s wrong. You’ll write the other two functions with the same approach.
+The first is to **state the format** instead of asking a function to guess it. The second is to **let it fail**: with “31/02/2026”, `strptime` raises `ValueError` and the program stops at the row that’s wrong. You’ll write the other two functions with the same approach. Two things help with `espera`: subtracting two `strptime` dates gives a duration, and `statistics.median` works out the median.

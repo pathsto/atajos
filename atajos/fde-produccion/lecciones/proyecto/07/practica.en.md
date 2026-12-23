@@ -1,25 +1,40 @@
 ---
-original: f5611201baf9
+original: 2742ae020155
 ---
-# Three mistakes in a README
+# A log with three tests that prove nothing
 
-Someone finished the project and wrote this. Every sentence sounds fine. **Three** of them claim something the project doesn’t back up. Find them and correct them using the output of `ver.py` or the files in `salidas/`.
+Someone finished the project and wrote down five decisions. All of them are good and all the tests were really run. In **three**, the test doesn’t rule out the other option. Find them and write which test would work.
 
-1. Fictional data from one week: there were 16 complaints, and the 15 that got an answer waited a median of 85 minutes.
-2. In 10 of the 16 complaints, the driver had already recorded what happened with the order.
-3. With the assistant, that wait drops to a few minutes, because the draft is ready when the complaint is opened.
-4. Importing the files twice leaves the same rows in all four tables.
-5. The new version got 15 of 16 right and the current one, 11. It didn’t go out, because it stated a delivery that had no notice.
-6. The current version had no serious failures in the eval, so its drafts can be sent without reading them.
-7. The model cost 1.59 pesos for each of the week’s orders, with made-up tokens and prices.
-8. The log lets you find a case and doesn’t keep names, phone numbers or messages.
+| | Decision | Option ruled out | Test they wrote down |
+|---|---|---|---|
+| 1 | Editing a draft removes its sign-off | Keeping it if the change is small | In `ver.py 4`, after a sentence is added, sending gets stopped |
+| 2 | The event and the visit are saved in a single transaction | Saving them in two | I ran `ver.py 3`: the second run leaves everything the same |
+| 3 | The office stays with v1 | Switching to v2 | In `ver.py 5`, v1 gets 11 of 16 right and v2, 15 |
+| 4 | The log has a list of allowed fields | A list of forbidden fields | I searched `registro.jsonl` for names and phone numbers and there weren’t any |
+| 5 | Of two notices about the same order, the most recent one counts | The last one in the list | I ran `ver.py 2` with both. With the other one, “delivered” drops from 46 to 45: P-341 shows as nobody home even though it was delivered at 15:30 |
 
-**Stopping point.** With all three mistakes corrected, you can carry on another day.
+**Stopping point.** With all three corrected, you can carry on another day.
 
-# Your page
+# Hand it over
 
-Write the README for your version, on one page. Under “what went wrong”, put something that happened to you, not just v2’s failure. Next to each number, note the command that produces it. If you can’t find the command, take the number out.
+1. Copy the `proyecto` folder somewhere else and delete `mi-salida/` from the copy, if it’s there.
+2. In the copy, write `ENTREGA.md` (handover): what has to be installed, which commands to run and in what order, what should appear after each one, and what’s made up. It should end with one complaint handled in the office, using your code.
+3. Give it to someone and watch without helping. If you’re on your own, wait a day, make another copy and follow the text to the letter, without using anything you remember.
+4. Fill in the table of snags from the reading and fix `ENTREGA.md`.
+5. Repeat from another clean folder. You’re done when they reach the end without asking you anything.
 
-# Your demo
+# Your three decisions
 
-Rehearse it twice with a clock and the program open. The second time, ask someone to interrupt you with this question: “So, can we turn it on this Monday?” Answer without promising anything you haven’t checked.
+Write `DECISIONES.md` (decisions) with three of your own: what you chose, what you ruled out and which test ruled it out. Run each test with both options. If the result is the same, find another one. Don’t use the ones in the log above.
+
+# Your demonstration
+
+Pick one case that gets stopped and one that goes out. Show them in that order to the person who followed the instructions, and ask them to say first what they expect. Then have them choose a case and suggest a decision different from one of yours. Answer with a test. If you don’t have one, say “I didn’t test that” and write down which one it would take.
+
+# How it’s checked
+
+- Someone got from the clean folder to a handled complaint using only `ENTREGA.md`.
+- Every snag in the table has a change in the text.
+- The options ruled out are reasonable: someone else could defend them.
+- Every test gives one result with what you chose and another with what you ruled out.
+- The demonstration starts with the case that gets stopped, and whoever is watching said what they expected before seeing it.

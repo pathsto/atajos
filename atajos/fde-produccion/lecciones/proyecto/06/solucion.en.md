@@ -1,5 +1,5 @@
 ---
-original: 1b9da8d42eb7
+original: 551cbe03bc87
 ---
 # The code
 
@@ -19,6 +19,10 @@ def pedir_borrador(modelo, prompt, clave, timeout=10):
 ```
 
 An empty text counts as “no answer” and keeps its tokens, because that call did report how much it used. `costo` is in [paso6_operar.py](../../../proyecto/solucion/paso6_operar.py).
+
+**The list of fields.** `mensaje` and `pedido` lead to the case. `momento` says when it failed. `version` and `resultado` let you count. The tokens give the cost. If you wrote down another field, it has to answer a question those seven don’t. The phone number or the name don’t pass that test: the message number already leads there.
+
+**Counting complaints.** If you followed the steps and quit at the next complaint, there are 4 `sin respuesta` lines from 3 complaints: M-16, M-17 twice and M-18. Every one that was shown counts, even if you skipped it.
 
 # Break it on purpose
 

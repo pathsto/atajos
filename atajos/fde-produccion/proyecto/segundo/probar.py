@@ -14,6 +14,8 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent))
 from segundo.generar import HOY, escribir, generar  # noqa: E402
 
+ARCHIVOS = ("prestamos.csv", "buzon.jsonl", "recordatorios.csv")
+
 if "--solucion" in sys.argv:
     from segundo.solucion import resolver  # noqa: E402
 else:
@@ -103,17 +105,17 @@ class Casos(unittest.TestCase):
 
     def test_dos_veces_da_lo_mismo_y_no_toca_los_datos(self):
         datos = AQUI / "datos"
-        antes = {a.name: a.read_bytes() for a in datos.iterdir()}
+        antes = {a: (datos / a).read_bytes() for a in ARCHIVOS}
         self.assertEqual(resolver(datos, HOY), resolver(datos, HOY))
-        self.assertEqual({a.name: a.read_bytes() for a in datos.iterdir()}, antes)
+        self.assertEqual({a: (datos / a).read_bytes() for a in ARCHIVOS}, antes)
 
 
 class Datos(unittest.TestCase):
     def test_la_semilla_da_los_mismos_archivos(self):
         with tempfile.TemporaryDirectory() as carpeta:
             escribir(carpeta, *generar()[:3])
-            for a in (AQUI / "datos").iterdir():
-                self.assertEqual((Path(carpeta) / a.name).read_bytes(), a.read_bytes(), a.name)
+            for a in ARCHIVOS:
+                self.assertEqual((Path(carpeta) / a).read_bytes(), (AQUI / "datos" / a).read_bytes(), a)
 
 
 if __name__ == "__main__":

@@ -1,5 +1,5 @@
 {
-  "original": "3ee69cf7c9e7",
+  "original": "38efca1613ff",
   "recursos": {
     "cuaderno": {
       "titulo": "How to Become a Forward Deployed Engineer in 2027",
@@ -123,7 +123,7 @@
     },
     "consentimiento": {
       "titulo": "Getting informed consent for user research",
-      "por_que": "Project, lesson 8: what to explain to a person before using their data in research."
+      "por_que": "Project, lesson 9: what to explain to someone taking part in research before using their data. It isn’t about the permission a business gives."
     }
   }
 }

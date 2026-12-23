@@ -1,11 +1,11 @@
 ---
-original: 034338950ad2
+original: 90a2b708e423
 ---
 # Part one: your code
 
 1. Look at the tables in [esquema.py](../../../proyecto/comun/esquema.py).
-2. Fill in `guardar_pedidos` (store orders) and `procesar` (process) in `base/paso3_guardar.py`.
-3. Run `python3 probar.py 3`. One of the four tests interrupts the write halfway and processes the notice again. If only that one fails, your two writes aren’t in the same transaction.
+2. Fill in `guardar_pedidos` (store orders) in `base/paso3_guardar.py` and run `python3 probar.py 3`: one of the four tests should already pass. It’s a good place to stop.
+3. Fill in `procesar` (process) and run the tests again. One of the four tests interrupts the write halfway and processes the notice again. If only that one fails, your two writes aren’t in the same transaction.
 4. Run `python3 ver.py 3 --en`, which imports everything twice and compares the tables.
 
 **Stopping point.** With all four tests passing, you can carry on another day.

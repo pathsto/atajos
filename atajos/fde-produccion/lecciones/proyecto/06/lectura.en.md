@@ -1,15 +1,15 @@
 ---
-original: 42f42f850142
+original: 484ffdcbe385
 ---
 # Friday afternoon, no model
 
-- **What you need:** steps 1 to 4 complete.
+- **What you need:** steps 1 to 5 complete. Step 5 is only needed for all the tests to pass together.
 - **What you’ll have done:** the whole assistant with your code, a log without personal data, and a runbook another person was able to follow.
 - **Time:** between 2 and 3 hours, not measured.
 
-The assistant works while you’re watching it. On Monday the office will use it without you. Elsa, who’s taking charge, has three questions: what she’ll be able to see afterward, what she does if the model goes down and how much she’ll pay.
+The assistant works while you’re watching it. On Monday the office will use it without you. Elsa, who’s taking charge, is going to find a complaint with no draft. That’s enough to see what the program is missing.
 
-## What she’ll be able to see
+## One line per call
 
 One line for every time the model was asked for a draft:
 
@@ -17,7 +17,9 @@ One line for every time the model was asked for a draft:
 {"momento": "2026-10-06 14:30", "mensaje": "M-17", "pedido": "P-320", "version": "v1", "resultado": "ok", "tokens_entrada": 335, "tokens_salida": 27}
 ```
 
-By counting lines, Elsa knows how many complaints were left without a draft and whether it happens more with one version than another. If one catches her attention, she looks up M-17 in the messaging system, which already controls who gets in.
+`momento` is the time of the call. `ver.py` simulates the week and assumes the call is made when the message comes in; the assistant uses your computer’s clock.
+
+Each line is one call. A complaint that was tried three times leaves three. To know how many were left without a draft, Elsa counts the distinct message numbers that have no `ok` line. If one catches her attention, she looks up M-17 in the messaging system, which already controls who gets in.
 
 In that complaint, the customer wrote another phone number in the text: “Call me on 000-555-0199.” Saving the complete message would have copied a piece of personal data that wasn’t in any column.
 
@@ -25,7 +27,7 @@ There are two ways to build that line. A list of **forbidden** fields removes th
 
 The order number still leads to a person if someone can look at the spreadsheet. The log needs limited access and a deletion date.
 
-## What she does if it goes down
+## After ten seconds, a person takes over
 
 The program waits 10 seconds at most. That’s the **timeout**. If the model takes longer or there’s no connection, the screen shows the status and the time, with no draft, and the office writes.
 
@@ -37,7 +39,7 @@ MODEL DOWN
 
 The most useful part, joining the two systems, doesn’t depend on the model. Only those two failures are caught. A `KeyError` is a mistake of yours and, if you hide it behind “no answer”, nobody will fix it.
 
-## How much she’ll pay
+## Say what you divided by
 
 ```text
 NORMAL WEEK

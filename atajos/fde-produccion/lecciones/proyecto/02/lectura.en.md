@@ -1,5 +1,5 @@
 ---
-original: 9321689ce203
+original: 1144122c9491
 ---
 # Two orders and one delivery
 
@@ -13,9 +13,11 @@ The program could assign the delivery to the first one. The table would have no 
 
 | Backing | When | What you can tell the customer |
 |---|---|---|
-| Confirmed (`confirmado`) | A notice carries that order number | The status and the time |
+| Confirmed (`confirmado`) | A notice carries that order number | What the driver recorded, and the time. If the customer says otherwise, you look into it |
 | Inferred (`inferido`) | A notice with no number and only one possible order | “We have a delivery on record. Did you get it?” |
 | Unresolved (`sin resolver`) | Several possible orders, or no notice at all | That we’re finding out |
+
+“Confirmed” means the notice belongs to that order. It doesn’t prove the order arrived: M-03 wrote “I was home and nobody rang the bell”, and their confirmed notice says “nobody home”.
 
 ## Which orders are possible
 

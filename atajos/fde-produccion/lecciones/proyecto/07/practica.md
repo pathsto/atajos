@@ -1,22 +1,37 @@
-# Tres errores en un README
+# Un registro con tres pruebas que no prueban
 
-Alguien terminó el proyecto y escribió esto. Cada frase suena bien. **Tres** afirman algo que el proyecto no respalda. Encontralas y corregilas con la salida de `ver.py` o los archivos de `salidas/`.
+Alguien terminó el proyecto y anotó cinco decisiones. Todas son buenas y todas las pruebas se corrieron de verdad. En **tres**, la prueba no descarta la otra opción. Encontralas y escribí cuál serviría.
 
-1. Datos ficticios de una semana: hubo 16 reclamos, y los 15 que tuvieron respuesta esperaron una mediana de 85 minutos.
-2. En 10 de los 16 reclamos, el repartidor ya había marcado qué pasó con el pedido.
-3. Con el asistente, esa espera baja a pocos minutos, porque el borrador ya está listo cuando se abre el reclamo.
-4. Importar los archivos dos veces deja las mismas filas en las cuatro tablas.
-5. La versión nueva acertó 15 de 16 y la actual, 11. No salió, porque dio por hecha una entrega sin aviso.
-6. La versión actual no tuvo fallas graves en la eval, así que sus borradores se pueden enviar sin leerlos.
-7. El modelo costó 1,59 pesos por cada pedido de la semana, con tokens y precios inventados.
-8. El registro permite encontrar un caso y no guarda nombres, teléfonos ni mensajes.
+| | Decisión | Opción descartada | Prueba que anotó |
+|---|---|---|---|
+| 1 | Editar un borrador le saca la firma | Conservarla si el cambio es chico | En `ver.py 4`, después de agregar una frase, el envío queda frenado |
+| 2 | El evento y la visita se guardan en una sola transacción | Guardarlos en dos | Corrí `ver.py 3`: la segunda corrida deja todo igual |
+| 3 | La oficina sigue con v1 | Pasar a v2 | En `ver.py 5`, v1 acierta 11 de 16 y v2, 15 |
+| 4 | El registro tiene una lista de campos permitidos | Una lista de campos prohibidos | Busqué nombres y teléfonos en `registro.jsonl` y no había |
+| 5 | De dos avisos del mismo pedido vale el más reciente | El último de la lista | Corrí `ver.py 2` con las dos. Con la otra, los «entregado» bajan de 46 a 45: P-341 figura ausente aunque se entregó a las 15:30 |
 
-**Corte.** Con los tres errores corregidos, podés seguir otro día.
+**Corte.** Con las tres corregidas, podés seguir otro día.
 
-# Tu página
+# Entregalo
 
-Escribí el README de tu versión, en una página. En «qué falló» poné algo que te haya pasado a vos, no solo lo de v2. Al lado de cada número anotá el comando que lo produce. Si no encontrás el comando, sacá el número.
+1. Copiá la carpeta `proyecto` a otro lugar y borrá `mi-salida/` de la copia, si está.
+2. En la copia, escribí `ENTREGA.md`: qué hay que tener instalado, qué comandos correr y en qué orden, qué se tiene que ver después de cada uno, y qué es inventado. Que termine con un reclamo atendido en la oficina, con tu código.
+3. Dásela a alguien y mirá sin ayudar. Si estás a solas, esperá un día, hacé otra copia y seguí el texto al pie de la letra, sin usar nada que recuerdes.
+4. Completá la tabla de trabas de la lectura y corregí `ENTREGA.md`.
+5. Repetí desde otra carpeta limpia. Terminás cuando se llega al final sin preguntarte nada.
 
-# Tu demo
+# Tus tres decisiones
 
-Ensayala dos veces con reloj y el programa abierto. En la segunda, pedile a alguien que te interrumpa con esta pregunta: «Entonces, ¿ya lo podemos prender el lunes?». Contestá sin prometer lo que no comprobaste.
+Escribí `DECISIONES.md` con tres tuyas: qué elegiste, qué descartaste y qué prueba lo descartó. Corré cada prueba con las dos opciones. Si da lo mismo, buscá otra. No uses las del registro de arriba.
+
+# Tu demostración
+
+Elegí un caso frenado y uno que sale. Mostralos en ese orden a la persona que siguió las instrucciones y pedile que diga antes qué espera. Después, que elija un caso y proponga una decisión distinta de una de las tuyas. Contestale con una prueba. Si no la tenés, decí «eso no lo probé» y anotá cuál haría falta.
+
+# Con qué se corrige
+
+- Alguien llegó de la carpeta limpia a un reclamo atendido usando solo `ENTREGA.md`.
+- Cada traba de la tabla tiene un cambio en el texto.
+- Las opciones descartadas son razonables: otra persona las podría defender.
+- Cada prueba da un resultado con lo que elegiste y otro con lo que descartaste.
+- La demostración empieza por el caso frenado, y quien mira dijo qué esperaba antes de verlo.

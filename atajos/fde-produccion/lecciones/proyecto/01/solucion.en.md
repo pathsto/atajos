@@ -1,5 +1,5 @@
 ---
-original: 550fc3b190dc
+original: 2cb6b6858594
 ---
 # The code
 
@@ -26,6 +26,6 @@ Keep the habit. After you convert a value, look at one converted value and ask y
 
 **A.** Every date in the spreadsheet is `05/10`, `06/10` and so on up to `09/10`. None starts with a number greater than 12, so the rule reads them as month/day: May 10, June 10. It gets all 63 rows wrong and gives no warning. The rule is only right when the value isn’t ambiguous.
 
-**B.** “We answered 4 of 6 requests, with a median of 25 minutes. The other 2 have been waiting for more than 40.” The two that are missing will come after the 40, whatever their time turns out to be. In order, the third is 30 and the fourth is 40: the median of all six is (30 + 40) ÷ 2 = **35 minutes**. In this case you already know it exactly, even though nobody has answered them.
+**B.** “We answered 4 of 6 requests, with a median of 25 minutes. The other 2 have been waiting for more than 40.” The two that are missing will come after the 40, whatever their time turns out to be. In order, the third is 30 and the fourth is 40: the median of all six is (30 + 40) ÷ 2 = **35 minutes**. You can know it even though nobody has answered them: the two middle values are already there.
 
 **C.** One possible answer: “That week, people who complained and got a reply waited a median of 85 minutes. Of 16 complaints, one was never answered. We don’t know yet where that time goes.” It’s also fine to point out that it’s a single week, or that we don’t know whether anyone stopped buying. Naming a tool isn’t.

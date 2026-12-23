@@ -40,6 +40,10 @@ class Paso6(unittest.TestCase):
         for campo in ("momento", "mensaje", "pedido", "version", "resultado", "tokens_entrada", "tokens_salida"):
             self.assertEqual(linea[campo], TODO[campo])
 
+    def test_un_campo_que_nadie_previo_no_pasa(self):
+        linea = self.p.linea_de_registro({**TODO, "campo_futuro": "x"})
+        self.assertLessEqual(set(linea), {"momento", "mensaje", "pedido", "version", "resultado", "tokens_entrada", "tokens_salida"})
+
     def test_cuando_contesta(self):
         r = self.p.pedir_borrador(Contesta("Hola"), {}, "M-17")
         self.assertEqual((r["texto"], r["resultado"], r["tokens_entrada"], r["tokens_salida"]), ("Hola", "ok", 100, 5))

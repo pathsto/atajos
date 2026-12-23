@@ -153,6 +153,8 @@ def ver6():
     for titulo, modelo in ((t("SEMANA NORMAL", "NORMAL WEEK"), FakeModel("v1")),
                            (t("MODELO CAÍDO", "MODEL DOWN"), FakeModel("v1", caido=True))):
         registro = []
+        # La semana es simulada: se supone que la llamada se hace cuando llega el mensaje.
+        # EN: The week is simulated: the call is assumed to happen when the message comes in.
         for m in reclamos():
             s = situacion_del_mensaje(con, m)
             r = p6.pedir_borrador(modelo, armar_prompt(m, s, modelo.version), m["mensaje"])
@@ -166,8 +168,9 @@ def ver6():
             continue
         total = p6.costo(registro, PRECIO_ENTRADA, PRECIO_SALIDA)
         pedidos = con.execute("SELECT COUNT(*) FROM pedidos").fetchone()[0]
-        print(t(f"  costo: {numero(total)} pesos; {numero(total / len(registro))} por reclamo; {numero(total / pedidos)} por pedido",
-                f"  cost: {numero(total)} pesos; {numero(total / len(registro))} per complaint; {numero(total / pedidos)} per order"))
+        atendidos = len({l["mensaje"] for l in registro})
+        print(t(f"  costo: {numero(total)} pesos; {numero(total / atendidos)} por reclamo; {numero(total / pedidos)} por pedido",
+                f"  cost: {numero(total)} pesos; {numero(total / atendidos)} per complaint; {numero(total / pedidos)} per order"))
         print(t("  una línea del registro:", "  one log line:"))
         print("  " + json.dumps(next(l for l in registro if l["mensaje"] == "M-17"), ensure_ascii=False))
 

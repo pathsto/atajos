@@ -1,12 +1,12 @@
 ---
-original: 0e2fb0028ecd
+original: d66c52451867
 ---
 # Part one: your code
 
 1. Fill in `aprobar` (approve), `editar` (edit) and `enviar` (send) in `base/paso4_aprobar.py`.
-2. Run `python3 probar.py 4` and then `python3 ver.py 4 --en`.
+2. Run `python3 probar.py 4` and then `python3 ver.py 4 --en`. If only `test_lo_guardado_sigue_al_volver_a_abrir` fails, the change isn’t being committed to the database: the sent message would vanish when the program closes.
 
-**Stopping point.** With all five tests passing, you can carry on another day.
+**Stopping point.** With all six tests passing, you can carry on another day.
 
 # Part two: play the office
 

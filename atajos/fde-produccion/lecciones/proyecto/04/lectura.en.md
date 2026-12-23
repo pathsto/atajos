@@ -1,9 +1,9 @@
 ---
-original: bcbaa08326fe
+original: e5a1f202092d
 ---
 # The draft doesn’t send itself
 
-- **What you need:** steps 1, 2 and 3 complete.
+- **What you need:** steps 1, 2 and 3 complete, and having used `INSERT`, `SELECT` and `UPDATE` in SQL before.
 - **What you’ll have done:** `paso4_aprobar.py` with its tests passing, and four complaints handled by you.
 - **Time:** between 60 and 90 minutes, not measured.
 

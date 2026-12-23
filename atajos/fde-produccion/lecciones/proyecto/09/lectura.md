@@ -1,35 +1,25 @@
-# «Un bot que le escriba a todo el que no devuelve»
+# «Te paso mi celular y vas viendo»
 
-Una biblioteca de herramientas ficticia presta taladros, escaleras y lijadoras a la gente del barrio, por siete días. La coordinadora te escribe:
+Un kiosco ficticio vio tu demostración y quiere algo parecido. La oferta es generosa y tiene un problema: en ese celular escribieron personas que no saben que las vas a leer. Antes de abrir un archivo hay que acordar tres cosas.
 
-> Nos devuelven tarde o no nos devuelven. Cada lunes mandamos recordatorios a mano y la gente se enoja. Queremos un bot que le escriba solo a todo el que no devuelve. Te paso lo que tenemos. Hoy es lunes 16 de noviembre de 2026.
+- **Qué necesitás:** haber mostrado un proyecto propio, aunque sea con datos ficticios.
+- **Qué queda hecho:** un permiso listo para mandar, una lista de los datos que vas a pedir y una condición escrita para poner algo en producción.
+- **Tiempo:** entre 45 y 60 minutos para dejarlo preparado, sin medir. El trabajo con un negocio real lleva semanas.
 
-- **Qué necesitás:** haber hecho un caso parecido de punta a punta. Este no trae pasos.
-- **Qué queda hecho:** un programa que resuelve el caso, la recomendación para la coordinadora y tu propia lista de lo que comprobaste.
-- **Tiempo:** entre 4 y 6 horas, en dos o tres sesiones. Es una estimación sin medir.
+## Tres condiciones
 
-## Los archivos
+- **Permiso escrito.** Un correo sirve, si dice quién lo da, qué datos vas a ver, para qué, hasta cuándo y cómo se cancela. Que te lo ofrezcan en una charla no alcanza. Quien autoriza tiene que poder decidir sobre esos datos.
+- **Una copia sin datos personales.** Pedí que saquen nombres, teléfonos y direcciones antes de dártela. Reemplazarlos por un código no alcanza si alguien conserva la tabla que los une. El texto libre es lo más difícil: la gente escribe teléfonos y problemas de salud en cualquier mensaje. Si no se puede limpiar, no lo pidas y trabajá con casos inventados que se le parezcan.
+- **Nada en producción sin alguien que responda.** Tiene que ser una persona con nombre, que acepta el sistema, sabe apagarlo y se queda cuando vos te vas. Si no aparece, el proyecto termina en una demo con la copia. Eso también es un resultado.
 
-Están en `proyecto/segundo/datos/`.
+## Cómo elegir el negocio
 
-| Archivo | Qué es | Lo que confirmó quien lo carga |
-|---|---|---|
-| `prestamos.csv` | La planilla de préstamos | Las fechas son día/mes/año. Vence al terminar el día que figura. Cada préstamo tiene un número propio |
-| `buzon.jsonl` | Las lecturas del buzón de devolución | La hora está en UTC, que se marca con una `Z`. La hora del barrio es siempre tres horas menos |
-| `recordatorios.csv` | Los que ya se mandaron, a mano | La hora es la del barrio |
+Empezá por alguien que te pueda dedicar una hora por semana y por un problema que se repita todos los días. Que se pueda contar: cuántas veces pasa y cuánto tarda. Que si tu herramienta se apaga, el negocio siga como hasta ayer.
 
-Sobre el buzón contaron tres cosas más:
+Después el recorrido es el mismo que ya hiciste: mirar y medir, unir lo que haya, probar que se puede repetir, dejar la decisión en una persona, comparar versiones y escribir la guía para cuando no estés. Va a cambiar todo lo demás.
 
-- Puede mandar la misma lectura más de una vez.
-- Cuando una voluntaria corrige una lectura, sale otra con el mismo número y `revision` más alta. Vale la más alta. No siempre llega última.
-- A veces no lee el número de préstamo y anota solo el tipo de herramienta. En estos archivos nunca hay dos lecturas así del mismo tipo.
+## Lo que esto no cubre
 
-## El contrato
+Esto no reemplaza las reglas de tu país sobre datos personales. Si el negocio trabaja con salud, menores o dinero de otras personas, consultá antes con alguien que las conozca o elegí otro problema.
 
-Tu programa va en [resolver.py](../../../proyecto/segundo/resolver.py), que explica qué tiene que devolver. Las pruebas miran el resultado con cinco juegos de datos, así que no alcanza con acertar los de la carpeta.
-
-Tres definiciones para que hablemos de lo mismo. **Pendiente** quiere decir que ninguna lectura dice que volvió. **Sin resolver**, que hay una lectura que podría ser de ese préstamo o de otro. Un préstamo es **posible** para una lectura sin número si es de ese tipo de herramienta, ya había salido ese día y no tiene una devolución confirmada.
-
-## Lo que no te decimos
-
-Qué problema hay detrás del pedido, si hace falta un modelo, qué falla sería grave y qué le conviene hacer a la coordinadora el lunes. Eso es parte del trabajo.
+Para seguir: el manual de servicios de GOV.UK explica cómo pedirle consentimiento a quien participa de una investigación. Habla de esa persona, no del permiso que da el negocio. El enlace está en las [fuentes](../../../recursos.json).

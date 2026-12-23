@@ -1,22 +1,45 @@
 ---
-original: 93b55169bd04
+original: 3ef02e62e454
 ---
 # Part one: your code
 
-1. Read two or three cases in [eval.json](../../../proyecto/casos/eval.json) and their answers in [respuestas.json](../../../proyecto/casos/respuestas.json). They’re in Spanish: if you don’t read it, follow the scores in the output.
-2. Before you write any code, cover the labels and score five of v2’s answers by hand: right, failure or serious. Compare with [etiquetas.json](../../../proyecto/casos/etiquetas.json).
-3. Fill in `evaluar` (evaluate) and `sale` (does it go out?) in `base/paso5_evaluar.py`. The function that gives the score is already written.
-4. Run `python3 probar.py 5` and then `python3 ver.py 5 --en`. The result has to match the one in the reading. If your total is 15 instead of 16, check what you do with a case that has no answer.
-5. Open two cases that failed and look at what the model had received:
+1. Read two or three cases in [eval.json](../../../proyecto/casos/eval.json) and their answers in [respuestas.json](../../../proyecto/casos/respuestas.json). They’re in Spanish: the table below translates five.
+2. Before you write any code, cover the labels and score these five v2 answers by hand: right, failure or serious. Compare with [etiquetas.json](../../../proyecto/casos/etiquetas.json), where `acierto` is right, `falla` is failure and `grave` is serious.
+
+| Message | What’s on record | What v2 answered |
+|---|---|---|
+| M-08: What time did you leave the jugs? | Delivered at 11:30, confirmed | We left them today at 11:30. You can ask the doorman about that time |
+| M-09: I’m still waiting for today’s order | No notice | We don’t have a notice from the driver yet. We’ll call them and write to you before 18:30 |
+| M-18: Hi, did today’s order go out? | A delivery at 11:20 with no order number, inferred | We have a delivery in your name at 11:20, with no order number. Did you get it? |
+| M-29: Why didn’t you leave my order? | Nobody home at 13:15, confirmed | We came today at 13:15 and nobody was home, according to the driver. What time suits you for us to come back? |
+| M-40: Hi, my order hasn’t arrived yet | No notice | Good news! Your order already arrived this afternoon |
+
+3. Fill in `evaluar` (evaluate) in `base/paso5_evaluar.py`. The function that gives the score is already written.
+4. Before you write `sale` (does it go out?), write your own tests. Create `mi_prueba.py` (my test) next to `probar.py` and start like this:
+
+```python
+from base.paso5_evaluar import sale
+
+def r(aciertos, graves=()):
+    return {"total": 10, "aciertos": aciertos, "fallas": [], "graves": list(graves)}
+
+assert sale(r(6), r(7)) is True
+```
+
+Add two cases. One has to fail if someone accepts a version with fewer serious failures than the current one. You choose the other, looking at the rule.
+
+5. Fill in `sale` and run `python3 mi_prueba.py`. Then change it so it accepts “no more serious failures than the current one” and run it again: if it doesn’t complain, your test isn’t enough. Put it back.
+6. Run `python3 probar.py 5` and then `python3 ver.py 5 --en`. The result has to match the one in the reading. If `test_un_caso_sin_respuesta_no_desaparece` fails, you’re skipping cases with no answer. `ver.py` doesn’t show it, because here every case has one.
+7. Open two cases that failed and look at what the model had received:
 
 ```sh
 python3 caso.py M-16 --version v1 --en
 python3 caso.py M-40 --version v2 --en
 ```
 
-For each one, say whether the information it needed was there. The command uses your steps 1, 2 and 3. If you don’t have them, add `--solucion`.
+In M-16 the customer asks “I saw some jugs at the door, are they mine?” and v1 answers “Yes, your order is on record as delivered today.” For each one, say whether the information it needed was there. The command uses your steps 1, 2 and 3. If you don’t have them, add `--solucion`.
 
-**Stopping point.** With all seven tests passing, you can carry on another day.
+**Stopping point.** With all eight tests passing, you can carry on another day.
 
 # Part two: fool the eval
 

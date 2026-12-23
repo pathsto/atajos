@@ -1,10 +1,10 @@
 ---
-original: 5d8a7ca1b550
+original: 004dd617cb9d
 ---
 # Part one: your code
 
-1. Fill in `sin_repetir` (no repeats) in `base/paso2_unir.py`. Run `python3 probar.py 2`: two of the seven tests should already pass.
-2. Fill in `unir` (join). Do it in three rounds and run the tests after each: first the notices with a number, then the orders with no notice, and last the notices without a number.
+1. Fill in `sin_repetir` (no repeats) in `base/paso2_unir.py`. Run `python3 probar.py 2`: two of the seven tests should already pass. It’s a good place to stop.
+2. Fill in `unir` (join). Do it in three rounds and run the tests after each: first the notices with a number, then the orders with no notice, and last the notices without a number. After the second round three pass. The other four need the notices without a number.
 3. Run `python3 ver.py 2 --en`, which also uses your step 1. Before you do, write down how many orders you expect to be left unconfirmed.
 
 If `ver.py` gives a total other than 60 orders, check that `unir` returns one row per order, even when there’s no notice.

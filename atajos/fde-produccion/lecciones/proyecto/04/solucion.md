@@ -15,6 +15,8 @@ def enviar(con, borrador):
             raise SinAprobar(borrador)
 ```
 
+`with con:` confirma cada cambio. Sin eso, el programa dice «Enviado» y al volver a abrirlo el envío no está.
+
 La condición `aprobado_por IS NOT NULL` está en la misma instrucción que copia el texto. Leer primero el borrador, revisar la firma y después insertar también pasa las pruebas. El archivo completo es [paso4_aprobar.py](../../../proyecto/solucion/paso4_aprobar.py).
 
 **Los dos incompletos.** M-08 pregunta a qué hora dejaron los bidones y el borrador contesta «figura entregado hoy», sin la hora. Falta «a las 11:30». M-09 dice que lo están consultando y no dice cuándo van a volver a escribir. Un texto posible: «Todavía no tenemos aviso del repartidor. Lo llamamos y te escribimos antes de las 18:30». Si prometés una hora, alguien tiene que cumplirla.

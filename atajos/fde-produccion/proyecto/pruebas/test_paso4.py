@@ -1,4 +1,6 @@
+import os
 import sqlite3
+import tempfile
 import unittest
 
 from comun.esquema import abrir, filas
@@ -48,6 +50,23 @@ class Paso4(unittest.TestCase):
         for nadie in ("", "   ", None):
             with self.subTest(nadie=nadie), self.assertRaises(ValueError):
                 self.p.aprobar(self.con, 1, nadie)
+
+    def test_lo_guardado_sigue_al_volver_a_abrir(self):
+        with tempfile.TemporaryDirectory() as carpeta:
+            ruta = os.path.join(carpeta, "prueba.db")
+            con = abrir(ruta)
+            with con:
+                con.execute("INSERT INTO borradores (id, mensaje, pedido, texto) VALUES (1, 'M-01', 'P-1', 'Uno')")
+            for accion in (lambda c: self.p.editar(c, 1, "Dos"), lambda c: self.p.aprobar(c, 1, "Olga"),
+                           lambda c: self.p.enviar(c, 1)):
+                try:
+                    accion(con)
+                finally:
+                    con.close()
+                con = abrir(ruta)
+            enviados = filas(con, "enviados")
+            con.close()
+        self.assertEqual(enviados, [(1, "Dos", "Olga")])
 
 
 if __name__ == "__main__":
