@@ -2,7 +2,7 @@
 
 ¿Cuánto puede fallar un servicio y qué podemos aprender cuando falla?
 
-Una introducción breve y siete casos con práctica. Publicado. Ninguna persona lo revisó completo todavía; si encontrás un error, avisanos.
+Una introducción breve y siete casos con práctica. Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
 
 Podés empezar por cualquier caso. Resolvé cada caso en papel antes de abrir la solución. Después contestá la pregunta de memoria. La práctica final junta los casos.
 

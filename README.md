@@ -4,7 +4,7 @@
 
 Un atajo es un curso corto que responde una pregunta concreta. Podés leer una cápsula suelta, practicar con un caso o seguir el recorrido completo. Cada cápsula incluye una pregunta para contestar de memoria.
 
-**[Fallar bien](atajos/fallar-bien/INICIO.md)** · ¿Cuánto puede fallar un servicio y qué podemos aprender cuando falla? Ocho cápsulas sobre Google SRE, Cloudflare, Netflix y Stripe. Publicado. Ninguna persona lo revisó completo todavía; si encontrás un error, avisanos.
+**[Fallar bien](atajos/fallar-bien/INICIO.md)** · ¿Cuánto puede fallar un servicio y qué podemos aprender cuando falla? Ocho cápsulas sobre Google SRE, Cloudflare, Netflix y Stripe. Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
 
 ## Cómo sumar un atajo
 
