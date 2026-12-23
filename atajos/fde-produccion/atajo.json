@@ -4,7 +4,7 @@
   "repo": "pathsto/atajos",
   "titulo": "Forward Deployed Engineer: del pedido a producción",
   "descripcion": "Un cliente pide «una IA». Aprendé a entender qué necesita, construir un asistente que funcione y dejarlo andando con su equipo.",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "idiomas": [
     "es",
     "en"
@@ -200,6 +200,43 @@
               "enunciado": "La dueña lee «mediana de 85 minutos» y dice: «Entonces el bot nos ahorra 85 minutos por reclamo». ¿Qué le contestás?",
               "respuesta_modelo": "Que 85 minutos es lo que esperó el cliente, no lo que trabajó la oficina.",
               "explicacion": "En esa espera hay ratos en los que nadie está trabajando. Tampoco sabemos qué parte se puede evitar."
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "titulo": "Elegir qué conviene construir",
+          "minutos": 60,
+          "lectura": "lecciones/entender/07/lectura.md",
+          "practica": "lecciones/entender/07/practica.md",
+          "solucion": "lecciones/entender/07/solucion.md",
+          "preguntas": [
+            {
+              "id": "regla",
+              "tipo": "opcion",
+              "enunciado": "Un consultorio ficticio quiere «una IA» que avise la hora del turno el día anterior. La agenda ya guarda la hora y el teléfono. ¿Qué proponés primero?",
+              "opciones": [
+                "Un agente que lea la agenda y decida a quién avisar",
+                "Un modelo que redacte cada aviso con palabras distintas",
+                "Una regla diaria que envíe la misma plantilla",
+                "Esperar hasta juntar un año de turnos"
+              ],
+              "correcta": 2,
+              "explicacion": "El dato está guardado y el texto no cambia. No hay nada para interpretar, así que un modelo sumaría costo y variación. Un año de turnos no hace falta para avisar los de mañana."
+            },
+            {
+              "id": "revisar",
+              "tipo": "abierta",
+              "enunciado": "Una inmobiliaria ficticia escribe 100 avisos por mes, de 20 minutos cada uno. Con un borrador, revisar y corregir lleva 14. ¿Cuánto se ahorra y qué más mirarías antes de elegirlo?",
+              "respuesta_modelo": "Se ahorran 6 minutos por aviso: 10 horas por mes. Miraría el acceso a los datos, quién sabe cuándo un aviso está bien, quién queda responsable, qué pasa si sale mal y cuánto trabajo lleva construirlo.",
+              "explicacion": "Las 33 horas de hoy no son el ahorro. Con 10 horas, otro pedido más chico puede ir antes."
+            },
+            {
+              "id": "espera",
+              "tipo": "abierta",
+              "enunciado": "Un club ficticio quiere un asistente que conteste reclamos por cuotas. Tesorería y secretaría dan respuestas distintas al mismo reclamo. Escribí qué le decís al club.",
+              "respuesta_modelo": "Que ese pedido espera hasta que tesorería y secretaría acuerden por escrito qué se contesta en cada caso, con una persona que decida y una fecha.",
+              "explicacion": "Sin una respuesta correcta no se puede construir ni probar. «Espera» tiene que decir qué cambia y quién lo cambia."
             }
           ]
         },
@@ -512,6 +549,48 @@
               "explicacion": "Esa frase cuenta lo observado. Las dos primeras convierten una muestra en una garantía. La última descarta información: 30 casos podrían haber mostrado un problema frecuente."
             }
           ]
+        },
+        {
+          "numero": 7,
+          "titulo": "Conectar el asistente con MCP",
+          "minutos": 75,
+          "optativa": true,
+          "ficha": {
+            "para_que": "Ofrecer una consulta del cliente a otros programas y limitar qué puede ver cada uno. Sirve si varias aplicaciones van a pedir lo mismo, o si el cliente ya usa una que se conecta por MCP.",
+            "requisitos": "Python 3.11 o más nuevo, el proyecto bajado y haber usado SELECT en SQL. No se instala nada."
+          },
+          "lectura": "lecciones/construir/07/lectura.md",
+          "practica": "lecciones/construir/07/practica.md",
+          "solucion": "lecciones/construir/07/solucion.md",
+          "preguntas": [
+            {
+              "id": "obedece",
+              "tipo": "opcion",
+              "enunciado": "Una veterinaria ficticia tiene un servidor MCP que solo lee turnos. Un correo ajeno convence al modelo de pedir el turno de otra persona. ¿Qué lo frena?",
+              "opciones": [
+                "Que la cuenta del servidor sea de solo lectura",
+                "Que el servidor compruebe de quién es el turno",
+                "Que la herramienta esté marcada con readOnlyHint",
+                "Que el pedido viaje por stdio, sin pasar por la red"
+              ],
+              "correcta": 1,
+              "explicacion": "Pedir un turno ajeno es una lectura, así que los permisos de solo lectura la dejan pasar. La marca es un aviso y stdio es la forma de transportar el mensaje. Hace falta comprobar de quién es."
+            },
+            {
+              "id": "identidad",
+              "tipo": "abierta",
+              "enunciado": "¿Por qué el número de cliente no puede ser un dato que complete el modelo?",
+              "respuesta_modelo": "Porque el modelo puede tomarlo del texto que escribió otra persona. Lo tiene que poner el programa que sabe a quién se atiende.",
+              "explicacion": "Si el mismo texto trae el pedido y el permiso, el permiso no limita nada."
+            },
+            {
+              "id": "conviene",
+              "tipo": "abierta",
+              "enunciado": "Un taller ficticio tiene un programa propio que consulta su stock con una función. ¿Qué tendría que pasar para que un servidor MCP valga la pena?",
+              "respuesta_modelo": "Que otra aplicación necesite la misma consulta, o que quieran usar una que ya se conecta por MCP.",
+              "explicacion": "Con un solo programa, el servidor agrega algo que cuidar y no resuelve nada nuevo."
+            }
+          ]
         }
       ]
     },
@@ -642,6 +721,43 @@
               ],
               "correcta": 3,
               "explicacion": "La persona sabe qué pasó y puede seguir trabajando. Un borrador viejo puede no corresponder a la consulta, el texto de otro paciente expone datos y reintentar sin límite deja a todos esperando."
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "titulo": "Probarlo al lado del trabajo real",
+          "minutos": 70,
+          "lectura": "lecciones/operar/07/lectura.md",
+          "practica": "lecciones/operar/07/practica.md",
+          "solucion": "lecciones/operar/07/solucion.md",
+          "preguntas": [
+            {
+              "id": "noche",
+              "tipo": "opcion",
+              "enunciado": "Un hotel ficticio prueba en la sombra un programa que asigna habitaciones. Lo corre a medianoche, con las cancelaciones de todo el día. La recepción asignó a la mañana. ¿Qué problema tiene la comparación?",
+              "opciones": [
+                "El programa vio datos que la recepción no tenía",
+                "La recepción pudo haber copiado las respuestas",
+                "Los casos del día son demasiado pocos para comparar",
+                "El programa debería haber actuado sobre las reservas"
+              ],
+              "correcta": 0,
+              "explicacion": "Las cancelaciones de la tarde ayudan solo al programa. La recepción no pudo copiar algo que se generó después. Quizás también falten casos, pero sumar más con el mismo horario no lo corrige."
+            },
+            {
+              "id": "acuerdo",
+              "tipo": "abierta",
+              "enunciado": "Una farmacia ficticia informa: «El programa y la farmacéutica coincidieron en 95 de 100, así que acierta el 95 %». ¿Qué falta?",
+              "respuesta_modelo": "Saber qué era correcto en cada caso. En los 95 pueden haberse equivocado los dos. Hay que revisar las 5 diferencias y al menos una muestra al azar de las coincidencias.",
+              "explicacion": "Coincidir con una persona no es lo mismo que acertar. Los errores que comparten no aparecen mirando solo las diferencias."
+            },
+            {
+              "id": "criterio",
+              "tipo": "abierta",
+              "enunciado": "La hoja firmada pide 45 aciertos de 50 y ningún error grave. Salió 47, con uno grave. Quien dirige propone: «Aceptemos un grave, si igual acierta más de lo pedido». ¿Qué contestás?",
+              "respuesta_modelo": "Que con esta hoja no sale. Se busca la causa, se corrige y se prueba con casos nuevos. Si creen que el criterio estaba mal, se discute aparte y la prueba empieza de nuevo.",
+              "explicacion": "Los aciertos de más no compensan el error que habían acordado que no podía pasar. Un criterio cambiado después de ver el resultado ya no frena nada."
             }
           ]
         },
@@ -1101,6 +1217,43 @@
           ]
         },
         {
+          "numero": 10,
+          "titulo": "Que el equipo lo use cuando te vas",
+          "minutos": 60,
+          "lectura": "lecciones/cliente/10/lectura.md",
+          "practica": "lecciones/cliente/10/practica.md",
+          "solucion": "lecciones/cliente/10/solucion.md",
+          "preguntas": [
+            {
+              "id": "causa",
+              "tipo": "opcion",
+              "enunciado": "En un vivero ficticio, un asistente prepara los pedidos a proveedores. Todo el equipo termina el borrador. Después, casi nadie lo envía, porque el botón pide un código que solo tiene el encargado. ¿Qué cambiás primero?",
+              "opciones": [
+                "La capacitación, con ejemplos del botón",
+                "Los borradores, para que salgan más completos",
+                "La persona referente, por otra con más horas",
+                "La regla sobre quién tiene ese código"
+              ],
+              "correcta": 3,
+              "explicacion": "El trabajo se traba después del borrador y le pasa a todo el equipo. Es un problema de proceso, y se habla con quien decide sobre el código. Enseñar o mejorar el borrador no abre ese paso."
+            },
+            {
+              "id": "denominador",
+              "tipo": "abierta",
+              "enunciado": "En una biblioteca ficticia, Iris usó el asistente 15 veces y Bruno 30. ¿Qué te falta para decir quién lo adoptó más?",
+              "respuesta_modelo": "Sobre cuántos casos trabajó cada persona y de qué tipo eran.",
+              "explicacion": "Quince usos sobre 16 consultas es casi todo; treinta sobre 90 es un tercio. Y si el asistente no sirve para un tipo de consulta, hay que separarlo."
+            },
+            {
+              "id": "sin-vos",
+              "tipo": "abierta",
+              "enunciado": "Te vas el viernes de un taller ficticio. Te dicen: «Del asistente se ocupa el equipo». ¿Qué pedís que quede escrito?",
+              "respuesta_modelo": "Un nombre para quien contesta dudas, para quien mantiene datos y accesos y para quien decide, con sus horas y un reemplazo. Si falta alguno, que quede anotado como pendiente con una fecha.",
+              "explicacion": "Cuando se ocupa todo el equipo, no queda claro a quién llamar ni de dónde salen las horas."
+            }
+          ]
+        },
+        {
           "numero": 8,
           "titulo": "Corregir un trabajo con una buena fuente",
           "minutos": 45,
@@ -1231,6 +1384,11 @@
     "proyecto/comun/importar.py",
     "proyecto/comun/juzgar.py",
     "proyecto/comun/textos.py",
+    "proyecto/conectar/cliente.py",
+    "proyecto/conectar/consulta.py",
+    "proyecto/conectar/consulta_solucion.py",
+    "proyecto/conectar/probar.py",
+    "proyecto/conectar/servidor.py",
     "proyecto/datos/avisos.jsonl",
     "proyecto/datos/mensajes.jsonl",
     "proyecto/datos/pedidos.csv",
@@ -1249,6 +1407,10 @@
     "proyecto/salidas/caso-M-16.txt",
     "proyecto/salidas/caso-M-40.en.txt",
     "proyecto/salidas/caso-M-40.txt",
+    "proyecto/salidas/conectar-solucion.en.txt",
+    "proyecto/salidas/conectar-solucion.txt",
+    "proyecto/salidas/conectar.en.txt",
+    "proyecto/salidas/conectar.txt",
     "proyecto/salidas/paso1.en.txt",
     "proyecto/salidas/paso1.txt",
     "proyecto/salidas/paso2.en.txt",
