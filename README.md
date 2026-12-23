@@ -6,7 +6,7 @@ Un atajo es un curso corto que responde una pregunta concreta. Podés leer una p
 
 **[Fallar bien](atajos/fallar-bien/INICIO.md)** · ¿Cuánto puede fallar un servicio y qué podemos aprender cuando falla? Ocho cápsulas sobre Google SRE, Cloudflare, Netflix y Stripe. Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
 
-**[Forward Deployed Engineer: del pedido a producción](atajos/fde-produccion/INICIO.md)** · Un cliente pide «una IA». Aprendé a entender qué necesita, construir un asistente que funcione y dejarlo andando con su equipo. Un curso corto con lecturas, código, plantillas y reuniones simuladas. Tiene un recorrido rápido de unas 17 horas, para quien ya programa, y uno completo de unas 25; lo optativo suma unas 10 más. Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
+**[Forward Deployed Engineer: del pedido a producción](atajos/fde-produccion/INICIO.md)** · Un cliente pide «una IA». Aprendé a entender qué necesita, construir un asistente que funcione y dejarlo andando con su equipo. Un curso corto con lecturas, código, plantillas y reuniones simuladas. Tiene un recorrido rápido de unas 17 horas, para quien ya programa, y uno completo de unas 28; lo optativo suma unas 11 más. Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
 
 ## Cómo sumar un atajo
 
@@ -35,6 +35,6 @@ APP=../app node --test tools/validar.test.mjs
 node ../app/tools/traducir.mjs atajos/fallar-bien
 ```
 
-El último comando informa las huellas del curso. El validador indica la huella nueva del índice si cambió. También comprueba las carpetas, las fuentes y la cobertura en inglés. GitHub Actions ejecuta la validación en cada PR y al integrar en `main`.
+El último comando informa las huellas del curso. El validador indica la huella nueva del índice si cambió. También comprueba las carpetas, las fuentes y la cobertura en inglés. GitHub Actions ejecuta la validación en cada PR y al integrar en `main`. En cada PR también arma el sitio con la app de `main` y falla si una página pasa el tope de peso.
 
 El material propio se distribuye bajo [CC BY-SA 4.0](LICENSE). Las obras enlazadas conservan sus licencias. Para el libro de SRE de Google y su cuaderno de trabajo (CC BY-NC-ND 4.0) explicamos conceptos con palabras propias y enlazamos los originales.

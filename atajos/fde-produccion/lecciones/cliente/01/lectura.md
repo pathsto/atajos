@@ -88,7 +88,7 @@ Cada una tiene un arreglo diferente. La primera es de diseño: ordenar por estan
 
 Queda Miriam, que no dijo nada en las reuniones. Cuando Renata le pregunta a solas qué le preocupa, contesta: «Que en marzo me digan que esto lo hace la máquina». Renata no puede prometerle que no va a pasar, porque no lo decide ella. Puede preguntárselo a Osvaldo y pedirle que lo conteste él. **No prometas en nombre de quien decide**, sobre todo cuando la promesa tranquiliza.
 
-A veces lo que corresponde es aceptar que no se va a usar. Obligar a cargar la lista entera subiría el número de «sugerencias cargadas» y llenaría las camionetas de cosas inútiles. El objetivo era volver menos veces.
+A veces lo que corresponde es aceptar que no se va a usar. Obligar a cargar la lista entera subiría el número de «sugerencias cargadas» y llenaría las camionetas de cosas inútiles. El objetivo era volver menos veces. En «Que el equipo lo use cuando te vas» practicás cómo separar las causas.
 
 > **Buen lugar para cortar.** Al volver, decí cuál de las tres cosas que vio Renata se podía descubrir sin ir al depósito.
 

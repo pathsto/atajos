@@ -1,5 +1,5 @@
 {
-  "original": "76f6ded5190d",
+  "original": "68ba0892388a",
   "titulo": "Forward Deployed Engineer: from request to production",
   "descripcion": "A customer asks for “an AI.” Learn to work out what they need, build an assistant that works and get it running with their team.",
   "nota_tiempo": "It may take longer if you’re new to programming.",
@@ -170,6 +170,31 @@
               "enunciado": "You’ve finished the page for the club’s committee. What does it need so they can discuss it? Name at least four parts.",
               "explicacion": "If your list starts with the tool, take a step back. The page is useful when someone else can question your assumptions and check your proposal.",
               "respuesta_modelo": "The problem with a number, the calculation that shows the biggest part, a first version with what’s left out, a way to know whether it worked and what would stop it, the risks to people, and the first question for the customer."
+            }
+          }
+        },
+        "7": {
+          "titulo": "Choosing what’s worth building",
+          "preguntas": {
+            "regla": {
+              "enunciado": "A fictional medical office wants “an AI” that announces appointment times the day before. The calendar already stores the time and the phone number. What do you propose first?",
+              "opciones": [
+                "An agent that reads the calendar and decides who to notify",
+                "A model that writes each notice in different words",
+                "A daily rule that sends the same template",
+                "Waiting until there’s a year of appointments"
+              ],
+              "explicacion": "The data is stored and the text doesn’t change. There’s nothing to interpret, so a model would add cost and variation. A year of appointments isn’t needed to announce tomorrow’s."
+            },
+            "revisar": {
+              "enunciado": "A fictional real estate agency writes 100 listings a month, at 20 minutes each. With a draft, reviewing and correcting takes 14. How much is saved, and what else would you look at before choosing it?",
+              "respuesta_modelo": "It saves 6 minutes per listing: 10 hours a month. I’d look at access to the data, who knows when a listing is right, who will be responsible, what happens if it goes wrong and how much work it takes to build.",
+              "explicacion": "Today’s 33 hours aren’t the saving. At 10 hours, another, smaller request may go first."
+            },
+            "espera": {
+              "enunciado": "A fictional club wants an assistant that answers complaints about fees. The treasurer’s office and the front desk give different answers to the same complaint. Write what you tell the club.",
+              "respuesta_modelo": "That this request waits until the two offices agree in writing on what to answer in each case, with one person who decides and a date.",
+              "explicacion": "Without a right answer, it can’t be built or tested. “Waits” has to say what changes and who changes it."
             }
           }
         }
@@ -350,6 +375,35 @@
               "explicacion": "That sentence reports what was observed. The first two turn a sample into a guarantee. The last throws away information: 30 cases could have revealed a frequent problem."
             }
           }
+        },
+        "7": {
+          "titulo": "Connecting the assistant with MCP",
+          "ficha": {
+            "para_que": "Offer one of the customer’s queries to other programs and limit what each one can see. Useful if several applications will ask for the same thing, or if the customer already uses one that connects through MCP.",
+            "requisitos": "Python 3.11 or newer, the project downloaded and having used SELECT in SQL. There’s nothing to install."
+          },
+          "preguntas": {
+            "obedece": {
+              "enunciado": "A fictional vet clinic has an MCP server that only reads appointments. An outside email convinces the model to ask for someone else’s appointment. What stops it?",
+              "opciones": [
+                "The server’s account being read-only",
+                "The server checking whose appointment it is",
+                "The tool being marked with readOnlyHint",
+                "The request travelling over stdio, not the network"
+              ],
+              "explicacion": "Asking for someone else’s appointment is a read, so read-only permissions let it through. The mark is a note, and stdio is how the message is carried. The server has to check whose it is."
+            },
+            "identidad": {
+              "enunciado": "Why can’t the customer number be something the model fills in?",
+              "respuesta_modelo": "Because the model may take it from text someone else wrote. The program that knows who is being served has to set it.",
+              "explicacion": "If the same text brings both the request and the permission, the permission limits nothing."
+            },
+            "conviene": {
+              "enunciado": "A fictional repair shop has its own program that checks stock with a function. What would have to happen for an MCP server to be worth it?",
+              "respuesta_modelo": "Another application needing the same query, or wanting to use one that already connects through MCP.",
+              "explicacion": "With a single program, the server adds something to look after and solves nothing new."
+            }
+          }
         }
       }
     },
@@ -525,6 +579,31 @@
               "enunciado": "A month goes by and the program reports zero wrong reminders. Three people replied “I already returned it”. Who’s right?",
               "respuesta_modelo": "They may be. The program only counts mistakes that show up in the box’s readings.",
               "explicacion": "If a return wasn’t recorded, it can’t count it. Someone checks the shelf, and those replies become part of the check."
+            }
+          }
+        },
+        "7": {
+          "titulo": "Testing it alongside the real work",
+          "preguntas": {
+            "noche": {
+              "enunciado": "A fictional hotel tests a program that assigns rooms in shadow mode. It runs at midnight, with the whole day’s cancellations. The front desk assigned rooms in the morning. What’s wrong with the comparison?",
+              "opciones": [
+                "The program saw data the front desk didn’t have",
+                "The front desk may have copied the answers",
+                "One day’s cases are too few to compare",
+                "The program should have acted on the bookings"
+              ],
+              "explicacion": "The afternoon cancellations help only the program. The front desk couldn’t have copied something produced later. There may be too few cases as well, but adding more on the same schedule doesn’t correct it."
+            },
+            "acuerdo": {
+              "enunciado": "A fictional pharmacy reports: “The program and the pharmacist agreed on 95 out of 100, so it’s right 95% of the time.” What’s missing?",
+              "respuesta_modelo": "Knowing what was right in each case. Both may have been wrong in some of the 95. The 5 differences and at least a random sample of the agreements have to be checked.",
+              "explicacion": "Agreeing with a person isn’t the same as being right. Errors they share don’t show up if you look only at the differences."
+            },
+            "criterio": {
+              "enunciado": "The signed sheet asks for 45 right out of 50 and no serious errors. The result was 47, with one serious error. The person in charge suggests: “Let’s accept one serious error, since it gets more right than we asked.” What do you answer?",
+              "respuesta_modelo": "That under this sheet it doesn’t go ahead. You find the cause, correct it and test with new cases. If they think the criterion was wrong, that’s a separate discussion and the test starts over.",
+              "explicacion": "Extra right answers don’t make up for the error they had agreed couldn’t happen. A criterion changed after seeing the result no longer stops anything."
             }
           }
         }
@@ -828,6 +907,31 @@
               "enunciado": "The following week, Pía asks for the assistant to flag unpaid balances too. What do you need to know to answer her?",
               "respuesta_modelo": "Who the notice is for and what happens today without it, where the balance comes from, and how many hours it adds. With that you can tell her what slips if it goes in now. “I’ll note it” without a date to talk again leaves her waiting.",
               "explicacion": "It’s another change of request: first what it’s for, then where it comes from and how long it takes."
+            }
+          }
+        },
+        "10": {
+          "titulo": "Getting the team to use it once you leave",
+          "preguntas": {
+            "causa": {
+              "enunciado": "At a fictional plant nursery, an assistant prepares orders to suppliers. The whole team finishes the draft. Then almost nobody sends it, because the button asks for a code only the manager has. What do you change first?",
+              "opciones": [
+                "The training, with examples of the button",
+                "The drafts, so they come out more complete",
+                "The go-to person, for one with more hours",
+                "The rule on who has that code"
+              ],
+              "explicacion": "The work gets stuck after the draft, and it happens to the whole team. It’s a process problem, to discuss with whoever decides about the code. Teaching or improving the draft doesn’t open up that step."
+            },
+            "denominador": {
+              "enunciado": "At a fictional library, Iris used the assistant 15 times and Bruno 30. What do you need before saying who adopted it more?",
+              "respuesta_modelo": "How many cases each person worked on, and of what type.",
+              "explicacion": "Fifteen uses out of 16 questions is nearly all; thirty out of 90 is a third. And if the assistant doesn’t work for one type of question, that type has to be separated."
+            },
+            "sin-vos": {
+              "enunciado": "You leave a fictional repair shop on Friday. They tell you: “The team will look after the assistant.” What do you ask them to put in writing?",
+              "respuesta_modelo": "A name for who answers questions, who maintains data and access and who decides, with their hours and a stand-in. If one is missing, note it as pending with a date.",
+              "explicacion": "When the whole team looks after it, it isn’t clear who to call or where the hours come from."
             }
           }
         }

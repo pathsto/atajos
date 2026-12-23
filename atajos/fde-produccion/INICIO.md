@@ -4,7 +4,7 @@ Al terminar vas a poder tomar un pedido tan vago como «queremos una IA» y conv
 
 Es el trabajo de un **Forward Deployed Engineer**: escribe software que un cliente usa en su trabajo real, dentro de los sistemas y permisos de ese cliente, y responde por el resultado. En [Qué es un Forward Deployed Engineer](./lecciones/entender/01/lectura.md) está de dónde salió el puesto y qué se discute. El curso sirve también si tu puesto tiene otro nombre. No prepara para una entrevista ni promete un trabajo.
 
-Un curso corto con lecturas, código y reuniones simuladas. Tiene un recorrido rápido de unas 17 horas y uno completo de unas 25.
+Un curso corto con lecturas, código y reuniones simuladas. Tiene un recorrido rápido de unas 17 horas y uno completo de unas 28 con un cierre. Lo optativo suma unas 11 más.
 
 Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
 
@@ -12,16 +12,18 @@ Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos
 
 Los dos usan las mismas lecciones. Las horas son estimaciones: todavía no las medimos con lectores.
 
-**Recorrido rápido, unas 17 horas.** Para quien ya programa y quiere hacer un caso de punta a punta. Son once lecciones: 3, 4 y 5 de la primera etapa; 1, 2, 4 y 6 de la segunda; 1 y 2 de la tercera; 4 de la cuarta, y al final el cierre con código. Pide saber programar en Python y haber usado SQL. En las lecciones, FDE es la sigla de Forward Deployed Engineer, y Palantir, la empresa de software con la que se asocia el puesto. La primera lectura menciona una mañana en la oficina de la sodería: la vas a tener resumida antes de la lección siguiente.
+**Recorrido rápido, unas 17 horas.** Para quien ya programa y quiere hacer un caso de punta a punta. Son once lecciones: 3, 4 y 6 de la primera etapa; 1, 2, 4 y 6 de la segunda; 1 y 2 de la tercera; 4 de la cuarta, y al final el cierre con código. Pide saber programar en Python y haber usado SQL. En las lecciones, FDE es la sigla de Forward Deployed Engineer, y Palantir, la empresa de software con la que se asocia el puesto. La primera lectura menciona una mañana en la oficina de la sodería: la vas a tener resumida antes de la lección siguiente.
 
-**Recorrido completo, unas 25 horas con un cierre.** Para quien quiere practicar también la carga sin duplicados, la revisión de seguridad y más conversaciones con clientes, o prefiere terminar con el cierre sin código. Lo optativo suma unas 10 más.
+**Recorrido completo, unas 28 horas con un cierre.** Para quien quiere practicar también la carga sin duplicados, la revisión de seguridad y más conversaciones con clientes, o prefiere terminar con el cierre sin código. Son 31 lecciones: veinte obligatorias, dos cierres para elegir uno y nueve optativas, que suman unas 11 horas más.
 
 En el recorrido rápido se saltea esto:
 
 - La historia del puesto y la mañana en la oficina. Antes de la lección 4 de la primera etapa tenés un resumen de esa mañana.
+- «Elegir qué conviene construir»: cuál de varios pedidos va primero.
 - «Correr dos veces sin duplicar». Antes de «Un borrador espera una firma» copiás ese código ya hecho.
 - La práctica de permisos y revisión de seguridad.
-- De la cuarta etapa, todo menos una primera reunión: negociar una versión, avisar un atraso y el cierre con un cliente quedan afuera.
+- «Probarlo al lado del trabajo real»: comparar el asistente con lo que hizo la oficina, antes de que alguien lo use.
+- De la cuarta etapa, todo menos una primera reunión: negociar una versión, avisar un atraso, lograr que el equipo lo use y el cierre con un cliente quedan afuera.
 - Todas las optativas.
 
 «Construir sobre sistemas que no son tuyos» se lee en tres veces, y uno de sus cortes dice que ya podés hacer las lecciones 3 y 4. En el recorrido rápido, leé hasta el primer corte y hacé la 2; leé hasta el segundo y hacé la 4; después terminá la lectura y pasá a la 6.
@@ -34,11 +36,11 @@ Para la parte con código necesitás Python 3.11 o más nuevo, una terminal y ha
 
 Dos lecciones piden haber usado `INSERT`, `SELECT` y `UPDATE` en SQL. Si nunca los usaste, practicalos antes de «Correr dos veces sin duplicar» o copiá los pasos 3 y 4 de `solucion/` y seguí.
 
-Si no programás, podés seguir una selección de lecciones, de unas 15 horas sin las optativas. Se sigue desde el plan: lo que hagas queda guardado, pero el sitio no marca el atajo como terminado. Son estas:
+Si no programás, podés seguir una selección de lecciones, de unas 18 horas sin las optativas. Se sigue desde el plan: lo que hagas queda guardado, pero el sitio no marca el atajo como terminado. Son estas:
 
 1. La primera etapa, sin la lección 4.
 2. De «Construirlo», la lección 1 y las lecturas de la 4 y la 6.
-3. De «Entregarlo y operarlo», la lección 1, la lectura de la 2 y la lección 3.
+3. De «Entregarlo y operarlo», la lección 1, la lectura de la 2 y las lecciones 3 y 4.
 4. La cuarta etapa y el cierre con un cliente.
 
 En esas lecturas podés pasar por alto el código. El cierre con un cliente no lo usa.
@@ -49,7 +51,7 @@ Los clientes, los datos y las conversaciones son ficticios. El modelo de lenguaj
 
 ## Cuánto lleva
 
-El recorrido rápido, unas 17 horas. El completo, unas 25 con un cierre; lo optativo suma unas 10 más, y podés saltearlo. Puede llevar más si programás hace poco. Son varias semanas si le dedicás unas horas por semana. Todo esto es una estimación: todavía no lo medimos con lectores.
+El recorrido rápido, unas 17 horas. El completo, unas 28 con un cierre; lo optativo suma unas 11 más, y podés saltearlo. Puede llevar más si programás hace poco. Son varias semanas si le dedicás unas horas por semana. Todo esto es una estimación: todavía no lo medimos con lectores.
 
 Hacé cada práctica antes de abrir la solución y después contestá las preguntas de memoria.
 
@@ -61,8 +63,9 @@ Qué le pasa al cliente, cuánto pesa y qué entra en la primera versión. La 3 
 2. [Una mañana en la oficina](./lecciones/entender/02/lectura.md) · [Práctica](./lecciones/entender/02/practica.md) · 40 min
 3. [Del pedido al problema](./lecciones/entender/03/lectura.md) · **Lectura** · 30 min
 4. [Mirar los datos y escribir el número](./lecciones/entender/04/lectura.md) · [Práctica](./lecciones/entender/04/practica.md) · 75 min
-5. [Acordar el scope](./lecciones/entender/05/lectura.md) · [Práctica](./lecciones/entender/05/practica.md) · 50 min
-6. [Las canchas vacías](./lecciones/entender/06/lectura.md) · [Práctica](./lecciones/entender/06/practica.md) · 60 min · **optativa**
+5. [Elegir qué conviene construir](./lecciones/entender/07/lectura.md) · [Práctica](./lecciones/entender/07/practica.md) · 60 min
+6. [Acordar el scope](./lecciones/entender/05/lectura.md) · [Práctica](./lecciones/entender/05/practica.md) · 50 min
+7. [Las canchas vacías](./lecciones/entender/06/lectura.md) · [Práctica](./lecciones/entender/06/practica.md) · 60 min · **optativa**
 
 ## 2. Construirlo
 
@@ -74,8 +77,9 @@ El asistente de la sodería, con código. La 1 se lee en tres veces, siguiendo s
 4. [Un borrador espera una firma](./lecciones/construir/04/lectura.md) · [Práctica](./lecciones/construir/04/practica.md) · 75 min
 5. [Por qué falló la respuesta](./lecciones/construir/05/lectura.md) · [Práctica](./lecciones/construir/05/practica.md) · 40 min · **optativa**
 6. [Comparar dos versiones y frenar](./lecciones/construir/06/lectura.md) · [Práctica](./lecciones/construir/06/practica.md) · 105 min
+7. [Conectar el asistente con MCP](./lecciones/construir/07/lectura.md) · [Práctica](./lecciones/construir/07/practica.md) · 75 min · **optativa**
 
-**Meta intermedia, a unas 11 horas en el recorrido completo.** Si parás acá, ya tenés un problema con su número, un scope y un asistente que no manda nada sin aprobación.
+**Meta intermedia, a unas 12 horas en el recorrido completo.** Si parás acá, ya tenés un problema con su número, un scope y un asistente que no manda nada sin aprobación.
 
 ## 3. Entregarlo y operarlo
 
@@ -84,8 +88,9 @@ Lo que hace falta para que lo use otra persona sin vos. Leé la 1 antes de la 2;
 1. [Que funcione cuando no estás](./lecciones/operar/01/lectura.md) · **Lectura** · 29 min
 2. [Registros, caídas y costo](./lecciones/operar/02/lectura.md) · [Práctica](./lecciones/operar/02/practica.md) · 140 min
 3. [Permisos y revisión de seguridad](./lecciones/operar/03/lectura.md) · [Práctica](./lecciones/operar/03/practica.md) · 50 min
-4. [Cuando algo cambia](./lecciones/operar/04/lectura.md) · [Práctica](./lecciones/operar/04/practica.md) · 75 min · **optativa**
-5. [Que otra persona lo pueda correr y discutir](./lecciones/operar/05/lectura.md) · [Práctica](./lecciones/operar/05/practica.md) · 150 min · **optativa**
+4. [Probarlo al lado del trabajo real](./lecciones/operar/07/lectura.md) · [Práctica](./lecciones/operar/07/practica.md) · 70 min
+5. [Cuando algo cambia](./lecciones/operar/04/lectura.md) · [Práctica](./lecciones/operar/04/practica.md) · 75 min · **optativa**
+6. [Que otra persona lo pueda correr y discutir](./lecciones/operar/05/lectura.md) · [Práctica](./lecciones/operar/05/practica.md) · 150 min · **optativa**
 
 ## 4. Usarlo con un cliente
 
@@ -98,7 +103,8 @@ Conversaciones con otros clientes ficticios, para practicar en voz alta. De la 1
 5. [De la conversación al problema](./lecciones/cliente/05/lectura.md) · [Práctica](./lecciones/cliente/05/practica.md) · 90 min · **optativa**
 6. [Negociar una primera versión](./lecciones/cliente/06/lectura.md) · [Práctica](./lecciones/cliente/06/practica.md) · 85 min
 7. [Avisar un atraso, dos veces](./lecciones/cliente/07/lectura.md) · [Práctica](./lecciones/cliente/07/practica.md) · 100 min
-8. [Corregir un trabajo con una buena fuente](./lecciones/cliente/08/lectura.md) · [Práctica](./lecciones/cliente/08/practica.md) · 45 min · **optativa**
+8. [Que el equipo lo use cuando te vas](./lecciones/cliente/10/lectura.md) · [Práctica](./lecciones/cliente/10/practica.md) · 60 min
+9. [Corregir un trabajo con una buena fuente](./lecciones/cliente/08/lectura.md) · [Práctica](./lecciones/cliente/08/practica.md) · 45 min · **optativa**
 
 ## Para terminar, elegí un cierre
 

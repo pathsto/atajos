@@ -80,6 +80,8 @@ Son ocho casos elegidos a mano. Pasarlos permite probar con Bruno enviando; no d
 
 El caso no dice quién reemplaza a Pía. Es una pregunta para Irene antes del 22: sin un nombre, el paso 5 no se puede cumplir.
 
+Los tres renglones: Bruno contesta las dudas, Irene decide y falta saber quién mantiene. Las horas y los reemplazos también son preguntas para Irene.
+
 ## Cuando termines
 
 Elegí el documento que más te costó y repetilo con un pedido de alguien que conozcas, con su permiso y sin guardar datos de otras personas. Si te falta algo para hacerlo, buscalo en la [biblioteca](../../../biblioteca.md): está ordenada por paso y dice cómo seguir en Paths To.

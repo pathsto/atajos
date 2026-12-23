@@ -6,7 +6,7 @@ A shortcut is a short course built around a specific question. Read a single par
 
 **[Failing well](atajos/fallar-bien/INICIO.en.md)** · How much failure can a service tolerate, and what can we learn when it breaks? Eight lessons covering Google SRE, Cloudflare, Netflix and Stripe. Published. No one has reviewed it yet; if you find a mistake, let us know.
 
-**[Forward Deployed Engineer: from request to production](atajos/fde-produccion/INICIO.en.md)** · A customer asks for “an AI.” Learn to work out what they need, build an assistant that works and get it running with their team. A short course with readings, code, templates and simulated meetings. It has a quick path of about 17 hours, for people who already program, and a full path of about 25; the optional parts add about 10 more. Published. No one has reviewed it yet; if you find a mistake, let us know.
+**[Forward Deployed Engineer: from request to production](atajos/fde-produccion/INICIO.en.md)** · A customer asks for “an AI.” Learn to work out what they need, build an assistant that works and get it running with their team. A short course with readings, code, templates and simulated meetings. It has a quick path of about 17 hours, for people who already program, and a full path of about 28; the optional parts add about 11 more. Published. No one has reviewed it yet; if you find a mistake, let us know.
 
 ## Add a shortcut
 
@@ -35,6 +35,6 @@ APP=../app node --test tools/validar.test.mjs
 node ../app/tools/traducir.mjs atajos/fallar-bien
 ```
 
-The last command reports the course fingerprints. The validator reports the new index fingerprint when the index changes. It also checks directories, source references and English coverage. GitHub Actions runs validation on every PR and on pushes to `main`.
+The last command reports the course fingerprints. The validator reports the new index fingerprint when the index changes. It also checks directories, source references and English coverage. GitHub Actions runs validation on every PR and on pushes to `main`. On every PR it also builds the site with the app from `main` and fails if a page is over the size limit.
 
 Original material is available under [CC BY-SA 4.0](LICENSE). Linked works retain their own licences. For Google’s SRE book and workbook (CC BY-NC-ND 4.0), we explain concepts in our own words and link to the originals.
