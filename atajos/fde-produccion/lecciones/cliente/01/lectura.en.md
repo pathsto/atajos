@@ -1,5 +1,5 @@
 ---
-original: 589a96987734
+original: aa971b356b0f
 ---
 # Working in someone else’s place
 
@@ -141,7 +141,7 @@ You also go back with the uncomfortable parts. If the scheduling software was ha
 
 **Do you have to be liked?** It helps, and it has a risk: it becomes harder to notice when you need to say no. A personal test: if you’ve gone a month without telling anyone at the customer’s something they didn’t want to hear, check what you’re holding back.
 
-**Can this be taught by reading?** Not much. You can know by heart how to give bad news and stay silent in the meeting. The simulated meetings and the shortcut’s final exercise exist for that: do them out loud, with another person if you can, even if it’s embarrassing.
+**Can this be taught by reading?** Not much. You can know by heart how to give bad news and stay silent in the meeting. The simulated meetings and the final project with a customer exist for that: do them out loud, with another person if you can, even if it’s embarrassing.
 
 ## The whole thread
 

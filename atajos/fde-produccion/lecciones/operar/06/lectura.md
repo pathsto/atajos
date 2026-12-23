@@ -1,5 +1,7 @@
 # «Un bot que le escriba a todo el que no devuelve»
 
+Este es uno de los dos cierres del curso. Hacé uno para terminar; el otro, [«El pedido cambia a mitad de camino»](../../cliente/09/lectura.md), queda para después.
+
 Una biblioteca de herramientas ficticia presta taladros, escaleras y lijadoras a la gente del barrio, por siete días. La coordinadora te escribe:
 
 > Nos devuelven tarde o no nos devuelven. Cada lunes mandamos recordatorios a mano y la gente se enoja. Queremos un bot que le escriba solo a todo el que no devuelve. Te paso lo que tenemos. Hoy es lunes 16 de noviembre de 2026.

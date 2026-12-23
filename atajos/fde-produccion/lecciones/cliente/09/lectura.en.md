@@ -1,7 +1,9 @@
 ---
-original: f9d41064098b
+original: 92f3bc805332
 ---
 # The request changes halfway
+
+This is one of the course’s two final projects. Do one to finish; the other, [“Second case, no guide”](../../operar/06/lectura.en.md), can wait for later.
 
 A fictional campsite asks you for an assistant for its emails. You’ll understand the problem with data, agree on a version and get started. Then a message arrives that changes what was agreed.
 

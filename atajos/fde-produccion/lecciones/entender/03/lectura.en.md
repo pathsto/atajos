@@ -114,7 +114,7 @@ The limit has its weak spot. Basecamp decides about its own product, and if some
 
 In our case, the limit is six weeks. What can’t be cut: an account that can only read the schedule and add notes to it, without changing or deleting visits; no one outside the company seeing shop names; and a way of turning everything off. That takes two weeks. The other four have room for a daily list: for each of tomorrow’s visits, which part to load and what that’s based on. Assigning visits, touching routes and placing orders with the storeroom all stay out.
 
-Writing down what stays out is uncomfortable, because it looks as if you’re covering yourself. It mostly helps the customer: Osvaldo finds out today, and not in week six, that the routes won’t be touched. The lesson on agreeing the scope uses a two-sided sheet for writing it.
+Writing down what stays out is uncomfortable, because it looks as if you’re covering yourself. It mostly helps the customer: Osvaldo finds out today, and not in week six, that the routes won’t be touched. The lesson “Agreeing on the scope” uses a two-sided sheet for writing it.
 
 **Should you defend the scope?** The sources clash. Ted Mabrey, of Palantir, writes that an FDE wants the scope to grow, because that’s how you reach the important problems. With a fixed date and budget, the logic is the opposite. Both can be reasonable depending on who pays for the change, and that’s usually in the contract: charging by the hour, a fixed sum or as part of the license aren’t the same. Read it before you argue. If the FDE’s company is betting on a long relationship and absorbs the cost, growing can be the strategy. If there’s a fixed date and a fixed budget, growing without taking anything out means promising the same thing with less time. What never works is for it to grow without anyone having decided that.
 
@@ -172,7 +172,7 @@ The method has limits, and it’s better to know them.
 
 **Sometimes the request was right.** The routes could turn out to be the problem. If that’s what the measuring shows, the discovery wasn’t wasted: now there’s a number for knowing whether the solution works.
 
-Two sentences sum up the result of these weeks. Renata’s say: “Out of every 100 requests, 20 need another visit, and in more than half of those a part was missing. For six weeks we’ll try whether a list of suggested parts reduces them, without changing routes or who assigns visits.” The first sentence is the problem, and it would still be true if nobody built anything. The second is the bet, with its deadline and its limit. In the lesson about the empty courts you’ll write the two separately, for another request and with no help.
+Two sentences sum up the result of these weeks. Renata’s say: “Out of every 100 requests, 20 need another visit, and in more than half of those a part was missing. For six weeks we’ll try whether a list of suggested parts reduces them, without changing routes or who assigns visits.” The first sentence is the problem, and it would still be true if nobody built anything. The second is the bet, with its deadline and its limit. In the optional lesson about the empty courts you’ll write the two separately, for another request and with no help.
 
 ## Further reading
 

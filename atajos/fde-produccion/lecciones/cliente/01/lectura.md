@@ -138,7 +138,7 @@ También se vuelve con lo incómodo. Si la agenda fue difícil de conectar o la 
 
 **¿Hay que caer bien?** Ayuda, y tiene un riesgo: que se note menos cuándo hay que decir que no. Una prueba personal: si hace un mes que no le decís a nadie del cliente algo que no quería escuchar, revisá qué te estás guardando.
 
-**¿Se puede enseñar esto leyendo?** Poco. Podés saber de memoria cómo se da una mala noticia y quedarte callado en la reunión. Las reuniones simuladas y la práctica final del atajo existen por eso: hacelas en voz alta, con otra persona si podés, aunque dé vergüenza.
+**¿Se puede enseñar esto leyendo?** Poco. Podés saber de memoria cómo se da una mala noticia y quedarte callado en la reunión. Las reuniones simuladas y el cierre con un cliente existen por eso: hacelas en voz alta, con otra persona si podés, aunque dé vergüenza.
 
 ## El hilo completo
 

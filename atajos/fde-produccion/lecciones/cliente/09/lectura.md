@@ -1,5 +1,7 @@
 # El pedido cambia a mitad de camino
 
+Este es uno de los dos cierres del curso. Hacé uno para terminar; el otro, [«Segundo caso, sin guía»](../../operar/06/lectura.md), queda para después.
+
 Un camping ficticio te pide un asistente para sus correos. Vas a entender el problema con datos, acordar una versión y empezar. Entonces llega un mensaje que cambia lo acordado.
 
 **Necesitás:** un editor de texto, una planilla de cálculo o papel, las [plantillas](../../../plantillas/02-scope.md) que elijas y una persona o un asistente de IA para la reunión. Hacé antes las reuniones simuladas 1 a 3: acá vas a necesitar lo que practicaste en ellas.

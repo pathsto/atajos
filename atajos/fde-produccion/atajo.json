@@ -17,7 +17,7 @@
       "lecciones": [
         {
           "numero": 1,
-          "titulo": "El código queda en casa ajena (optativa)",
+          "titulo": "Qué es un Forward Deployed Engineer",
           "minutos": 29,
           "lectura": "lecciones/entender/01/lectura.md",
           "preguntas": [
@@ -707,7 +707,7 @@
         },
         {
           "numero": 6,
-          "titulo": "Segundo caso, sin guía (optativa)",
+          "titulo": "Cierre con código · Segundo caso, sin guía",
           "minutos": 300,
           "lectura": "lecciones/operar/06/lectura.md",
           "practica": "lecciones/operar/06/practica.md",
@@ -1103,7 +1103,7 @@
         },
         {
           "numero": 9,
-          "titulo": "Práctica final · El pedido cambia a mitad de camino",
+          "titulo": "Cierre con un cliente · El pedido cambia a mitad de camino",
           "minutos": 315,
           "lectura": "lecciones/cliente/09/lectura.md",
           "practica": "lecciones/cliente/09/practica.md",

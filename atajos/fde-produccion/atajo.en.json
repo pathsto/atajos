@@ -1,5 +1,5 @@
 {
-  "original": "fa217bf99c88",
+  "original": "498773d19cdc",
   "titulo": "FDE: from request to production",
   "descripcion": "A customer asks for “an AI.” What do you do from that day until something useful is up and running?",
   "etapas": {
@@ -7,7 +7,7 @@
       "titulo": "Understanding the request",
       "lecciones": {
         "1": {
-          "titulo": "The code lives in someone else’s house (optional)",
+          "titulo": "What a Forward Deployed Engineer is",
           "preguntas": {
             "partes": {
               "enunciado": "Someone visits customers, spots what they’re missing and hands a report to the team that programs. Which part of the definition of an FDE is absent?",
@@ -482,7 +482,7 @@
           }
         },
         "6": {
-          "titulo": "Second case, no guide (optional)",
+          "titulo": "Final project in code · Second case, no guide",
           "preguntas": {
             "repetidos": {
               "enunciado": "Is it enough to process each reading number only once?",
@@ -758,7 +758,7 @@
           }
         },
         "9": {
-          "titulo": "Final exercise · The request changes halfway",
+          "titulo": "Final project with a customer · The request changes halfway",
           "preguntas": {
             "final": {
               "enunciado": "Irene wants the assistant to confirm a group of 60 on its own and to be there on Wednesday the 17th. Which question changes the work the most?",

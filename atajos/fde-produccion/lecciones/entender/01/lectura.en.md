@@ -1,7 +1,7 @@
 ---
-original: e95a0b6f0837
+original: f2f3d6a13712
 ---
-# The code lives in someone else’s house
+# What a Forward Deployed Engineer is
 
 This reading explains what an FDE is, where the job came from and what problems it brings. By the end you’ll be able to read a job posting and say which part of this work it’s asking for, and to notice when the name is covering for something else.
 

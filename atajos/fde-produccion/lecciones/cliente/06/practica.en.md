@@ -30,7 +30,7 @@ They said yes: ____
 
 Add up the hours again. Then read the page as Gabriela and as Hernán: does each of them find what worries them? Only then open the debrief on your sheet.
 
-**Break.** The main route ends here. To continue, what Part 3 says is enough.
+**Break.** The main path ends here. To continue, what Part 3 says is enough.
 
 ## Part 3, optional. The trial doesn’t go as hoped (20 minutes)
 

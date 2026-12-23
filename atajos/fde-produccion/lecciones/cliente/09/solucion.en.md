@@ -35,7 +35,7 @@ It’s also valid to start tomorrow without building anything: Pía exports the 
 
 Leaving B for later is defensible too: those questions already get answered within the day. With F and H it would be 74 hours and wouldn’t make it.
 
-**Access.** Read the enquiry emails, read the spots spreadsheet, read the deposit list and create drafts. Sending stays in Bruno’s account. The bank password, the car plate and old emails aren’t needed.
+**Access.** Read the inquiry emails, read the spots spreadsheet, read the deposit list and create drafts. Sending stays in Bruno’s account. The bank password, the car plate and old emails aren’t needed.
 
 ## Session 2
 
