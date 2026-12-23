@@ -1,5 +1,5 @@
 {
-  "original": "e58a9e12e79a",
+  "original": "261ba96b1057",
   "titulo": "FDE: from request to production",
   "descripcion": "A customer asks for “an AI.” What do you do from that day until something useful is up and running?",
   "etapas": {
@@ -158,7 +158,7 @@
           }
         },
         "6": {
-          "titulo": "The empty courts (optional)",
+          "titulo": "The empty courts",
           "preguntas": {
             "encargo": {
               "enunciado": "You’ve finished the page for the club’s committee. What does it need so they can discuss it? Name at least four parts.",
@@ -288,7 +288,7 @@
           }
         },
         "5": {
-          "titulo": "Why the reply failed (optional)",
+          "titulo": "Why the reply failed",
           "preguntas": {
             "modelo": {
               "enunciado": "An assistant answers shipping questions well but reports yesterday’s stock because it receives a nightly copy. What do you try first?",
@@ -434,7 +434,7 @@
           }
         },
         "4": {
-          "titulo": "When something changes (optional)",
+          "titulo": "When something changes",
           "preguntas": {
             "avisos": {
               "enunciado": "Today you learn that something promised for three days from now will be two days late. What do you send?",
@@ -454,7 +454,7 @@
           }
         },
         "5": {
-          "titulo": "Someone else can run it and argue with it (optional)",
+          "titulo": "Someone else can run it and argue with it",
           "preguntas": {
             "carpeta-limpia": {
               "enunciado": "Someone follows your instructions, gets stuck and you tell them which command to use. They reach the end. Does that show the instructions work?",
@@ -554,7 +554,7 @@
           }
         },
         "2": {
-          "titulo": "A real business (optional)",
+          "titulo": "A real business",
           "preguntas": {
             "permiso": {
               "enunciado": "What five things does the permission have to say?",
@@ -578,7 +578,7 @@
           }
         },
         "3": {
-          "titulo": "Choosing and trimming a document (optional)",
+          "titulo": "Choosing and trimming a document",
           "preguntas": {
             "recortar": {
               "enunciado": "In the update for Delia, row 9 said “Risks: none.” Why wasn’t it fine to leave it, given that it was short?",
@@ -638,7 +638,7 @@
           }
         },
         "5": {
-          "titulo": "From the conversation to the problem (optional)",
+          "titulo": "From the conversation to the problem",
           "preguntas": {
             "revisar": {
               "enunciado": "Omar said, “I think Celina approved it. I’m not sure.” What do you write on the problem page?",
@@ -728,7 +728,7 @@
           }
         },
         "8": {
-          "titulo": "Correcting your work with a good source (optional)",
+          "titulo": "Correcting your work with a good source",
           "preguntas": {
             "fuente": {
               "enunciado": "You have 25 minutes and your scope sheet isn’t convincing. Where do you start?",
