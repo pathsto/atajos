@@ -1,0 +1,56 @@
+{
+  "preguntas": [
+    {
+      "id": "cuando",
+      "tipo": "opcion",
+      "enunciado": "Un cliente pide un tablero nuevo. ¿Cuál de estas preguntas lleva más directo a un hecho?",
+      "opciones": [
+        "¿Qué gráficos te gustaría ver en el tablero?",
+        "¿Cuánto mejoraría tu trabajo con un tablero?",
+        "¿Cuándo fue la última vez que te hizo falta?"
+      ],
+      "correcta": 2,
+      "explicacion": "La última vez es algo que pasó y se puede reconstruir. Las otras dos piden imaginar."
+    },
+    {
+      "id": "rutas",
+      "tipo": "opcion",
+      "enunciado": "Con los supuestos de la lectura, reducir a la mitad las visitas por repuesto ahorra 40,5 horas y mejorar 10 % las rutas ahorra 24. ¿Qué demuestra la cuenta?",
+      "opciones": [
+        "Que las rutas funcionan bien y no hay que tocarlas",
+        "Cuál de las dos rinde más si esos supuestos valen",
+        "Que faltan repuestos en el depósito"
+      ],
+      "correcta": 1,
+      "explicacion": "La cuenta compara dos opciones bajo supuestos. Si las rutas pudieran mejorar 17 % o más, el orden cambiaría."
+    },
+    {
+      "id": "umbral",
+      "tipo": "abierta",
+      "enunciado": "¿Qué diferencia hay entre pronosticar «vamos a evitar 15 visitas» y acordar «con menos de 15 visitas evitadas, cortamos»?",
+      "respuesta_modelo": "El pronóstico dice qué va a pasar y puede fallar. El umbral dice desde qué resultado conviene seguir, y se calcula con costos que ya se conocen.",
+      "explicacion": "Por eso el umbral se puede acordar antes de empezar, sin saber cómo va a salir."
+    },
+    {
+      "id": "trampa",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un centro de atención quiere bajar la duración promedio de las llamadas. Nombrá una forma de cumplir sin atender mejor y una medida que la descubra.",
+      "respuesta_modelo": "Cortar o derivar las llamadas largas. La descubre contar cuántas personas vuelven a llamar por lo mismo en pocos días.",
+      "explicacion": "Hay otras respuestas buenas. La medida de resguardo tiene que empeorar justo cuando se hace la trampa que nombraste."
+    },
+    {
+      "id": "supuesto",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un gimnasio quiere un sistema que prediga qué socios van a dejar de ir, para llamarlos. ¿Qué supuesto probarías primero sin programar?",
+      "respuesta_modelo": "Que llamar sirve. Se arma a mano una lista de socios que dejaron de venir, se llama a una parte elegida al azar y se compara cuántos vuelven en cada grupo.",
+      "explicacion": "Si la llamada no cambia nada, predecir bien tampoco. También vale probar si los registros de asistencia existen y están completos, explicando qué se frena si no."
+    },
+    {
+      "id": "mapa",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. El director aprueba tu herramienta y la recepcionista, que la va a usar todos los días, no dice nada en la reunión. ¿Qué riesgo ves y qué harías?",
+      "respuesta_modelo": "Que quede aprobada y sin usar. Hablaría con ella a solas, miraría cómo trabaja y le preguntaría qué le complicaría, antes de seguir construyendo.",
+      "explicacion": "Aprobar y usar son influencias distintas. El silencio no dice que esté en contra: dice que todavía no sabés."
+    }
+  ]
+}

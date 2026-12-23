@@ -1,0 +1,56 @@
+{
+  "preguntas": [
+    {
+      "id": "instruccion",
+      "tipo": "opcion",
+      "enunciado": "¿Cuál de estas medidas impide que el programa borre visitas aunque el modelo se equivoque?",
+      "opciones": [
+        "Una cuenta que solo tiene permiso de lectura",
+        "Una instrucción que le prohíbe borrar visitas",
+        "Un aviso cuando el modelo intenta borrar"
+      ],
+      "correcta": 0,
+      "explicacion": "El permiso lo hace cumplir el sistema de destino. La instrucción orienta y el aviso ayuda a enterarse; ninguno de los dos impide."
+    },
+    {
+      "id": "seudonimo",
+      "tipo": "opcion",
+      "enunciado": "Cambiás los nombres de los clientes por números y guardás aparte la tabla que los relaciona. Según el RGPD, ¿qué son esos datos?",
+      "opciones": [
+        "Anónimos, porque el nombre no figura al lado",
+        "Personales, porque se pueden volver a vincular",
+        "Públicos, porque ya no son de nadie"
+      ],
+      "correcta": 1,
+      "explicacion": "Están seudonimizados. El riesgo baja y siguen siendo datos personales."
+    },
+    {
+      "id": "sombra",
+      "tipo": "abierta",
+      "enunciado": "Con 24 pedidos por día, ¿por qué conviene correr primero en la sombra sobre todos y no con un canario de 10 %?",
+      "respuesta_modelo": "Porque el canario vería unos dos casos por día y tardaría meses en mostrar una falla poco frecuente. En la sombra pasan los 24, y nadie sufre un error.",
+      "explicacion": "La sombra no muestra cómo reacciona la gente. Por eso después viene la etapa con una persona que decide."
+    },
+    {
+      "id": "peor-caso",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un asistente lee correos de desconocidos y puede consultar la base de todos los clientes. ¿Qué cambiarías, suponiendo que alguna vez le va a creer a un correo?",
+      "respuesta_modelo": "Le sacaría el acceso a toda la base. El código buscaría solo los datos de quien escribe, después de comprobar quién es, y una persona revisaría la respuesta antes de enviarla.",
+      "explicacion": "Lo central es que el permiso mientras lee ese correo no supere el de quien lo mandó. Pedirle al modelo que tenga cuidado baja la frecuencia y no pone un límite."
+    },
+    {
+      "id": "aprobacion",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Quien revisa aceptó las 600 sugerencias del mes. ¿Qué dos explicaciones hay y cómo las distinguirías?",
+      "respuesta_modelo": "Que todas estaban bien o que dejó de mirarlas. Tomaría una muestra, la haría revisar por alguien que no vea la sugerencia y compararía.",
+      "explicacion": "También sirve preguntarle cuánto tiempo tiene por cada una. Con diez segundos no hay revisión posible."
+    },
+    {
+      "id": "handover",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Vas a entregar un sistema el viernes. Le mostraste todo al encargado en una reunión y le dejaste la carpeta. ¿Qué paso falta?",
+      "respuesta_modelo": "Que lo opere él mientras vos mirás, incluida una falla provocada en un ambiente de prueba, y que después lo haga solo unos días con vos disponible. Al final te sacan el acceso.",
+      "explicacion": "Mirar una explicación no muestra qué falta en el papel. Las preguntas aparecen cuando lo hace la otra persona."
+    }
+  ]
+}

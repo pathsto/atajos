@@ -1,0 +1,56 @@
+{
+  "preguntas": [
+    {
+      "id": "timeout",
+      "tipo": "opcion",
+      "enunciado": "Mandaste una nota a la agenda y venció el timeout. ¿Qué sabés?",
+      "opciones": [
+        "Que la nota no se guardó",
+        "Que la nota se guardó dos veces",
+        "Que no llegó la respuesta a tiempo"
+      ],
+      "correcta": 2,
+      "explicacion": "La nota puede haberse guardado o no. Por eso el reintento tiene que poder repetirse sin crear otra."
+    },
+    {
+      "id": "muestra",
+      "tipo": "opcion",
+      "enunciado": "Revisás 50 equipos elegidos entre los que el programa unió. ¿Qué error no vas a encontrar así?",
+      "opciones": [
+        "Equipos que debía unir y dejó separados",
+        "Equipos distintos que unió como si fueran uno",
+        "Equipos unidos con la dirección equivocada"
+      ],
+      "correcta": 0,
+      "explicacion": "Los que faltó unir no están en esa lista. Hay que tomar otra muestra, de los que quedaron solos."
+    },
+    {
+      "id": "clave",
+      "tipo": "abierta",
+      "enunciado": "¿Por qué puede salir mal usar el contenido del pedido como clave para detectar repetidos?",
+      "respuesta_modelo": "Porque dos pedidos iguales pueden ser intencionales, como dos burletes para dos heladeras el mismo día. El segundo se descartaría.",
+      "explicacion": "Una clave puesta por quien hace el pedido distingue «lo mando otra vez» de «quiero otro igual»."
+    },
+    {
+      "id": "dato-o-uso",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un asistente de una biblioteca contesta mal el horario de los feriados. En lo que recibió figura solo el horario de lunes a viernes. ¿Qué arreglarías?",
+      "respuesta_modelo": "Le haría llegar el horario de los feriados, y le pediría que diga que no lo sabe cuando el dato falte. Cambiar solo el tono de las instrucciones no agrega el dato.",
+      "explicacion": "Con lo que tenía adelante, una persona tampoco podía contestar. Falta información."
+    },
+    {
+      "id": "tres-filas",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un modelo clasifica bien 70 de 100 reclamos. ¿Qué dos comparaciones pedirías antes de decir si es bueno?",
+      "respuesta_modelo": "Cuántos acierta una regla simple, como elegir siempre la categoría más común, y cuántos acierta una persona que sabe, con la misma información.",
+      "explicacion": "Si la regla simple acierta 68, el modelo aporta poco. Si la persona acierta 72, para mejorar hace falta otra información."
+    },
+    {
+      "id": "cero",
+      "tipo": "abierta",
+      "enunciado": "Una versión tuvo cero errores graves en 50 casos. Tu jefa quiere escribir «no comete errores graves». ¿Qué escribirías?",
+      "respuesta_modelo": "«No vimos errores graves en 50 casos. Con esa cantidad, una falla de 2 de cada 100 todavía es posible, así que mantenemos el control y la revisión».",
+      "explicacion": "Con una falla real de 2 %, no ver ninguna en 50 pasa más de una de cada tres veces: 0,98 multiplicado 50 veces da 0,36."
+    }
+  ]
+}

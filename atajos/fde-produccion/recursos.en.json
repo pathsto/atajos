@@ -1,5 +1,5 @@
 {
-  "original": "317492ca31a6",
+  "original": "df24ab882641",
   "recursos": {
     "cuaderno": {
       "titulo": "How to Become a Forward Deployed Engineer in 2027",
@@ -108,6 +108,174 @@
     "fallar-bien": {
       "titulo": "Failing well · Draft shortcut",
       "por_que": "To go further: how much a service can fail, postmortems and retries. It was a draft on December 23, 2026."
+    },
+    "mabrey": {
+      "titulo": "Sorry, that isn’t an FDE (2024)",
+      "por_que": "A defense of the role written from inside Palantir, with the French restaurant story. It’s the opinion of the company that created it."
+    },
+    "cagan-fde": {
+      "titulo": "Forward Deployed Engineers (2025)",
+      "por_que": "Separates building a product from building custom solutions, and says when an FDE helps with the first."
+    },
+    "dev-delta": {
+      "titulo": "Dev versus Delta: Demystifying engineering roles at Palantir",
+      "por_que": "Palantir employees describe their weeks on the two engineering teams. It’s the company talking about itself."
+    },
+    "qureshi": {
+      "titulo": "Reflections on Palantir (2024)",
+      "por_que": "Eight years on the inside: working at the customer’s, the politics of data access and the move from services to product."
+    },
+    "ganesh": {
+      "titulo": "The Rise of the Forward Deployed Engineer — and How To Do the Job Right (2026)",
+      "por_que": "Concrete cases: the blank dates, the file viewer and the stopgap that stayed. His company sells related tools."
+    },
+    "first-round": {
+      "titulo": "So You Want to Hire a Forward Deployed Engineer",
+      "por_que": "Interviews with people who built these teams, on when it’s worth it and when it isn’t. Published by a venture capital firm."
+    },
+    "sial": {
+      "titulo": "‘FDE’ can mean two completely different roles",
+      "por_que": "Tells apart the person who builds product and the one who gets a platform running at several accounts. It’s an opinion column."
+    },
+    "otter": {
+      "titulo": "On the Forward Deployed Engineer, Product Led Growth and genuine adoption",
+      "por_que": "Why billing an FDE’s hours ties them to the project and not to the product."
+    },
+    "andrusko": {
+      "titulo": "The Palantirization of everything (2026)",
+      "por_que": "Which startups get stuck in services when they copy the model. Written by an investor."
+    },
+    "limites": {
+      "titulo": "Set Boundaries · Shape Up",
+      "por_que": "Setting how much time a problem deserves before choosing the solution, with the calendar request. Free to read."
+    },
+    "goodhart": {
+      "titulo": "Categorizing Variants of Goodhart’s Law (2018)",
+      "por_que": "Different ways a measure stops being useful once it’s used as a target."
+    },
+    "informes": {
+      "titulo": "The Pitfalls of Project Status Reporting (2014)",
+      "por_que": "Studies on how much and why progress reports show a project in better shape than it is."
+    },
+    "riesgos": {
+      "titulo": "The Four Big Risks",
+      "por_que": "The four questions about value, usability, feasibility and business before making a product."
+    },
+    "influencia": {
+      "titulo": "Stakeholder influence mapping",
+      "por_que": "How to place people by influence and interest, and the care not to expose them."
+    },
+    "judelson": {
+      "titulo": "The unconventional Palantir principles that catalyzed a generation of startups",
+      "por_que": "Doing the user’s job for months in order to understand it. The author worked at Palantir."
+    },
+    "idempotencia": {
+      "titulo": "Making retries safe with idempotent APIs",
+      "por_que": "Why the requester should supply the key, and why it should be stored together with the change."
+    },
+    "reintentos": {
+      "titulo": "Timeouts, retries, and backoff with jitter",
+      "por_que": "What you don’t know when a timeout runs out, and how retries multiply the load."
+    },
+    "http": {
+      "titulo": "RFC 9110 · HTTP Semantics (2022)",
+      "por_que": "Section 9.2.2 defines which HTTP methods are idempotent."
+    },
+    "claves": {
+      "titulo": "Idempotent requests",
+      "por_que": "How long keys are kept in a real service. Read on December 23, 2026; it may change."
+    },
+    "vinculacion": {
+      "titulo": "The Fellegi-Sunter model",
+      "por_que": "How to weigh each match to decide whether two records are about the same thing."
+    },
+    "reglas-ml": {
+      "titulo": "Rules of Machine Learning",
+      "por_que": "When to start without a model, and when a simple rule is no longer enough."
+    },
+    "contexto": {
+      "titulo": "Effective context engineering for AI agents (2025)",
+      "por_que": "Why to send less context, and more useful. It’s a company that sells models describing its own experience."
+    },
+    "lost-middle": {
+      "titulo": "Lost in the Middle: How Language Models Use Long Contexts (2023)",
+      "por_que": "The models they tested made poorer use of what sat in the middle of a long text."
+    },
+    "ajuste-o-rag": {
+      "titulo": "Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs (2023)",
+      "por_que": "Compares retrieving information with further training of the model for answering knowledge questions."
+    },
+    "juez": {
+      "titulo": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (2023)",
+      "por_que": "How often a model acting as judge agrees with people, and which answers it tends to prefer."
+    },
+    "husain": {
+      "titulo": "Your AI Product Needs Evals",
+      "por_que": "Building evaluations from real failures and going on reading the data, with a client’s case."
+    },
+    "ncsc": {
+      "titulo": "Prompt injection is not SQL injection (it may be worse)",
+      "por_que": "Why you have to limit the damage instead of trusting the model to tell orders from data."
+    },
+    "patrones": {
+      "titulo": "Design Patterns for Securing LLM Agents against Prompt Injections (2025)",
+      "por_que": "Designs that keep someone else’s text from triggering actions with consequences."
+    },
+    "canario": {
+      "titulo": "Canarying Releases · The Site Reliability Workbook",
+      "por_que": "The sum that justifies testing on part of the traffic, and the conditions for it to be useful."
+    },
+    "beta": {
+      "titulo": "How the beta phase works",
+      "por_que": "Opening to a small group first while keeping the previous way of doing it."
+    },
+    "sintomas": {
+      "titulo": "Monitoring Distributed Systems · Site Reliability Engineering",
+      "por_que": "The difference between symptom and cause, and what happens when there are too many alerts."
+    },
+    "toil": {
+      "titulo": "Eliminating Toil · Site Reliability Engineering",
+      "por_que": "Which manual work grows with the service and leaves nothing better."
+    },
+    "traspaso": {
+      "titulo": "The Evolving SRE Engagement Model · Site Reliability Engineering",
+      "por_que": "How a team reviews, learns and gradually takes on a service built by another."
+    },
+    "sin-culpas": {
+      "titulo": "Postmortem Culture: Learning from Failure · Site Reliability Engineering",
+      "por_que": "Writing down what happened without looking for culprits, so that the next mistake gets told too."
+    },
+    "observabilidad": {
+      "titulo": "Observability primer",
+      "por_que": "Metrics, logs and traces explained on one page."
+    },
+    "automatizacion": {
+      "titulo": "Automation bias: a systematic review of frequency, effect mediators, and mitigators (2012)",
+      "por_que": "When people rely too much on what a system proposes. For the reading we used only the abstract."
+    },
+    "supervision": {
+      "titulo": "The Flaws of Policies Requiring Human Oversight of Government Algorithms (2021)",
+      "por_que": "Why having a person approve can give a false sense of security. For the reading we used the abstract."
+    },
+    "ley-datos": {
+      "titulo": "Argentina’s Personal Data Protection Law 25,326 (current text)",
+      "por_que": "Articles 4, 12 and 25: data that isn’t excessive, transfers to other countries and work on another’s behalf. In Spanish."
+    },
+    "proveedores": {
+      "titulo": "De-risking Government Technology · Vendor management",
+      "por_que": "Following progress through working software, and checking that the documentation explains the code."
+    },
+    "adopcion": {
+      "titulo": "Beyond Adoption: A New Framework for Theorizing and Evaluating Nonadoption, Abandonment, and Challenges to the Scale-Up, Spread, and Sustainability of Health and Care Technologies (2017)",
+      "por_que": "Six health technology programs followed for up to three years, to understand why they don’t take hold."
+    },
+    "ia-trabajo": {
+      "titulo": "Generative AI at Work (2023)",
+      "por_que": "An assistant in customer support helped people with less experience the most."
+    },
+    "retirar": {
+      "titulo": "Retiring your service",
+      "por_que": "How to turn off a service while thinking about the people who used it."
     }
   }
 }

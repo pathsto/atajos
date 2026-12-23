@@ -1,0 +1,43 @@
+{
+  "original": "26595e93d75b",
+  "preguntas": {
+    "instruccion": {
+      "enunciado": "Which of these measures prevents the program from deleting visits even if the model gets it wrong?",
+      "opciones": [
+        "An account that only has read permission",
+        "An instruction forbidding it to delete visits",
+        "An alert when the model tries to delete"
+      ],
+      "explicacion": "The permission is enforced by the system on the receiving end. The instruction steers and the alert helps you find out; neither prevents it."
+    },
+    "seudonimo": {
+      "enunciado": "You replace customers’ names with numbers and keep the table that links them somewhere else. Under the GDPR, what is that data?",
+      "opciones": [
+        "Anonymous, because the name isn’t there",
+        "Personal, because it can be linked back",
+        "Public, because it’s no longer anyone’s"
+      ],
+      "explicacion": "It’s pseudonymized. The risk goes down, and it’s still personal data."
+    },
+    "sombra": {
+      "enunciado": "With 24 requests a day, why run in the shadows on all of them first and not with a 10% canary?",
+      "respuesta_modelo": "Because the canary would see about two cases a day and take months to show an infrequent failure. In the shadows all 24 go through, and nobody suffers from a mistake.",
+      "explicacion": "Running in the shadows doesn’t show how people react. That’s why the step with a person deciding comes next."
+    },
+    "peor-caso": {
+      "enunciado": "Fictional case. An assistant reads emails from strangers and can query the database of every customer. What would you change, assuming that sooner or later it’ll believe an email?",
+      "respuesta_modelo": "I’d take away its access to the whole database. The code would fetch only the sender’s data, after checking who they are, and a person would review the answer before it’s sent.",
+      "explicacion": "The key point is that permissions while reading that email don’t go beyond those of whoever sent it. Asking the model to be careful lowers the frequency and sets no limit."
+    },
+    "aprobacion": {
+      "enunciado": "Fictional case. A reviewer accepted all 600 of the month’s suggestions. What two explanations are there, and how would you tell them apart?",
+      "respuesta_modelo": "That they were all right, or that the reviewer stopped looking. I’d take a sample, have someone review it without seeing the suggestion and compare.",
+      "explicacion": "It also helps to ask how much time they have for each one. With ten seconds, no review is possible."
+    },
+    "handover": {
+      "enunciado": "Fictional case. You’re handing over a system on Friday. You showed everything to the person in charge in a meeting and left them the folder. Which step is missing?",
+      "respuesta_modelo": "Having them operate it while you watch, including a failure caused on purpose in a test environment, and then do it alone for a few days with you available. At the end, your access is removed.",
+      "explicacion": "Watching an explanation doesn’t show what’s missing on paper. The questions come up when the other person does it."
+    }
+  }
+}
