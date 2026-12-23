@@ -66,7 +66,7 @@ Esa condición es la que no se cumple en lo de un cliente chico. En nuestro caso
 
 Con pocos casos conviene otra escalera:
 
-1. **En *shadow mode*, a la sombra de lo que ya se hace.** La herramienta corre sobre todos los pedidos y nadie usa lo que dice. Se compara con lo que pasó. Los mismos 149 casos se juntan en algo más de seis días hábiles, sin que nadie trabaje con una sugerencia equivocada. No muestra cómo reacciona la gente al usarla. Lo practicás en «Probarlo al lado del trabajo real».
+1. **En *shadow mode*, a la sombra de lo que ya se hace.** La herramienta corre sobre todos los pedidos y nadie usa lo que dice. Se compara con lo que pasó. Los mismos 149 casos se juntan en algo más de seis días hábiles, sin que nadie trabaje con una sugerencia equivocada. No muestra cómo reacciona la gente al usarla.
 2. **Con una persona que decide.** Miriam ve la sugerencia y la acepta o la cambia. Muestra si sirve.
 3. **Con parte del equipo.** Los técnicos de una zona durante dos semanas. Se elige una zona parecida al resto; la del técnico más entusiasta daría un resultado lindo y poco útil.
 4. **Con todos.**

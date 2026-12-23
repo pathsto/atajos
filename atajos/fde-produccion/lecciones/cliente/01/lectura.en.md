@@ -1,5 +1,5 @@
 ---
-original: 28b9e439c1e3
+original: 4155fc3ba053
 ---
 # Working in someone else’s place
 
@@ -91,7 +91,7 @@ Each has a different fix. The first is about design: order it by shelf. That tak
 
 That leaves Miriam, who said nothing in the meetings. When Renata asks her in private what worries her, she answers: “That in March they’ll tell me the machine does this now.” Renata can’t promise her it won’t happen, because it isn’t her decision. She can ask Osvaldo, and ask him to answer it himself. **Don’t promise on behalf of whoever decides**, especially when the promise is soothing.
 
-Sometimes the right thing is to accept that it won’t be used. Forcing people to load the entire list would raise the number of “suggestions loaded” and fill the vans with useless things. The goal was to go back fewer times. In “Getting the team to use it once you leave” you’ll practice telling the causes apart.
+Sometimes the right thing is to accept that it won’t be used. Forcing people to load the entire list would raise the number of “suggestions loaded” and fill the vans with useless things. The goal was to go back fewer times.
 
 > **Good place to stop.** When you come back, say which of the three things Renata saw could have been discovered without going to the storeroom.
 

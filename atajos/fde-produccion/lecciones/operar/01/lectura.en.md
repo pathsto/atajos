@@ -1,5 +1,5 @@
 ---
-original: e5412b8bf5b9
+original: b83e284a3878
 ---
 # Working when you’re not there
 
@@ -69,7 +69,7 @@ That condition is the one a small customer doesn’t meet. In our case there are
 
 With few cases, a different ladder works better:
 
-1. **In *shadow mode*, alongside what’s already done.** The tool runs on every request and nobody uses what it says. It’s compared with what happened. The same 149 cases come in within a little over six working days, without anyone working from a wrong suggestion. It doesn’t show how people react when they use it. You’ll practice it in “Testing it alongside the real work”.
+1. **In *shadow mode*, alongside what’s already done.** The tool runs on every request and nobody uses what it says. It’s compared with what happened. The same 149 cases come in within a little over six working days, without anyone working from a wrong suggestion. It doesn’t show how people react when they use it.
 2. **With a person deciding.** Miriam sees the suggestion and accepts or changes it. This shows whether it’s useful.
 3. **With part of the team.** The technicians of one area, for two weeks. You choose an area similar to the rest; the most enthusiastic technician’s would give a nice result that isn’t much use.
 4. **With everyone.**

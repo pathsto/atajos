@@ -30,8 +30,6 @@ Completás las funciones de `base/`. Cada una tiene escrito qué tiene que devol
 | `python3 oficina.py --persona Olga` | El asistente completo. Necesita los pasos 1, 2, 3, 4 y 6 |
 | `python3 oficina.py --reiniciar` | Borra lo que guardó el asistente |
 | `python3 segundo/probar.py` | Las pruebas del segundo caso |
-| `python3 conectar/cliente.py` | Optativo: los mensajes de una conexión MCP. No necesita tus pasos |
-| `python3 conectar/probar.py` | Las pruebas de esa conexión |
 
 Las pruebas miran el resultado. Tu código puede ser muy distinto del de `solucion/` y estar bien.
 
@@ -62,8 +60,7 @@ Los pasos no llevan el mismo número que las lecciones:
 | `casos/` | Los casos de la eval, las respuestas escritas y sus etiquetas |
 | `pruebas/` | Las pruebas de cada paso |
 | `segundo/` | Otro caso, con otros datos, para resolver sin guía |
-| `conectar/` | Un servidor MCP de aprendizaje y su cliente, para [Conectar el asistente con MCP](../lecciones/construir/07/lectura.md) |
-| `salidas/` | Lo que imprimen `ver.py` y `conectar/cliente.py`, por si no podés correrlos |
+| `salidas/` | Lo que imprime `ver.py` con la solución, por si no podés correrlo |
 | `mi-salida/` | La base y el registro que deja `oficina.py`. Git no la guarda |
 | `mi_prueba.py` | Lo creás vos en el paso 5. Git no lo guarda |
 

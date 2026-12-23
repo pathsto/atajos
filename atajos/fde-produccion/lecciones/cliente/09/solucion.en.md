@@ -1,5 +1,5 @@
 ---
-original: 12ac10bc703d
+original: de4e6ec9246c
 ---
 This is one possible solution. Yours can choose something else if it meets the exercise’s criteria.
 
@@ -82,8 +82,6 @@ These are eight hand-picked cases. Passing them allows a trial with Bruno sendin
 6. **Check,** when the list arrives, that it has today’s date. Pick one email from your notes and see that the draft matches the list. Then answer the others.
 
 The case doesn’t say who stands in for Pía. Ask Irene before the 22nd: without a name, step 5 can’t be done.
-
-The three lines: Bruno answers questions, Irene decides, and who maintains it is still unknown. The hours and stand-ins are questions for Irene too.
 
 ## When you finish
 

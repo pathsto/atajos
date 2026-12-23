@@ -1,5 +1,5 @@
 ---
-original: b83331808053
+original: 96b5586d2153
 ---
 ## Session 1. Before building (120 to 150 minutes)
 
@@ -54,7 +54,7 @@ With your three documents closed, open [what happened on Thursday the 11th](../.
 **Hand over:**
 
 - `eval.md`: eight cases with the expected answer, the rule for going out and which failures are serious. At least two cases have to come from something that happened in sessions 1 and 2.
-- `runbook.md`: Pía is ill and today’s deposit list didn’t arrive. Bruno is on his own. Below it, three lines: who answers questions, who maintains it and who decides, with hours and a stand-in. Anything the case doesn’t say goes in as a question for Irene.
+- `runbook.md`: Pía is ill and today’s deposit list didn’t arrive. Bruno is on his own.
 
 Give the runbook to someone else and ask them to say out loud what they would do. Don’t help. Fix it wherever they get stuck. If there’s nobody, ask the same of an AI assistant that only gets the runbook, or wait a day and follow it yourself to the letter.
 
