@@ -10,6 +10,8 @@ Una versión posible:
 | Por ahora no | Envío sin revisar y consulta automática de deuda | Hernán actualiza cada semana la lista de doce clientes que deben, y su equipo los atiende |
 | Para saber si sirvió | De dos días a una hora | Volvemos a hablar si en dos semanas más de 1 de cada 10 se pasa de una hora |
 
+**La cuenta:** 36 ÷ 6 por día = 6 días. Con los accesos el lunes próximo, termina el lunes siguiente. **Dijeron que sí:** Gabriela y Hernán.
+
 Otros números valen si Gabriela y Hernán los aceptaron. No vale una suma de más de 40, sacar la prueba, ni una celda en la que «alguien» tiene que hacer algo.
 
 Si escribiste «no lo acordamos» en dos celdas o más, volvé a la reunión solo por esas.

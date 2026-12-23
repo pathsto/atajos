@@ -3,7 +3,7 @@
 **Cuándo:** etapa de entregar. Empezala al pedir accesos y cerrala antes de salir.
 **No la uses** para reemplazar a quien revisa la seguridad del cliente ni para declarar que algo cumple una ley: sirve para llegar preparado a esa charla.
 
-Empezala el primer día. En «Prueba» va algo que hiciste, con su resultado. «Es seguro» no cuenta.
+Empezala el primer día. En «Prueba» va algo que hiciste, con su resultado. «Es seguro» no cuenta. Si un tema no aplica, escribí por qué.
 
 ```markdown
 # Revisión de seguridad · <sistema> · <fecha> · Revisa: <nombre>
@@ -12,7 +12,7 @@ Empezala el primer día. En «Prueba» va algo que hiciste, con su resultado. «
 |---|---|---|---|---|
 | Datos | ¿Qué datos personales usa y cuáles sobran? | | | |
 | Proveedores | ¿A qué empresas les llegan, cuánto los guardan? | | | |
-| Permisos | ¿Qué puede leer, cambiar o enviar cada cuenta? | | | |
+| Permisos | ¿Quién puede entrar y qué puede leer, cambiar o enviar cada cuenta? | | | |
 | Texto ajeno | ¿Qué daño haría si toma por orden un texto que lee? | | | |
 | Acciones | ¿Qué necesita la aprobación de una persona? | | | |
 | Registros | ¿Qué se guarda, quién lo ve, cuándo se borra? | | | |
@@ -33,7 +33,7 @@ Caso ficticio: un taller de electrodomésticos tiene una pantalla con el estado 
 |---|---|---|---|
 | Datos | Al modelo le llegan la nota y el número de reparación. El teléfono lo agrega el programa al final | Revisamos 10 pedidos al modelo: ninguno traía un teléfono | Cerrado |
 | Proveedores | La nota va al servicio del modelo | Falta leer cuánto tiempo la guarda | **Pendiente** |
-| Permisos | La planilla, solo lectura | Intentamos cambiar una fila de prueba: rechazado | Cerrado |
+| Permisos | Entran Tomás y Nora, cada uno con su usuario. La planilla, solo lectura | Entramos sin usuario y quisimos cambiar una fila de prueba: las dos cosas, rechazadas | Cerrado |
 | Texto ajeno | Una nota mal interpretada podría proponer otro estado. No puede enviar nada | Un borrador sin aprobar quedó sin salir | Cerrado |
 | Acciones | Tomás aprueba cada mensaje. Si el texto cambia, vuelve a aprobar | Cambiamos un borrador aprobado: volvió a pedir aprobación | Cerrado |
 | Registros | Número de reparación, hora, estado y quién aprobó. 30 días | Buscamos un teléfono de prueba: no apareció | Cerrado |

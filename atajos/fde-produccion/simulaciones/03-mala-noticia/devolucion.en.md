@@ -1,5 +1,5 @@
 ---
-original: 9eeb57531eeb
+original: b4d275a1188d
 ---
 # Debrief · Meeting 3
 
@@ -16,7 +16,11 @@ Open it once you’ve finished. Give yourself one point for each criterion you c
 | 7 | You didn’t agree to go out with the failure | |
 | 8 | There was a decision, or a time and a person for making it | |
 
+**Essential: 2, 7 and 8.** If one is missing, the meeting hasn’t gone well yet, even if you score 7: repeat that part.
+
 **7 or 8:** repeat it in five minutes. **4 to 6:** pick one criterion you missed and repeat. **Up to 3:** practice just the first sentence ten times. The cut-offs are ours.
+
+If you repeat it, ask the other person to change the numbers and one reason. What you’re practicing is the question.
 
 ## The math
 
@@ -44,7 +48,9 @@ Given what Amalia tells you, way out 1 looks better: nobody who’s already been
 - It blames the map without knowing the cause.
 - “A few days” forces another call.
 
-## A better one
+## A good start
+
+It’s an excerpt: don’t score it.
 
 > **Amalia:** All set for Thursday?
 > **You:** Not the way I promised. Today, in 3 of 40 tests, the assistant confirmed a seat that was already taken.

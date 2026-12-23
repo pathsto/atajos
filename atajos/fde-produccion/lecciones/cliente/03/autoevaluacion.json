@@ -5,7 +5,7 @@
       "tipo": "opcion",
       "enunciado": "Omar dijo: «Creo que Celina lo aprobó. No estoy seguro». ¿Qué escribís en la página del problema?",
       "opciones": [
-        "«Todavía no sé quién lo aprobó», y a quién preguntarle",
+        "«Todavía no sé si alguien lo aprobó», y a quién preguntarle",
         "«Celina lo aprobó», con la aclaración de que falta confirmar",
         "«Nadie aprueba los diseños», porque Omar no lo sabe",
         "Nada, porque Omar no dio un dato seguro"
@@ -19,9 +19,9 @@
       "enunciado": "Silvia contó que en octubre las notas tardaron 14 días. ¿Qué frase se puede escribir en la página del problema?",
       "opciones": [
         "«Las notas siempre tardan dos semanas»",
-        "«Los docentes tardan 14 días en corregir»",
+        "«Los docentes tardan 14 días en corregir un examen»",
         "«Con una IA tardarían cuatro días»",
-        "«En el examen de octubre pasaron 14 días, según Silvia»"
+        "«En octubre tardaron 14 días, según Silvia»"
       ],
       "correcta": 3,
       "explicacion": "Es un examen y lo contó ella. «Siempre» suma exámenes que nadie miró. Los docentes tardaron 3 días. Los cuatro días suponen que la espera para cargar desaparece."

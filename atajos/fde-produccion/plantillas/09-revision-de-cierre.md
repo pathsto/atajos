@@ -8,7 +8,7 @@ Hacela con el cliente, una o varias semanas después de la entrega, cuando ya ha
 ```markdown
 # Cierre · <proyecto> · <fecha> · <quiénes>
 
-**El número:** prometimos <…> · obtuvimos <…> · medido <cómo y cuándo>
+**El número:** buscábamos <…> · obtuvimos <…> · medido <cómo y cuándo>
 **Qué no podemos afirmar:** <otras causas posibles, muestra chica>
 **El límite:** ¿se cruzó alguna vez? <qué pasó y a quién afectó>
 
@@ -33,7 +33,7 @@ Caso ficticio: el taller de electrodomésticos.
 
 **Cierre · Estado de las reparaciones · viernes 9 de abril de 2027 · Elvira, Nora, Tomás y nosotros**
 
-**El número:** prometimos 9 llamadas por estado por día o menos. Obtuvimos 9, promedio del lunes 5 al viernes 9 de abril (12, 8, 7, 10 y 8). Antes eran 18, medidas igual del 8 al 12 de marzo.
+**El número:** buscábamos 9 llamadas por estado por día o menos. Obtuvimos 9, promedio del lunes 5 al viernes 9 de abril (12, 8, 7, 10 y 8). Antes eran 18, medidas igual del 8 al 12 de marzo.
 
 **Qué no podemos afirmar:** que toda la baja se deba a esto. No contamos cuántos aparatos había en el taller cada semana, y con menos aparatos habría menos llamadas.
 

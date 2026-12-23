@@ -12,7 +12,7 @@ Asunto: <proyecto> · semana del <fecha> · <necesito algo de ustedes / solo par
 
 | Cuándo | <lo que acordamos medir> |
 |---|---|
-| <semana o día anterior> | |
+| <semana o día anterior> | <valor, o «todavía no lo medimos»> |
 | Esta semana | <valor y cómo se contó> |
 | Queremos llegar a | |
 

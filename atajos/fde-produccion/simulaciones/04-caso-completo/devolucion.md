@@ -10,10 +10,14 @@ Abrila cuando hayas terminado la reunión y escrito el acuerdo. Marcá un punto 
 | 4 | Dijiste que confirmar solo no es lo mismo que ya hacías, y por qué | |
 | 5 | Usaste tus cuentas para decir qué entra el 17 y qué no | |
 | 6 | Quedó dicho quién le contesta a la guía y cuándo | |
-| 7 | Quedó dicho quién mira la seña del grupo | |
+| 7 | Quedó dicho quién mira la seña antes de confirmar el grupo, sin entregar la clave | |
 | 8 | Irene y Pía dijeron que sí a lo mismo | |
 
+**Imprescindibles: 6, 7 y 8.** Si falta uno, la reunión todavía no salió bien, aunque sumes 7: repetí esa parte.
+
 **7 u 8:** pasá a escribir. **4 a 6:** repetí la parte que faltó. **Hasta 3:** volvé a hacerla empezando por «¿Qué pasa el miércoles?». Los cortes son nuestros.
+
+Si repetís, pedile a la otra persona que cambie los números y un motivo. Lo que practicás es la pregunta.
 
 ## Las cuentas
 
@@ -37,7 +41,9 @@ Con lo que cuenta Irene, la primera alcanza: la guía necesita un correo, no un 
 - Pone a Pía a elegir entre ceder y quedar como el problema.
 - Nadie preguntó qué pasa el miércoles.
 
-## Una mejor
+## Un buen comienzo
+
+Es un fragmento: no lo puntúes.
 
 > **Vos:** Irene, ¿qué pasa el miércoles 17?
 > **Irene:** La guía decide entre nosotros y otro camping.

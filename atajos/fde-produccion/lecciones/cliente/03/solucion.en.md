@@ -1,5 +1,5 @@
 ---
-original: e5cdaa75e849
+original: 82a070fd4c1a
 ---
 ## The marks
 
@@ -18,13 +18,13 @@ If you marked 6 with a J or 4 with an L, that’s fine as long as you explained 
 
 ## The ones that could confuse you
 
-- **Sentence 3** asks about a person and doesn’t accuse them.
+- **Sentence 3** asks whether anyone approved it. It doesn’t assume so or accuse anyone.
 - **Sentence 8** doesn’t ask for a fact about the cards, but it does ask for a specific one: who was there.
 - **Sentence 10** looks like repetition. It gives Omar the chance to correct the number.
 
 ## The three, rewritten
 
-- **4.** “We don’t know yet who approved it. Is it written down anywhere?”
+- **4.** “We don’t know yet whether anyone approved it. Is it written down anywhere?”
 - **6.** “What had to be corrected in the other three orders?”
 - **9.** “I don’t have a date today. I’ll talk to Celina this afternoon and tomorrow I’ll tell you what the next step is.”
 

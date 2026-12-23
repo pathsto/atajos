@@ -4,7 +4,7 @@ Tenés las notas de una reunión y una idea de lo que pasa. ¿Cuánto de eso te 
 
 **Necesitás:** las notas de una reunión, real o simulada. Si no tenés, la práctica trae una completa.
 **Al terminar tenés:** tu conversación marcada y `problema.md`, una página que el cliente puede corregir.
-**Tiempo:** unos 70 minutos en dos sesiones. Es una estimación.
+**Tiempo:** unos 90 minutos en dos sesiones. Es una estimación.
 
 Después de una reunión, uno recuerda lo que quiso preguntar. Las notas muestran lo que preguntó. Revisalas el mismo día.
 

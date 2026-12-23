@@ -24,4 +24,4 @@ Que Amalia, la directora, sepa qué falla, a quién afecta y qué puede elegir. 
 
 Calculá la fecha de dos salidas. Escribí tu primera frase completa. El [aviso de atraso](../../plantillas/07-aviso-de-atraso.md) te ayuda a ordenar el resto.
 
-**Llamás vos.** Al terminar, escribí «FIN DE LA SIMULACIÓN» y abrí la [devolución](devolucion.md).
+**Llamás vos.** Al terminar, escribí «FIN DE LA SIMULACIÓN». Si venís de una lección, escribí primero el documento que te pide. Después abrí la [devolución](devolucion.md).

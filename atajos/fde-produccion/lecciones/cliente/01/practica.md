@@ -1,4 +1,4 @@
-Trabajás con un vivero ficticio. Un asistente contesta consultas sobre plantas y stock. Delia es la dueña. Calculá unos 45 minutos.
+Trabajás con un vivero ficticio. Un asistente contesta consultas sobre plantas y stock. Delia es la dueña. Calculá unos 60 minutos.
 
 ## Parte 1. Elegir
 
@@ -40,3 +40,24 @@ Dale el mensaje a alguien que no conozca el caso. Después de un minuto, sacáse
 3. ¿Qué tengo que elegir y hasta cuándo?
 
 Si no puede contestar una, corregí ese renglón y probá con otra persona. Si no tenés a quién pedírselo, dejalo un día, leelo durante un minuto y contestá sin mirar.
+
+## Parte 4. Completar un documento (15 minutos)
+
+Para sumar los precios, el asistente tiene que leer dos cosas:
+
+- La planilla de stock, que lleva Ciro. Puede compartirla hoy. Tiene otra pestaña con nombres y teléfonos de clientes.
+- La lista de precios, que está en el sistema de ventas. Delia puede crear un usuario el martes. Hay dos tipos: «lector» y «administrador».
+
+Copiá esto en `practica-cliente/accesos.md` y completá los huecos:
+
+```markdown
+| Qué | Para qué | Permiso mínimo | Quién lo da y cuándo |
+|---|---|---|---|
+| Stock | Decir si hay una planta | ____ | ____ |
+| Precios | ____ | ____ | ____ |
+
+No nos hace falta: ____
+Si la pestaña de clientes no se puede separar: ____
+```
+
+Comprobalo: por cada permiso, nombrá una respuesta del asistente que no saldría sin él. Si no encontrás ninguna, sobra.

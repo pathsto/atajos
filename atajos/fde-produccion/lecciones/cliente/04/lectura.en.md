@@ -1,5 +1,5 @@
 ---
-original: ea1171493b19
+original: 0bac4809d107
 ---
 # From two opposite requests to one page
 
@@ -7,7 +7,7 @@ A fictional takeaway shop wants an assistant for orders by message. Marta, who s
 
 **You need:** a person or an AI assistant for the simulated meeting. The **scope** is what’s in and what’s out of a version.
 **When you finish you have:** `scope.md`, a first version both sides can sign, and a decision about what to do when the trial goes wrong.
-**Time:** about 90 minutes in two sessions. It’s an estimate.
+**Time:** about 110 minutes in two sessions. It’s an estimate.
 
 ## The journey, worked out
 

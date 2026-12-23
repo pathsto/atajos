@@ -1,10 +1,10 @@
 {
-  "original": "0b1e8f9013f6",
+  "original": "0defe347d83d",
   "preguntas": {
     "revisar": {
       "enunciado": "Omar said, “I think Celina approved it. I’m not sure.” What do you write on the problem page?",
       "opciones": [
-        "“I don’t know yet who approved it,” and whom to ask",
+        "“I don’t know yet whether anyone approved it,” and whom to ask",
         "“Celina approved it,” with a note that it needs confirming",
         "“Nobody approves the designs,” because Omar doesn’t know",
         "Nothing, because Omar didn’t give a certain fact"
@@ -15,9 +15,9 @@
       "enunciado": "Silvia said that in October results took 14 days. Which sentence can go on the problem page?",
       "opciones": [
         "“Results always take two weeks”",
-        "“Teachers take 14 days to mark”",
+        "“Teachers take 14 days to finish marking an exam”",
         "“With an AI it would take four days”",
-        "“For the October exam it took 14 days, according to Silvia”"
+        "“In October they took 14 days, according to Silvia”"
       ],
       "explicacion": "It’s one exam and she’s the one who said it. “Always” adds exams nobody looked at. Teachers took 3 days. The four days assume the wait for entering results goes away."
     },

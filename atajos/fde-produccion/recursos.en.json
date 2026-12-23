@@ -1,5 +1,5 @@
 {
-  "original": "963f76cd4737",
+  "original": "39fc25b67cb6",
   "recursos": {
     "cuaderno": {
       "titulo": "How to Become a Forward Deployed Engineer in 2027",
@@ -111,7 +111,7 @@
     },
     "kepler": {
       "titulo": "How Forward Deployed Engineering is done at Kepler (2026)",
-      "por_que": "From 4:51 to 12:33: a request for a 47-page dashboard ends up as an alert, after watching how the work was done. Includes a transcript."
+      "por_que": "From 4:51 to 12:33: a request for a dashboard, with 47 pages of requirements, ends up as an alert, after asking what the data was used for. Includes a transcript."
     },
     "preguntar": {
       "titulo": "How To Talk To Users (2022)",

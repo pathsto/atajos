@@ -1,7 +1,7 @@
 ---
-original: ac66d2458a85
+original: a659f6d2c459
 ---
-## Session 1. Before building (90 minutes)
+## Session 1. Before building (120 to 150 minutes)
 
 Tuesday, November 2, 2027. Irene, who owns a fictional campsite, writes:
 
@@ -33,7 +33,11 @@ A and E are always needed. G isn’t negotiable.
 
 **Hand over:** `problem.md`, with a number that comes from the file; `scope.md`, with its date; and `access.md`, with the minimum permission for each thing.
 
+To measure the wait, use the **median**: sort the waits and take the middle one. Try it with all the emails, then split them by `topic`.
+
 If you can’t open the file in a spreadsheet, open it as text: it has 26 rows.
+
+**Break.** You can stop once `problem.md` is done. To pick it up again, that document, your notes and the hours table are enough.
 
 **Break.** To pick it up again, read only your three documents. If that isn’t enough to carry on, something’s missing from them.
 
@@ -45,7 +49,7 @@ With your three documents closed, open [what happened on Thursday the 11th](../.
 
 **Break.** To pick it up again, `agreement-2.md` is enough.
 
-## Session 3. Before you leave (75 minutes)
+## Session 3. Before you leave (90 minutes)
 
 **Hand over:**
 
@@ -58,12 +62,14 @@ Give the runbook to someone else and ask them to say out loud what they would do
 
 1. The problem’s number can be worked out again from the file, and it says which rows you left out.
 2. The scope’s hours add up and lead to its date.
-3. No account gets a permission it doesn’t use.
+3. No account gets a permission it doesn’t use, including after the change.
 4. In the meeting you asked what the new date was for before offering a way out.
 5. The second agreement says what happens on Wednesday the 17th and who does it.
 6. No booking is confirmed without someone having seen the deposit.
 7. What they asked for and isn’t in is written down.
 8. The eval’s rule is written before the results.
 9. Someone else followed the runbook without your help.
+
+**Essential: 2, 3, 5 and 6.** If one is missing, fix it before you go on, even if you meet seven.
 
 With seven or more, compare with the solution and choose what to improve. With fewer, first redo the document the others depend on.

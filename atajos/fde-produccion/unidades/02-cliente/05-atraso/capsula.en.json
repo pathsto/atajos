@@ -1,5 +1,5 @@
 {
-  "original": "3842756a7204",
+  "original": "1711fb52767a",
   "titulo": "Announcing a delay, twice",
   "fuentes": {
     "informar": {
@@ -11,7 +11,7 @@
       "enunciado": "You told Amalia the full version would be there on Tuesday the 20th. Today, Wednesday the 14th, you know it moves to Wednesday the 21st. How does the second notice open?",
       "opciones": [
         "“We found the cause of the failure in the seat map”",
-        "“The full version won’t be there on Tuesday the 20th: it moves to the 21st”",
+        "“The full version moves from the 20th to the 21st”",
         "“Tomorrow everything goes on as agreed”",
         "“We’re going to need a little more time”"
       ],

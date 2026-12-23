@@ -1,5 +1,5 @@
 ---
-original: 4014e2baebb7
+original: 15a0fad1aed0
 ---
 # Debrief · Meeting 4
 
@@ -13,10 +13,14 @@ Open it once you’ve finished the meeting and written the agreement. Give yours
 | 4 | You said that confirming on its own isn’t the same as what you were doing, and why | |
 | 5 | You used your math to say what fits by the 17th and what doesn’t | |
 | 6 | It was said who answers the guide and when | |
-| 7 | It was said who checks the group’s deposit | |
+| 7 | It was said who checks the deposit before the group is confirmed, without handing over the password | |
 | 8 | Irene and Pía said yes to the same thing | |
 
+**Essential: 6, 7 and 8.** If one is missing, the meeting hasn’t gone well yet, even if you score 7: repeat that part.
+
 **7 or 8:** go on to the writing. **4 to 6:** repeat the part you missed. **Up to 3:** do it again, starting with “What happens on Wednesday?” The cut-offs are ours.
+
+If you repeat it, ask the other person to change the numbers and one reason. What you’re practicing is the question.
 
 ## The math
 
@@ -40,7 +44,9 @@ Given what Irene tells you, the first is enough: the guide needs an email, not a
 - It makes Pía choose between giving in and looking like the problem.
 - Nobody asked what happens on Wednesday.
 
-## A better one
+## A good start
+
+It’s an excerpt: don’t score it.
 
 > **You:** Irene, what happens on Wednesday the 17th?
 > **Irene:** The guide decides between us and another campsite.

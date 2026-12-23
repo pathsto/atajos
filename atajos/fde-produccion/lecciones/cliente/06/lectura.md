@@ -2,7 +2,7 @@
 
 ¿Cuál fue el último documento o la última frase que te costó? Empezá por ahí.
 
-**Necesitás:** algo que hayas hecho, por ejemplo una página de scope o una reunión simulada.
+**Necesitás:** algo que hayas hecho, por ejemplo una hoja de scope o una reunión simulada.
 **Al terminar tenés:** ese mismo trabajo, corregido con algo que aprendiste de una fuente.
 **Tiempo:** unos 45 minutos. Es una estimación.
 
@@ -12,7 +12,7 @@ La [biblioteca comentada](../../../biblioteca.md) tiene once materiales gratuito
 |---|---|---|
 | Preparar una entrevista | *Entrevista. Guía práctica*, 12 páginas | Español |
 | Preguntar sin vender tu idea | *How To Talk To Users*, de 5:58 a 14:37 | Inglés |
-| Ver el trabajo detrás de un pedido | La charla de Kepler, de 4:51 a 12:33 | Inglés |
+| Encontrar para qué quieren lo que piden | La charla de Kepler, de 4:51 a 12:33 | Inglés |
 | Ordenar varias entrevistas | *Plan de investigación* | Español |
 | Decidir cuánto tiempo vale | *Set Boundaries*, de *Shape Up* | Inglés |
 | Acordar cómo se va a saber si sirvió | La charla de Cursor, de 16:41 a 20:03 | Inglés |

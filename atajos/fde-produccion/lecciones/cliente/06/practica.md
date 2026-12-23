@@ -1,4 +1,4 @@
-Tomá un trabajo tuyo: una página de scope, un aviso o una conversación.
+Tomá un trabajo tuyo: una hoja de scope, un aviso o una conversación.
 
 1. Marcá **una** frase o fila que no te convence. Escribí en `siguiente.md` la pregunta que te deja.
 2. Elegí en la tabla de la lectura un solo material para esa pregunta. Si hay dos, tomá el más corto.

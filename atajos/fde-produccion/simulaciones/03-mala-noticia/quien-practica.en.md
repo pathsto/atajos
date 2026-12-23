@@ -1,5 +1,5 @@
 ---
-original: 3319fb042299
+original: 26b3bb9b5a46
 ---
 # Meeting 3 · Bad news two days before the date
 
@@ -27,4 +27,4 @@ Amalia, the director, should know what fails, who it affects and what she can ch
 
 Work out the date for two ways out. Write your first sentence in full. The [delay notice](../../plantillas/07-aviso-de-atraso.en.md) helps you organize the rest.
 
-**You make the call.** When you finish, write “END OF SIMULATION” and open the [debrief](devolucion.en.md).
+**You make the call.** When you finish, write “END OF SIMULATION.” If you came from a lesson, write the document it asks for first. Then open the [debrief](devolucion.en.md).

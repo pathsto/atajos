@@ -1,5 +1,5 @@
 ---
-original: 7913fa598139
+original: 440b176985dc
 ---
 This is your conversation with Omar, from a fictional print shop. **Three of your sentences, and only three, get an L or a J.**
 
@@ -7,7 +7,7 @@ This is your conversation with Omar, from a fictional print shop. **Three of you
    **Omar:** On Tuesday. Some cards with the old phone number.
 2. **You:** How did you find out?
    **Omar:** The customer called when they got them.
-3. **You:** Who had approved the design?
+3. **You:** Did anyone approve the design before printing?
    **Omar:** Celina, I think. I’m not sure.
 4. **You:** So Celina approved it without looking.
    **Omar:** Well, maybe.

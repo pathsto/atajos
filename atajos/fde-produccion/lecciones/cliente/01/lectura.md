@@ -1,16 +1,18 @@
 # Una plantilla es para alguien
 
-En una hora vas a tener cuatro documentos elegidos y una actualización recortada que otra persona pueda leer en un minuto.
+Vas a terminar con cuatro documentos elegidos, una actualización que otra persona pueda leer en un minuto y un pedido de accesos completo.
 
 **Necesitás:** un editor de texto y una carpeta nueva, `practica-cliente/`. No hace falta saber nada de antes.
-**Tiempo:** unos 60 minutos, con un corte marcado en la práctica. Es una estimación nuestra; todavía no la medimos.
+**Tiempo:** unos 75 minutos, con un corte marcado en la práctica. Es una estimación nuestra; todavía no la medimos.
 
 Una plantilla sirve si ayuda a una persona a decidir algo. Antes de abrir una, contestá: ¿quién la va a leer y qué va a hacer después?
+
+**Scope** es lo que entra y lo que no entra en una versión. Una **eval** es una prueba con casos y respuestas esperadas. Un **runbook** es una guía para resolver una falla conocida.
 
 | Etapa | Lo que pasa | Plantilla |
 |---|---|---|
 | Entender | Vas a hablar por primera vez con quien pidió algo | [Guía de la primera reunión](../../../plantillas/01-primera-reunion.md) |
-| Entender | Ya entendiste el problema y hay que acordar qué entra | [Página de scope](../../../plantillas/02-scope.md) |
+| Entender | Ya entendiste el problema y hay que acordar qué entra | [Hoja de scope](../../../plantillas/02-scope.md) |
 | Entender | Necesitás datos o permisos de otra persona | [Pedido de accesos y datos](../../../plantillas/03-accesos-y-datos.md) |
 | Construir | Querés saber si algo funciona antes de salir o de cambiarlo | [Casos para una eval](../../../plantillas/04-casos-para-una-eval.md) |
 | Entregar | Va a tocar datos ajenos o actuar en un sistema | [Revisión de seguridad](../../../plantillas/05-revision-de-seguridad.md) |

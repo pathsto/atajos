@@ -1,9 +1,9 @@
 ---
-original: fc574aba3824
+original: e7df4277e9be
 ---
 # FDE: from request to production
 
-**Draft** · A short introduction, seven steps with practice and a final one-hour assignment.
+**Draft** · Nine parts to work through on paper and seven lessons on working with a customer, with a final exercise of several hours.
 
 A customer asks for “an AI.” What do you do from that day until something useful is up and running?
 
@@ -11,7 +11,7 @@ Forward Deployed Engineer (FDE) is a software engineering job done on the custom
 
 From the second part to the eighth you’ll follow a fictional soda and water delivery business. Start with any of them: each one includes the data you need. Paper and a calculator are enough: in these steps you practice the decisions, without writing code or deploying. Work through each exercise before opening the solution, then answer the question from memory.
 
-Set aside 20 to 45 minutes per step and an hour for the end. That’s an estimate: we haven’t measured it yet. If you have one afternoon, do 2, 3, 6 and 9. Come back later for data, models, security and updates.
+For these nine parts, set aside 20 to 45 minutes per step and an hour for the last one. That’s an estimate: we haven’t measured it yet. If you have one afternoon, do 2, 3, 6 and 9. Come back later for data, models, security and updates.
 
 1. [What a Forward Deployed Engineer does](./unidades/01-entrega/01-rol/texto.en.md) · [Question](./unidades/01-entrega/01-rol/capsula.en.json)
 2. [A morning to understand the request](./unidades/01-entrega/02-problema/texto.en.md) · [Question](./unidades/01-entrega/02-problema/capsula.en.json)
@@ -25,7 +25,7 @@ Set aside 20 to 45 minutes per step and an hour for the end. That’s an estimat
 
 ## Using it with a real customer
 
-Seven lessons to practice the meetings and documents that surround the code. Help tapers off: the first includes a worked example and the last, a request that changes halfway, with no steps. You can start here. Each lesson says what it needs, what you’ll have done and where to stop; they take from 45 minutes to five hours, by our estimate.
+Seven lessons to practice the meetings and documents that surround the code. Help tapers off: the first includes a worked example and the last, a request that changes halfway, with no steps. You can start here. Each lesson says what it needs, what you’ll have done and where to stop; they take from 45 minutes to six hours. About fourteen hours in total, by our estimate.
 
 1. [Choosing and trimming a document](./unidades/02-cliente/01-documento/texto.en.md) · [Question](./unidades/02-cliente/01-documento/capsula.en.json)
 2. [Preparing and holding a first meeting](./unidades/02-cliente/02-reunion/texto.en.md) · [Question](./unidades/02-cliente/02-reunion/capsula.en.json)

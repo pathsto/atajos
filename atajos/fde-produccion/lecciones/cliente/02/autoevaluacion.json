@@ -3,7 +3,7 @@
     {
       "id": "preparar",
       "tipo": "opcion",
-      "enunciado": "Un compañero opina que la clientela del lavadero no va a usar un chat. ¿Dónde lo ponés en tu media página?",
+      "enunciado": "Un compañero que nunca estuvo en el lavadero opina que su clientela no va a usar un chat. ¿Dónde lo ponés en tu media página?",
       "opciones": [
         "En «lo vi», porque conoce negocios parecidos",
         "En «me lo dijeron», porque te lo dijo una persona",
@@ -18,13 +18,13 @@
       "tipo": "opcion",
       "enunciado": "Damián insiste: «Decime aunque sea un número aproximado». Todavía no contaste las llamadas. ¿Qué le contestás?",
       "opciones": [
-        "«Hoy no lo sé. El lunes te mando una propuesta con precio»",
+        "«Hoy no lo sé. Si el viernes cuento las llamadas, el lunes te mando un precio»",
         "«Unas tres semanas, pero no me tomes la palabra»",
         "«Depende de muchas cosas, después lo vemos»",
         "«Menos de lo que imaginás, seguro»"
       ],
       "correcta": 0,
-      "explicacion": "Un número aproximado se recuerda sin el «aproximado». «Después lo vemos» no le dice cuándo. La primera sirve solo si el lunes cumplís."
+      "explicacion": "Un número aproximado se recuerda sin el «aproximado». «Después lo vemos» no le dice cuándo. La primera dice de qué depende y cuándo vas a contestar."
     },
     {
       "id": "reparto",

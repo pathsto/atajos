@@ -1,7 +1,7 @@
 ---
-original: e58d0d72bd56
+original: 72a1f97dbd00
 ---
-Take something you’ve made: a scope page, a notice or a conversation.
+Take something you’ve made: a scope sheet, a notice or a conversation.
 
 1. Mark **one** sentence or row you’re not happy with. In `next.md`, write the question it leaves you with.
 2. In the reading’s table, choose a single material for that question. If there are two, take the shorter one.

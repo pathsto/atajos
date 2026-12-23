@@ -307,7 +307,7 @@
       "tipo": "video",
       "minutos": 22,
       "revisado": null,
-      "por_que": "De 4:51 a 12:33: un pedido de un tablero de 47 páginas termina en una alerta, después de mirar cómo se trabajaba. Tiene transcripción."
+      "por_que": "De 4:51 a 12:33: un pedido de un tablero, con 47 páginas de requisitos, termina en una alerta, después de preguntar para qué usaban los datos. Tiene transcripción."
     },
     {
       "id": "preguntar",
@@ -393,7 +393,7 @@
       "titulo": "Stakeholder Comms Guide",
       "autor": "PagerDuty",
       "url": "https://docs.pagerduty.com/ops-guides/stakeholder-comms-guide",
-      "licencia": "sin-licencia-abierta",
+      "licencia": "Apache-2.0",
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,

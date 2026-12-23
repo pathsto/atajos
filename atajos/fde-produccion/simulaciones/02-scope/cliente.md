@@ -29,6 +29,7 @@ Hacés de dos personas de una distribuidora de telas ficticia: Gabriela, de vent
 | Hernán | Un caso concreto de error | El mes pasado salieron dos presupuestos con precios viejos. La empresa perdió 180.000 pesos |
 | Hernán | Qué mira antes de aprobar | Que el precio sea de la lista vigente. Lleva dos minutos |
 | Hernán | Cuántos clientes deben | Doce. Tiene la lista en papel y cambia una vez por semana |
+| Hernán | Cuándo pueden dar los accesos | El lunes próximo a primera hora |
 | Hernán | Quién podría aprobar | Dos personas de su equipo, de 9 a 17 |
 
 ## Con qué dirían que sí

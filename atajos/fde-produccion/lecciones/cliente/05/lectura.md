@@ -4,7 +4,7 @@ Son las seis de la tarde y acabás de descubrir que lo que prometiste para pasad
 
 **Necesitás:** una persona o un asistente de IA para la reunión simulada, papel y una calculadora.
 **Al terminar tenés:** `aviso-1.md` y `aviso-2.md`, dos avisos con los que alguien puede decidir. El segundo corrige una fecha que diste en el primero.
-**Tiempo:** unos 90 minutos en dos sesiones. Es una estimación.
+**Tiempo:** unos 100 minutos en dos sesiones. Es una estimación.
 
 ## Las fechas se calculan antes
 

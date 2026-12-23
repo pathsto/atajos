@@ -1,5 +1,5 @@
 ---
-original: 9db4fa24611a
+original: 302e01d0fe85
 ---
 ## Part 1
 
@@ -10,7 +10,7 @@ original: 9db4fa24611a
 | 3 | Runbook and handover | Ciro, to solve a failure without calling you |
 | 4 | Cases for an eval | You, to compare before and after the change |
 
-In 1, a scope page comes too early: you don’t know what the problem is yet. In 2, the weekly update will mention the delay too, but Delia needs to know sooner.
+In 1, a scope sheet comes too early: you don’t know what the problem is yet. In 2, the weekly update will mention the delay too, but Delia needs to know sooner.
 
 ## Part 2
 
@@ -30,3 +30,15 @@ Rows 1, 3 and 6 stay. They’re the result, what went wrong and the decision.
 - **Rows 5 and 7 can stay or go.** Keep one as the fourth row if Delia follows it closely. The cost hasn’t changed and is far from the cap.
 
 If you took out row 3 to make the note sound better, put it back: without it, Delia can’t tell why she has to choose.
+
+## Part 4
+
+| What | What for | Minimum permission | Who grants it and when |
+|---|---|---|---|
+| Stock | Say whether a plant is available | Read the stock tab | Ciro, today |
+| Prices | Say how much it costs | “Reader” user | Delia, on Tuesday |
+
+**We don’t need:** the customer tab or an administrator user.
+**If it can’t be separated:** Ciro copies the stock to another spreadsheet and shares only that one.
+
+Asking for “administrator, just in case” falls short: no answer from the assistant needs to change a price.

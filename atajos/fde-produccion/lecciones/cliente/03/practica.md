@@ -4,7 +4,7 @@ Esta es tu charla con Omar, de una imprenta ficticia. **Tres frases tuyas, y sol
    **Omar:** El martes. Unas tarjetas con el teléfono viejo.
 2. **Vos:** ¿Cómo se dieron cuenta?
    **Omar:** Llamó el cliente cuando las recibió.
-3. **Vos:** ¿Quién había aprobado el diseño?
+3. **Vos:** ¿Alguien aprobó el diseño antes de imprimir?
    **Omar:** Creo que Celina. No estoy seguro.
 4. **Vos:** Entonces Celina lo aprobó sin mirar.
    **Omar:** Y, puede ser.

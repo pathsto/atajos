@@ -10,7 +10,7 @@ Una distribuidora de telas recibe pedidos de presupuesto por correo. Hoy los arm
 
 - Gabriela dirige ventas. Escribió: «Que el presupuesto salga solo, al instante».
 - Hernán dirige administración. Escribió: «No sale nada sin que lo controlemos y sin mirar la deuda».
-- Tenés **40 horas** en total. Las dos personas saben ese número.
+- Tenés **40 horas** en total. Las dos personas saben ese número. Podés trabajar 6 por día, desde que te den acceso a la lista de precios y a los correos.
 
 | Pieza | Horas | Notas |
 |---|---:|---|
@@ -29,6 +29,6 @@ Una primera versión de 40 horas o menos, aceptada por Gabriela y Hernán, con l
 
 ## Antes de empezar
 
-Averiguá qué le preocupa a cada persona antes de mostrar la tabla. La [página de scope](../../plantillas/02-scope.md) te sirve para el cierre.
+Averiguá qué le preocupa a cada persona antes de mostrar la tabla. La [hoja de scope](../../plantillas/02-scope.md) te sirve para el cierre.
 
-**Abrí la reunión vos.** Al terminar, escribí «FIN DE LA SIMULACIÓN» y abrí la [devolución](devolucion.md).
+**Abrí la reunión vos.** Al terminar, escribí «FIN DE LA SIMULACIÓN». Si venís de una lección, escribí primero el documento que te pide. Después abrí la [devolución](devolucion.md).

@@ -1,7 +1,7 @@
 ---
-original: a8c19c2943a1
+original: 0d5bb2fca940
 ---
-You work with a fictional plant nursery. An assistant answers questions about plants and stock. Delia is the owner. Allow about 45 minutes.
+You work with a fictional plant nursery. An assistant answers questions about plants and stock. Delia is the owner. Allow about 60 minutes.
 
 ## Part 1. Choose
 
@@ -43,3 +43,24 @@ Give the message to someone who doesn’t know the case. After a minute, take it
 3. What do I have to choose, and by when?
 
 If they can’t answer one, fix that row and try with someone else. If you have nobody to ask, leave it for a day, read it for a minute and answer without looking.
+
+## Part 4. Fill in a document (15 minutes)
+
+To add prices, the assistant has to read two things:
+
+- The stock spreadsheet, which Ciro keeps. He can share it today. It has another tab with customers’ names and phone numbers.
+- The price list, which is in the sales system. Delia can create a user on Tuesday. There are two kinds: “reader” and “administrator.”
+
+Copy this into `customer-practice/access.md` and fill in the gaps:
+
+```markdown
+| What | What for | Minimum permission | Who grants it and when |
+|---|---|---|---|
+| Stock | Say whether a plant is available | ____ | ____ |
+| Prices | ____ | ____ | ____ |
+
+We don’t need: ____
+If the customer tab can’t be separated: ____
+```
+
+Check it: for each permission, name an answer the assistant couldn’t give without it. If you can’t find one, it’s not needed.

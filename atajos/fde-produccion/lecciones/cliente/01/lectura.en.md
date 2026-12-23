@@ -1,19 +1,21 @@
 ---
-original: 58a3ad04d467
+original: 84f95cc1fc99
 ---
 # A template is for someone
 
-In an hour you’ll have four documents chosen and an update trimmed so that someone else can read it in a minute.
+You’ll finish with four documents chosen, an update someone else can read in a minute and a complete access request.
 
 **You need:** a text editor and a new folder, `customer-practice/`. No earlier knowledge required.
-**Time:** about 60 minutes, with a break marked in the exercise. It’s our estimate; we haven’t measured it yet.
+**Time:** about 75 minutes, with a break marked in the exercise. It’s our estimate; we haven’t measured it yet.
 
 A template is useful if it helps a person decide something. Before you open one, answer this: who will read it and what will they do next?
+
+**Scope** is what’s in and what’s out of a version. An **eval** is a test with cases and expected answers. A **runbook** is a guide to resolving a known failure.
 
 | Stage | What’s happening | Template |
 |---|---|---|
 | Understand | You’re about to talk for the first time to whoever made the request | [First meeting guide](../../../plantillas/01-primera-reunion.en.md) |
-| Understand | You understand the problem and need to agree on what’s in | [Scope page](../../../plantillas/02-scope.en.md) |
+| Understand | You understand the problem and need to agree on what’s in | [Scope sheet](../../../plantillas/02-scope.en.md) |
 | Understand | You need data or permissions from someone else | [Access and data request](../../../plantillas/03-accesos-y-datos.en.md) |
 | Build | You want to know whether something works before you release or change it | [Cases for an eval](../../../plantillas/04-casos-para-una-eval.en.md) |
 | Deliver | It will touch other people’s data or act in a system | [Security review](../../../plantillas/05-revision-de-seguridad.en.md) |

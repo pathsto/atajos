@@ -1,5 +1,5 @@
 ---
-original: c81e9c81f7ce
+original: 672834d616d0
 ---
 ## The page
 
@@ -12,6 +12,8 @@ One possible version:
 | Never | Show a price that isn’t from the current list | Send without anyone looking |
 | Not for now | Sending without review and automatic debt lookup | Hernán updates the list of twelve customers in debt every week, and his team looks after them |
 | To know if it worked | From two days to one hour | We talk again if more than 1 in 10 runs over an hour in two weeks |
+
+**The math:** 36 ÷ 6 a day = 6 days. With access next Monday, it ends the Monday after. **They said yes:** Gabriela and Hernán.
 
 Other numbers work if Gabriela and Hernán accepted them. A total above 40 doesn’t, nor does dropping the trial, nor a cell where “someone” has to do something.
 

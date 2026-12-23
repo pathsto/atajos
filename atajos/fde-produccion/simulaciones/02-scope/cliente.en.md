@@ -1,5 +1,5 @@
 ---
-original: 144de988e9a4
+original: d07f1a8880cf
 ---
 # Customer’s role · Meeting 2
 
@@ -32,6 +32,7 @@ You play two people from a fictional fabric distributor: Gabriela, from sales, a
 | Hernán | A specific mistake | Last month two quotes went out with old prices. The company lost 180,000 pesos |
 | Hernán | What he looks at before approving | That the price is from the current list. It takes two minutes |
 | Hernán | How many customers are in debt | Twelve. He has the list on paper and it changes once a week |
+| Hernán | When they can give access | First thing next Monday |
 | Hernán | Who could approve | Two people on his team, from 9 to 5 |
 
 ## What would get a yes

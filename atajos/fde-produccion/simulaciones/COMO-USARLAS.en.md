@@ -1,5 +1,5 @@
 ---
-original: d241c1593618
+original: 01286f09a266
 ---
 # Four simulated meetings
 
@@ -15,7 +15,7 @@ They’re all fictional. You can do them with another person or with any AI assi
 ## How it works
 
 1. Read only `quien-practica.en.md`. Take five minutes to prepare your notes.
-2. The other person reads `cliente.en.md`. With an assistant, open that file on GitHub, use the copy button without reading it and paste the whole thing into a new conversation. The file already contains the instructions for playing the role.
+2. The other person reads `cliente.en.md`. If your assistant accepts files, download `cliente.en.md` and attach it without opening it. Otherwise, open it on GitHub, use the copy button without reading it and paste the whole thing into a new conversation. Don’t scroll up in the conversation. The file already contains the instructions for playing the role.
 3. Set a timer. When it goes off, end the meeting even if something is missing.
 4. Write “END OF SIMULATION.” Keep the conversation or your notes.
 5. Open `devolucion.en.md` and score what you said, not what you meant to say.

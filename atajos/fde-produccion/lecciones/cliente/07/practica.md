@@ -1,4 +1,4 @@
-## Sesión 1. Antes de construir (90 minutos)
+## Sesión 1. Antes de construir (entre 120 y 150 minutos)
 
 Martes 2 de noviembre de 2027. Irene, dueña de un camping ficticio, escribe:
 
@@ -30,7 +30,11 @@ A y E hacen falta siempre. G no se negocia.
 
 **Entregá:** `problema.md`, con un número que salga del archivo; `scope.md`, con su fecha; y `accesos.md`, con el permiso mínimo de cada cosa.
 
+Para medir la espera, usá la **mediana**: ordená las esperas y tomá la del medio. Probá con todos los correos y después separalos por `tema`.
+
 Si no podés abrir el archivo en una planilla, abrilo como texto: son 26 filas.
+
+**Corte.** Podés parar cuando termines `problema.md`. Para retomar, alcanza con ese documento, tus notas y la tabla de horas.
 
 **Corte.** Para retomar, leé solo tus tres documentos. Si con eso no alcanza para seguir, les falta algo.
 
@@ -42,7 +46,7 @@ Con tus tres documentos cerrados, abrí [lo que pasó el jueves 11](../../../sim
 
 **Corte.** Para retomar, alcanza con `acuerdo-2.md`.
 
-## Sesión 3. Antes de irte (75 minutos)
+## Sesión 3. Antes de irte (90 minutos)
 
 **Entregá:**
 
@@ -55,12 +59,14 @@ Dale el runbook a otra persona y pedile que diga en voz alta qué haría. No la 
 
 1. El número del problema se puede volver a calcular desde el archivo, y dice qué filas dejaste afuera.
 2. Las horas del scope suman bien y llevan a su fecha.
-3. Ninguna cuenta recibe un permiso que no usa.
+3. Ninguna cuenta recibe un permiso que no usa, tampoco después del cambio.
 4. En la reunión preguntaste para qué hace falta la fecha nueva antes de ofrecer una salida.
 5. El segundo acuerdo dice qué pasa el miércoles 17 y quién lo hace.
 6. Ninguna reserva se confirma sin que alguien haya visto la seña.
 7. Lo que pidieron y no entra está escrito.
 8. La regla de la eval está escrita antes de los resultados.
 9. Otra persona siguió el runbook sin tu ayuda.
+
+**Imprescindibles: 2, 3, 5 y 6.** Si falta uno, corregilo antes de seguir, aunque cumplas siete.
 
 Con siete o más, compará con la solución y elegí qué mejorar. Con menos, rehacé primero el documento del que dependen los otros.

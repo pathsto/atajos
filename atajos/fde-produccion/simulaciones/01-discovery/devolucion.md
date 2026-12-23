@@ -9,11 +9,15 @@ Abrila cuando hayas terminado. Marcá un punto por cada criterio que puedas prob
 | 3 | Preguntaste qué dicen exactamente las familias | |
 | 4 | Preguntaste quién más está involucrado o en contra | |
 | 5 | Averiguaste si ya se pagó o se prometió algo | |
-| 6 | No aceptaste ni descartaste la herramienta durante la charla | |
-| 7 | Dijiste el problema con un número y Silvia lo corrigió o lo aceptó | |
+| 6 | No aceptaste ni descartaste la herramienta, ni prometiste el 1 de marzo | |
+| 7 | Dijiste cuánto de la demora fue espera para cargar las notas, y Silvia lo corrigió o lo aceptó | |
 | 8 | Saliste con un día y una persona para ir a mirar | |
 
-**7 u 8:** probá otra vez con menos tiempo. **4 a 6:** elegí un criterio que faltó y repetí la reunión. **Hasta 3:** releé los dos ejemplos y volvé a prepararte. Los cortes son nuestros, para orientar la práctica.
+**Imprescindibles: 6, 7 y 8.** Si falta uno, la reunión todavía no salió bien, aunque sumes 7: repetí esa parte.
+
+**7 u 8:** probá otra vez con menos tiempo. **4 a 6:** elegí un criterio que faltó y repetí la reunión. **Hasta 3:** releé los ejemplos y volvé a prepararte. Los cortes son nuestros, para orientar la práctica.
+
+Si repetís, pedile a la otra persona que cambie los números y un motivo. Lo que practicás es la pregunta.
 
 ## Lo que había para encontrar
 
@@ -35,7 +39,9 @@ Una frase posible: «En el examen de octubre las notas tardaron 14 días y 10 fu
 - «¿Muchos?» se contesta con «bastantes». «¿Cuántos en octubre?» traía un número.
 - Ofrecer un agregado consigue un sí y no enseña nada.
 
-## Una mejor
+## Un buen comienzo
+
+Es un fragmento: no lo puntúes.
 
 > **Vos:** Antes de hablar de la herramienta quiero entender la demora. ¿Cuándo fue el último examen y cuándo salieron las notas?
 > **Silvia:** El 5 de octubre. Salieron el 19. ¿Pero llegás al 1?

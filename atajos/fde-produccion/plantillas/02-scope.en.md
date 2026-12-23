@@ -1,5 +1,5 @@
 ---
-original: 4a25b0feffb2
+original: 4d89c63ce03c
 ---
 # Two-sided scope sheet
 
@@ -20,6 +20,7 @@ The **scope** is the deal about what this version will do. The sheet puts what y
 | To know if it worked | <measure: today and where we want to get> | <what you tell us if it was unusual> |
 
 The math: <hours> ÷ <hours a day> = <days>, from <the day it’s enabled>.
+It ends on: <date>
 Read it and said yes: <name, date>
 ```
 

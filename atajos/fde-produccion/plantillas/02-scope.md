@@ -17,6 +17,7 @@ El **scope** es el trato sobre qué va a hacer esta versión. La hoja pone de un
 | Para saber si sirvió | <medida: hoy y a cuánto queremos llegar> | <qué nos avisan si fue raro> |
 
 La cuenta: <horas> ÷ <horas por día> = <días>, desde <el día en que se habilita>.
+Termina el: <fecha>
 Lo leyó y dijo que sí: <nombre, fecha>
 ```
 

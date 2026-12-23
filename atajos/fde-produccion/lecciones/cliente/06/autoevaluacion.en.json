@@ -1,13 +1,13 @@
 {
-  "original": "d3b6d99ae9d2",
+  "original": "f44fa6f91fdc",
   "preguntas": {
     "fuente": {
-      "enunciado": "You have 25 minutes and your scope page isn’t convincing. Where do you start?",
+      "enunciado": "You have 25 minutes and your scope sheet isn’t convincing. Where do you start?",
       "opciones": [
         "Read the library from top to bottom and note what’s useful",
         "Watch the newest video about the role",
-        "Mark the row that fails and look for a source on that question",
-        "Redo the whole page with another template"
+        "Mark the row that fails and search on that",
+        "Redo the whole sheet with another template"
       ],
       "explicacion": "A question that comes from a specific row tells you which part to read and whether it helped. The others may teach you something, but in 25 minutes there’s no guarantee they touch what failed."
     },

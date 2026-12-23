@@ -1,5 +1,5 @@
 ---
-original: cdaa39d82f1a
+original: 41f702f3a792
 ---
 A fictional laundry writes to you:
 
@@ -10,7 +10,7 @@ These are your notes:
 - a. Damián told you on the phone that they get “about a hundred calls a day.”
 - b. You looked at the website: it doesn’t say how to find out if an order is ready.
 - c. You think almost all the calls are to ask that.
-- d. A colleague thinks the customers are older and won’t use a chat.
+- d. A colleague who has never been to the laundry thinks the customers are older and won’t use a chat.
 - e. You did something similar for another business and it took three weeks.
 
 ## Part 1. Your half page (15 minutes)

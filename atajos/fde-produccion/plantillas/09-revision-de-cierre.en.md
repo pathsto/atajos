@@ -1,5 +1,5 @@
 ---
-original: d8edc9fb63a7
+original: afdad5a7ffd3
 ---
 # Closing review
 
@@ -11,7 +11,7 @@ Do it with the customer, one or more weeks after delivery, once there’s real u
 ```markdown
 # Closing · <project> · <date> · <who>
 
-**The number:** we promised <…> · we got <…> · measured <how and when>
+**The number:** we were aiming for <…> · we got <…> · measured <how and when>
 **What we can’t claim:** <other possible causes, small sample>
 **The limit:** was it ever crossed? <what happened and who was affected>
 
@@ -36,7 +36,7 @@ Fictional case: the appliance repair workshop.
 
 **Closing · Repair status · Friday, April 9, 2027 · Elvira, Nora, Tomás and us**
 
-**The number:** we promised 9 status calls a day or fewer. We got 9, averaged from Monday, April 5 to Friday the 9th (12, 8, 7, 10 and 8). It used to be 18, measured the same way from March 8 to 12.
+**The number:** we were aiming for 9 status calls a day or fewer. We got 9, averaged from Monday, April 5 to Friday the 9th (12, 8, 7, 10 and 8). It used to be 18, measured the same way from March 8 to 12.
 
 **What we can’t claim:** that the whole drop is due to this. We didn’t count how many appliances were in the workshop each week, and fewer appliances would mean fewer calls.
 

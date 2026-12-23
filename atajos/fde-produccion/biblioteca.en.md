@@ -1,5 +1,5 @@
 ---
-original: 7eeeec25549b
+original: 95bf8f66d750
 ---
 # Annotated library
 
@@ -9,7 +9,7 @@ Four can be read in Spanish. The three videos are in English and you can read th
 
 ## Understand the problem
 
-- **[How Forward Deployed Engineering is done at Kepler](https://ai.engineer/talks/1OMHGsUZiqA-forward-deployed-engineering-is-done-kepler)** · Vinoo Ganesh, 2026 · video, 22 min, English. Watch 4:51 to 12:33: a request for a 47-page dashboard ends up as an alert built in four hours, because someone watched how the work was done.
+- **[How Forward Deployed Engineering is done at Kepler](https://ai.engineer/talks/1OMHGsUZiqA-forward-deployed-engineering-is-done-kepler)** · Vinoo Ganesh, 2026 · video, 22 min, English. Watch 4:51 to 12:33: a request for a dashboard, with 47 pages of requirements, ends up as an alert built in four hours, because someone asked what they did first with that information. Then, watching one person work unblocks another project.
 - **[How To Talk To Users](https://www.ycombinator.com/library/Iq-how-to-talk-to-users)** · Gustaf Alströmer, Y Combinator, 2022 · video, 17 min, English. Watch 5:58 to 14:37: why not to introduce your idea and which questions to avoid. It’s aimed at startup founders; the questions work just as well here.
 - **[Entrevista. Guía práctica](https://diseno.udd.cl/doit/files/2022/03/DOiT_Ficha-Entrevista.pdf)** · Catalina Cortés and Daniela Reyes, Universidad del Desarrollo, 2022 · PDF, 12 pages, Spanish. For preparing and recording an interview step by step.
 - **[Plan de investigación](https://www.lab.gob.cl/herramientas/plan-investigacion)** · Laboratorio de Gobierno, Chile, no visible date · tool, Spanish. Useful when there are several people to interview: it organizes hypotheses, techniques, tasks and who does what.

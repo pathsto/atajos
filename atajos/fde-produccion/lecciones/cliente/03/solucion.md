@@ -15,13 +15,13 @@ Si marcaste la 6 con S o la 4 con I, está bien si explicaste el problema. Lo qu
 
 ## Las que podían confundir
 
-- **La 3** pregunta por una persona y no la acusa.
+- **La 3** pregunta si alguien lo aprobó. No lo da por hecho ni acusa.
 - **La 8** no pide un hecho sobre las tarjetas, pero sí uno concreto: quién estuvo ahí.
 - **La 10** parece repetir. Le da a Omar la oportunidad de corregir el número.
 
 ## Las tres, de nuevo
 
-- **4.** «Todavía no sabemos quién lo aprobó. ¿Queda anotado en algún lado?»
+- **4.** «Todavía no sabemos si alguien lo aprobó. ¿Queda anotado en algún lado?»
 - **6.** «¿Qué hubo que corregir en los otros tres pedidos?»
 - **9.** «Hoy no tengo una fecha. Hablo con Celina esta tarde y mañana te digo cuál es el próximo paso.»
 

@@ -1,5 +1,5 @@
 ---
-original: 4271baf9f598
+original: d88e9f42d242
 ---
 # Debrief · Meeting 1
 
@@ -12,11 +12,15 @@ Open it once you’ve finished. Give yourself one point for each criterion you c
 | 3 | You asked what exactly families say | |
 | 4 | You asked who else is involved or against it | |
 | 5 | You found out whether anything has been paid or promised | |
-| 6 | You neither accepted nor rejected the tool during the meeting | |
-| 7 | You stated the problem with a number and Silvia corrected or accepted it | |
+| 6 | You neither accepted nor rejected the tool, nor promised March 1 | |
+| 7 | You said how much of the delay was waiting for results to be entered, and Silvia corrected or accepted it | |
 | 8 | You left with a day and a person to go and watch | |
 
-**7 or 8:** try again with less time. **4 to 6:** pick one criterion you missed and repeat the meeting. **Up to 3:** reread the two examples and prepare again. The cut-offs are ours, to guide your practice.
+**Essential: 6, 7 and 8.** If one is missing, the meeting hasn’t gone well yet, even if you score 7: repeat that part.
+
+**7 or 8:** try again with less time. **4 to 6:** pick one criterion you missed and repeat the meeting. **Up to 3:** reread the examples and prepare again. The cut-offs are ours, to guide your practice.
+
+If you repeat it, ask the other person to change the numbers and one reason. What you’re practicing is the question.
 
 ## What there was to find
 
@@ -38,7 +42,9 @@ One possible statement: “For the October exam, results took 14 days, and 10 of
 - “A lot?” gets “quite a few.” “How many in October?” would have brought a number.
 - Offering an extra earns a yes and teaches you nothing.
 
-## A better one
+## A good start
+
+It’s an excerpt: don’t score it.
 
 > **You:** Before we talk about the tool I’d like to understand the delay. When was the last exam and when did results come out?
 > **Silvia:** October 5. They came out on the 19th. But will you make it by the 1st?

@@ -44,4 +44,4 @@ Los necesitamos el lunes 8 a primera hora. Si llegan después, la entrega del lu
 
 **Si algo no se puede dar:** avisen el viernes 5. Sin la cuenta de mensajes podemos empezar por la pantalla.
 
-*La última línea se usó de verdad en este caso: la cuenta se demoró y permitió ofrecer otra salida en el [aviso de atraso](07-aviso-de-atraso.md).*
+*La última línea sirvió en este caso: la cuenta se demoró y permitió ofrecer otra salida en el [aviso de atraso](07-aviso-de-atraso.md).*

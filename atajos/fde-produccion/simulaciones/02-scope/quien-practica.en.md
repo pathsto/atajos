@@ -1,5 +1,5 @@
 ---
-original: 92310f88da9d
+original: 4cfce3c0c813
 ---
 # Meeting 2 · Two stakeholders want opposite things
 
@@ -13,7 +13,7 @@ A fabric distributor receives quote requests by email. Today one person puts the
 
 - Gabriela runs sales. She wrote: “Quotes should go out on their own, instantly.”
 - Hernán runs administration. He wrote: “Nothing goes out without us checking it and looking at the debt.”
-- You have **40 hours** in total. Both of them know that number.
+- You have **40 hours** in total. Both of them know that number. You can work 6 a day, from when they give you access to the price list and the emails.
 
 | Piece | Hours | Notes |
 |---|---:|---|
@@ -32,6 +32,6 @@ A first version of 40 hours or less, accepted by Gabriela and Hernán, with what
 
 ## Before you start
 
-Find out what worries each of them before you show the table. The [scope page](../../plantillas/02-scope.en.md) helps with the closing.
+Find out what worries each of them before you show the table. The [scope sheet](../../plantillas/02-scope.en.md) helps with the closing.
 
-**You open the meeting.** When you finish, write “END OF SIMULATION” and open the [debrief](devolucion.en.md).
+**You open the meeting.** When you finish, write “END OF SIMULATION.” If you came from a lesson, write the document it asks for first. Then open the [debrief](devolucion.en.md).

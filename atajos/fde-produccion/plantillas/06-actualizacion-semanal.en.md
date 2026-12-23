@@ -1,5 +1,5 @@
 ---
-original: abc27ebd50e4
+original: 980ce0d65a66
 ---
 # Weekly update
 
@@ -15,7 +15,7 @@ Subject: <project> · week of <date> · <I need something from you / just to rea
 
 | When | <what we agreed to measure> |
 |---|---|
-| <previous week or day> | |
+| <previous week or day> | <value, or “not measured yet”> |
 | This week | <value and how it was counted> |
 | We want to reach | |
 

@@ -6,7 +6,7 @@ Cuatro se pueden leer en español. Los tres videos están en inglés y su transc
 
 ## Entender el problema
 
-- **[How Forward Deployed Engineering is done at Kepler](https://ai.engineer/talks/1OMHGsUZiqA-forward-deployed-engineering-is-done-kepler)** · Vinoo Ganesh, 2026 · video, 22 min, inglés. Mirá de 4:51 a 12:33: un pedido de un tablero de 47 páginas termina en una alerta hecha en cuatro horas, porque alguien miró cómo se trabajaba.
+- **[How Forward Deployed Engineering is done at Kepler](https://ai.engineer/talks/1OMHGsUZiqA-forward-deployed-engineering-is-done-kepler)** · Vinoo Ganesh, 2026 · video, 22 min, inglés. Mirá de 4:51 a 12:33: un pedido de un tablero, con 47 páginas de requisitos, termina en una alerta hecha en cuatro horas, porque alguien preguntó qué hacían primero con esos datos. Después, mirar cómo trabaja una persona destraba otro proyecto.
 - **[How To Talk To Users](https://www.ycombinator.com/library/Iq-how-to-talk-to-users)** · Gustaf Alströmer, Y Combinator, 2022 · video, 17 min, inglés. Mirá de 5:58 a 14:37: por qué no presentar tu idea y qué preguntas evitar. Está pensado para quien funda una empresa; las preguntas sirven igual.
 - **[Entrevista. Guía práctica](https://diseno.udd.cl/doit/files/2022/03/DOiT_Ficha-Entrevista.pdf)** · Catalina Cortés y Daniela Reyes, Universidad del Desarrollo, 2022 · PDF, 12 páginas, español. Para preparar y registrar una entrevista paso a paso.
 - **[Plan de investigación](https://www.lab.gob.cl/herramientas/plan-investigacion)** · Laboratorio de Gobierno de Chile, sin fecha visible · herramienta, español. Sirve cuando hay varias personas para entrevistar: ordena hipótesis, técnicas, tareas y responsables.

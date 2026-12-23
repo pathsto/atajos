@@ -1,12 +1,12 @@
 ---
-original: aecfb3e399c0
+original: b4ca5123f71b
 ---
 # Question guide for the first meeting
 
 **When:** the stage of understanding the request, before proposing anything.
-**Don’t use it** if you’ve already watched the work and have a number: in that case bring the [scope page](02-scope.en.md).
+**Don’t use it** if you’ve already watched the work and have a number: in that case bring the [scope sheet](02-scope.en.md).
 
-Pick five or six questions. Fill in the right-hand columns during the conversation, in the other person’s words.
+Pick three or four questions for half an hour. Fill in the right-hand columns during the conversation, in the other person’s words.
 
 ```markdown
 # First meeting · <customer> · <date> · <who>
@@ -33,7 +33,7 @@ What I didn’t promise: <…>
 
 ## Complete example
 
-Fictional case. A workshop repairs home appliances. Elvira, the owner, wants an AI phone assistant. Tomás runs the front counter.
+Fictional case. A workshop repairs home appliances. Elvira, the owner, wants an AI phone assistant. Tomás runs the front counter. They talked for an hour, which is why six questions fit.
 
 **First meeting · Workshop · Monday, March 1, 2027 · Elvira and Tomás**
 

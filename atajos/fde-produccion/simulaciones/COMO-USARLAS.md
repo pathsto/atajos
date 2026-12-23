@@ -12,7 +12,7 @@ Todas son ficticias. Podés hacerlas con otra persona o con cualquier asistente 
 ## Cómo se hace
 
 1. Leé solo `quien-practica.md`. Prepará tus notas en cinco minutos.
-2. La otra persona lee `cliente.md`. Con un asistente, abrí ese archivo en GitHub, usá el botón de copiar sin leerlo y pegalo entero en una conversación nueva. El archivo ya tiene las instrucciones para hacer el papel.
+2. La otra persona lee `cliente.md`. Si tu asistente acepta archivos, descargá `cliente.md` y adjuntalo sin abrirlo. Si no, abrilo en GitHub, usá el botón de copiar sin leerlo y pegalo entero en una conversación nueva. No mires hacia arriba en la conversación. El archivo ya tiene las instrucciones para hacer el papel.
 3. Poné un reloj. Cuando suene, terminá la reunión aunque falte algo.
 4. Escribí «FIN DE LA SIMULACIÓN». Guardá la conversación o tus notas.
 5. Abrí `devolucion.md` y puntuate con lo que dijiste, no con lo que quisiste decir.

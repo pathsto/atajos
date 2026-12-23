@@ -24,9 +24,11 @@ Bruno tiene razón en que preguntan más por lugar: 9 de 24. Pero esos se contes
 | Con cada correo | Preparar un borrador con el lugar y la seña | Pía exporta la lista cada mañana. Bruno lee y envía |
 | Nunca | Decir que una seña llegó si no está en la lista | Confirmar sin leer |
 | Por ahora no | Confirmar solo, entrar al banco | Las dudas de pago siguen con Pía |
-| Para saber si sirvió | Señas: de 45 horas a menos de 24 | Avisar si un día no hubo lista |
+| Para saber si sirvió | Mediana de espera de las señas: de 45 horas a menos de 24 | Avisar si un día no hubo lista |
 
 50 ÷ 6 = 8,3 días. Desde el lunes 8, termina el jueves 18 y se abre el **lunes 22**. Quedan 10 horas para imprevistos.
+
+También vale empezar mañana sin construir nada: Pía exporta la lista y Bruno contesta mirándola. Si con eso baja la espera, revisá qué parte del asistente sigue haciendo falta.
 
 Dejar B para después también se defiende: esas consultas ya se contestan en el día. Con F y H serían 74 horas y no llega.
 
@@ -42,7 +44,7 @@ Las cuentas de las dos salidas están en la devolución de la reunión. Un acuer
 >
 > **El grupo se confirma a mano.** Pía mira el banco a las 9 y a las 15. Cuando ve la mitad del pago, le avisa a Irene, y recién ahí se confirma.
 >
-> **El asistente no cambia.** Prepara borradores, Bruno los envía. Lo que falta son 26 horas: terminamos el jueves 18.
+> **El asistente no cambia.** Prepara borradores, Bruno los envía. Faltan 26 horas: si no aparece otra cosa, terminamos el jueves 18 y quedan 10 de margen.
 >
 > **No entra:** que confirme solo ni que use la clave del banco. Sumaría 24 horas, y esa clave permite transferir. Si llegan más grupos, lo volvemos a mirar.
 >
@@ -70,13 +72,13 @@ Son ocho casos elegidos a mano. Pasarlos permite probar con Bruno enviando; no d
 **El runbook. Hoy no llegó la lista de señas**
 
 1. **Reconocerlo.** La pantalla muestra la fecha de la última lista, y no es la de hoy.
-2. **Mientras tanto.** No envíes borradores que hablen de señas. Contestá: «Hoy no podemos consultar los pagos. Te escribimos mañana antes de las 12».
+2. **Mientras tanto.** No envíes borradores que hablen de señas. Contestá: «Recibimos tu correo. Hoy no podemos consultar los pagos y tu reserva todavía no está confirmada. Te escribimos apenas podamos revisarlo».
 3. **Seguí con lo demás.** Lugar, precios y mascotas no usan la lista.
 4. **Anotá** cada correo que quedó esperando.
-5. **Avisá a Irene.** Es la dueña y puede mirar el banco o decidir quién lo hace. No le pidas la clave a Pía.
+5. **Avisá a Irene.** Preguntale quién puede mirar el banco hoy y cuándo. Con esa respuesta, escribiles de nuevo a quienes esperan. No le pidas la clave a Pía.
 6. **Comprobá,** cuando llegue la lista, que tenga la fecha de hoy. Elegí un correo anotado y fijate que el borrador coincida con la lista. Después contestá los otros.
 
-El caso no dice quién reemplaza a Pía. Si lo descubriste al escribir el runbook, es una buena pregunta para Irene antes del 22: el paso 5 supone que ella puede entrar al banco.
+El caso no dice quién reemplaza a Pía. Es una pregunta para Irene antes del 22: sin un nombre, el paso 5 no se puede cumplir.
 
 ## Cuando termines
 

@@ -1,6 +1,6 @@
 # FDE: del pedido a producción
 
-**Borrador** · Una introducción breve, siete pasos con práctica y un encargo final de una hora.
+**Borrador** · Nueve partes para resolver en papel y siete lecciones para trabajar con un cliente, con una práctica final de varias horas.
 
 Un cliente pide «una IA». ¿Qué hacés desde ese día hasta que algo útil queda andando?
 
@@ -8,7 +8,7 @@ Forward Deployed Engineer (FDE) es un puesto de ingeniería de software que se h
 
 De la segunda parte a la octava vas a seguir a una sodería ficticia. Podés empezar por cualquiera: cada una trae los datos que hacen falta. Alcanza con papel y una calculadora: en estos pasos practicás las decisiones, sin escribir código ni desplegar. Resolvé cada práctica antes de abrir la solución y después contestá la pregunta de memoria.
 
-Reservá entre 20 y 45 minutos por paso y una hora para el final. Es una estimación: todavía no la medimos. Si tenés una tarde, hacé 2, 3, 6 y 9. Volvé después por datos, modelos, seguridad y avisos.
+Para estas nueve partes, reservá entre 20 y 45 minutos por paso y una hora para la última. Es una estimación: todavía no la medimos. Si tenés una tarde, hacé 2, 3, 6 y 9. Volvé después por datos, modelos, seguridad y avisos.
 
 1. [Qué hace un Forward Deployed Engineer](./unidades/01-entrega/01-rol/texto.md) · [Pregunta](./unidades/01-entrega/01-rol/capsula.json)
 2. [Una mañana para entender el pedido](./unidades/01-entrega/02-problema/texto.md) · [Pregunta](./unidades/01-entrega/02-problema/capsula.json)
@@ -22,7 +22,7 @@ Reservá entre 20 y 45 minutos por paso y una hora para el final. Es una estimac
 
 ## Usarlo con un cliente de verdad
 
-Siete lecciones para practicar las reuniones y los documentos que rodean al código. La ayuda baja de a poco: la primera trae un ejemplo resuelto y la última, un pedido que cambia a mitad de camino, sin pasos. Podés empezar acá. Cada lección dice qué necesita, qué te queda hecho y dónde cortar; llevan entre 45 minutos y cinco horas, según nuestra estimación.
+Siete lecciones para practicar las reuniones y los documentos que rodean al código. La ayuda baja de a poco: la primera trae un ejemplo resuelto y la última, un pedido que cambia a mitad de camino, sin pasos. Podés empezar acá. Cada lección dice qué necesita, qué te queda hecho y dónde cortar; llevan entre 45 minutos y seis horas. En total, unas catorce horas según nuestra estimación.
 
 1. [Elegir y recortar un documento](./unidades/02-cliente/01-documento/texto.md) · [Pregunta](./unidades/02-cliente/01-documento/capsula.json)
 2. [Preparar y hacer una primera reunión](./unidades/02-cliente/02-reunion/texto.md) · [Pregunta](./unidades/02-cliente/02-reunion/capsula.json)

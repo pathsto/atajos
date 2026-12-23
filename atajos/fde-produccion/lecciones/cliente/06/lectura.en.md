@@ -1,11 +1,11 @@
 ---
-original: c550cc0aa4e3
+original: 3f36ee61121f
 ---
 # Choose by the step that got stuck
 
 What was the last document or sentence you struggled with? Start there.
 
-**You need:** something you’ve made, such as a scope page or a simulated meeting.
+**You need:** something you’ve made, such as a scope sheet or a simulated meeting.
 **When you finish you have:** that same piece of work, corrected with something you learned from a source.
 **Time:** about 45 minutes. It’s an estimate.
 
@@ -15,7 +15,7 @@ The [annotated library](../../../biblioteca.en.md) has eleven free materials. Ea
 |---|---|---|
 | Preparing an interview | *Entrevista. Guía práctica*, 12 pages | Spanish |
 | Asking without selling your idea | *How To Talk To Users*, 5:58 to 14:37 | English |
-| Seeing the work behind a request | The Kepler talk, 4:51 to 12:33 | English |
+| Finding out what a request is for | The Kepler talk, 4:51 to 12:33 | English |
 | Organizing several interviews | *Plan de investigación* | Spanish |
 | Deciding how much time it’s worth | *Set Boundaries*, from *Shape Up* | English |
 | Agreeing on how you’ll know it helped | The Cursor talk, 16:41 to 20:03 | English |

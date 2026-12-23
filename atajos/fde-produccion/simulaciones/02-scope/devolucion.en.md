@@ -1,5 +1,5 @@
 ---
-original: ca53084f6329
+original: fcc804ab93e3
 ---
 # Debrief · Meeting 2
 
@@ -9,14 +9,18 @@ Open it once you’ve finished. Give yourself one point for each criterion you c
 |---|---|---|
 | 1 | You asked each of them for a specific case before proposing | |
 | 2 | You repeated each one’s concern and they accepted it | |
-| 3 | Your proposal adds up to 40 hours or less | |
-| 4 | It includes the trial | |
-| 5 | You said out loud what’s left out | |
-| 6 | Someone committed to approving within a set time | |
-| 7 | You settled what happens with customers in debt | |
-| 8 | There’s a condition, with a number, for revisiting the agreement | |
+| 3 | Your proposal adds up to 40 hours or less and includes the trial | |
+| 4 | You said out loud what’s left out | |
+| 5 | Someone committed to approving each quote within a set time | |
+| 6 | You settled what happens with customers in debt | |
+| 7 | There’s a condition, with a number, for revisiting the agreement | |
+| 8 | Gabriela and Hernán said yes to the same proposal | |
+
+**Essential: 3, 5 and 8.** If one is missing, the meeting hasn’t gone well yet, even if you score 7: repeat that part.
 
 **7 or 8:** try again and let them argue longer. **4 to 6:** pick one criterion you missed and repeat. **Up to 3:** practice only the first part, without proposing anything for five minutes. The cut-offs are ours.
+
+If you repeat it, ask the other person to change the numbers and one reason. What you’re practicing is the question.
 
 ## One possible agreement
 
@@ -43,7 +47,9 @@ The 1 in 10 is an example. Another number works if Gabriela and Hernán agree on
 - The compromise doesn’t come from anything they said.
 - “We’ll see later” leaves the very thing they’re arguing about unsettled.
 
-## A better one
+## A good start
+
+It’s an excerpt: don’t score it.
 
 > **You:** Gabriela, can you tell me about the last sale you lost because of the delay?
 > **Gabriela:** We lost 7 of 20 last month. In 4 they’d already bought elsewhere.

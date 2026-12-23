@@ -1,5 +1,5 @@
 ---
-original: 2c9e60f9e24a
+original: 5fc168b7b35a
 ---
 # Half a page before you walk in
 
@@ -7,7 +7,7 @@ They write to you: “We want a robot for exchanges.” The meeting is tomorrow 
 
 **You need:** a text file, and a person or an AI assistant for the simulated meeting.
 **When you finish you have:** `preparation.md`, with your half page, and `conversation.md`, with a meeting you ran.
-**Time:** about 80 minutes in two sessions. It’s an estimate.
+**Time:** about 90 minutes in two sessions. It’s an estimate.
 
 Preparing isn’t writing a script. It’s deciding what you want to leave with and what you won’t say in a rush. Half a page is enough.
 
@@ -20,7 +20,7 @@ Preparing isn’t writing a script. It’s deciding what you want to leave with 
 | **Three questions** | When was the last exchange? What happened from the moment the person called? Who sorted it out? |
 | **I won’t promise** | A date or a price |
 
-Separating what you saw from what you were told keeps you from walking in to confirm your own idea. Everything under “I’m guessing” should end up as a question.
+Separating what you saw from what you were told keeps you from walking in to confirm your own idea. “I was told” is for what someone who was there tells you. An opinion from someone who didn’t see it goes under “I’m guessing,” even if another person said it. Everything under “I’m guessing” should end up as a question.
 
 ## The clock
 

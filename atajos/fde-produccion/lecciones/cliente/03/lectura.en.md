@@ -1,5 +1,5 @@
 ---
-original: 4ac081d4c91a
+original: 0a48ea2eff5e
 ---
 # Reading what you said
 
@@ -7,7 +7,7 @@ You have notes from a meeting and an idea of what’s going on. How much of it d
 
 **You need:** notes from a meeting, real or simulated. If you have none, the exercise includes a complete one.
 **When you finish you have:** your conversation marked up and `problem.md`, a page the customer can correct.
-**Time:** about 70 minutes in two sessions. It’s an estimate.
+**Time:** about 90 minutes in two sessions. It’s an estimate.
 
 After a meeting, you remember what you meant to ask. Your notes show what you asked. Review them the same day.
 

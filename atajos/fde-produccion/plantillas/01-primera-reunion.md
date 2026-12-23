@@ -1,9 +1,9 @@
 # Guía de preguntas para la primera reunión
 
 **Cuándo:** etapa de entender el pedido, antes de proponer nada.
-**No la uses** si ya viste el trabajo y tenés un número: en ese caso llevá la [página de scope](02-scope.md).
+**No la uses** si ya viste el trabajo y tenés un número: en ese caso llevá la [hoja de scope](02-scope.md).
 
-Elegí cinco o seis preguntas. La columna derecha se completa durante la charla, con las palabras de la otra persona.
+Elegí tres o cuatro preguntas para media hora. La columna derecha se completa durante la charla, con las palabras de la otra persona.
 
 ```markdown
 # Primera reunión · <cliente> · <fecha> · <quiénes>
@@ -30,7 +30,7 @@ Lo que no prometí: <…>
 
 ## Ejemplo completo
 
-Caso ficticio. Un taller repara electrodomésticos. Elvira, la dueña, pide un contestador con IA para el teléfono. Tomás atiende el mostrador.
+Caso ficticio. Un taller repara electrodomésticos. Elvira, la dueña, pide un contestador con IA para el teléfono. Tomás atiende el mostrador. Hablaron una hora, y por eso entraron seis preguntas.
 
 **Primera reunión · Taller · lunes 1 de marzo de 2027 · Elvira y Tomás**
 

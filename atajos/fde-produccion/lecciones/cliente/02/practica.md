@@ -7,7 +7,7 @@ Estas son tus notas:
 - a. Damián te dijo por teléfono que reciben «como cien llamadas por día».
 - b. Entraste a la página: no dice cómo saber si un pedido está listo.
 - c. Creés que casi todas las llamadas son para preguntar eso.
-- d. Un compañero opina que la clientela es mayor y no va a usar un chat.
+- d. Un compañero que nunca estuvo en el lavadero opina que la clientela es mayor y no va a usar un chat.
 - e. Hiciste algo parecido para otro negocio y te llevó tres semanas.
 
 ## Parte 1. Tu media página (15 minutos)

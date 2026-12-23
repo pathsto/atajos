@@ -1,8 +1,8 @@
 {
-  "original": "1f54983150ac",
+  "original": "28444710b60c",
   "preguntas": {
     "preparar": {
-      "enunciado": "A colleague thinks the laundry’s customers won’t use a chat. Where do you put that on your half page?",
+      "enunciado": "A colleague who has never been to the laundry thinks its customers won’t use a chat. Where do you put that on your half page?",
       "opciones": [
         "Under “I saw it,” because they know similar businesses",
         "Under “I was told,” because a person told you",
@@ -14,12 +14,12 @@
     "fecha": {
       "enunciado": "Damián insists: “Give me at least a rough number.” You haven’t counted the calls yet. What do you answer?",
       "opciones": [
-        "“I don’t know today. On Monday I’ll send you a proposal with a price”",
+        "“I don’t know today. If I count the calls on Friday, I’ll send you a price on Monday”",
         "“About three weeks, but don’t hold me to it”",
         "“It depends on a lot of things, we’ll see later”",
         "“Less than you imagine, for sure”"
       ],
-      "explicacion": "People remember a rough number without the “rough.” “We’ll see later” doesn’t say when. The first one only works if you deliver on Monday."
+      "explicacion": "People remember a rough number without the “rough.” “We’ll see later” doesn’t say when. The first one says what it depends on and when you’ll answer."
     },
     "reparto": {
       "enunciado": "A fictional pharmacy chain gives you 20 minutes with the manager. How do you split the time, and what do you ask for if nobody from the counter is there?",

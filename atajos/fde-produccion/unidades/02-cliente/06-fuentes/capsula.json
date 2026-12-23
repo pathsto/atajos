@@ -7,7 +7,7 @@
   "fuentes": [
     {
       "ref": "kepler",
-      "para_que": "De 4:51 a 12:33: un pedido de un tablero de 47 páginas termina en una alerta, después de mirar cómo se trabajaba. Tiene transcripción."
+      "para_que": "De 4:51 a 12:33: un pedido de un tablero, con 47 páginas de requisitos, termina en una alerta, después de preguntar para qué usaban los datos. Tiene transcripción."
     },
     {
       "ref": "preguntar",
@@ -74,12 +74,12 @@
     {
       "id": "fuente",
       "tipo": "opcion",
-      "enunciado": "Tenés 25 minutos y tu página de scope no convence. ¿Con qué empezás?",
+      "enunciado": "Tenés 25 minutos y tu hoja de scope no convence. ¿Con qué empezás?",
       "opciones": [
         "Leer la biblioteca de arriba abajo y anotar lo útil",
         "Mirar el video más nuevo sobre el puesto",
-        "Marcar la fila que falla y buscar una fuente para esa pregunta",
-        "Rehacer la página entera con otra plantilla"
+        "Marcar la fila que falla y buscar sobre eso",
+        "Rehacer la hoja entera con otra plantilla"
       ],
       "correcta": 2,
       "explicacion": "Una pregunta que sale de una fila concreta te dice qué parte leer y si te sirvió. Las otras pueden enseñarte algo, pero en 25 minutos no aseguran que toquen lo que falló."

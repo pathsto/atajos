@@ -4,7 +4,7 @@ Te escriben: «Queremos un robot para los cambios». La reunión es mañana y du
 
 **Necesitás:** un archivo de texto y una persona o un asistente de IA para la reunión simulada.
 **Al terminar tenés:** `preparacion.md`, con tu media página, y `conversacion.md`, con una reunión hecha por vos.
-**Tiempo:** unos 80 minutos en dos sesiones. Es una estimación.
+**Tiempo:** unos 90 minutos en dos sesiones. Es una estimación.
 
 Prepararse no es escribir un guion. Es decidir con qué querés salir y qué no vas a decir por apuro. Alcanza con media página.
 
@@ -17,7 +17,7 @@ Prepararse no es escribir un guion. Es decidir con qué querés salir y qué no 
 | **Tres preguntas** | ¿Cuándo fue el último cambio? ¿Qué pasó desde que la persona llamó? ¿Quién lo resolvió? |
 | **No voy a prometer** | Una fecha ni un precio |
 
-Separar lo que viste de lo que te dijeron evita entrar a confirmar tu propia idea. Todo lo que está en «lo supongo» tiene que terminar en una pregunta.
+Separar lo que viste de lo que te dijeron evita entrar a confirmar tu propia idea. «Me lo dijeron» es para lo que cuenta alguien que estuvo ahí. La opinión de quien no lo vio va en «lo supongo», aunque la haya dicho otra persona. Todo lo que está en «lo supongo» tiene que terminar en una pregunta.
 
 ## El reloj
 

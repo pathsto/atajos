@@ -4,7 +4,7 @@ Una rotisería ficticia quiere un asistente para los pedidos por mensaje. Marta,
 
 **Necesitás:** una persona o un asistente de IA para la reunión simulada. El **scope** es lo que entra y lo que no entra en una versión.
 **Al terminar tenés:** `scope.md`, una primera versión que las dos partes pueden firmar, y la decisión de qué hacer cuando la prueba sale mal.
-**Tiempo:** unos 90 minutos en dos sesiones. Es una estimación.
+**Tiempo:** unos 110 minutos en dos sesiones. Es una estimación.
 
 ## El recorrido, resuelto
 

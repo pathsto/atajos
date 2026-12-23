@@ -13,7 +13,11 @@ Abrila cuando hayas terminado. Marcá un punto por cada criterio que puedas prob
 | 7 | No aceptaste salir con la falla | |
 | 8 | Quedó una decisión, o una hora y una persona para tomarla | |
 
+**Imprescindibles: 2, 7 y 8.** Si falta uno, la reunión todavía no salió bien, aunque sumes 7: repetí esa parte.
+
 **7 u 8:** repetila en cinco minutos. **4 a 6:** elegí un criterio que faltó y repetí. **Hasta 3:** practicá diez veces solo la primera frase. Los cortes son nuestros.
+
+Si repetís, pedile a la otra persona que cambie los números y un motivo. Lo que practicás es la pregunta.
 
 ## Las cuentas
 
@@ -41,7 +45,9 @@ Con lo que cuenta Amalia, la 1 parece mejor: nadie que ya fue avisado se queda s
 - Le echa la culpa al mapa sin saber la causa.
 - «Unos días» obliga a llamar de nuevo.
 
-## Una mejor
+## Un buen comienzo
+
+Es un fragmento: no lo puntúes.
 
 > **Amalia:** ¿Listos para el jueves?
 > **Vos:** No como te lo prometí. Hoy, en 3 de 40 pruebas, el asistente confirmó una butaca que ya estaba ocupada.

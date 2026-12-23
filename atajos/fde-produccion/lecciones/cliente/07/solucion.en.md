@@ -1,5 +1,5 @@
 ---
-original: 14fff3c5afa7
+original: de4e6ec9246c
 ---
 This is one possible solution. Yours can choose something else if it meets the exercise’s criteria.
 
@@ -27,9 +27,11 @@ Bruno is right that people ask about space the most: 9 of 24. But those are answ
 | With each email | Prepare a draft with the spot and the deposit | Pía exports the list every morning. Bruno reads and sends |
 | Never | Say a deposit arrived if it isn’t on the list | Confirm without reading |
 | Not for now | Confirming on its own, logging in to the bank | Payment questions stay with Pía |
-| To know if it worked | Deposits: from 45 hours to under 24 | Say if there was no list one day |
+| To know if it worked | Median wait for deposits: from 45 hours to under 24 | Say if there was no list one day |
 
 50 ÷ 6 = 8.3 days. From Monday the 8th, it ends on Thursday the 18th and opens on **Monday the 22nd**. That leaves 10 hours for the unexpected.
+
+It’s also valid to start tomorrow without building anything: Pía exports the list and Bruno checks it as he replies. If that brings the wait down, look again at which part of the assistant is still needed.
 
 Leaving B for later is defensible too: those questions already get answered within the day. With F and H it would be 74 hours and wouldn’t make it.
 
@@ -45,7 +47,7 @@ The math for both ways out is in the meeting’s debrief. One possible agreement
 >
 > **The group is confirmed by hand.** Pía checks the bank at 9 and at 3. When she sees half the payment, she tells Irene, and only then is it confirmed.
 >
-> **The assistant doesn’t change.** It prepares drafts, Bruno sends them. There are 26 hours left: we finish on Thursday the 18th.
+> **The assistant doesn’t change.** It prepares drafts, Bruno sends them. There are 26 hours left: if nothing else comes up, we finish on Thursday the 18th with 10 to spare.
 >
 > **Not in:** confirming on its own or using the bank password. It would add 24 hours, and that password allows transfers. If more groups come, we’ll look at it again.
 >
@@ -73,13 +75,13 @@ These are eight hand-picked cases. Passing them allows a trial with Bruno sendin
 **The runbook. Today’s deposit list didn’t arrive**
 
 1. **Recognize it.** The screen shows the date of the last list, and it isn’t today’s.
-2. **Meanwhile.** Don’t send drafts that mention deposits. Reply: “We can’t check payments today. We’ll write to you tomorrow before noon.”
+2. **Meanwhile.** Don’t send drafts that mention deposits. Reply: “We got your email. We can’t check payments today, and your booking isn’t confirmed yet. We’ll write as soon as we can check.”
 3. **Carry on with the rest.** Space, prices and pets don’t use the list.
 4. **Write down** every email left waiting.
-5. **Tell Irene.** She’s the owner and can check the bank or decide who does. Don’t ask Pía for the password.
+5. **Tell Irene.** Ask who can check the bank today, and when. With that answer, write again to the people waiting. Don’t ask Pía for the password.
 6. **Check,** when the list arrives, that it has today’s date. Pick one email from your notes and see that the draft matches the list. Then answer the others.
 
-The case doesn’t say who stands in for Pía. If you found that out while writing the runbook, it’s a good question for Irene before the 22nd: step 5 assumes she can get into the bank.
+The case doesn’t say who stands in for Pía. Ask Irene before the 22nd: without a name, step 5 can’t be done.
 
 ## When you finish
 

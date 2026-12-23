@@ -1,5 +1,5 @@
 ---
-original: aa43fd8b36fd
+original: fb40301929b9
 ---
 # Telling them while there’s still a choice
 
@@ -7,7 +7,7 @@ It’s six in the evening and you’ve just found out that what you promised for
 
 **You need:** a person or an AI assistant for the simulated meeting, paper and a calculator.
 **When you finish you have:** `notice-1.md` and `notice-2.md`, two notices someone can decide with. The second corrects a date you gave in the first.
-**Time:** about 90 minutes in two sessions. It’s an estimate.
+**Time:** about 100 minutes in two sessions. It’s an estimate.
 
 ## Work out the dates first
 
