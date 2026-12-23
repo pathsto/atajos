@@ -1,5 +1,5 @@
 ---
-original: 39b9b757a1d4
+original: c432e08e9ba4
 ---
 # Choosing what’s worth building
 
@@ -36,7 +36,7 @@ Seen this way, two of the owner’s requests change shape. Prices and hours are 
 
 Multiply how often it happens by how long it takes. Then subtract the time it will take to **review** the result, because that work is new.
 
-Hours aren’t everything. There were 16 complaints in one week. At about 9 minutes each, that’s 144 minutes of office work: under two and a half hours. What weighs more is something else, the customer’s wait. The median was 85 minutes: half waited that long or longer.
+Hours aren’t everything. There were 16 complaints in one week. At about 9 minutes each, that’s 144 minutes of office work: under two and a half hours. What weighs more is something else, the customer’s wait. The median was 85 minutes for the 15 that got an answer: half waited that long or longer.
 
 Look at the **cost of an error** too: what happens if it goes wrong, who notices and whether it can be undone. Wrong opening hours can be corrected with another message. A payment to the wrong account, maybe not.
 

@@ -1,5 +1,5 @@
 ---
-original: 56453ac04488
+original: 5e4f04639b6e
 ---
 # Getting the team to use it once you leave
 
@@ -25,9 +25,9 @@ Three roles are needed. One person can have more than one, but each has a name, 
 |---|---|---|
 | **Go-to person** | Answers everyday questions and collects the cases that go wrong | Olga, one hour a week. Elsa stands in for her |
 | **Maintainer** | Updates data and access, and knows how to turn it off | Elsa, two hours a week. No stand-in decided yet |
-| **Decision maker** | Says what changes, what stops and what doesn’t get done | The owner |
+| **Decision maker** | Says what changes, what stops and what doesn’t get done | The owner, half an hour a week. No stand-in decided yet |
 
-“The team will look after it” isn’t a name. If the hours don’t come out of another task, they don’t exist either. A gap like Elsa’s gets written down, so someone fills it before you leave.
+“The team will look after it” isn’t a name. If the hours don’t come out of another task, they don’t exist either. Gaps, like the two missing stand-ins, get written down so someone fills them before you leave.
 
 ## Teaching with their own work
 
@@ -67,6 +67,6 @@ There may be more than one cause at once. And the person may be right, and not u
 
 ## What others say
 
-A 2022 review gathered 62 studies on health workers who get around the steps of electronic health records. The reasons include not knowing how, lack of trust, technical problems and missing data. It also warns that a workaround can look useful and often harms safety or efficiency. It’s about hospitals; the authors say other sectors would need to check it.
+A 2022 review gathered 62 studies on health workers who get around the steps of electronic health records. The reasons include not knowing how, lack of trust, technical problems and missing data. It also warns that a workaround can look useful and often harms safety or efficiency. It’s about health care; the authors say other sectors would need to check it.
 
-Anthropic, which sells models, argues that training isn’t enough, that an owner has to be named before switching on, and that people overriding the system is to be expected. Its program for partner companies suggests preparing in-house champions and looking at usage at 30 days. That company benefits when usage grows. Your customer benefits when the work improves.
+Anthropic, which sells models, argues that training isn’t enough, that an owner has to be named before switching on, and that people overriding the system is to be expected. Its program for partner companies suggests preparing in-house champions and agreeing at the start on what result to show at 30 days. That company benefits when usage grows. Your customer benefits when the work improves.

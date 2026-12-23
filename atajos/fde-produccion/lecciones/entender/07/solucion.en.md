@@ -1,5 +1,5 @@
 ---
-original: 3fb1d7cf65ea
+original: 7bff8c658365
 ---
 # Part one
 
@@ -18,7 +18,7 @@ The sums: 220 × 12 ÷ 60 = 44; 300 × 2 ÷ 60 = 10; 180 × 10 ÷ 60 = 30; 40 ×
 
 One possible order:
 
-- **First, A.** It has the most hours, there’s free text to interpret, and both the access and the person who knows the answer are there. How long reviewing takes still has to be measured.
+- **First, A.** It has the most hours, there’s free text to interpret, and the access, the person who knows the answer and the person responsible are all there. How long reviewing takes still has to be measured.
 - **Without a project, C and B.** For C, someone in the workshop sets up the check this week and tries it on ten files, some of them bad. B is a one-day rule.
 - **D and E wait.** D, until the partners write half a page on when a reprint is free. E, until there’s a record of use. After that, “order when fewer than so many reams are left” may be enough.
 - **No to F.** You can prepare the list of payments, without paying.
@@ -49,7 +49,7 @@ Mark yes or no:
 - Every request has its hours worked out, not “a lot” or “a little”.
 - No step uses a model where you wrote a rule that’s enough.
 - Every “waits” says what has to change and who will change it.
-- The first on the list has access, someone who knows the answer and a person responsible. The data doesn’t say who is responsible for A: you should have noted it as a question for the partners.
+- The first on the list has access, someone who knows the answer and a person responsible. For A, Delfina fills the last two roles.
 - The partners could argue with your order using what’s written there.
 
 If you want another opinion, paste your page into an AI assistant with this request: “You’re one of the print shop’s partners. Challenge the order with three specific questions. Don’t suggest new requests or make up data.” Answer with what you found out, and if you don’t know, note it as a question.

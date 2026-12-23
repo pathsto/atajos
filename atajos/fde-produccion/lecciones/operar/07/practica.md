@@ -37,7 +37,7 @@ Corriste el programa en la sombra. «Hizo falta» lo anotó el chofer al termina
 
 Tus notas de la prueba:
 
-- El programa corrió la tarde anterior a cada mudanza, salvo en la 17. Ese día falló la conexión y lo corriste a la mañana siguiente, cuando el cliente ya había agregado un ropero y una heladera al formulario.
+- El programa corrió la tarde anterior a cada mudanza, salvo en la 17. Ese día te olvidaste de correrlo y lo hiciste a la mañana siguiente, cuando el cliente ya había agregado un ropero y una heladera al formulario.
 - En la 11 había un piano. El formulario no pregunta por pianos.
 
 # Parte uno: contar

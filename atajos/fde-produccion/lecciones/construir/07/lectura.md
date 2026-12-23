@@ -56,7 +56,7 @@ La especificación deja marcar una herramienta como de solo lectura, con `readOn
 
 ## En un trabajo real, el SDK
 
-El servidor de esta lección está escrito con la biblioteca estándar para que veas los mensajes. Es para aprender. Le faltan un límite de llamadas, un registro de quién pidió qué y las partes del protocolo que no usamos. Si el servidor está en otra máquina, falta además comprobar quién se conecta.
+El servidor de esta lección está escrito con la biblioteca estándar para que veas los mensajes. Es para aprender. Le faltan un límite de llamadas, un registro de quién pidió qué y las partes del protocolo que no usamos. Además, recibe quién es el cliente al arrancar, así que atiende a uno solo. La especificación recomienda no atar el proceso a una conversación. En un trabajo real, el programa de la oficina tendría que mandar esa identidad con cada pedido, sin que la complete el modelo. Si el servidor está en otra máquina, falta además comprobar quién se conecta.
 
 Para trabajar se usa el **SDK** oficial, el paquete que mantiene el proyecto. Este ejemplo es de su documentación, con licencia MIT. **No lo corrimos**:
 

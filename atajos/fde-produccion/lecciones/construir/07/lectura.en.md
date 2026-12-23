@@ -1,5 +1,5 @@
 ---
-original: 43b725117ed9
+original: 52ef06a63dce
 ---
 # Connecting the assistant with MCP
 
@@ -59,7 +59,7 @@ The specification lets you mark a tool as read-only, with `readOnlyHint`. It’s
 
 ## In real work, the SDK
 
-This lesson’s server is written with the standard library so you can see the messages. It’s for learning. It lacks a limit on calls, a record of who asked for what and the parts of the protocol we don’t use. If the server is on another machine, it also has to check who is connecting.
+This lesson’s server is written with the standard library so you can see the messages. It’s for learning. It lacks a limit on calls, a record of who asked for what and the parts of the protocol we don’t use. It’s also told who the customer is when it starts, so it serves only one. The specification recommends not tying the process to a conversation. In real work, the office program would have to send that identity with each request, without the model filling it in. If the server is on another machine, it also has to check who is connecting.
 
 For real work you use the official **SDK**, the package the project maintains. This example is from its documentation, under the MIT license. **We haven’t run it**:
 

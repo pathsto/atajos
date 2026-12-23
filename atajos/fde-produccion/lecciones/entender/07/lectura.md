@@ -33,7 +33,7 @@ Con esto, dos pedidos de la dueña cambian de forma. Los precios y horarios son 
 
 Multiplicá cuántas veces pasa por lo que lleva. Después restá lo que va a llevar **revisar** el resultado, porque ese trabajo es nuevo.
 
-Las horas no son todo. En una semana hubo 16 reclamos. A unos 9 minutos cada uno son 144 minutos de oficina: menos de dos horas y media. Lo que pesa es otra cosa, la espera del cliente. La mediana fue de 85 minutos: la mitad esperó eso o más.
+Las horas no son todo. En una semana hubo 16 reclamos. A unos 9 minutos cada uno son 144 minutos de oficina: menos de dos horas y media. Lo que pesa es otra cosa, la espera del cliente. La mediana fue de 85 minutos en los 15 que tuvieron respuesta: la mitad esperó eso o más.
 
 Mirá también el **costo del error**: qué pasa si sale mal, quién se da cuenta y si se puede deshacer. Un horario mal informado se corrige con otro mensaje. Un pago a la cuenta equivocada, quizás no.
 

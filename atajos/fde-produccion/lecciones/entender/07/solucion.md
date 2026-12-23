@@ -15,7 +15,7 @@ Las cuentas: 220 × 12 ÷ 60 = 44; 300 × 2 ÷ 60 = 10; 180 × 10 ÷ 60 = 30; 40
 
 Un orden posible:
 
-- **Primero, A.** Tiene el mayor volumen, hay texto libre para interpretar, están el acceso y quien sabe la respuesta. Falta medir cuánto lleva revisar.
+- **Primero, A.** Tiene el mayor volumen, hay texto libre para interpretar, están el acceso, quien sabe la respuesta y quien queda a cargo. Falta medir cuánto lleva revisar.
 - **Sin proyecto, C y B.** Para C, alguien del taller configura el control esta semana y lo prueba con diez archivos, algunos malos. B es una regla de un día.
 - **Esperan D y E.** D, hasta que las socias escriban en media página cuándo se reimprime. E, hasta tener registro de uso. Después quizás alcance con «pedir cuando queden menos de tantas resmas».
 - **No, F.** Se puede preparar la lista de pagos, sin pagar.
@@ -46,7 +46,7 @@ Marcá sí o no:
 - Cada pedido tiene horas calculadas y no «mucho» o «poco».
 - Ningún paso usa un modelo donde escribiste una regla que alcanza.
 - Cada «espera» dice qué tiene que cambiar y quién lo cambia.
-- El primero de la lista tiene acceso, alguien que sabe la respuesta y un responsable. El responsable de A no figura en los datos: tenés que haberlo anotado como pregunta para las socias.
+- El primero de la lista tiene acceso, alguien que sabe la respuesta y un responsable. En A, Delfina cumple los dos últimos papeles.
 - Las socias podrían discutir tu orden con lo que está escrito.
 
 Si querés otra mirada, pegale tu página a un asistente de IA con este pedido: «Sos una de las socias de la imprenta. Discutí el orden con tres preguntas concretas. No propongas pedidos nuevos ni inventes datos». Contestá con lo que averiguaste, y si no lo sabés, anotalo como pregunta.

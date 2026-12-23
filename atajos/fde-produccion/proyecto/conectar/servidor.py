@@ -79,8 +79,10 @@ def llamar(con, cliente, params):
 
 
 def contestar(con, cliente, pedido):
-    metodo, params = pedido.get("method"), pedido.get("params") or {}
-    meta = params.get("_meta") or {}
+    metodo, params = pedido.get("method"), pedido.get("params", {})
+    meta = params.get("_meta", {}) if isinstance(params, dict) else None
+    if not isinstance(meta, dict):
+        raise ErrorDeProtocolo(-32602, "Invalid params")
     if metodo == "initialize":  # Lo mandan los clientes de versiones anteriores. / Sent by clients on earlier versions.
         raise ErrorDeProtocolo(-32601, "Method not found: initialize", {"supported": [VERSION]})
     if META + "protocolVersion" not in meta or META + "clientCapabilities" not in meta:

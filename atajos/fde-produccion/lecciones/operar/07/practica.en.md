@@ -1,5 +1,5 @@
 ---
-original: fa27aadd6525
+original: 9dfa23eb606c
 ---
 Every afternoon, a fictional moving company decides which truck to send the next day: small, medium or large. Teo decides, looking at the form the customer fills in. You built a program that suggests the size. Nadia, the owner, signed this sheet before you started:
 
@@ -40,7 +40,7 @@ You ran the program in shadow mode. The driver wrote down “Needed” at the en
 
 Your notes from the test:
 
-- The program ran the afternoon before each move, except for number 17. That day the connection failed and you ran it the next morning, when the customer had already added a wardrobe and a refrigerator to the form.
+- The program ran the afternoon before each move, except for number 17. That day you forgot to run it and did it the next morning, when the customer had already added a wardrobe and a refrigerator to the form.
 - In number 11 there was a piano. The form doesn’t ask about pianos.
 
 # Part one: count

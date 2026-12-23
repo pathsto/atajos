@@ -21,7 +21,7 @@ En los de monto alto, Omar está en 0 de 7. No sabemos si es por la firma o porq
 # Parte tres
 
 5. Un plan posible:
-   - **Lunes.** Mostrarle la tabla a la socia y acordar la prueba de la firma. Una hora con Omar.
+   - **Lunes.** Mostrarle a la socia los números por tipo, sin nombres, y acordar la prueba de la firma. Una hora con Omar.
    - **Martes.** Cargar un material de lonas y revisar los precios con quien los sabe. Empieza la firma de las 15.
    - **Miércoles.** Mirar a Lena hacer una lona. Omar hace dos comunes sin ayuda.
    - **Jueves.** Cargar el resto de las lonas si el primero anduvo. Escribir la página de cuándo no usarlo.
@@ -38,7 +38,7 @@ En los de monto alto, Omar está en 0 de 7. No sabemos si es por la firma o porq
 
 7. Una respuesta posible:
 
-> El número es correcto: 101 de 200. En los presupuestos comunes, quienes hicieron la capacitación lo usan en más de nueve de cada diez. Lo que lo baja son las lonas, que no tienen precios cargados, y los de monto alto, que esperan la firma. Omar sí necesita una hora de práctica. ¿Podemos probar tres días con otra firma a las 15?
+> El número es correcto: 101 de 200. En los presupuestos comunes, quienes hicieron la capacitación lo usan en más de nueve de cada diez. Lo que lo baja son las lonas, que no tienen precios cargados, y los de monto alto, que esperan la firma. Quien entró después de la capacitación sí necesita una hora de práctica. ¿Podemos probar tres días con otra firma a las 15?
 
 # Parte cuatro
 

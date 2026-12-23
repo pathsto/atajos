@@ -22,9 +22,9 @@ Hacen falta tres papeles. Una persona puede tener más de uno, pero cada uno tie
 |---|---|---|
 | **Referente** | Contesta las dudas de todos los días y junta los casos que salen mal | Olga, una hora por semana. La reemplaza Elsa |
 | **Quien mantiene** | Actualiza datos y accesos, y sabe apagarlo | Elsa, dos horas por semana. Falta decidir reemplazo |
-| **Quien decide** | Dice qué se cambia, qué se frena y qué no se hace | La dueña |
+| **Quien decide** | Dice qué se cambia, qué se frena y qué no se hace | La dueña, media hora por semana. Falta decidir reemplazo |
 
-«Lo ve el equipo» no es un nombre. Si las horas no salen de otra tarea, tampoco existen. Un hueco como el de Elsa se escribe, para que alguien lo resuelva antes de que te vayas.
+«Lo ve el equipo» no es un nombre. Si las horas no salen de otra tarea, tampoco existen. Los huecos, como los dos reemplazos que faltan, se escriben para que alguien los resuelva antes de que te vayas.
 
 ## Enseñar con el trabajo de ellos
 
@@ -64,6 +64,6 @@ Puede haber más de una causa a la vez. Y puede que la persona tenga razón y co
 
 ## Qué dicen otros
 
-Una revisión de 2022 juntó 62 estudios sobre personal de salud que esquiva los pasos de la historia clínica electrónica. Entre las razones aparecen no saber cómo hacerlo, desconfiar, problemas técnicos y datos que faltan. También advierte que el atajo puede parecer útil y a menudo perjudica la seguridad o la eficiencia. Es de hospitales; los autores aclaran que en otros sectores habría que comprobarlo.
+Una revisión de 2022 juntó 62 estudios sobre personal de salud que esquiva los pasos de la historia clínica electrónica. Entre las razones aparecen no saber cómo hacerlo, desconfiar, problemas técnicos y datos que faltan. También advierte que el atajo puede parecer útil y a menudo perjudica la seguridad o la eficiencia. Es del sector de la salud; los autores aclaran que en otros sectores habría que comprobarlo.
 
-Anthropic, que vende modelos, sostiene que capacitar no alcanza, que hay que nombrar un dueño antes de encender y que es esperable que la gente corrija al sistema. Su programa para empresas socias propone preparar referentes internos y mirar el uso a los 30 días. A esa empresa le conviene que el uso crezca. A tu cliente le conviene que mejore el trabajo.
+Anthropic, que vende modelos, sostiene que capacitar no alcanza, que hay que nombrar un dueño antes de encender y que es esperable que la gente corrija al sistema. Su programa para empresas socias propone preparar referentes internos y acordar al principio qué resultado se va a mostrar a los 30 días. A esa empresa le conviene que el uso crezca. A tu cliente le conviene que mejore el trabajo.

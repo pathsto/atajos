@@ -2,7 +2,7 @@ Una imprenta ficticia te contrata por un mes. Tiene dos socias y cinco personas 
 
 | Pedido | Cuánto pasa | Qué averiguaste |
 |---|---|---|
-| **A.** Armar presupuestos desde los correos | 220, de 12 minutos | Cada correo viene escrito a su manera. El precio sale de una tabla. Ventas revisa todo antes de enviar. Ya dieron acceso a una casilla de prueba. Delfina, de ventas, sabe cuándo un presupuesto está bien |
+| **A.** Armar presupuestos desde los correos | 220, de 12 minutos | Cada correo viene escrito a su manera. El precio sale de una tabla. Ventas revisa todo antes de enviar. Ya dieron acceso a una casilla de prueba. Delfina, de ventas, sabe cuándo un presupuesto está bien y aceptó quedar a cargo |
 | **B.** Avisar «tu trabajo está listo» | 300, de 2 minutos | Es siempre el mismo texto. El sistema de pedidos ya guarda el estado «listo» y el teléfono |
 | **C.** Revisar que los archivos sirvan para imprimir | 180, de 10 minutos | El programa que ya pagan trae ese control. Está apagado porque nadie lo configuró |
 | **D.** Contestar quejas por trabajos mal impresos | 40, de 25 minutos | Las socias no coinciden en cuándo se reimprime sin cargo. Cada queja termina en una discusión |

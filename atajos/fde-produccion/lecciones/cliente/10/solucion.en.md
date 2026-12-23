@@ -1,5 +1,5 @@
 ---
-original: 4fc56e015a80
+original: e8fdc19b96be
 ---
 # Part one
 
@@ -24,7 +24,7 @@ Omar is at 0 of 7 for high value. We don’t know whether that’s the signature
 # Part three
 
 5. One possible plan:
-   - **Monday.** Show the partner the table and agree on the signature test. One hour with Omar.
+   - **Monday.** Show the partner the numbers by type, without names, and agree on the signature test. One hour with Omar.
    - **Tuesday.** Load one banner material and check the prices with someone who knows them. The 3 p.m. signing starts.
    - **Wednesday.** Watch Lena do a banner. Omar does two standard quotes without help.
    - **Thursday.** Load the remaining banners if the first one worked. Write the page on when not to use it.
@@ -41,7 +41,7 @@ Omar is at 0 of 7 for high value. We don’t know whether that’s the signature
 
 7. One possible answer:
 
-> The number is right: 101 out of 200. For standard quotes, the people who attended the training use it more than nine times out of ten. What brings it down is banners, which have no prices loaded, and high-value quotes, which wait for the signature. Omar does need an hour of practice. Can we try three days with another signing time at 3 p.m.?
+> The number is right: 101 out of 200. For standard quotes, the people who attended the training use it more than nine times out of ten. What brings it down is banners, which have no prices loaded, and high-value quotes, which wait for the signature. The person who joined after the training does need an hour of practice. Can we try three days with another signing time at 3 p.m.?
 
 # Part four
 

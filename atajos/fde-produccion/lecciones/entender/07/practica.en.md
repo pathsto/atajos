@@ -1,11 +1,11 @@
 ---
-original: d7fcf6f9abcb
+original: 13f45a6f2c5a
 ---
 A fictional print shop hires you for a month. It has two partners and five people in sales. In the first week you collected six requests. The quantities are for an ordinary month.
 
 | Request | How often | What you found out |
 |---|---|---|
-| **A.** Prepare quotes from emails | 220, at 12 minutes | Every email is written its own way. The price comes from a table. Sales reviews everything before sending. They’ve already given access to a test mailbox. Delfina, in sales, knows when a quote is right |
+| **A.** Prepare quotes from emails | 220, at 12 minutes | Every email is written its own way. The price comes from a table. Sales reviews everything before sending. They’ve already given access to a test mailbox. Delfina, in sales, knows when a quote is right and has agreed to be responsible for it |
 | **B.** Send “your job is ready” | 300, at 2 minutes | It’s always the same text. The order system already stores the “ready” status and the phone number |
 | **C.** Check that files are fit for printing | 180, at 10 minutes | The program they already pay for has that check. It’s off because nobody set it up |
 | **D.** Answer complaints about bad prints | 40, at 25 minutes | The partners don’t agree on when a reprint is free. Every complaint ends in an argument |
