@@ -1,23 +1,32 @@
-# El pedido cambia a mitad de camino
+# Avisar cuando todavía se puede elegir
 
-Un camping ficticio te pide un asistente para sus correos. Vas a entender el problema con datos, acordar una versión y empezar. Entonces llega un mensaje que cambia lo acordado.
+Son las seis de la tarde y acabás de descubrir que lo que prometiste para pasado mañana no va a estar. ¿Qué tenés que saber antes de llamar?
 
-**Necesitás:** un editor de texto, una planilla de cálculo o papel, las [plantillas](../../../plantillas/02-scope.md) que elijas y una persona o un asistente de IA para la reunión. Hacé antes las reuniones simuladas 1 a 3: acá vas a necesitar lo que practicaste en ellas.
-**Al terminar tenés:** una carpeta con seis documentos que otra persona podría usar para seguir el trabajo sin vos.
-**Tiempo:** entre cinco horas y cinco horas y media, en tres sesiones. Es una estimación nuestra; todavía no la medimos.
+**Necesitás:** una persona o un asistente de IA para la reunión simulada, papel y una calculadora.
+**Al terminar tenés:** `aviso-1.md` y `aviso-2.md`, dos avisos con los que alguien puede decidir. El segundo corrige una fecha que diste en el primero.
+**Tiempo:** unos 100 minutos en dos sesiones. Es una estimación.
 
-| Sesión | Qué dejás hecho |
-|---|---|
-| 1. Antes de construir | `problema.md`, `scope.md`, `accesos.md` |
-| 2. El cambio | La reunión y `acuerdo-2.md` |
-| 3. Antes de irte | `eval.md`, `runbook.md` |
+## Las fechas se calculan antes
 
-Esta vez no hay pasos ni huecos. La práctica te da los hechos y lo que tenés que entregar. Cuáles plantillas usar, qué preguntar y qué dejar afuera lo decidís vos.
+Escribí las horas que faltan y repartilas día por día. Con 14 horas de trabajo a 6 por día desde el jueves:
 
-## Cómo saber si está bien
+| Día | Horas | Quedan |
+|---|---:|---:|
+| Jueves | 6 | 8 |
+| Viernes | 6 | 2 |
+| Lunes | 2 | 0 |
 
-Al final de la práctica hay criterios que se pueden comprobar. Hay más de una salida buena: importa que las cuentas cierren, que cada dato tenga de dónde salió y que nadie quede esperando algo que no va a pasar.
+Termina el lunes. Si prometés «el lunes», aclará a qué hora; si no, prometé el martes a primera hora.
 
-## Si te trabás
+## Lo que el aviso tiene que contestar
 
-Volvé al documento anterior. Un scope que no cierra suele venir de un problema sin número, y un mensaje que no sale, de una cuenta que falta. Si estuviste 30 minutos sin avanzar, mirá solo la parte de la solución de esa sesión y seguí con sus datos. Sigue siendo tu trabajo desde ahí.
+1. ¿Qué no va a estar, y qué le pasa a quien contaba con eso?
+2. ¿Qué puedo elegir? Cada salida lleva fecha y costo.
+3. ¿Qué no sabés todavía?
+4. ¿Hasta cuándo puedo contestarte?
+
+La causa no está en la lista. Contala si te la preguntan o si cambia lo que hay que elegir.
+
+## El segundo aviso
+
+Una fecha nueva también puede fallar. Decí de qué depende cuando la des: «Si mañana encontramos la causa, está el martes». Si cambia, volvé a llamar el mismo día. El segundo aviso empieza por la fecha que ya no vale.

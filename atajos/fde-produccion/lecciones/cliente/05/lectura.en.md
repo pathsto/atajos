@@ -1,35 +1,47 @@
 ---
-original: fb40301929b9
+original: 0a48ea2eff5e
 ---
-# Telling them while there’s still a choice
+# Reading what you said
 
-It’s six in the evening and you’ve just found out that what you promised for the day after tomorrow won’t be ready. What do you need to know before you call?
+You have notes from a meeting and an idea of what’s going on. How much of it did they tell you, and how much did you put there?
 
-**You need:** a person or an AI assistant for the simulated meeting, paper and a calculator.
-**When you finish you have:** `notice-1.md` and `notice-2.md`, two notices someone can decide with. The second corrects a date you gave in the first.
-**Time:** about 100 minutes in two sessions. It’s an estimate.
+**You need:** notes from a meeting, real or simulated. If you have none, the exercise includes a complete one.
+**When you finish you have:** your conversation marked up and `problem.md`, a page the customer can correct.
+**Time:** about 90 minutes in two sessions. It’s an estimate.
 
-## Work out the dates first
+After a meeting, you remember what you meant to ask. Your notes show what you asked. Review them the same day.
 
-Write down the hours left and spread them day by day. With 14 hours of work at 6 a day from Thursday:
+If you’re going to record, ask permission first. If you can’t, write your sentences down as soon as it ends, in the closest words you remember.
 
-| Day | Hours | Left |
-|---|---:|---:|
-| Thursday | 6 | 8 |
-| Friday | 6 | 2 |
-| Monday | 2 | 0 |
+## Four marks
 
-It ends on Monday. If you promise “Monday,” say what time; otherwise, promise first thing on Tuesday.
+Put a mark next to each of **your** sentences:
 
-## What the notice has to answer
+| Mark | What it is | Example |
+|---|---|---|
+| **F** | Asks for a fact: something that happened, who, when, how much | “When was the last time?” |
+| **C** | Confirms: repeats what you heard and lets them correct it | “It was three, is that right?” |
+| **L** | Leads: carries the answer or your solution inside it | “Wouldn’t it be better if it sent alerts?” |
+| **J** | Jumps: takes as certain something nobody knows yet, or promises it | “That’ll take a week” |
 
-1. What won’t be there, and what happens to whoever was counting on it?
-2. What can I choose? Each way out has a date and a cost.
-3. What don’t you know yet?
-4. How long do I have to answer you?
+F and C leave you with more information. L and J leave you feeling better, and sometimes with nothing else. A sentence like “thanks” or “go on” gets no mark.
 
-The cause isn’t on the list. Give it if they ask or if it changes what there is to choose.
+## A marked conversation
 
-## The second notice
+At a fictional ice cream shop, Rita says ice cream gets thrown away.
 
-A new date can fail too. Say what it depends on when you give it: “If we find the cause tomorrow, it’ll be there on Tuesday.” If it changes, call again the same day. The second notice opens with the date that no longer holds.
+> **You:** How much did you throw away yesterday? **(F)**
+> **Rita:** Two tubs.
+> **You:** Would it help to know how much you’re going to sell? **(L)**
+> **Rita:** Sure.
+> **You:** So the problem is that you make too much. **(J)**
+> **Rita:** I guess.
+
+“Sure” teaches you nothing: who would say no? And nobody said why the tubs were thrown away. It could have been a power cut.
+
+**The L, corrected:** “What happened to those two tubs?”
+**The J, corrected:** “I don’t know yet why they were thrown away. Who saw it?”
+
+## What to do with the marks
+
+Choose **one** sentence marked L or J and rewrite it. Practice that one next time. Counting your Fs doesn’t measure whether the meeting was good: a single well-placed one can change the work.

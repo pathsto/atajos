@@ -1,49 +1,33 @@
 ---
-original: 3f36ee61121f
+original: 0bac4809d107
 ---
-# Choose by the step that got stuck
+# From two opposite requests to one page
 
-What was the last document or sentence you struggled with? Start there.
+A fictional takeaway shop wants an assistant for orders by message. Marta, who sells, wants it to accept them all. Luis, who cooks, wants it to accept none. You have 20 hours. Where do you start?
 
-**You need:** something you’ve made, such as a scope sheet or a simulated meeting.
-**When you finish you have:** that same piece of work, corrected with something you learned from a source.
-**Time:** about 45 minutes. It’s an estimate.
+**You need:** a person or an AI assistant for the simulated meeting. The **scope** is what’s in and what’s out of a version.
+**When you finish you have:** `scope.md`, a first version both sides can sign.
+**Time:** about 85 minutes, and 25 more if you do the optional part. It’s an estimate.
 
-The [annotated library](../../../biblioteca.en.md) has eleven free materials. Each entry says which part to look at. The links are also in this lesson’s sources.
+## The journey, worked out
 
-| You got stuck on… | Start with | Language |
-|---|---|---|
-| Preparing an interview | *Entrevista. Guía práctica*, 12 pages | Spanish |
-| Asking without selling your idea | *How To Talk To Users*, 5:58 to 14:37 | English |
-| Finding out what a request is for | The Kepler talk, 4:51 to 12:33 | English |
-| Organizing several interviews | *Plan de investigación* | Spanish |
-| Deciding how much time it’s worth | *Set Boundaries*, from *Shape Up* | English |
-| Agreeing on how you’ll know it helped | The Cursor talk, 16:41 to 20:03 | English |
-| Putting an eval together | *AI Evals*, the introduction | English |
-| Deciding what a person approves | The AEPD guide, pages 27 to 29 and 63 to 67 | Spanish |
-| Giving updates during an incident | The PagerDuty guide | English |
-| Writing what happened without blame | *Postmortem Culture* | English |
-| Seeing a team’s practices | Microsoft’s playbook | English |
+**1. Ask each person for a fact.** Marta: on Saturday 6 orders were lost because nobody answered. Luis: that same Saturday they accepted 5 he couldn’t cook and had to refund them.
 
-There’s no video in Spanish on the list. The ones we found promoted services or we couldn’t verify their full content.
+**2. Swap what they ask for with what worries them.**
 
-## What’s next on Paths To
+| Person | What they ask for | What worries them | What they’d accept |
+|---|---|---|---|
+| Marta | Accept everything | Someone getting no answer | An answer in five minutes, even if it’s “we’ve sold out” |
+| Luis | Accept nothing | Cooking more than he can | A cap of 30 orders |
 
-Status on December 23, 2026:
+**3. Look for something that respects both conditions.** The assistant takes up to 30 orders and tells the next one there’s no more for today. Counting and answering takes 12 hours; the trial, 6. That’s 18 of 20.
 
-| Step | Content | Status |
-|---|---|---|
-| Measuring | Agent Evals shortcut | Draft |
-| Building and asking for approval | LangChain with a store agent shortcut | Draft |
-| Operating and learning from a failure | Failing well shortcut | Draft |
-| Requesting, reviewing and handing over with agents | Working with agents path | Draft |
-| Writing for those who decide | Technical writing and communication stage | Draft |
-| Looking after data and permissions | Cybersecurity path, the introduction | 5 published classes, 11 drafts |
+**4. Say what’s left out.** Changing the cap depending on the menu. Marta asked for it and it’s not in for now.
 
-A draft can change and contain mistakes.
+**5. Agree on when you’ll talk again.** If more than 10 orders are turned away two Saturdays in a row, the cap gets reviewed.
 
-## Two possible routes
+## Where it tends to fall apart
 
-**If you’ve never talked to a customer,** repeat the simulations and then ask someone you know to show you a task from their job for half an hour.
-
-**If you already work with customers,** review your last conversation with the four marks and choose a single row from the first table.
+- **Splitting the difference.** “Let it accept half” settles neither worry.
+- **Someone agrees out of tiredness.** Ask what that person will do on the first day. If they can’t answer, they haven’t agreed yet.
+- **Nobody keeps the agreement going.** A cap that nobody enters doesn’t exist.

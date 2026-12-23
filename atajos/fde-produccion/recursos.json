@@ -306,7 +306,7 @@
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "Proyecto, datos: por qué un script con semilla fija da los mismos archivos a todos."
+      "por_que": "Datos del proyecto: por qué un script con semilla fija da los mismos archivos a todos."
     },
     {
       "id": "python-sqlite",
@@ -317,7 +317,7 @@
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "Proyecto, lección 3: qué confirma y qué deshace `with con:` cuando hay un error."
+      "por_que": "«Correr dos veces sin duplicar»: qué confirma y qué deshace `with con:` cuando hay un error."
     },
     {
       "id": "sqlite-upsert",
@@ -328,7 +328,7 @@
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "Proyecto, lección 3: cómo pedir que una inserción no haga nada si la clave ya estaba."
+      "por_que": "«Correr dos veces sin duplicar»: cómo pedir que una inserción no haga nada si la clave ya estaba."
     },
     {
       "id": "consentimiento",
@@ -339,7 +339,7 @@
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "Proyecto, lección 9: qué explicarle a quien participa de una investigación antes de usar sus datos. No habla del permiso que da un negocio."
+      "por_que": "«Un negocio de verdad»: qué explicarle a quien participa de una investigación antes de usar sus datos. No habla del permiso que da un negocio."
     },
     {
       "id": "kepler",

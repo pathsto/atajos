@@ -1,54 +1,41 @@
-## Las marcas
+## Parte 1
 
-| Frases | Marca |
-|---|---|
-| 1, 2, 3, 5, 7 y 8 | H |
-| 10 | C |
-| 6 | I |
-| 4 y 9 | S |
+| # | Plantilla | Quién la lee y qué hace |
+|---|---|---|
+| 1 | Primera reunión | Vos, para entender qué pasa antes de hablar de una app |
+| 2 | Aviso de atraso | Delia, para elegir qué hace desde el jueves. El acceso ya está pedido |
+| 3 | Runbook y traspaso | Ciro, para resolver una falla sin llamarte |
+| 4 | Casos para una eval | Vos, para comparar antes y después del cambio |
 
-- **La 4 salta.** Omar dijo «creo» y «no estoy seguro». La frase lo convierte en un hecho y suma «sin mirar», que nadie dijo.
-- **La 6 induce.** Pide una opinión sobre tu solución. Casi cualquiera diría que sí.
-- **La 9 salta.** Promete una fecha para algo que nadie definió.
+En la 1, una hoja de scope llega demasiado pronto: todavía no sabés cuál es el problema. En la 2, la actualización semanal también va a contar el atraso, pero Delia necesita saberlo antes.
 
-Si marcaste la 6 con S o la 4 con I, está bien si explicaste el problema. Lo que importa es encontrarla y cambiarla.
+## Parte 2
 
-## Las que podían confundir
+Una versión posible:
 
-- **La 3** pregunta si alguien lo aprobó. No lo da por hecho ni acusa.
-- **La 8** no pide un hecho sobre las tarjetas, pero sí uno concreto: quién estuvo ahí.
-- **La 10** parece repetir. Le da a Omar la oportunidad de corregir el número.
+> **Resueltas sin llamar: 31 de 50.** La semana pasada, 24. La meta es 30.
+>
+> **El sábado falló el stock.** 6 de 9 respuestas usaron el del viernes y dos personas vinieron por plantas que no había.
+>
+> **Necesito que elijas antes del viernes:** apagar el asistente los sábados, o que alguien actualice el stock a las 9 (10 minutos).
 
-## Las tres, de nuevo
+Quedan los renglones 1, 3 y 6. Son el resultado, lo que salió mal y la decisión.
 
-- **4.** «Todavía no sabemos si alguien lo aprobó. ¿Queda anotado en algún lado?»
-- **6.** «¿Qué hubo que corregir en los otros tres pedidos?»
-- **9.** «Hoy no tengo una fecha. Hablo con Celina esta tarde y mañana te digo cuál es el próximo paso.»
+- **El 9 se borra porque es falso.** El 3 cuenta un problema que puede repetirse el sábado.
+- **El 2 va a las notas técnicas.** Le sirve a quien mantenga el sistema.
+- **El 4 y el 8 se borran.** Delia no decide nada con eso. Al equipo podés agradecerle directamente.
+- **El 5 y el 7 pueden quedar o salir.** Dejá uno como cuarto renglón si Delia lo sigue de cerca. El costo no cambió y está lejos del tope.
 
-Las tuyas pueden ser distintas. Fijate que la 4 no culpe a nadie, que la 6 no nombre una solución y que la 9 diga cuándo vas a contestar.
+Si sacaste el 3 para que la nota sonara mejor, volvé a ponerlo: sin él, Delia no entiende por qué tiene que elegir.
 
-## Qué sabés de verdad
+## Parte 4
 
-Omar cuenta que el mes pasado rehicieron cuatro pedidos de unos noventa. En el último, el error lo encontró el cliente y no sabemos si alguien lo revisó antes de imprimir.
+| Qué | Para qué | Permiso mínimo | Quién lo da y cuándo |
+|---|---|---|---|
+| Stock | Decir si hay una planta | Leer la pestaña de stock | Ciro, hoy |
+| Precios | Decir cuánto cuesta | Usuario «lector» | Delia, el martes |
 
-Eso no muestra que falte una revisión en los cuatro. Tampoco cuánto costó rehacerlos: nadie lo preguntó.
+**No nos hace falta:** la pestaña de clientes ni un usuario administrador.
+**Si no se puede separar:** que Ciro copie el stock a otra planilla y comparta solo esa.
 
-## El caso nuevo
-
-Lleva **I**: el «¿no?» y el «mucho» traen la respuesta. Una versión mejor: «¿Cuántos turnos tomaron ayer por teléfono y qué hubo que hacer con cada uno?».
-
-## La página del problema
-
-Con la reunión de Silvia, una versión posible:
-
-> **Qué pasa:** a las familias les llegan tarde las notas y no saben cuándo van a estar.
-> **Cuánto:** 14 días en el examen del 5 de octubre, según Silvia. Es un solo examen.
-> **Dónde se va el tiempo:** 3 días de corrección, 1 hasta entregar las planillas y 10 de espera hasta cargarlas.
-> **Lo que pidieron:** una IA que corrija.
-> **Por qué puede no alcanzar:** corregir más rápido no toca los 10 días de espera.
-> **Lo que todavía no sé:** si los otros exámenes tardaron igual, y si Irma puede cargar más seguido.
-> **Voy a mirar:** la carga de notas, el lunes 8 de febrero, con Irma.
-
-Con la charla de Omar, «dónde se va el tiempo o el dinero» queda en «no lo pregunté». Está bien: ese hueco es tu próxima pregunta.
-
-Tu página no cumple si dice «hace falta» y nombra una herramienta. Eso es una solución, y todavía no fuiste a mirar.
+Pedir «administrador, por las dudas» no cumple: ninguna respuesta del asistente necesita cambiar un precio.

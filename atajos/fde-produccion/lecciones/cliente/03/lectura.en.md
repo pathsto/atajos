@@ -1,47 +1,50 @@
 ---
-original: 0a48ea2eff5e
+original: f595efdf3def
 ---
-# Reading what you said
+# A template is for someone
 
-You have notes from a meeting and an idea of what’s going on. How much of it did they tell you, and how much did you put there?
+You’ll finish with four documents chosen, an update someone else can read in a minute and a complete access request.
 
-**You need:** notes from a meeting, real or simulated. If you have none, the exercise includes a complete one.
-**When you finish you have:** your conversation marked up and `problem.md`, a page the customer can correct.
-**Time:** about 90 minutes in two sessions. It’s an estimate.
+**You need:** a text editor and a new folder, `customer-practice/`. No earlier knowledge required.
+**Time:** about 75 minutes, with a break marked in the exercise. It’s our estimate; we haven’t measured it yet.
 
-After a meeting, you remember what you meant to ask. Your notes show what you asked. Review them the same day.
+A template is useful if it helps a person decide something. Before you open one, answer this: who will read it and what will they do next?
 
-If you’re going to record, ask permission first. If you can’t, write your sentences down as soon as it ends, in the closest words you remember.
+**Scope** is what’s in and what’s out of a version. An **eval** compares the answers with cases written beforehand. A **runbook** is a guide to resolving a known failure.
 
-## Four marks
-
-Put a mark next to each of **your** sentences:
-
-| Mark | What it is | Example |
+| Stage | What’s happening | Template |
 |---|---|---|
-| **F** | Asks for a fact: something that happened, who, when, how much | “When was the last time?” |
-| **C** | Confirms: repeats what you heard and lets them correct it | “It was three, is that right?” |
-| **L** | Leads: carries the answer or your solution inside it | “Wouldn’t it be better if it sent alerts?” |
-| **J** | Jumps: takes as certain something nobody knows yet, or promises it | “That’ll take a week” |
+| Understand | You’re about to talk for the first time to whoever made the request | [First meeting guide](../../../plantillas/01-primera-reunion.en.md) |
+| Understand | You understand the problem and need to agree on what’s in | [Scope sheet](../../../plantillas/02-scope.en.md) |
+| Understand | You need data or permissions from someone else | [Access and data request](../../../plantillas/03-accesos-y-datos.en.md) |
+| Build | You want to know whether something works before you release or change it | [Cases for an eval](../../../plantillas/04-casos-para-una-eval.en.md) |
+| Deliver | It will touch other people’s data or act in a system | [Security review](../../../plantillas/05-revision-de-seguridad.en.md) |
+| All | A week of work has ended | [Weekly update](../../../plantillas/06-actualizacion-semanal.en.md) |
+| All | You know you won’t make a date | [Delay notice with options](../../../plantillas/07-aviso-de-atraso.en.md) |
+| Operate | Someone else is taking over | [Runbook and handover](../../../plantillas/08-runbook-y-traspaso.en.md) |
+| Operate | The work is over and you want to know if it was worth it | [Closing review](../../../plantillas/09-revision-de-cierre.en.md) |
 
-F and C leave you with more information. L and J leave you feeling better, and sometimes with nothing else. A sentence like “thanks” or “go on” gets no mark.
+Each file says when not to use it and includes a complete example from a fictional workshop. The stage is the first one where it’s worth opening: you start filling in the security review, for example, as soon as you request access.
 
-## A marked conversation
+## Trimming
 
-At a fictional ice cream shop, Rita says ice cream gets thrown away.
+Copy the template and ask three questions of every row:
 
-> **You:** How much did you throw away yesterday? **(F)**
-> **Rita:** Two tubs.
-> **You:** Would it help to know how much you’re going to sell? **(L)**
-> **Rita:** Sure.
-> **You:** So the problem is that you make too much. **(J)**
-> **Rita:** I guess.
+1. Who will use it?
+2. Which decision changes if this fact changes?
+3. What happens if I delete it?
 
-“Sure” teaches you nothing: who would say no? And nobody said why the tubs were thrown away. It could have been a power cut.
+If nobody uses it and nothing happens, delete it. If it’s useful to someone else, move it to another document.
 
-**The L, corrected:** “What happened to those two tubs?”
-**The J, corrected:** “I don’t know yet why they were thrown away. Who saw it?”
+## An example
 
-## What to do with the marks
+A fictional flower shop asks you for a form that sorts bouquet orders. You’ll read a price sheet that’s public and you won’t store anyone’s data. You take the access template and end up with this:
 
-Choose **one** sentence marked L or J and rewrite it. Practice that one next time. Counting your Fs doesn’t measure whether the meeting was good: a single well-placed one can change the work.
+| Row | Decision |
+|---|---|
+| What I need: to read the price sheet | Stays: it’s the request |
+| Who can grant it and by when | Stays: without it, access won’t come |
+| What personal data it includes | Stays, in one line: “None. I checked on Monday” |
+| How to mask the data | Goes: there’s nothing to mask |
+
+A row looking obvious isn’t reason enough to delete it. “None” answers the person who has to authorize it.

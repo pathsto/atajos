@@ -7,7 +7,7 @@ Todas son ficticias. Podés hacerlas con otra persona o con cualquier asistente 
 | 1. El cliente ya decidió la solución | Antes de medir o construir | 15 min | Llegar del pedido al problema | [Tu hoja](01-discovery/quien-practica.md) |
 | 2. Dos interesados quieren cosas opuestas | Antes de cerrar el scope | 20 min | Acordar una primera versión | [Tu hoja](02-scope/quien-practica.md) |
 | 3. Mala noticia a dos días de la fecha | Al entregar | 10 min | Decirla a tiempo y con opciones | [Tu hoja](03-mala-noticia/quien-practica.md) |
-| 4. El pedido cambia a mitad de camino | Al final, con las otras hechas | 20 min | Rehacer un acuerdo ya firmado | [El caso completo](../lecciones/cliente/07/practica.md) |
+| 4. El pedido cambia a mitad de camino | Al final, con las otras hechas | 20 min | Rehacer un acuerdo ya firmado | [El caso completo](../lecciones/cliente/09/practica.md) |
 
 ## Cómo se hace
 

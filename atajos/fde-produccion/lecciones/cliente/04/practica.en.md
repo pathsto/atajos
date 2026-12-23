@@ -1,46 +1,40 @@
 ---
-original: b623593543c6
+original: 41f702f3a792
 ---
-## Part 1. The meeting (35 minutes)
+A fictional laundry writes to you:
 
-1. If it’s your first simulation, read [how to use them](../../../simulaciones/COMO-USARLAS.en.md).
-2. Open [your sheet](../../../simulaciones/02-scope/quien-practica.en.md). Gabriela and Hernán, from a fictional fabric distributor, want opposite things and you have 40 hours.
-3. Before you start, draw the table from the reading with the last two columns empty.
-4. Hold the meeting: 20 minutes, with a timer.
+> “Hi, I’m Damián. We want an assistant on the website so people stop calling. Can you bring a quote on Thursday? We have 30 minutes. Rosa, who works the counter, will be there.”
 
-If it ended without an agreement, fill in the sheet with what you have, look at the debrief and carry on with the agreement there. Note what was missing.
+These are your notes:
 
-## Part 2. The page (25 minutes)
+- a. Damián told you on the phone that they get “about a hundred calls a day.”
+- b. You looked at the website: it doesn’t say how to find out if an order is ready.
+- c. You think almost all the calls are to ask that.
+- d. A colleague who has never been to the laundry thinks the customers are older and won’t use a chat.
+- e. You did something similar for another business and it took three weeks.
 
-Copy this into `scope.md` and fill it in with what you agreed, before you open the debrief. Where something is missing, write “we didn’t agree on it.”
+## Part 1. Your half page (15 minutes)
 
-```markdown
-| Moment | Our part | The distributor’s part |
-|---|---|---|
-| To get started | ____ = ____ hours | ____ |
-| With each quote | ____ | ____ approves it within ____ |
-| Never | Show ____ | Send ____ |
-| Not for now | ____ and ____ | ____ looks after ____ |
-| To know if it worked | From ____ to ____ | We talk again if ____ |
+1. Write what you want to leave with, in one or two sentences.
+2. Put each note under “I saw it,” “I was told” or “I’m guessing.” If one isn’t useful for this meeting, say why.
+3. Write three questions: one for Damián, one for Rosa and another for whichever you choose.
+4. Write what you’ll answer when Damián asks for the quote.
+5. Split up the 30 minutes.
 
-The math: ____ ÷ ____ a day = ____ days, from ____.
-It ends on: ____
-They said yes: ____
-```
+If you can’t think of a question, take something from “I’m guessing” and ask for the last time it happened.
 
-Add up the hours again. Then read the page as Gabriela and as Hernán: does each of them find what worries them? Only then open the debrief on your sheet.
+Save it as `preparation.md` and compare it with the solution before you go on.
 
-**Break.** You can stop here. To continue, what Part 3 says is enough.
+**Break.** You can stop here. To pick it up again, keep the format of your half page at hand.
 
-## Part 3. The trial doesn’t go as hoped (20 minutes)
+## Part 2. The simulated meeting (40 minutes)
 
-Two weeks later, here’s the data. The agreement was to approve each draft within an hour and to talk again if more than 1 in 10 ran over.
+Now you prepare another meeting, without sorted notes. The customer has already chosen the solution.
 
-- There were 40 drafts. Five ran over an hour.
-- All five arrived between 4 and 5 p.m. Since last week, one of the two people who approve has been leaving at 4.
-- None of the 40 had an old price.
-- Gabriela writes: “See? Just let them go out on their own.”
+1. Read [how to use them](../../../simulaciones/COMO-USARLAS.en.md).
+2. Open [your sheet](../../../simulaciones/01-discovery/quien-practica.en.md) and write another half page in 5 minutes.
+3. Hold the meeting: 15 minutes, with a timer.
+4. Save what was said in `conversation.md`. If it was spoken, write down your sentences as soon as it ends.
+5. Score yourself with the debrief linked at the end of your sheet.
 
-1. Do you have to talk again? Show the math.
-2. Write two ways out that don’t send anything without approval.
-3. Answer Gabriela in five lines or fewer, with a question she can decide on.
+If the other side breaks character or makes up a fact, use the sentences in “how to use them.” If it happens twice, start again.

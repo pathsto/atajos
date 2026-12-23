@@ -1,41 +1,28 @@
 ---
-original: 5fc168b7b35a
+original: 1064e4ed6806
 ---
-# Half a page before you walk in
+# “I’ll give you my phone and you can look through it”
 
-They write to you: “We want a robot for exchanges.” The meeting is tomorrow and lasts 30 minutes. What do you write down before you walk in?
+A fictional corner shop saw your demonstration and wants something similar. The offer is generous and has a problem: the people who wrote to that phone don’t know you’re going to read them. Before you open a file, there are three things to agree on.
 
-**You need:** a text file, and a person or an AI assistant for the simulated meeting.
-**When you finish you have:** `preparation.md`, with your half page, and `conversation.md`, with a meeting you ran.
-**Time:** about 90 minutes in two sessions. It’s an estimate.
+- **What you need:** to have shown a project of your own, even one with fictional data.
+- **What you’ll have done:** a permission ready to send, a list of the data you’ll ask for and a written condition for putting anything in production.
+- **Time:** between 45 and 60 minutes to get it ready, not measured. Working with a real business takes weeks.
 
-Preparing isn’t writing a script. It’s deciding what you want to leave with and what you won’t say in a rush. Half a page is enough.
+## Three conditions
 
-| Before the meeting | Example: a fictional shoe shop that asked for “a robot for exchanges” |
-|---|---|
-| **I want to leave with** | A recent case, with its dates, and a day to go and watch |
-| **I saw it** | The website doesn’t say how long an exchange takes |
-| **I was told** | “We have loads of exchanges,” by message |
-| **I’m guessing** | That most are about size |
-| **Three questions** | When was the last exchange? What happened from the moment the person called? Who sorted it out? |
-| **I won’t promise** | A date or a price |
+- **Written permission.** An email works if it says who gives it, what data you’ll see, what for, until when and how it’s cancelled. An offer made in conversation isn’t enough. Whoever authorizes it has to be entitled to decide about that data.
+- **A copy without personal data.** Ask them to remove names, phone numbers and addresses before they give it to you. Replacing them with a code isn’t enough if someone keeps the table that links them. Free text is the hardest part: people write phone numbers and health problems in any message. If it can’t be cleaned, don’t ask for it, and work with made-up cases that resemble it.
+- **Nothing in production without someone who answers for it.** It has to be a named person who accepts the system, knows how to turn it off and stays when you leave. If nobody comes forward, the project ends as a demo with the copy. That’s a result too.
 
-Separating what you saw from what you were told keeps you from walking in to confirm your own idea. “I was told” is for what someone who was there tells you. An opinion from someone who didn’t see it goes under “I’m guessing,” even if another person said it. Everything under “I’m guessing” should end up as a question.
+## How to choose the business
 
-## The clock
+Start with someone who can give you an hour a week and with a problem that comes up every day. One you can count: how often it happens and how long it takes. One where, if your tool is turned off, the business carries on as it did yesterday.
 
-In a 30-minute meeting you can use 3 to open, 20 to ask and 7 to close. It’s one possible split. What matters is keeping time for the close: that’s where you confirm what you understood.
+After that the path is the one you’ve already followed: look and measure, join what there is, check that it can be repeated, leave the decision with a person, compare versions and write the guide for when you’re not there. Everything else will change.
 
-## Two sentences in writing
+## What this doesn’t cover
 
-**To open:** “I’d like to understand what an exchange looks like today, with a real case. We can talk about the robot after that. Does that work for you?”
+This doesn’t replace your country’s rules on personal data. If the business deals with health, minors or other people’s money, first check with someone who knows those rules, or choose another problem.
 
-**For when they ask for a date:** “I don’t know today. On Friday I’ll tell you what I can do and by when.”
-
-The second one works if you deliver on Friday. Choose a day you can stick to.
-
-## Who’s missing
-
-Look at the list of people. If whoever does the work every day isn’t there, ask to talk to them. If whoever decides isn’t there, ask how the decision will be made.
-
-The [first meeting guide](../../../plantillas/01-primera-reunion.en.md) has more questions. Choose three or four: with twenty, you’ll be reading instead of listening.
+To go further: the GOV.UK service manual explains how to ask for consent from someone taking part in research. It’s about that person, not about the permission the business gives. The link is in the [sources](../../../recursos.json).

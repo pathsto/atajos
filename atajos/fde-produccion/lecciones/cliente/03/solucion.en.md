@@ -1,57 +1,44 @@
 ---
-original: 82a070fd4c1a
+original: 302e01d0fe85
 ---
-## The marks
+## Part 1
 
-| Sentences | Mark |
-|---|---|
-| 1, 2, 3, 5, 7 and 8 | F |
-| 10 | C |
-| 6 | L |
-| 4 and 9 | J |
+| # | Template | Who reads it and what they do |
+|---|---|---|
+| 1 | First meeting | You, to understand what’s going on before talking about an app |
+| 2 | Delay notice | Delia, to choose what she does from Thursday. Access has already been requested |
+| 3 | Runbook and handover | Ciro, to solve a failure without calling you |
+| 4 | Cases for an eval | You, to compare before and after the change |
 
-- **Sentence 4 jumps.** Omar said “I think” and “I’m not sure.” The sentence turns that into a fact and adds “without looking,” which nobody said.
-- **Sentence 6 leads.** It asks for an opinion about your solution. Almost anyone would say yes.
-- **Sentence 9 jumps.** It promises a date for something nobody has defined.
+In 1, a scope sheet comes too early: you don’t know what the problem is yet. In 2, the weekly update will mention the delay too, but Delia needs to know sooner.
 
-If you marked 6 with a J or 4 with an L, that’s fine as long as you explained the problem. What matters is finding it and changing it.
+## Part 2
 
-## The ones that could confuse you
+One possible version:
 
-- **Sentence 3** asks whether anyone approved it. It doesn’t assume so or accuse anyone.
-- **Sentence 8** doesn’t ask for a fact about the cards, but it does ask for a specific one: who was there.
-- **Sentence 10** looks like repetition. It gives Omar the chance to correct the number.
+> **Resolved without calling: 31 of 50.** Last week, 24. The goal is 30.
+>
+> **Stock failed on Saturday.** 6 of 9 answers used Friday’s and two people came for plants that weren’t there.
+>
+> **I need you to choose before Friday:** switch the assistant off on Saturdays, or have someone update the stock at 9 (10 minutes).
 
-## The three, rewritten
+Rows 1, 3 and 6 stay. They’re the result, what went wrong and the decision.
 
-- **4.** “We don’t know yet whether anyone approved it. Is it written down anywhere?”
-- **6.** “What had to be corrected in the other three orders?”
-- **9.** “I don’t have a date today. I’ll talk to Celina this afternoon and tomorrow I’ll tell you what the next step is.”
+- **Row 9 is deleted because it’s false.** Row 3 describes a problem that could happen again on Saturday.
+- **Row 2 goes to the technical notes.** It’s useful to whoever maintains the system.
+- **Rows 4 and 8 are deleted.** Delia decides nothing with them. You can thank the team directly.
+- **Rows 5 and 7 can stay or go.** Keep one as the fourth row if Delia follows it closely. The cost hasn’t changed and is far from the cap.
 
-Yours can be different. Check that 4 doesn’t blame anyone, that 6 doesn’t name a solution and that 9 says when you’ll answer.
+If you took out row 3 to make the note sound better, put it back: without it, Delia can’t tell why she has to choose.
 
-## What you really know
+## Part 4
 
-Omar says they redid four orders out of about ninety last month. In the latest one, the customer found the mistake, and we don’t know whether anyone checked it before printing.
+| What | What for | Minimum permission | Who grants it and when |
+|---|---|---|---|
+| Stock | Say whether a plant is available | Read the stock tab | Ciro, today |
+| Prices | Say how much it costs | “Reader” user | Delia, on Tuesday |
 
-That doesn’t show that a check was missing in all four. Nor how much redoing them cost: nobody asked.
+**We don’t need:** the customer tab or an administrator user.
+**If it can’t be separated:** Ciro copies the stock to another spreadsheet and shares only that one.
 
-## The new case
-
-It gets an **L**: “don’t they?” and “a lot” carry the answer. A better version: “How many bookings did you take by phone yesterday, and what did you have to do with each one?”
-
-## The problem page
-
-With Silvia’s meeting, one possible version:
-
-> **What’s happening:** families get results late and don’t know when they’ll be out.
-> **How much:** 14 days for the October 5 exam, according to Silvia. It’s a single exam.
-> **Where the time goes:** 3 days of marking, 1 until the sheets were handed in and 10 of waiting until they were entered.
-> **What they asked for:** an AI that marks.
-> **Why it may not be enough:** marking faster doesn’t touch the 10 days of waiting.
-> **What I don’t know yet:** whether other exams took as long, and whether Irma can enter results more often.
-> **I’m going to watch:** results being entered, on Monday, February 8, with Irma.
-
-With Omar’s conversation, “where the time or money goes” stays at “I didn’t ask.” That’s fine: the gap is your next question.
-
-Your page falls short if it says “they need” and names a tool. That’s a solution, and you haven’t gone to watch yet.
+Asking for “administrator, just in case” falls short: no answer from the assistant needs to change a price.

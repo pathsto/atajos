@@ -1,44 +1,54 @@
-## El primer aviso
+## Las marcas
 
-Las dos fechas están en la devolución de la reunión: martes 20 si la boletería confirma desde el jueves; lunes 19 si se espera. Una versión posible, si Amalia eligió la primera:
+| Frases | Marca |
+|---|---|
+| 1, 2, 3, 5, 7 y 8 | H |
+| 10 | C |
+| 6 | I |
+| 4 y 9 | S |
 
-> Amalia, como hablamos: **el jueves los abonados pueden pedir cambios, y la boletería confirma cada butaca.** El asistente solo ordena los pedidos.
->
-> Lo hacemos así porque hoy, en 3 de 40 pruebas, confirmó una butaca ocupada. Todavía no sabemos la causa.
->
-> Para la boletería son unos 25 pedidos ese día; dijiste que pueden con 40.
->
-> La versión completa estaría el martes 20 a primera hora, si corregir la falla lleva las 16 horas que calculamos. Mañana a última hora te confirmo esa fecha.
->
-> Si algo de esto cambia para ustedes, avisame mañana antes de las 12.
+- **La 4 salta.** Omar dijo «creo» y «no estoy seguro». La frase lo convierte en un hecho y suma «sin mirar», que nadie dijo.
+- **La 6 induce.** Pide una opinión sobre tu solución. Casi cualquiera diría que sí.
+- **La 9 salta.** Promete una fecha para algo que nadie definió.
 
-La frase «si corregir la falla lleva las 16 horas» prepara lo que viene. Sin ella, el segundo aviso parece una promesa rota.
+Si marcaste la 6 con S o la 4 con I, está bien si explicaste el problema. Lo que importa es encontrarla y cambiarla.
 
-## La fecha nueva
+## Las que podían confundir
 
-De las 24 horas ya se hicieron 3. Faltan 21, y después 8 de prueba: **29 horas**.
+- **La 3** pregunta si alguien lo aprobó. No lo da por hecho ni acusa.
+- **La 8** no pide un hecho sobre las tarjetas, pero sí uno concreto: quién estuvo ahí.
+- **La 10** parece repetir. Le da a Omar la oportunidad de corregir el número.
 
-| Día | Corregir | Probar | Quedan |
-|---|---:|---:|---:|
-| Jueves 15 | 8 | | 21 |
-| Viernes 16 | 8 | | 13 |
-| Lunes 19 | 5 | 3 | 5 |
-| Martes 20 | | 5 | 0 |
+## Las tres, de nuevo
 
-Está el **miércoles 21 a primera hora**. Si sumaste 24 + 8 = 32 horas desde el jueves, te da el mismo día por casualidad: olvidaste las 3 que ya estaban hechas. Si te dio martes 20, revisá si incluiste la prueba.
+- **4.** «Todavía no sabemos si alguien lo aprobó. ¿Queda anotado en algún lado?»
+- **6.** «¿Qué hubo que corregir en los otros tres pedidos?»
+- **9.** «Hoy no tengo una fecha. Hablo con Celina esta tarde y mañana te digo cuál es el próximo paso.»
 
-## El segundo aviso
+Las tuyas pueden ser distintas. Fijate que la 4 no culpe a nadie, que la 6 no nombre una solución y que la 9 diga cuándo vas a contestar.
 
-> Amalia, **la versión completa no va a estar el martes 20. Pasa al miércoles 21 a primera hora.**
->
-> Lo de mañana sigue igual: los abonados piden y la boletería confirma. Eso ya está probado.
->
-> Cambia que la boletería va a confirmar a mano un día más, el martes.
->
-> Encontramos la causa, así que esta fecha es más firme que la anterior. Todavía depende de la prueba del lunes y el martes.
->
-> ¿Podés contar con las dos personas de la boletería el martes? Contestame antes del viernes a las 12, así buscamos otra salida si no.
+## Qué sabés de verdad
 
-Son dos salidas válidas pedirle a Amalia ese día más o proponer que el martes no se tomen cambios. Tiene que quedar claro qué pasa el martes.
+Omar cuenta que el mes pasado rehicieron cuatro pedidos de unos noventa. En el último, el error lo encontró el cliente y no sabemos si alguien lo revisó antes de imprimir.
 
-No alcanza con «se complicó un poco más». Tampoco conviene acortar la prueba para salvar el martes 20: es la misma prueba que encontró la falla.
+Eso no muestra que falte una revisión en los cuatro. Tampoco cuánto costó rehacerlos: nadie lo preguntó.
+
+## El caso nuevo
+
+Lleva **I**: el «¿no?» y el «mucho» traen la respuesta. Una versión mejor: «¿Cuántos turnos tomaron ayer por teléfono y qué hubo que hacer con cada uno?».
+
+## La página del problema
+
+Con la reunión de Silvia, una versión posible:
+
+> **Qué pasa:** a las familias les llegan tarde las notas y no saben cuándo van a estar.
+> **Cuánto:** 14 días en el examen del 5 de octubre, según Silvia. Es un solo examen.
+> **Dónde se va el tiempo:** 3 días de corrección, 1 hasta entregar las planillas y 10 de espera hasta cargarlas.
+> **Lo que pidieron:** una IA que corrija.
+> **Por qué puede no alcanzar:** corregir más rápido no toca los 10 días de espera.
+> **Lo que todavía no sé:** si los otros exámenes tardaron igual, y si Irma puede cargar más seguido.
+> **Voy a mirar:** la carga de notas, el lunes 8 de febrero, con Irma.
+
+Con la charla de Omar, «dónde se va el tiempo o el dinero» queda en «no lo pregunté». Está bien: ese hueco es tu próxima pregunta.
+
+Tu página no cumple si dice «hace falta» y nombra una herramienta. Eso es una solución, y todavía no fuiste a mirar.

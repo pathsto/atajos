@@ -111,19 +111,19 @@
     },
     "python-random": {
       "titulo": "random — Generate pseudo-random numbers",
-      "por_que": "Project, data: why a script with a fixed seed gives everyone the same files."
+      "por_que": "Project data: why a script with a fixed seed gives everyone the same files."
     },
     "python-sqlite": {
       "titulo": "sqlite3 — DB-API 2.0 interface for SQLite databases",
-      "por_que": "Project, lesson 3: what `with con:` commits and what it rolls back when there’s an error."
+      "por_que": "“Run it twice without duplicates”: what `with con:` commits and what it rolls back when there’s an error."
     },
     "sqlite-upsert": {
       "titulo": "UPSERT",
-      "por_que": "Project, lesson 3: how to make an insert do nothing if the key was already there."
+      "por_que": "“Run it twice without duplicates”: how to make an insert do nothing if the key was already there."
     },
     "consentimiento": {
       "titulo": "Getting informed consent for user research",
-      "por_que": "Project, lesson 9: what to explain to someone taking part in research before using their data. It isn’t about the permission a business gives."
+      "por_que": "“A real business”: what to explain to someone taking part in research before using their data. It isn’t about the permission a business gives."
     },
     "kepler": {
       "titulo": "How Forward Deployed Engineering is done at Kepler (2026)",

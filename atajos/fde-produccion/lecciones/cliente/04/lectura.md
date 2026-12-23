@@ -1,30 +1,38 @@
-# De dos pedidos opuestos a una página
+# Media página antes de entrar
 
-Una rotisería ficticia quiere un asistente para los pedidos por mensaje. Marta, que vende, pide que los acepte todos. Luis, que cocina, pide que no acepte ninguno. Tenés 20 horas. ¿Por dónde empezás?
+Te escriben: «Queremos un robot para los cambios». La reunión es mañana y dura 30 minutos. ¿Qué anotás antes de entrar?
 
-**Necesitás:** una persona o un asistente de IA para la reunión simulada. El **scope** es lo que entra y lo que no entra en una versión.
-**Al terminar tenés:** `scope.md`, una primera versión que las dos partes pueden firmar, y la decisión de qué hacer cuando la prueba sale mal.
-**Tiempo:** unos 110 minutos en dos sesiones. Es una estimación.
+**Necesitás:** un archivo de texto y una persona o un asistente de IA para la reunión simulada.
+**Al terminar tenés:** `preparacion.md`, con tu media página, y `conversacion.md`, con una reunión hecha por vos.
+**Tiempo:** unos 90 minutos en dos sesiones. Es una estimación.
 
-## El recorrido, resuelto
+Prepararse no es escribir un guion. Es decidir con qué querés salir y qué no vas a decir por apuro. Alcanza con media página.
 
-**1. Pedí un hecho a cada persona.** Marta: el sábado se perdieron 6 pedidos porque nadie contestó. Luis: ese mismo sábado se aceptaron 5 que no pudo cocinar y hubo que devolver el dinero.
+| Antes de la reunión | Ejemplo: una zapatería ficticia que pidió «un robot para los cambios» |
+|---|---|
+| **Quiero salir con** | Un caso reciente, con sus fechas, y un día para ir a mirar |
+| **Lo vi** | La página no dice cuánto tarda un cambio |
+| **Me lo dijeron** | «Tenemos un montón de cambios», por mensaje |
+| **Lo supongo** | Que la mayoría son por el talle |
+| **Tres preguntas** | ¿Cuándo fue el último cambio? ¿Qué pasó desde que la persona llamó? ¿Quién lo resolvió? |
+| **No voy a prometer** | Una fecha ni un precio |
 
-**2. Cambiá lo que piden por lo que los preocupa.**
+Separar lo que viste de lo que te dijeron evita entrar a confirmar tu propia idea. «Me lo dijeron» es para lo que cuenta alguien que estuvo ahí. La opinión de quien no lo vio va en «lo supongo», aunque la haya dicho otra persona. Todo lo que está en «lo supongo» tiene que terminar en una pregunta.
 
-| Persona | Lo que pide | Qué la preocupa | Qué aceptaría |
-|---|---|---|---|
-| Marta | Aceptar todo | Que alguien se quede sin respuesta | Una respuesta en cinco minutos, aunque sea «no hay más» |
-| Luis | No aceptar nada | Cocinar más de lo que puede | Un tope de 30 pedidos |
+## El reloj
 
-**3. Buscá algo que respete las dos condiciones.** El asistente toma hasta 30 pedidos y al siguiente le contesta que por hoy no hay más. Contarlos y contestar lleva 12 horas; la prueba, 6. Son 18 de 20.
+En una reunión de 30 minutos podés usar 3 para abrir, 20 para preguntar y 7 para cerrar. Es un reparto posible. Lo importante es reservar el cierre: ahí confirmás lo que entendiste.
 
-**4. Decí qué queda afuera.** Cambiar el tope según el menú. Marta lo pidió y no entra ahora.
+## Dos frases escritas
 
-**5. Acordá cuándo se vuelve a hablar.** Si dos sábados seguidos se rechazan más de 10 pedidos, se revisa el tope.
+**Para abrir:** «Quiero entender cómo es hoy un cambio, con un caso real. Sobre el robot hablamos después de eso, ¿te parece?».
 
-## Dónde se suele caer
+**Para cuando te pidan una fecha:** «Hoy no la sé. El viernes te digo qué puedo hacer y para cuándo».
 
-- **Se parte la diferencia.** «Que acepte la mitad» no resuelve ninguna preocupación.
-- **Alguien acepta por cansancio.** Preguntá qué va a hacer esa persona el primer día. Si no puede contestar, todavía no aceptó.
-- **Falta quien sostiene el acuerdo.** Un tope que nadie carga no existe.
+La segunda sirve si el viernes cumplís. Elegí un día que puedas sostener.
+
+## Quién falta
+
+Mirá la lista de personas. Si no está quien hace el trabajo todos los días, pedí hablar con esa persona. Si no está quien decide, preguntá cómo se va a decidir.
+
+La [guía de la primera reunión](../../../plantillas/01-primera-reunion.md) trae más preguntas. Elegí tres o cuatro: con veinte, vas a estar leyendo en vez de escuchar.

@@ -109,4 +109,4 @@ Before you connect it, settle five things.
 
 Human approval stays as it is.
 
-The text and code of this project are distributed under [CC BY-SA 4.0](../../../LICENSE).
+The text and code of this project are distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en).

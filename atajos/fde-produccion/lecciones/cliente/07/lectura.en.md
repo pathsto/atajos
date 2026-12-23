@@ -1,26 +1,35 @@
 ---
-original: efcde3886649
+original: fb40301929b9
 ---
-# The request changes halfway
+# Telling them while there’s still a choice
 
-A fictional campsite asks you for an assistant for its emails. You’ll understand the problem with data, agree on a version and get started. Then a message arrives that changes what was agreed.
+It’s six in the evening and you’ve just found out that what you promised for the day after tomorrow won’t be ready. What do you need to know before you call?
 
-**You need:** a text editor, a spreadsheet or paper, whichever [templates](../../../plantillas/02-scope.en.md) you choose, and a person or an AI assistant for the meeting. Do simulated meetings 1 to 3 first: you’ll need what you practiced in them.
-**When you finish you have:** a folder with six documents that someone else could use to carry on the work without you.
-**Time:** five to five and a half hours, in three sessions. It’s our estimate; we haven’t measured it yet.
+**You need:** a person or an AI assistant for the simulated meeting, paper and a calculator.
+**When you finish you have:** `notice-1.md` and `notice-2.md`, two notices someone can decide with. The second corrects a date you gave in the first.
+**Time:** about 100 minutes in two sessions. It’s an estimate.
 
-| Session | What you leave done |
-|---|---|
-| 1. Before building | `problem.md`, `scope.md`, `access.md` |
-| 2. The change | The meeting and `agreement-2.md` |
-| 3. Before you leave | `eval.md`, `runbook.md` |
+## Work out the dates first
 
-This time there are no steps or gaps. The exercise gives you the facts and what you have to hand over. Which templates to use, what to ask and what to leave out is up to you.
+Write down the hours left and spread them day by day. With 14 hours of work at 6 a day from Thursday:
 
-## How to know if it’s right
+| Day | Hours | Left |
+|---|---:|---:|
+| Thursday | 6 | 8 |
+| Friday | 6 | 2 |
+| Monday | 2 | 0 |
 
-At the end of the exercise there are criteria you can check. There’s more than one good way out: what matters is that the math adds up, that every fact has a source and that nobody is left waiting for something that won’t happen.
+It ends on Monday. If you promise “Monday,” say what time; otherwise, promise first thing on Tuesday.
 
-## If you get stuck
+## What the notice has to answer
 
-Go back to the previous document. A scope that won’t close usually comes from a problem without a number, and a message that won’t come out, from missing math. If you’ve spent 30 minutes without progress, look only at that session’s part of the solution and carry on with its data. It’s still your work from there.
+1. What won’t be there, and what happens to whoever was counting on it?
+2. What can I choose? Each way out has a date and a cost.
+3. What don’t you know yet?
+4. How long do I have to answer you?
+
+The cause isn’t on the list. Give it if they ask or if it changes what there is to choose.
+
+## The second notice
+
+A new date can fail too. Say what it depends on when you give it: “If we find the cause tomorrow, it’ll be there on Tuesday.” If it changes, call again the same day. The second notice opens with the date that no longer holds.

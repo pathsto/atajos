@@ -1,39 +1,42 @@
 ---
-original: 672834d616d0
+original: 82faaf7b50c1
 ---
-## The page
+## One possible half page
 
-One possible version:
+**I want to leave with:** why the last few people called, as told by Rosa, and permission to write down the reasons for a day.
 
-| Moment | Our part | The distributor’s part |
-|---|---|---|
-| To get started | Price 12 + draft 10 + one-click approval 6 + trial 8 = **36 hours** | Give access to the current price list and the emails |
-| With each quote | Look up price and stock, prepare the draft | Hernán’s team approves it within an hour, from 9 to 5 |
-| Never | Show a price that isn’t from the current list | Send without anyone looking |
-| Not for now | Sending without review and automatic debt lookup | Hernán updates the list of twelve customers in debt every week, and his team looks after them |
-| To know if it worked | From two days to one hour | We talk again if more than 1 in 10 runs over an hour in two weeks |
+**I saw it:** b. **I was told:** a. It may be an estimate; the calls need counting. **I’m guessing:** c and d. Your colleague has an opinion, not something they saw at this laundry.
 
-**The math:** 36 ÷ 6 a day = 6 days. With access next Monday, it ends the Monday after. **They said yes:** Gabriela and Hernán.
+**Note e doesn’t go anywhere.** It’s a fact, but about another business. Keep it to yourself: if you say it on Thursday, “three weeks” becomes a promise.
 
-Other numbers work if Gabriela and Hernán accepted them. A total above 40 doesn’t, nor does dropping the trial, nor a cell where “someone” has to do something.
+**Three questions:**
 
-If you wrote “we didn’t agree on it” in two cells or more, go back to the meeting just for those.
+- To Rosa: “Can you tell me about yesterday’s last three calls?”
+- To Rosa: “What did you do to answer each one?”
+- To Damián: “What happened that made you decide to do something now?”
 
-## The trial
+**About the quote:** “I don’t know what’s needed yet, so any number today would be made up. If I can count calls with Rosa on Friday, I’ll send you a proposal with a price on Monday.”
 
-**The math.** 5 ÷ 40 = 12.5%. That’s more than 1 in 10, so you have to talk again. It doesn’t mean the first version failed: 35 of 40 went out within an hour and none had an old price.
+**The clock:** 3 minutes to open, 20 to ask, 7 to close. At least half the questions go to Rosa.
 
-**What the data shows.** All five are from the same hour, when only one person is left. It looks like a shift problem. It’s only a few cases; it’s worth asking what happened in each.
+## How to compare yours
 
-**Two possible ways out:**
+It’s fine if:
 
-- Someone else on Hernán’s team approves from 4 to 5. Cost: an hour of someone’s time a day.
-- Whatever arrives after 4 gets a “we’ll reply tomorrow before 10.” Cost: those customers wait longer, and one may buy elsewhere.
+- you can check on the way out whether you got what you wanted, beyond “understand better”;
+- c and d ended up as guesses;
+- at least one question asks about something that already happened;
+- the answer about the quote says when you’ll have one.
 
-**The message:**
+“Would older people use a chat?” is a weak question. It asks Rosa to guess. “How did the last person who came to pick up clothes get in touch?” brings a case.
 
-> Gabriela, 35 of 40 went out within an hour. The other five arrived after 4, when only one person is left to approve.
-> If they went out on their own, we’d lose the price check we agreed on with Hernán.
-> Would you rather he added someone from 4 to 5, or that we say those get an answer the next day before 10? I’ll ask him if he can do the first.
+Bringing a fixed price for finding out is valid too: “Two days to count calls and make a proposal.” That’s work you do know.
 
-The message doesn’t argue about whether Gabriela is right in general. It shows where the delay is and leaves her something to choose. “We’ll improve response times” falls short: it doesn’t say what changes tomorrow at 4.
+## The simulated meeting
+
+You’re done if `conversation.md` has your sentences and you can point to:
+
+- how many days passed between the exam and the results, and on which of them nobody was working;
+- what day you’ll go and watch, and whom.
+
+If the first fact is missing, you asked about the problem in general and not about the last exam. Go back to the meeting just for that part. If you got stuck at the start, repeat only the first three minutes.

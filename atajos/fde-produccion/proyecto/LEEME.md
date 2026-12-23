@@ -84,4 +84,4 @@ Antes de conectarlo, resolvé cinco cosas.
 
 La aprobación humana queda igual.
 
-El texto y el código de este proyecto se distribuyen bajo [CC BY-SA 4.0](../../../LICENSE).
+El texto y el código de este proyecto se distribuyen bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).

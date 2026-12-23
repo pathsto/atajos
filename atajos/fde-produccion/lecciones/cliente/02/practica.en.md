@@ -1,40 +1,26 @@
 ---
-original: 41f702f3a792
+original: 1ba96fb90a67
 ---
-A fictional laundry writes to you:
+# Answer the shop
 
-> “Hi, I’m Damián. We want an assistant on the website so people stop calling. Can you bring a quote on Thursday? We have 30 minutes. Rosa, who works the counter, will be there.”
+The complete message says: “I’ll give you my phone with all the customer chats and you can look through it. Leave the system on, I don’t understand any of it anyway.” Write:
 
-These are your notes:
+1. What you answer about the chats.
+2. The permission, in five lines.
+3. What has to happen before anything is left on.
 
-- a. Damián told you on the phone that they get “about a hundred calls a day.”
-- b. You looked at the website: it doesn’t say how to find out if an order is ready.
-- c. You think almost all the calls are to ask that.
-- d. A colleague who has never been to the laundry thinks the customers are older and won’t use a chat.
-- e. You did something similar for another business and it took three weeks.
+# Check a spreadsheet
 
-## Part 1. Your half page (15 minutes)
+The shop sends you this sample and says it’s already been cleaned:
 
-1. Write what you want to leave with, in one or two sentences.
-2. Put each note under “I saw it,” “I was told” or “I’m guessing.” If one isn’t useful for this meeting, say why.
-3. Write three questions: one for Damián, one for Rosa and another for whichever you choose.
-4. Write what you’ll answer when Damián asks for the quote.
-5. Split up the 30 minutes.
+| Code | Neighborhood | Date | Message |
+|---|---|---|---|
+| K-014 | Made-up Neighborhood | Nov 3 | You didn’t bring the batteries for my mother’s hearing aid |
+| K-015 | Made-up Neighborhood | Nov 3 | Let me know on 000-555-0142 when it arrives |
+| K-014 | Made-up Neighborhood | Nov 5 | Same thing again |
 
-If you can’t think of a question, take something from “I’m guessing” and ask for the last time it happened.
+The owner keeps a separate list with the name for each code. Mark what is still personal data or can lead to a person. Then write which columns you’d ask for to measure how long each complaint takes to resolve.
 
-Save it as `preparation.md` and compare it with the solution before you go on.
+# With a real business
 
-**Break.** You can stop here. To pick it up again, keep the format of your half page at hand.
-
-## Part 2. The simulated meeting (40 minutes)
-
-Now you prepare another meeting, without sorted notes. The customer has already chosen the solution.
-
-1. Read [how to use them](../../../simulaciones/COMO-USARLAS.en.md).
-2. Open [your sheet](../../../simulaciones/01-discovery/quien-practica.en.md) and write another half page in 5 minutes.
-3. Hold the meeting: 15 minutes, with a timer.
-4. Save what was said in `conversation.md`. If it was spoken, write down your sentences as soon as it ends.
-5. Score yourself with the debrief linked at the end of your sheet.
-
-If the other side breaks character or makes up a fact, use the sentences in “how to use them.” If it happens twice, start again.
+If you have someone to ask, send the permission and ask for just one thing: that they tell you how they resolved the last five cases, without names and without showing you the screen. Don’t build anything yet. If nobody accepts, carry on with another fictional case: the project doesn’t depend on this.

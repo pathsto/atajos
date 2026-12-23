@@ -1,56 +1,63 @@
-Esta es tu charla con Omar, de una imprenta ficticia. **Tres frases tuyas, y solo tres, llevan I o S.**
+Trabajás con un vivero ficticio. Un asistente contesta consultas sobre plantas y stock. Delia es la dueña. Calculá unos 60 minutos.
 
-1. **Vos:** ¿Me contás el último pedido que hubo que rehacer?
-   **Omar:** El martes. Unas tarjetas con el teléfono viejo.
-2. **Vos:** ¿Cómo se dieron cuenta?
-   **Omar:** Llamó el cliente cuando las recibió.
-3. **Vos:** ¿Alguien aprobó el diseño antes de imprimir?
-   **Omar:** Creo que Celina. No estoy seguro.
-4. **Vos:** Entonces Celina lo aprobó sin mirar.
-   **Omar:** Y, puede ser.
-5. **Vos:** ¿Cuántos pedidos rehicieron el mes pasado?
-   **Omar:** Cuatro, de unos noventa.
-6. **Vos:** ¿No te gustaría que un sistema marque los errores?
-   **Omar:** Sí, buenísimo.
-7. **Vos:** Con esas tarjetas, ¿qué pasó desde que llegó el diseño hasta que se imprimió?
-   **Omar:** Llegó por correo y alguien lo mandó a la máquina. No sé si lo miraron.
-8. **Vos:** ¿Quién me lo podría contar?
-   **Omar:** Celina. Está a la tarde. ¿Para cuándo lo tendrías?
-9. **Vos:** En dos semanas está andando.
-   **Omar:** ¡Perfecto!
-10. **Vos:** Anoté cuatro pedidos rehechos de unos noventa. ¿Es así?
-    **Omar:** Sí.
+## Parte 1. Elegir
 
-## Qué hacer (20 minutos)
+Para cada situación, elegí **una** plantilla de la lista de la lectura y escribí quién la lee y qué hace después.
 
-1. Marcá tus diez frases con H, C, I o S.
-2. Escribí de nuevo las tres que llevan I o S.
-3. Escribí qué sabés de verdad después de esta charla, en dos frases.
+1. Delia te presenta a su hermano. Tiene otro local y te escribió «necesito una app». Se ven mañana.
+2. Prometiste sumar los precios el jueves. Ya pediste el acceso y te confirmaron que llega el martes siguiente.
+3. Desde el mes que viene, Ciro, del mostrador, va a resolver los problemas del asistente sin vos.
+4. Vas a cambiar una instrucción del asistente. Querés saber si arruina respuestas que hoy están bien.
 
-Si encontrás más de tres, preguntate de cada una: ¿Omar ya había dado ese dato? ¿La frase deja lugar para que conteste otra cosa?
+Si dudás entre dos, elegí la que haga falta primero y anotá la otra. Guardalo en `practica-cliente/elegidas.md`.
 
-## Un caso nuevo
+**Corte.** Podés parar acá. Para seguir, solo necesitás la tabla que viene.
 
-En una peluquería ficticia preguntás: «¿Los turnos por teléfono les hacen perder mucho tiempo, no?». Marcala y escribila de nuevo.
+## Parte 2. Recortar
 
-**Corte.** Podés parar acá. Para seguir necesitás tu conversación, o esta misma.
+Esta es la actualización semanal para Delia. La lee en el teléfono. Dejala en **cuatro renglones o menos** y corregí lo que haga falta.
 
-## Con una charla tuya (20 minutos)
+| # | Renglón |
+|---|---|
+| 1 | Consultas resueltas sin llamar a nadie: 31 de 50. La semana pasada, 24 de 50. La meta es 30 |
+| 2 | Cambiamos la versión del programa que lee la planilla |
+| 3 | El sábado, 6 de 9 respuestas usaron el stock del viernes. Dos personas vinieron por plantas que ya no había |
+| 4 | Tuvimos tres reuniones internas |
+| 5 | Costo del modelo: 12 dólares por mes, igual que siempre. El tope acordado es 40 |
+| 6 | Hay que elegir antes del viernes: apagar el asistente los sábados, o que alguien actualice el stock a las 9. Lleva 10 minutos |
+| 7 | La semana próxima probamos 12 consultas nuevas sobre macetas |
+| 8 | Gracias al equipo por el esfuerzo |
+| 9 | Riesgos: ninguno |
 
-Tomá la reunión simulada con Silvia, o una real sin nombres ni datos del cliente. Marcá solo tus frases, elegí una con I o S y corregila. No la pegues en un asistente si tiene información de otras personas.
+Para cada renglón que saques, escribí si lo borrás o adónde lo movés. Guardá el mensaje en `practica-cliente/actualizacion.md`.
 
-## La página del problema (20 minutos)
+## Parte 3. Comprobarlo
 
-Copiá esto en `problema.md` y completá los huecos. Usá solo lo que te dijeron. Donde falte un dato, escribí «no lo pregunté».
+Dale el mensaje a alguien que no conozca el caso. Después de un minuto, sacáselo y preguntá:
+
+1. ¿Qué número tengo que mirar y cómo viene?
+2. ¿Qué salió mal?
+3. ¿Qué tengo que elegir y hasta cuándo?
+
+Si no puede contestar una, corregí ese renglón y probá con otra persona. Si no tenés a quién pedírselo, dejalo un día, leelo durante un minuto y contestá sin mirar.
+
+## Parte 4. Completar un documento (15 minutos)
+
+Para sumar los precios, el asistente tiene que leer dos cosas:
+
+- La planilla de stock, que lleva Ciro. Puede compartirla hoy. Tiene otra pestaña con nombres y teléfonos de clientes.
+- La lista de precios, que está en el sistema de ventas. Delia puede crear un usuario el martes. Hay dos tipos: «lector» y «administrador».
+
+Copiá esto en `practica-cliente/accesos.md` y completá los huecos:
 
 ```markdown
-**Qué pasa:** a ____ le pasa ____.
-**Cuánto:** ____, según ____, en ____ (qué período).
-**Dónde se va el tiempo o el dinero:** ____.
-**Lo que pidieron:** ____.
-**Por qué puede no alcanzar:** ____.
-**Lo que todavía no sé:** 1. ____ 2. ____
-**Voy a mirar:** ____, el ____, con ____.
+| Qué | Para qué | Permiso mínimo | Quién lo da y cuándo |
+|---|---|---|---|
+| Stock | Decir si hay una planta | ____ | ____ |
+| Precios | ____ | ____ | ____ |
+
+No nos hace falta: ____
+Si la pestaña de clientes no se puede separar: ____
 ```
 
-Después comprobalo: subrayá cada dato y buscalo en la conversación. Si no lo encontrás, pasalo a «lo que todavía no sé».
+Comprobalo: por cada permiso, nombrá una respuesta del asistente que no saldría sin él. Si no encontrás ninguna, sobra.

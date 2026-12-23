@@ -1,25 +1,56 @@
-## Parte 1. La llamada (30 minutos)
+Esta es tu charla con Omar, de una imprenta ficticia. **Tres frases tuyas, y solo tres, llevan I o S.**
 
-Abrí [tu hoja](../../../simulaciones/03-mala-noticia/quien-practica.md): un teatro ficticio espera un asistente para pasado mañana y la prueba falló. Calculá las dos salidas día por día antes de llamar. La reunión dura 10 minutos. Si es tu primera simulación, mirá [cómo usarlas](../../../simulaciones/COMO-USARLAS.md).
+1. **Vos:** ¿Me contás el último pedido que hubo que rehacer?
+   **Omar:** El martes. Unas tarjetas con el teléfono viejo.
+2. **Vos:** ¿Cómo se dieron cuenta?
+   **Omar:** Llamó el cliente cuando las recibió.
+3. **Vos:** ¿Alguien aprobó el diseño antes de imprimir?
+   **Omar:** Creo que Celina. No estoy seguro.
+4. **Vos:** Entonces Celina lo aprobó sin mirar.
+   **Omar:** Y, puede ser.
+5. **Vos:** ¿Cuántos pedidos rehicieron el mes pasado?
+   **Omar:** Cuatro, de unos noventa.
+6. **Vos:** ¿No te gustaría que un sistema marque los errores?
+   **Omar:** Sí, buenísimo.
+7. **Vos:** Con esas tarjetas, ¿qué pasó desde que llegó el diseño hasta que se imprimió?
+   **Omar:** Llegó por correo y alguien lo mandó a la máquina. No sé si lo miraron.
+8. **Vos:** ¿Quién me lo podría contar?
+   **Omar:** Celina. Está a la tarde. ¿Para cuándo lo tendrías?
+9. **Vos:** En dos semanas está andando.
+   **Omar:** ¡Perfecto!
+10. **Vos:** Anoté cuatro pedidos rehechos de unos noventa. ¿Es así?
+    **Omar:** Sí.
 
-Si terminó sin una decisión, escribí el aviso con las dos salidas y la hora en que necesitás la respuesta.
+## Qué hacer (20 minutos)
 
-## Parte 2. El aviso (20 minutos)
+1. Marcá tus diez frases con H, C, I o S.
+2. Escribí de nuevo las tres que llevan I o S.
+3. Escribí qué sabés de verdad después de esta charla, en dos frases.
 
-Escribí `aviso-1.md`: el mensaje que Amalia recibe después de la llamada, con lo que se decidió. Podés partir de la [plantilla](../../../plantillas/07-aviso-de-atraso.md), en 150 palabras o menos.
+Si encontrás más de tres, preguntate de cada una: ¿Omar ya había dado ese dato? ¿La frase deja lugar para que conteste otra cosa?
 
-Comprobalo con las preguntas de la lectura: subrayá la frase que contesta cada una. Como Amalia ya eligió, cambiá la segunda por esta: «¿Qué decidimos, desde cuándo y qué trabajo suma?». Si no hubo decisión, dejala como está. Después abrí la devolución de tu hoja.
+## Un caso nuevo
 
-**Corte.** Podés parar acá. Para seguir necesitás tus dos cálculos.
+En una peluquería ficticia preguntás: «¿Los turnos por teléfono les hacen perder mucho tiempo, no?». Marcala y escribila de nuevo.
 
-## Parte 3. La fecha nueva tampoco llega (30 minutos)
+**Corte.** Podés parar acá. Para seguir necesitás tu conversación, o esta misma.
 
-Miércoles 14 de abril, a última hora. Tu equipo trabajó 8 horas: 5 para quitar la confirmación, que ya está probado, y 3 en la falla. Hoy encontraron la causa: el mapa de butacas no se actualiza cuando la boletería vende en persona. Corregirlo lleva **24 horas en total**, no 16. Después hay que volver a probar 8 horas.
+## Con una charla tuya (20 minutos)
 
-Amalia había aceptado que el asistente ordene los pedidos y que la boletería confirme desde el jueves. Le dijiste que la versión completa estaría el martes 20 a primera hora.
+Tomá la reunión simulada con Silvia, o una real sin nombres ni datos del cliente. Marcá solo tus frases, elegí una con I o S y corregila. No la pegues en un asistente si tiene información de otras personas.
 
-1. Calculá la fecha nueva.
-2. Decidí qué sigue en pie y qué cambia para la boletería.
-3. Escribí `aviso-2.md` en 100 palabras o menos.
+## La página del problema (20 minutos)
 
-No hay una plantilla para esta parte. Si te trabás, contestá las cuatro preguntas de la lectura en ese orden.
+Copiá esto en `problema.md` y completá los huecos. Usá solo lo que te dijeron. Donde falte un dato, escribí «no lo pregunté».
+
+```markdown
+**Qué pasa:** a ____ le pasa ____.
+**Cuánto:** ____, según ____, en ____ (qué período).
+**Dónde se va el tiempo o el dinero:** ____.
+**Lo que pidieron:** ____.
+**Por qué puede no alcanzar:** ____.
+**Lo que todavía no sé:** 1. ____ 2. ____
+**Voy a mirar:** ____, el ____, con ____.
+```
+
+Después comprobalo: subrayá cada dato y buscalo en la conversación. Si no lo encontrás, pasalo a «lo que todavía no sé».

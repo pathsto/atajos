@@ -1,42 +1,31 @@
 ---
-original: 82faaf7b50c1
+original: 89a830aa1558
 ---
-## One possible half page
+# Answer the shop
 
-**I want to leave with:** why the last few people called, as told by Rosa, and permission to write down the reasons for a day.
+**1. The chats.** “Thank you, but not the phone. There are messages in there from people who don’t know I’d be reading them. Could you tell me about the last five complaints, without names and without me seeing the screen? I’ll only write down what kind of problem it was and how long it took.”
 
-**I saw it:** b. **I was told:** a. It may be an estimate; the calls need counting. **I’m guessing:** c and d. Your colleague has an opinion, not something they saw at this laundry.
+Looking at the screen together sounds more careful, and it also shows you customers’ messages.
 
-**Note e doesn’t go anywhere.** It’s a fact, but about another business. Keep it to yourself: if you say it on Thursday, “three weeks” becomes a promise.
+**2. The permission.** One possible version, to send by email and have them answer “yes”:
 
-**Three questions:**
+> I, [name], in charge of the shop, authorize [your name] to use a list of complaints without customers’ names, phone numbers or texts.
+> It’s for studying why replies take so long and building a demo.
+> They’ll keep it on their computer and won’t share it.
+> They’ll delete it by [date], or earlier if I ask.
+> This permission doesn’t include connecting anything to the shop’s systems.
 
-- To Rosa: “Can you tell me about yesterday’s last three calls?”
-- To Rosa: “What did you do to answer each one?”
-- To Damián: “What happened that made you decide to do something now?”
+**3. To leave something on.** There has to be a person at the shop who agrees to answer for the system, knows how to turn it off and has followed the runbook once without help. “I don’t understand any of it” means that person isn’t there yet. Meanwhile you can show the demo and use what you learned by hand.
 
-**About the quote:** “I don’t know what’s needed yet, so any number today would be made up. If I can count calls with Rosa on Friday, I’ll send you a proposal with a price on Monday.”
+If you suggested another way of looking at the cases, check that nobody gives you more data than you need and that it’s in writing.
 
-**The clock:** 3 minutes to open, 20 to ask, 7 to close. At least half the questions go to Rosa.
+# The “clean” spreadsheet
 
-## How to compare yours
+- **The code.** The owner has the list that links it to a name. It also shows that K-014 complained twice.
+- **The first message.** It’s about the health of someone close to them. Even though it doesn’t say who, together with the code you can tell.
+- **The second message.** It has a phone number written in the text. Removing the “phone” column didn’t take it out.
+- **The neighborhood and the date.** On their own they say little. In a small neighborhood, next to the message, they may be enough to recognize someone.
 
-It’s fine if:
+Four columns are enough to measure delays: a new complaint number that doesn’t come from any list; when it came in; when it was resolved; and the type of problem, chosen from three or four options. The text isn’t needed. If you need it later for something else, ask for it separately and give the reason.
 
-- you can check on the way out whether you got what you wanted, beyond “understand better”;
-- c and d ended up as guesses;
-- at least one question asks about something that already happened;
-- the answer about the quote says when you’ll have one.
-
-“Would older people use a chat?” is a weak question. It asks Rosa to guess. “How did the last person who came to pick up clothes get in touch?” brings a case.
-
-Bringing a fixed price for finding out is valid too: “Two days to count calls and make a proposal.” That’s work you do know.
-
-## The simulated meeting
-
-You’re done if `conversation.md` has your sentences and you can point to:
-
-- how many days passed between the exam and the results, and on which of them nobody was working;
-- what day you’ll go and watch, and whom.
-
-If the first fact is missing, you asked about the problem in general and not about the last exam. Go back to the meeting just for that part. If you got stuck at the start, repeat only the first three minutes.
+Your answer can include another column if it explains which calculation can’t be done without it.

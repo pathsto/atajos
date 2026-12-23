@@ -6,7 +6,7 @@ A shortcut is a short course built around a specific question. Read a single les
 
 **[Failing well](atajos/fallar-bien/INICIO.en.md)** · Draft · How much failure can a service tolerate, and what can we learn when it breaks? Eight lessons covering Google SRE, Cloudflare, Netflix and Stripe.
 
-**[FDE: from request to production](atajos/fde-produccion/INICIO.en.md)** · Draft · A customer asks for “an AI.” What do you do from that day until something useful is up and running? Nine lessons with paper exercises on the work of a Forward Deployed Engineer.
+**[FDE: from request to production](atajos/fde-produccion/INICIO.en.md)** · Draft · A customer asks for “an AI.” What do you do from that day until something useful is up and running? A short course on the work of a Forward Deployed Engineer: understanding a request, building an assistant, handing it over and working with the customer.
 
 ## Add a shortcut
 

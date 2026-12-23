@@ -1,6 +1,6 @@
 # Lo que pasó el jueves 11
 
-**No abras esto** hasta haber terminado la sesión 1 del [caso completo](../../lecciones/cliente/07/practica.md). Caso ficticio.
+**No abras esto** hasta haber terminado la sesión 1 del [caso completo](../../lecciones/cliente/09/practica.md). Caso ficticio.
 
 Suponé que Irene, Bruno y Pía aceptaron esta versión: A, B, C, D, E y G, 50 horas, lista el lunes 22 a primera hora. Si la tuya era distinta, guardala y seguí con esta, así los datos coinciden.
 

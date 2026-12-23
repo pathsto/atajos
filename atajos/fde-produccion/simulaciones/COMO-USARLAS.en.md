@@ -10,7 +10,7 @@ They’re all fictional. You can do them with another person or with any AI assi
 | 1. The customer has already chosen the solution | Before measuring or building | 15 min | Getting from the request to the problem | [Your sheet](01-discovery/quien-practica.en.md) |
 | 2. Two stakeholders want opposite things | Before closing the scope | 20 min | Agreeing on a first version | [Your sheet](02-scope/quien-practica.en.md) |
 | 3. Bad news two days before the date | When delivering | 10 min | Saying it in time and with options | [Your sheet](03-mala-noticia/quien-practica.en.md) |
-| 4. The request changes halfway | At the end, once you’ve done the others | 20 min | Redoing an agreement already signed | [The complete case](../lecciones/cliente/07/practica.en.md) |
+| 4. The request changes halfway | At the end, once you’ve done the others | 20 min | Redoing an agreement already signed | [The complete case](../lecciones/cliente/09/practica.en.md) |
 
 ## How it works
 

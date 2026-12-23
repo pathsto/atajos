@@ -3,7 +3,7 @@ original: a5d5afd51a38
 ---
 # What happened on Thursday the 11th
 
-**Don’t open this** until you’ve finished session 1 of the [complete case](../../lecciones/cliente/07/practica.en.md). Fictional case.
+**Don’t open this** until you’ve finished session 1 of the [complete case](../../lecciones/cliente/09/practica.en.md). Fictional case.
 
 Suppose Irene, Bruno and Pía accepted this version: A, B, C, D, E and G, 50 hours, ready first thing on Monday the 22nd. If yours was different, save it and carry on with this one, so the data matches.
 

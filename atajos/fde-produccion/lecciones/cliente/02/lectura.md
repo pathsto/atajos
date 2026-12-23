@@ -1,38 +1,25 @@
-# Media página antes de entrar
+# «Te paso mi celular y vas viendo»
 
-Te escriben: «Queremos un robot para los cambios». La reunión es mañana y dura 30 minutos. ¿Qué anotás antes de entrar?
+Un kiosco ficticio vio tu demostración y quiere algo parecido. La oferta es generosa y tiene un problema: en ese celular escribieron personas que no saben que las vas a leer. Antes de abrir un archivo hay que acordar tres cosas.
 
-**Necesitás:** un archivo de texto y una persona o un asistente de IA para la reunión simulada.
-**Al terminar tenés:** `preparacion.md`, con tu media página, y `conversacion.md`, con una reunión hecha por vos.
-**Tiempo:** unos 90 minutos en dos sesiones. Es una estimación.
+- **Qué necesitás:** haber mostrado un proyecto propio, aunque sea con datos ficticios.
+- **Qué queda hecho:** un permiso listo para mandar, una lista de los datos que vas a pedir y una condición escrita para poner algo en producción.
+- **Tiempo:** entre 45 y 60 minutos para dejarlo preparado, sin medir. El trabajo con un negocio real lleva semanas.
 
-Prepararse no es escribir un guion. Es decidir con qué querés salir y qué no vas a decir por apuro. Alcanza con media página.
+## Tres condiciones
 
-| Antes de la reunión | Ejemplo: una zapatería ficticia que pidió «un robot para los cambios» |
-|---|---|
-| **Quiero salir con** | Un caso reciente, con sus fechas, y un día para ir a mirar |
-| **Lo vi** | La página no dice cuánto tarda un cambio |
-| **Me lo dijeron** | «Tenemos un montón de cambios», por mensaje |
-| **Lo supongo** | Que la mayoría son por el talle |
-| **Tres preguntas** | ¿Cuándo fue el último cambio? ¿Qué pasó desde que la persona llamó? ¿Quién lo resolvió? |
-| **No voy a prometer** | Una fecha ni un precio |
+- **Permiso escrito.** Un correo sirve, si dice quién lo da, qué datos vas a ver, para qué, hasta cuándo y cómo se cancela. Que te lo ofrezcan en una charla no alcanza. Quien autoriza tiene que poder decidir sobre esos datos.
+- **Una copia sin datos personales.** Pedí que saquen nombres, teléfonos y direcciones antes de dártela. Reemplazarlos por un código no alcanza si alguien conserva la tabla que los une. El texto libre es lo más difícil: la gente escribe teléfonos y problemas de salud en cualquier mensaje. Si no se puede limpiar, no lo pidas y trabajá con casos inventados que se le parezcan.
+- **Nada en producción sin alguien que responda.** Tiene que ser una persona con nombre, que acepta el sistema, sabe apagarlo y se queda cuando vos te vas. Si no aparece, el proyecto termina en una demo con la copia. Eso también es un resultado.
 
-Separar lo que viste de lo que te dijeron evita entrar a confirmar tu propia idea. «Me lo dijeron» es para lo que cuenta alguien que estuvo ahí. La opinión de quien no lo vio va en «lo supongo», aunque la haya dicho otra persona. Todo lo que está en «lo supongo» tiene que terminar en una pregunta.
+## Cómo elegir el negocio
 
-## El reloj
+Empezá por alguien que te pueda dedicar una hora por semana y por un problema que se repita todos los días. Que se pueda contar: cuántas veces pasa y cuánto tarda. Que si tu herramienta se apaga, el negocio siga como hasta ayer.
 
-En una reunión de 30 minutos podés usar 3 para abrir, 20 para preguntar y 7 para cerrar. Es un reparto posible. Lo importante es reservar el cierre: ahí confirmás lo que entendiste.
+Después el recorrido es el mismo que ya hiciste: mirar y medir, unir lo que haya, probar que se puede repetir, dejar la decisión en una persona, comparar versiones y escribir la guía para cuando no estés. Va a cambiar todo lo demás.
 
-## Dos frases escritas
+## Lo que esto no cubre
 
-**Para abrir:** «Quiero entender cómo es hoy un cambio, con un caso real. Sobre el robot hablamos después de eso, ¿te parece?».
+Esto no reemplaza las reglas de tu país sobre datos personales. Si el negocio trabaja con salud, menores o dinero de otras personas, consultá antes con alguien que las conozca o elegí otro problema.
 
-**Para cuando te pidan una fecha:** «Hoy no la sé. El viernes te digo qué puedo hacer y para cuándo».
-
-La segunda sirve si el viernes cumplís. Elegí un día que puedas sostener.
-
-## Quién falta
-
-Mirá la lista de personas. Si no está quien hace el trabajo todos los días, pedí hablar con esa persona. Si no está quien decide, preguntá cómo se va a decidir.
-
-La [guía de la primera reunión](../../../plantillas/01-primera-reunion.md) trae más preguntas. Elegí tres o cuatro: con veinte, vas a estar leyendo en vez de escuchar.
+Para seguir: el manual de servicios de GOV.UK explica cómo pedirle consentimiento a quien participa de una investigación. Habla de esa persona, no del permiso que da el negocio. El enlace está en las [fuentes](../../../recursos.json).

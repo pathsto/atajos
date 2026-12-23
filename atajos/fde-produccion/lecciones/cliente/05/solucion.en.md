@@ -1,47 +1,57 @@
 ---
-original: eeb350a3f98a
+original: 82a070fd4c1a
 ---
-## The first notice
+## The marks
 
-Both dates are in the meeting’s debrief: Tuesday the 20th if the box office confirms from Thursday; Monday the 19th if you wait. One possible version, if Amalia chose the first:
+| Sentences | Mark |
+|---|---|
+| 1, 2, 3, 5, 7 and 8 | F |
+| 10 | C |
+| 6 | L |
+| 4 and 9 | J |
 
-> Amalia, as we discussed: **on Thursday ticket holders can request changes, and the box office confirms each seat.** The assistant only sorts the requests.
->
-> We’re doing it this way because today, in 3 of 40 tests, it confirmed a seat that was taken. We don’t know the cause yet.
->
-> For the box office it’s about 25 requests that day; you said they can handle 40.
->
-> The full version should be there first thing on Tuesday the 20th, if fixing the failure takes the 16 hours we estimated. I’ll confirm that date by the end of tomorrow.
->
-> If any of this changes for you, let me know tomorrow before noon.
+- **Sentence 4 jumps.** Omar said “I think” and “I’m not sure.” The sentence turns that into a fact and adds “without looking,” which nobody said.
+- **Sentence 6 leads.** It asks for an opinion about your solution. Almost anyone would say yes.
+- **Sentence 9 jumps.** It promises a date for something nobody has defined.
 
-The phrase “if fixing the failure takes the 16 hours” prepares what comes next. Without it, the second notice looks like a broken promise.
+If you marked 6 with a J or 4 with an L, that’s fine as long as you explained the problem. What matters is finding it and changing it.
 
-## The new date
+## The ones that could confuse you
 
-Of the 24 hours, 3 are already done. That leaves 21, then 8 of testing: **29 hours**.
+- **Sentence 3** asks whether anyone approved it. It doesn’t assume so or accuse anyone.
+- **Sentence 8** doesn’t ask for a fact about the cards, but it does ask for a specific one: who was there.
+- **Sentence 10** looks like repetition. It gives Omar the chance to correct the number.
 
-| Day | Fix | Test | Left |
-|---|---:|---:|---:|
-| Thursday 15 | 8 | | 21 |
-| Friday 16 | 8 | | 13 |
-| Monday 19 | 5 | 3 | 5 |
-| Tuesday 20 | | 5 | 0 |
+## The three, rewritten
 
-It’s there **first thing on Wednesday the 21st**. If you added 24 + 8 = 32 hours from Thursday, you get the same day by chance: you forgot the 3 already done. If you got Tuesday the 20th, check whether you included the testing.
+- **4.** “We don’t know yet whether anyone approved it. Is it written down anywhere?”
+- **6.** “What had to be corrected in the other three orders?”
+- **9.** “I don’t have a date today. I’ll talk to Celina this afternoon and tomorrow I’ll tell you what the next step is.”
 
-## The second notice
+Yours can be different. Check that 4 doesn’t blame anyone, that 6 doesn’t name a solution and that 9 says when you’ll answer.
 
-> Amalia, **the full version won’t be there on Tuesday the 20th. It moves to first thing on Wednesday the 21st.**
->
-> Tomorrow stays the same: ticket holders request and the box office confirms. That’s already been tested.
->
-> What changes is that the box office will confirm by hand for one more day, Tuesday.
->
-> We found the cause, so this date is firmer than the last one. It still depends on Monday’s and Tuesday’s testing.
->
-> Can you count on both people at the box office on Tuesday? Let me know before noon on Friday, so we can find another way if not.
+## What you really know
 
-Asking Amalia for that extra day and proposing not to take changes on Tuesday are both valid. What happens on Tuesday has to be clear.
+Omar says they redid four orders out of about ninety last month. In the latest one, the customer found the mistake, and we don’t know whether anyone checked it before printing.
 
-“It got a bit more complicated” isn’t enough. Nor is it a good idea to cut the testing short to save Tuesday the 20th: it’s the same test that found the failure.
+That doesn’t show that a check was missing in all four. Nor how much redoing them cost: nobody asked.
+
+## The new case
+
+It gets an **L**: “don’t they?” and “a lot” carry the answer. A better version: “How many bookings did you take by phone yesterday, and what did you have to do with each one?”
+
+## The problem page
+
+With Silvia’s meeting, one possible version:
+
+> **What’s happening:** families get results late and don’t know when they’ll be out.
+> **How much:** 14 days for the October 5 exam, according to Silvia. It’s a single exam.
+> **Where the time goes:** 3 days of marking, 1 until the sheets were handed in and 10 of waiting until they were entered.
+> **What they asked for:** an AI that marks.
+> **Why it may not be enough:** marking faster doesn’t touch the 10 days of waiting.
+> **What I don’t know yet:** whether other exams took as long, and whether Irma can enter results more often.
+> **I’m going to watch:** results being entered, on Monday, February 8, with Irma.
+
+With Omar’s conversation, “where the time or money goes” stays at “I didn’t ask.” That’s fine: the gap is your next question.
+
+Your page falls short if it says “they need” and names a tool. That’s a solution, and you haven’t gone to watch yet.

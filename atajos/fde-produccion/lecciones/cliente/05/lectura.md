@@ -1,32 +1,44 @@
-# Avisar cuando todavía se puede elegir
+# Leer lo que dijiste
 
-Son las seis de la tarde y acabás de descubrir que lo que prometiste para pasado mañana no va a estar. ¿Qué tenés que saber antes de llamar?
+Tenés las notas de una reunión y una idea de lo que pasa. ¿Cuánto de eso te lo dijeron y cuánto lo pusiste vos?
 
-**Necesitás:** una persona o un asistente de IA para la reunión simulada, papel y una calculadora.
-**Al terminar tenés:** `aviso-1.md` y `aviso-2.md`, dos avisos con los que alguien puede decidir. El segundo corrige una fecha que diste en el primero.
-**Tiempo:** unos 100 minutos en dos sesiones. Es una estimación.
+**Necesitás:** las notas de una reunión, real o simulada. Si no tenés, la práctica trae una completa.
+**Al terminar tenés:** tu conversación marcada y `problema.md`, una página que el cliente puede corregir.
+**Tiempo:** unos 90 minutos en dos sesiones. Es una estimación.
 
-## Las fechas se calculan antes
+Después de una reunión, uno recuerda lo que quiso preguntar. Las notas muestran lo que preguntó. Revisalas el mismo día.
 
-Escribí las horas que faltan y repartilas día por día. Con 14 horas de trabajo a 6 por día desde el jueves:
+Si vas a grabar, pedí permiso antes. Si no podés, escribí tus frases apenas termine, con las palabras más parecidas que recuerdes.
 
-| Día | Horas | Quedan |
-|---|---:|---:|
-| Jueves | 6 | 8 |
-| Viernes | 6 | 2 |
-| Lunes | 2 | 0 |
+## Cuatro marcas
 
-Termina el lunes. Si prometés «el lunes», aclará a qué hora; si no, prometé el martes a primera hora.
+Poné una marca al lado de cada frase **tuya**:
 
-## Lo que el aviso tiene que contestar
+| Marca | Qué es | Ejemplo |
+|---|---|---|
+| **H** | Pide un hecho: algo que pasó, quién, cuándo, cuánto | «¿Cuándo fue la última vez?» |
+| **C** | Confirma: repite lo que oíste y deja que lo corrijan | «Fueron tres, ¿es así?» |
+| **I** | Induce: trae la respuesta o tu solución adentro | «¿No sería mejor que avise solo?» |
+| **S** | Salta: da por cierto algo que nadie sabe todavía, o lo promete | «Eso sale en una semana» |
 
-1. ¿Qué no va a estar, y qué le pasa a quien contaba con eso?
-2. ¿Qué puedo elegir? Cada salida lleva fecha y costo.
-3. ¿Qué no sabés todavía?
-4. ¿Hasta cuándo puedo contestarte?
+H y C te dejan más información. I y S te dejan más tranquilo, y a veces nada más. Una frase como «gracias» o «sigo» no lleva marca.
 
-La causa no está en la lista. Contala si te la preguntan o si cambia lo que hay que elegir.
+## Una charla marcada
 
-## El segundo aviso
+En una heladería ficticia, Rita cuenta que se tira helado.
 
-Una fecha nueva también puede fallar. Decí de qué depende cuando la des: «Si mañana encontramos la causa, está el martes». Si cambia, volvé a llamar el mismo día. El segundo aviso empieza por la fecha que ya no vale.
+> **Vos:** ¿Cuánto tiraron ayer? **(H)**
+> **Rita:** Dos baldes.
+> **Vos:** ¿Te ayudaría saber cuánto se va a vender? **(I)**
+> **Rita:** Seguro.
+> **Vos:** Entonces el problema es que preparan de más. **(S)**
+> **Rita:** Supongo.
+
+«Seguro» no enseña nada: ¿quién diría que no? Y nadie contó por qué se tiraron los baldes. Pudo ser un corte de luz.
+
+**La I, corregida:** «¿Qué pasó con esos dos baldes?».
+**La S, corregida:** «Todavía no sé por qué se tiraron. ¿Quién lo vio?».
+
+## Qué hacer con las marcas
+
+Elegí **una** frase con I o S y escribila de nuevo. Practicá esa la próxima vez. Contar cuántas H tuviste no mide si la reunión fue buena: una sola, bien puesta, puede cambiar el trabajo.
