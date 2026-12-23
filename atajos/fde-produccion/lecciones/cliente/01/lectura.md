@@ -7,7 +7,7 @@ Vas a terminar con cuatro documentos elegidos, una actualización que otra perso
 
 Una plantilla sirve si ayuda a una persona a decidir algo. Antes de abrir una, contestá: ¿quién la va a leer y qué va a hacer después?
 
-**Scope** es lo que entra y lo que no entra en una versión. Una **eval** es una prueba con casos y respuestas esperadas. Un **runbook** es una guía para resolver una falla conocida.
+**Scope** es lo que entra y lo que no entra en una versión. Una **eval** compara las respuestas con casos escritos de antemano. Un **runbook** es una guía para resolver una falla conocida.
 
 | Etapa | Lo que pasa | Plantilla |
 |---|---|---|

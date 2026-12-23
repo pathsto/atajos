@@ -1,5 +1,5 @@
 ---
-original: bd0d13dc5f14
+original: efcde3886649
 ---
 # The request changes halfway
 
@@ -7,7 +7,7 @@ A fictional campsite asks you for an assistant for its emails. You’ll understa
 
 **You need:** a text editor, a spreadsheet or paper, whichever [templates](../../../plantillas/02-scope.en.md) you choose, and a person or an AI assistant for the meeting. Do simulated meetings 1 to 3 first: you’ll need what you practiced in them.
 **When you finish you have:** a folder with six documents that someone else could use to carry on the work without you.
-**Time:** five to six hours, in three sessions. It’s our estimate; we haven’t measured it yet.
+**Time:** five to five and a half hours, in three sessions. It’s our estimate; we haven’t measured it yet.
 
 | Session | What you leave done |
 |---|---|

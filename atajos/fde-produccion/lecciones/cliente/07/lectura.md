@@ -4,7 +4,7 @@ Un camping ficticio te pide un asistente para sus correos. Vas a entender el pro
 
 **Necesitás:** un editor de texto, una planilla de cálculo o papel, las [plantillas](../../../plantillas/02-scope.md) que elijas y una persona o un asistente de IA para la reunión. Hacé antes las reuniones simuladas 1 a 3: acá vas a necesitar lo que practicaste en ellas.
 **Al terminar tenés:** una carpeta con seis documentos que otra persona podría usar para seguir el trabajo sin vos.
-**Tiempo:** entre cinco y seis horas, en tres sesiones. Es una estimación nuestra; todavía no la medimos.
+**Tiempo:** entre cinco horas y cinco horas y media, en tres sesiones. Es una estimación nuestra; todavía no la medimos.
 
 | Sesión | Qué dejás hecho |
 |---|---|

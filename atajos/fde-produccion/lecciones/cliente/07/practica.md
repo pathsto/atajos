@@ -58,7 +58,7 @@ Dale el runbook a otra persona y pedile que diga en voz alta qué haría. No la 
 ## Criterios
 
 1. El número del problema se puede volver a calcular desde el archivo, y dice qué filas dejaste afuera.
-2. Las horas del scope suman bien y llevan a su fecha.
+2. Las horas del scope y las del segundo acuerdo suman bien y llevan a sus fechas.
 3. Ninguna cuenta recibe un permiso que no usa, tampoco después del cambio.
 4. En la reunión preguntaste para qué hace falta la fecha nueva antes de ofrecer una salida.
 5. El segundo acuerdo dice qué pasa el miércoles 17 y quién lo hace.

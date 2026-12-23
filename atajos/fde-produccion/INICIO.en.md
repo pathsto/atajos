@@ -1,5 +1,5 @@
 ---
-original: e7df4277e9be
+original: 63fd0c492872
 ---
 # FDE: from request to production
 
@@ -25,7 +25,7 @@ For these nine parts, set aside 20 to 45 minutes per step and an hour for the la
 
 ## Using it with a real customer
 
-Seven lessons to practice the meetings and documents that surround the code. Help tapers off: the first includes a worked example and the last, a request that changes halfway, with no steps. You can start here. Each lesson says what it needs, what you’ll have done and where to stop; they take from 45 minutes to six hours. About fourteen hours in total, by our estimate.
+Seven lessons to practice the meetings and documents that surround the code. Help tapers off: the first includes a worked example and the last, a request that changes halfway, with no steps. You can start here. Each lesson says what it needs, what you’ll have done and where to stop; they take from 45 minutes to five and a half hours. About fourteen hours in total, by our estimate.
 
 1. [Choosing and trimming a document](./unidades/02-cliente/01-documento/texto.en.md) · [Question](./unidades/02-cliente/01-documento/capsula.en.json)
 2. [Preparing and holding a first meeting](./unidades/02-cliente/02-reunion/texto.en.md) · [Question](./unidades/02-cliente/02-reunion/capsula.en.json)

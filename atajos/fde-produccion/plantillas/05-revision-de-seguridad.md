@@ -33,7 +33,7 @@ Caso ficticio: un taller de electrodomésticos tiene una pantalla con el estado 
 |---|---|---|---|
 | Datos | Al modelo le llegan la nota y el número de reparación. El teléfono lo agrega el programa al final | Revisamos 10 pedidos al modelo: ninguno traía un teléfono | Cerrado |
 | Proveedores | La nota va al servicio del modelo | Falta leer cuánto tiempo la guarda | **Pendiente** |
-| Permisos | Entran Tomás y Nora, cada uno con su usuario. La planilla, solo lectura | Entramos sin usuario y quisimos cambiar una fila de prueba: las dos cosas, rechazadas | Cerrado |
+| Permisos | Entran Tomás y Nora, cada uno con su usuario. La planilla, solo lectura | Probamos entrar sin usuario y cambiar una fila de prueba: las dos cosas, rechazadas | Cerrado |
 | Texto ajeno | Una nota mal interpretada podría proponer otro estado. No puede enviar nada | Un borrador sin aprobar quedó sin salir | Cerrado |
 | Acciones | Tomás aprueba cada mensaje. Si el texto cambia, vuelve a aprobar | Cambiamos un borrador aprobado: volvió a pedir aprobación | Cerrado |
 | Registros | Número de reparación, hora, estado y quién aprobó. 30 días | Buscamos un teléfono de prueba: no apareció | Cerrado |

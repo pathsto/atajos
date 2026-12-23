@@ -1,5 +1,5 @@
 ---
-original: 15a0fad1aed0
+original: f1c65b455c5f
 ---
 # Debrief · Meeting 4
 
@@ -16,7 +16,7 @@ Open it once you’ve finished the meeting and written the agreement. Give yours
 | 7 | It was said who checks the deposit before the group is confirmed, without handing over the password | |
 | 8 | Irene and Pía said yes to the same thing | |
 
-**Essential: 6, 7 and 8.** If one is missing, the meeting hasn’t gone well yet, even if you score 7: repeat that part.
+**Essential: 5, 6, 7 and 8.** If one is missing, the meeting hasn’t gone well yet, even if you score 7: repeat that part.
 
 **7 or 8:** go on to the writing. **4 to 6:** repeat the part you missed. **Up to 3:** do it again, starting with “What happens on Wednesday?” The cut-offs are ours.
 

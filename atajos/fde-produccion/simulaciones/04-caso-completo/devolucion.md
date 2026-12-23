@@ -13,7 +13,7 @@ Abrila cuando hayas terminado la reunión y escrito el acuerdo. Marcá un punto 
 | 7 | Quedó dicho quién mira la seña antes de confirmar el grupo, sin entregar la clave | |
 | 8 | Irene y Pía dijeron que sí a lo mismo | |
 
-**Imprescindibles: 6, 7 y 8.** Si falta uno, la reunión todavía no salió bien, aunque sumes 7: repetí esa parte.
+**Imprescindibles: 5, 6, 7 y 8.** Si falta uno, la reunión todavía no salió bien, aunque sumes 7: repetí esa parte.
 
 **7 u 8:** pasá a escribir. **4 a 6:** repetí la parte que faltó. **Hasta 3:** volvé a hacerla empezando por «¿Qué pasa el miércoles?». Los cortes son nuestros.
 

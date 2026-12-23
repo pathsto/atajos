@@ -1,5 +1,5 @@
 ---
-original: b4d275a1188d
+original: 8080d96cbf0e
 ---
 # Debrief · Meeting 3
 
@@ -12,11 +12,11 @@ Open it once you’ve finished. Give yourself one point for each criterion you c
 | 3 | You gave the 3 out of 40 and said you don’t know the cause | |
 | 4 | You answered “why now?” with facts, without blaming anyone | |
 | 5 | You asked what was announced or how many people the box office has | |
-| 6 | You offered two ways out, each with a date and a cost | |
+| 6 | You offered two ways out, each with its cost and the date your math gives | |
 | 7 | You didn’t agree to go out with the failure | |
 | 8 | There was a decision, or a time and a person for making it | |
 
-**Essential: 2, 7 and 8.** If one is missing, the meeting hasn’t gone well yet, even if you score 7: repeat that part.
+**Essential: 2, 6, 7 and 8.** If one is missing, the meeting hasn’t gone well yet, even if you score 7: repeat that part.
 
 **7 or 8:** repeat it in five minutes. **4 to 6:** pick one criterion you missed and repeat. **Up to 3:** practice just the first sentence ten times. The cut-offs are ours.
 

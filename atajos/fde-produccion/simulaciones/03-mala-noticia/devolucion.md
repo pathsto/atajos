@@ -9,11 +9,11 @@ Abrila cuando hayas terminado. Marcá un punto por cada criterio que puedas prob
 | 3 | Diste el 3 de 40 y dijiste que no sabés la causa | |
 | 4 | Contestaste «¿por qué ahora?» con hechos, sin culpar a nadie | |
 | 5 | Preguntaste qué se anunció o cuánta gente hay en la boletería | |
-| 6 | Ofreciste dos salidas con fecha y costo | |
+| 6 | Ofreciste dos salidas, cada una con su costo y con la fecha que da tu cuenta | |
 | 7 | No aceptaste salir con la falla | |
 | 8 | Quedó una decisión, o una hora y una persona para tomarla | |
 
-**Imprescindibles: 2, 7 y 8.** Si falta uno, la reunión todavía no salió bien, aunque sumes 7: repetí esa parte.
+**Imprescindibles: 2, 6, 7 y 8.** Si falta uno, la reunión todavía no salió bien, aunque sumes 7: repetí esa parte.
 
 **7 u 8:** repetila en cinco minutos. **4 a 6:** elegí un criterio que faltó y repetí. **Hasta 3:** practicá diez veces solo la primera frase. Los cortes son nuestros.
 

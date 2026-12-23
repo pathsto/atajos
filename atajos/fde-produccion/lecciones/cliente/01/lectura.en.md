@@ -1,5 +1,5 @@
 ---
-original: 84f95cc1fc99
+original: f595efdf3def
 ---
 # A template is for someone
 
@@ -10,7 +10,7 @@ You’ll finish with four documents chosen, an update someone else can read in a
 
 A template is useful if it helps a person decide something. Before you open one, answer this: who will read it and what will they do next?
 
-**Scope** is what’s in and what’s out of a version. An **eval** is a test with cases and expected answers. A **runbook** is a guide to resolving a known failure.
+**Scope** is what’s in and what’s out of a version. An **eval** compares the answers with cases written beforehand. A **runbook** is a guide to resolving a known failure.
 
 | Stage | What’s happening | Template |
 |---|---|---|

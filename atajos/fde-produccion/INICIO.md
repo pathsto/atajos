@@ -22,7 +22,7 @@ Para estas nueve partes, reservá entre 20 y 45 minutos por paso y una hora para
 
 ## Usarlo con un cliente de verdad
 
-Siete lecciones para practicar las reuniones y los documentos que rodean al código. La ayuda baja de a poco: la primera trae un ejemplo resuelto y la última, un pedido que cambia a mitad de camino, sin pasos. Podés empezar acá. Cada lección dice qué necesita, qué te queda hecho y dónde cortar; llevan entre 45 minutos y seis horas. En total, unas catorce horas según nuestra estimación.
+Siete lecciones para practicar las reuniones y los documentos que rodean al código. La ayuda baja de a poco: la primera trae un ejemplo resuelto y la última, un pedido que cambia a mitad de camino, sin pasos. Podés empezar acá. Cada lección dice qué necesita, qué te queda hecho y dónde cortar; llevan entre 45 minutos y cinco horas y media. En total, unas catorce horas según nuestra estimación.
 
 1. [Elegir y recortar un documento](./unidades/02-cliente/01-documento/texto.md) · [Pregunta](./unidades/02-cliente/01-documento/capsula.json)
 2. [Preparar y hacer una primera reunión](./unidades/02-cliente/02-reunion/texto.md) · [Pregunta](./unidades/02-cliente/02-reunion/capsula.json)

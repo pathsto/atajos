@@ -1,5 +1,5 @@
 ---
-original: a659f6d2c459
+original: 4d0386e8f80e
 ---
 ## Session 1. Before building (120 to 150 minutes)
 
@@ -61,7 +61,7 @@ Give the runbook to someone else and ask them to say out loud what they would do
 ## Criteria
 
 1. The problem’s number can be worked out again from the file, and it says which rows you left out.
-2. The scope’s hours add up and lead to its date.
+2. The hours in the scope and in the second agreement add up and lead to their dates.
 3. No account gets a permission it doesn’t use, including after the change.
 4. In the meeting you asked what the new date was for before offering a way out.
 5. The second agreement says what happens on Wednesday the 17th and who does it.
