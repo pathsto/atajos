@@ -51,7 +51,7 @@ Con tus tres documentos cerrados, abrí [lo que pasó el jueves 11](../../../sim
 **Entregá:**
 
 - `eval.md`: ocho casos con lo esperado, la regla para salir y qué falla es grave. Al menos dos casos tienen que venir de algo que pasó en las sesiones 1 y 2.
-- `runbook.md`: Pía está enferma y la lista de señas de hoy no llegó. Bruno está solo.
+- `runbook.md`: Pía está enferma y la lista de señas de hoy no llegó. Bruno está solo. Abajo, tres renglones: quién contesta las dudas, quién mantiene y quién decide, con horas y reemplazo. Lo que el caso no diga va como pregunta para Irene.
 
 Dale el runbook a otra persona y pedile que diga en voz alta qué haría. No la ayudes. Corregí donde se trabe. Si no hay nadie, pedile lo mismo a un asistente de IA que solo reciba el runbook, o esperá un día y seguilo vos al pie de la letra.
 

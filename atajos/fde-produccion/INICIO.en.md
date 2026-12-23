@@ -1,5 +1,5 @@
 ---
-original: 62cd7a335f4c
+original: 626e6c4f1844
 ---
 # Forward Deployed Engineer: from request to production
 
@@ -7,7 +7,7 @@ By the end you’ll be able to take a request as vague as “we want an AI” an
 
 That’s the job of a Forward Deployed Engineer; the first lesson explains what that is. It’s useful even if your role has another name. It doesn’t prepare you for an interview or promise you a job.
 
-A short course of about 25 hours with one final project: readings, code and simulated meetings. The optional parts add about 10 more.
+A short course of about 28 hours with one final project: readings, code and simulated meetings. The optional parts add about 11 more.
 
 Published. No one has reviewed it yet; if you find a mistake, let us know.
 
@@ -17,11 +17,11 @@ For the part with code you need Python 3.11 or newer, a terminal and some experi
 
 Two lessons expect you to have used `INSERT`, `SELECT` and `UPDATE` in SQL. If you never have, practice them before “Run it twice without duplicates,” or copy steps 3 and 4 from `solucion/` and carry on.
 
-If you don’t program, you can follow a selection of lessons, about 15 hours long without the optional ones. You follow it from the course plan: what you do is saved, but the site won’t mark the shortcut as finished. These are the lessons:
+If you don’t program, you can follow a selection of lessons, about 18 hours long without the optional ones. You follow it from the course plan: what you do is saved, but the site won’t mark the shortcut as finished. These are the lessons:
 
 1. The first stage, without lesson 4.
 2. From “Building it,” lesson 1 and the readings of lessons 4 and 6.
-3. From “Handing it over and running it,” lesson 1, the reading of lesson 2 and lesson 3.
+3. From “Handing it over and running it,” lesson 1, the reading of lesson 2, and lessons 3 and 4.
 4. The fourth stage and the final project with a customer.
 
 You can skip over the code in those readings. The final project with a customer doesn’t use it.
@@ -32,7 +32,7 @@ The customers, the data and the conversations are fictional. So is the project�
 
 ## How long it takes
 
-About 25 hours with one final project. The optional parts add about 10 more, and you can skip them. It may take longer if you’re new to programming. That’s several weeks if you give it a few hours a week. All of this is an estimate: we haven’t timed it with readers yet.
+About 28 hours with one final project. The optional parts add about 11 more, and you can skip them. It may take longer if you’re new to programming. That’s several weeks if you give it a few hours a week. All of this is an estimate: we haven’t timed it with readers yet.
 
 Do each practice before opening the solution, then answer the questions from memory.
 
@@ -44,8 +44,9 @@ What’s happening to the customer, how much it matters and what goes into the f
 2. [A morning at the office](./lecciones/entender/02/lectura.en.md) · [Practice](./lecciones/entender/02/practica.en.md) · 40 min
 3. [From the request to the problem](./lecciones/entender/03/lectura.en.md) · **Reading** · 30 min
 4. [Look at the data and write down the number](./lecciones/entender/04/lectura.en.md) · [Practice](./lecciones/entender/04/practica.en.md) · 75 min
-5. [Agreeing on the scope](./lecciones/entender/05/lectura.en.md) · [Practice](./lecciones/entender/05/practica.en.md) · 50 min
-6. [The empty courts](./lecciones/entender/06/lectura.en.md) · [Practice](./lecciones/entender/06/practica.en.md) · 60 min · **optional**
+5. [Choosing what’s worth building](./lecciones/entender/07/lectura.en.md) · [Practice](./lecciones/entender/07/practica.en.md) · 60 min
+6. [Agreeing on the scope](./lecciones/entender/05/lectura.en.md) · [Practice](./lecciones/entender/05/practica.en.md) · 50 min
+7. [The empty courts](./lecciones/entender/06/lectura.en.md) · [Practice](./lecciones/entender/06/practica.en.md) · 60 min · **optional**
 
 ## 2. Building it
 
@@ -57,8 +58,9 @@ The delivery business’s assistant, in code. Read 1 in three goes, following it
 4. [A draft waits for a sign-off](./lecciones/construir/04/lectura.en.md) · [Practice](./lecciones/construir/04/practica.en.md) · 75 min
 5. [Why the reply failed](./lecciones/construir/05/lectura.en.md) · [Practice](./lecciones/construir/05/practica.en.md) · 40 min · **optional**
 6. [Compare two versions and stop one](./lecciones/construir/06/lectura.en.md) · [Practice](./lecciones/construir/06/practica.en.md) · 105 min
+7. [Connecting the assistant with MCP](./lecciones/construir/07/lectura.en.md) · [Practice](./lecciones/construir/07/practica.en.md) · 75 min · **optional**
 
-**Halfway goal, about 11 hours in.** If you stop here, you already have a problem with its number, a scope and an assistant that sends nothing without approval.
+**Halfway goal, about 12 hours in.** If you stop here, you already have a problem with its number, a scope and an assistant that sends nothing without approval.
 
 ## 3. Handing it over and running it
 
@@ -67,8 +69,9 @@ What it takes for someone else to use it without you. Read 1 before 2; it’s lo
 1. [Working when you’re not there](./lecciones/operar/01/lectura.en.md) · **Reading** · 29 min
 2. [Logs, outages and cost](./lecciones/operar/02/lectura.en.md) · [Practice](./lecciones/operar/02/practica.en.md) · 140 min
 3. [Permissions and security review](./lecciones/operar/03/lectura.en.md) · [Practice](./lecciones/operar/03/practica.en.md) · 50 min
-4. [When something changes](./lecciones/operar/04/lectura.en.md) · [Practice](./lecciones/operar/04/practica.en.md) · 75 min · **optional**
-5. [Someone else can run it and argue with it](./lecciones/operar/05/lectura.en.md) · [Practice](./lecciones/operar/05/practica.en.md) · 150 min · **optional**
+4. [Testing it alongside the real work](./lecciones/operar/07/lectura.en.md) · [Practice](./lecciones/operar/07/practica.en.md) · 70 min
+5. [When something changes](./lecciones/operar/04/lectura.en.md) · [Practice](./lecciones/operar/04/practica.en.md) · 75 min · **optional**
+6. [Someone else can run it and argue with it](./lecciones/operar/05/lectura.en.md) · [Practice](./lecciones/operar/05/practica.en.md) · 150 min · **optional**
 
 ## 4. Using it with a customer
 
@@ -81,7 +84,8 @@ Conversations with other fictional customers, to practice out loud. In 1, leave 
 5. [From the conversation to the problem](./lecciones/cliente/05/lectura.en.md) · [Practice](./lecciones/cliente/05/practica.en.md) · 90 min · **optional**
 6. [Negotiating a first version](./lecciones/cliente/06/lectura.en.md) · [Practice](./lecciones/cliente/06/practica.en.md) · 85 min
 7. [Announcing a delay, twice](./lecciones/cliente/07/lectura.en.md) · [Practice](./lecciones/cliente/07/practica.en.md) · 100 min
-8. [Correcting your work with a good source](./lecciones/cliente/08/lectura.en.md) · [Practice](./lecciones/cliente/08/practica.en.md) · 45 min · **optional**
+8. [Getting the team to use it once you leave](./lecciones/cliente/10/lectura.en.md) · [Practice](./lecciones/cliente/10/practica.en.md) · 60 min
+9. [Correcting your work with a good source](./lecciones/cliente/08/lectura.en.md) · [Practice](./lecciones/cliente/08/practica.en.md) · 45 min · **optional**
 
 ## To finish, choose a final project
 
