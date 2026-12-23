@@ -1,5 +1,5 @@
 ---
-original: 45ca3a616508
+original: 6c363f0ea47d
 ---
 At the fictional delivery business, closing the depot for the day took 60 minutes. In each check, the driver and the depot compare the containers that went out and came back. In the ones that didn’t match, the depot had counted crates and the driver had counted single siphon bottles. Only one day was measured. You need to agree on the first version of a spreadsheet for doing it.
 

@@ -1,5 +1,5 @@
 ---
-original: a2cb661a6c0e
+original: 573a465b93f0
 ---
 # How long do we take to answer?
 

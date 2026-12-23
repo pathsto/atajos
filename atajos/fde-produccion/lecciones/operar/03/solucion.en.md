@@ -1,5 +1,5 @@
 ---
-original: 77c4d40fa104
+original: 1637d9fc6c47
 ---
 **Item 2.** Replacing the order number with a code lowers the risk, but the table leads back to the order and, from there, to the person. The European data protection regulation puts it this way: pseudonymised data that can be attributed to someone using additional information is still personal data. That regulation may not apply to this business, but the reasoning holds. *Fix:* drop the code if nobody uses it, or protect the copy like the original log. *Test:* sign in with an account outside support. I expect a rejection.
 

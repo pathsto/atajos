@@ -1,5 +1,5 @@
 ---
-original: bdcfc59e3945
+original: 619367532ae5
 ---
 Six failures from the fictional delivery business’s assistant. These are test questions, some outside the first version’s scope. For each one choose **what to try first**: instructions, adding a document, fixing the search, a lookup tool, code or fine-tuning. An option can repeat or go unused. Add a quick test that could show you were wrong.
 

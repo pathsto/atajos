@@ -1,5 +1,5 @@
 ---
-original: 72f0516ad07b
+original: e8f4e136dcaf
 ---
 **The number.** In order: 12, 15, 18, 20, **25**, 30, 40, 95, 110. The median is 25 minutes. It improved from 85 and doesn’t reach 20. Without the two from the outage it would be 20 and look like success. But those two people did wait, and the outage is part of how the system works.
 

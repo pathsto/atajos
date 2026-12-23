@@ -1,0 +1,43 @@
+{
+  "original": "37ae73b3c34f",
+  "preguntas": {
+    "vence": {
+      "enunciado": "You found a problem that could move the agreed date. You think you can fix it without help. When do you say so?",
+      "opciones": [
+        "Once you’re certain what the cause is",
+        "In Friday’s summary, if it’s close",
+        "That same day, even without knowing the cause"
+      ],
+      "explicacion": "It could change the date, so you say so that day. Waiting uses up the time in which the customer could have chosen something else. You can say the cause isn’t known yet."
+    },
+    "casualidad": {
+      "enunciado": "Fictional case. In 80 requests from one area, 9 second visits were expected, based on what happened the year before in the same area and season. There were 5. With no improvement at all, that would happen one time in ten. What do you report?",
+      "opciones": [
+        "That there’s a sign in favor, from few cases",
+        "That second visits went down by 44%",
+        "That the tool changed nothing in the area"
+      ],
+      "explicacion": "The data points the way you’d hoped, with few cases. It isn’t enough for a percentage, or to rule out that it works."
+    },
+    "ganas": {
+      "enunciado": "A customer asks to add a feature halfway through the project. What do you find out before saying yes or no?",
+      "respuesta_modelo": "What changed: whether new information appeared, the situation changed or it’s an attractive idea. Then I say what would go out, which date would move or which risk would grow if it comes in.",
+      "explicacion": "Saying no because of the signed paper can cover up important information. Saying yes without moving anything makes the project bigger without anyone deciding it."
+    },
+    "aviso-malo": {
+      "enunciado": "Fictional case. Improve this warning: “We’ve had some issues with the data upload and are working to resolve them.” Make up whatever you need.",
+      "respuesta_modelo": "“Data is missing for two of the five branches. On Monday we can show three, or show all five on Thursday. I’d show three. Can you confirm today, so I can let people know?”",
+      "explicacion": "It has the fact, what it means, the options, a recommendation and until when they can choose. With the original, nobody can decide anything."
+    },
+    "resistencia": {
+      "enunciado": "Fictional case. At a hospital, nurses aren’t using a new shift app, and the manager says they’re resisting change. What would you do?",
+      "respuesta_modelo": "I’d go and watch a whole shift change and ask in private what makes things harder: what work it adds, which decision it takes away and at what moment they’d have to use it.",
+      "explicacion": "“They’re resisting” doesn’t say what to fix. The explanation may be in the design, in the time it takes or in something they’re afraid of losing."
+    },
+    "producto": {
+      "enunciado": "Fictional case. You’re back from a customer where you built a program that warns when each branch’s fire extinguishers expire. What do you tell the product team?",
+      "respuesta_modelo": "The fact: they wrote the expiry dates in a notebook because the system doesn’t store dates per branch. The hypothesis: other customers with branches need dates like that. What’s particular: this company’s fire extinguisher rules.",
+      "explicacion": "The customer’s data doesn’t come along. The hypothesis gets checked with other customers before building something for everyone."
+    }
+  }
+}

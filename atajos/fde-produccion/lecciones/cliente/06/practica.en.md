@@ -1,5 +1,5 @@
 ---
-original: b623593543c6
+original: 686e6671eaaa
 ---
 ## Part 1. The meeting (35 minutes)
 

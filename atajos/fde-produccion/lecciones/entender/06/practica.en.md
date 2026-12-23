@@ -1,5 +1,5 @@
 ---
-original: afb84323dc0b
+original: f8317f29a980
 ---
 The fictional club has 3 courts and offers 4 slots a night, from 20:00 to 23:00, five nights a week. The committee says: “Our courts are sitting empty. We want an AI to fill them.”
 

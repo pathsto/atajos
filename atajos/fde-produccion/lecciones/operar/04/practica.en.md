@@ -1,5 +1,5 @@
 ---
-original: 5e195b016fdd
+original: f712f4aa3746
 ---
 It’s the afternoon of Friday, October 30. At the fictional delivery business, the owner chose to wait and the full version was ready on Tuesday the 27th. On Wednesday a pilot began in one zone. The first three days of the pilot have ended. You promised to open **every zone on Monday, November 2**. These are your notes.
 

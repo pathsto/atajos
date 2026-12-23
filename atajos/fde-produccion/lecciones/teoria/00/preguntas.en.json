@@ -1,0 +1,43 @@
+{
+  "original": "f5cd36162689",
+  "preguntas": {
+    "partes": {
+      "enunciado": "Someone visits customers, spots what they’re missing and hands a report to the team that programs. Which part of the definition of an FDE is absent?",
+      "opciones": [
+        "Working under the customer’s conditions",
+        "Writing the software the customer uses",
+        "Having what’s learned return to the company"
+      ],
+      "explicacion": "They’re with the customer, and what they learn goes back, but another team writes the software. It can be very valuable work, under another name."
+    },
+    "avisos": {
+      "enunciado": "Postings asking for FDEs grew more than 1,000% in a year, according to Lightcast. What can you state from that figure?",
+      "opciones": [
+        "Many more postings with that name were published",
+        "Ten times more people are working as FDEs",
+        "The job is new and didn’t exist two years ago"
+      ],
+      "explicacion": "The figure counts published postings. It doesn’t say how many were filled or how many of those jobs already existed under another name."
+    },
+    "consultor": {
+      "enunciado": "A consultant and an FDE write the same program for the same customer. Where would you look for the difference?",
+      "respuesta_modelo": "At what happens with the second similar customer. An FDE is better off if it costs less, because their company sells a product. For a consulting firm it may be another contract.",
+      "explicacion": "It also helps to ask who pays for the hours and whether anything in the product changed because of that work. The code alone doesn’t show it."
+    },
+    "posiciones": {
+      "enunciado": "Mabrey defends an FDE going past the scope, and Cagan warns about custom solutions. In which situation would you give more weight to each?",
+      "respuesta_modelo": "To Mabrey, when the product is just starting and nobody knows what customers have in common. To Cagan, when there’s already a product that serves many and each exception gets maintained for years.",
+      "explicacion": "It’s one way of ordering them, suggested by this reading. Another answer holds if it says which fact about the company would make you change position."
+    },
+    "aviso-real": {
+      "enunciado": "Fictional case. A posting asks for an “FDE to configure our platform at 12 customers, with a monthly renewals target.” What does it tell you, and what would you ask?",
+      "respuesta_modelo": "That it’s many accounts at once, that the work is configuring and that it’s measured by a commercial target. I’d ask whether you write code, what you can change in the product and who you report to.",
+      "explicacion": "That doesn’t make it a bad job. It’s closer to getting a platform running at several accounts than to building with one customer."
+    },
+    "promesa": {
+      "enunciado": "Fictional case. A manager says: “Our FDEs do product, because they share learnings every Friday.” What would you ask for before believing it?",
+      "respuesta_modelo": "An example of something that changed in the product because of a customer, and whether the next similar customer took less work.",
+      "explicacion": "Meeting to share can help, but it doesn’t show that the product changed."
+    }
+  }
+}

@@ -1,5 +1,5 @@
 ---
-original: c13ba6be3a45
+original: 0d1dc4c4c4c0
 ---
 **Pieces.** A, B, C and G are in: 8 + 7 + 3 + 6 = **24 hours**. The manager’s condition makes G mandatory, G needs B and B needs A. That’s 21 hours. C fits in the remaining 3 and records the times without relying on anyone’s memory.
 
