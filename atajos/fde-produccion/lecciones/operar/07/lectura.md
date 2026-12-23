@@ -1,4 +1,4 @@
-# Probarlo al lado del trabajo real
+# Una prueba que no arriesga a nadie
 
 - **Qué necesitás:** papel, una calculadora y haber leído «Que funcione cuando no estás».
 - **Qué queda hecho:** los resultados de una prueba leídos caso por caso y una decisión escrita: sale o no sale.

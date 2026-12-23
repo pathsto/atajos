@@ -1,7 +1,7 @@
 ---
-original: 5e4f04639b6e
+original: 6cdc9f20ae16
 ---
-# Getting the team to use it once you leave
+# A month later, half the team works the way it did before
 
 - **What you need:** paper, a calculator and to have read “Working in someone else’s place”.
 - **What you’ll have done:** three separate causes found behind a low usage number, a plan for one week and a sheet saying who stays in charge.

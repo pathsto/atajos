@@ -1,7 +1,7 @@
 ---
-original: dc77d0110b64
+original: 29522274eb37
 ---
-# Testing it alongside the real work
+# A test that puts no one at risk
 
 - **What you need:** paper, a calculator and to have read “Working when you’re not there”.
 - **What you’ll have done:** the results of a test read case by case, and a written decision: it goes ahead or it doesn’t.

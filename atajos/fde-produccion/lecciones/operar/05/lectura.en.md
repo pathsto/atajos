@@ -1,7 +1,7 @@
 ---
-original: 9d1c94c46b01
+original: d1fb0c12e71f
 ---
-# Someone else can run it and argue with it
+# “Run the office”
 
 You hand the folder to someone and write: “Run the office.” They copy what they see in the folder and get this:
 

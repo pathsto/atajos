@@ -1,4 +1,4 @@
-# Elegir qué conviene construir
+# Cuando aparecen cinco pedidos más
 
 - **Qué necesitás:** papel, una calculadora y haber leído «Del pedido al problema».
 - **Qué queda hecho:** seis pedidos de un mismo cliente ordenados, con la razón de cada lugar.

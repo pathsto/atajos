@@ -1,7 +1,7 @@
 ---
-original: d1828ccbb022
+original: e834c96bd93d
 ---
-# Building on systems that aren’t yours
+# Joining, repeating and using a model
 
 This reading is about three technical decisions that come up in almost any work with a customer: how to join data nobody meant to be joined, how to repeat a process without doing harm, and when a language model adds something. By the end you’ll be able to say what test you’d need before trusting each one.
 

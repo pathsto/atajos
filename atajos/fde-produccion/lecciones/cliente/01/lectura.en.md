@@ -1,7 +1,7 @@
 ---
-original: 28b9e439c1e3
+original: 0a8183157f0c
 ---
-# Working in someone else’s place
+# Why tools that work still fail
 
 This reading is about the part of the job you can’t see in the code: being believed, giving bad news in time, changing the plan without breaking the agreement, getting something used and knowing how to leave. By the end you’ll be able to explain why tools that work well still fail, and what can be done before that happens.
 
