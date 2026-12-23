@@ -1,5 +1,5 @@
 ---
-original: 9725485c3302
+original: ada6dd9da2b6
 ---
 # The request changes halfway
 
@@ -7,7 +7,7 @@ This is one of the course’s two final projects. Do one to finish; the other, [
 
 A fictional campsite asks you for an assistant for its emails. You’ll understand the problem with data, agree on a version and get started. Then a message arrives that changes what was agreed.
 
-**You need:** a text editor, a spreadsheet or paper, the templates listed below, and a person or an AI assistant for the meeting. Do simulated meetings 1 to 3 first: you’ll need what you practiced in them.
+**You need:** a text editor, a spreadsheet or paper, the templates listed below, and a person or an AI assistant for the meeting. First do the simulated meetings in “Preparing and holding a first meeting,” “Negotiating a first version” and “Announcing a delay, twice”: you’ll need what you practiced in them.
 **When you finish you have:** a folder with six documents that someone else could use to carry on the work without you.
 **Time:** five to five and a half hours, in three sessions. It’s our estimate; we haven’t measured it yet.
 

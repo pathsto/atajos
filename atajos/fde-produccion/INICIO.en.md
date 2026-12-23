@@ -1,5 +1,5 @@
 ---
-original: df3af69c247d
+original: 0167ef938793
 ---
 # FDE: from request to production
 
@@ -25,6 +25,8 @@ If you don’t program, you can follow a selection of lessons, about 15 hours lo
 4. The fourth stage and the final project with a customer.
 
 You can skip over the code in those readings. The final project with a customer doesn’t use it.
+
+From the fourth lesson on, “Continue” also suggests the ones this selection skips. When that happens, choose the next one in “The stages.” The final project with a customer completes the selection, not the whole shortcut.
 
 The customers, the data and the conversations are fictional. So is the project’s language model: it replies with answers written in advance, so what you measure there says nothing about a real model.
 
@@ -85,8 +87,8 @@ Conversations with other fictional customers, to practice out loud. In 1, leave 
 
 Both are new cases with no steps, and each takes around five hours. Do one to finish the course and leave the other for later.
 
-- [Final project with a customer · The request changes halfway](./lecciones/cliente/09/lectura.en.md) · [Practice](./lecciones/cliente/09/practica.en.md) · 315 min. A meeting and six documents, no programming. It’s the last lesson of stage 4.
-- [Final project in code · Second case, no guide](./lecciones/operar/06/lectura.en.md) · [Practice](./lecciones/operar/06/practica.en.md) · 300 min. A program and a page with your recommendation. It’s the last lesson of stage 3.
+- [Final project in code · Second case, no guide](./lecciones/operar/06/lectura.en.md) · [Practice](./lecciones/operar/06/practica.en.md) · 300 min. A program and a page with your recommendation.
+- [Final project with a customer · The request changes halfway](./lecciones/cliente/09/lectura.en.md) · [Practice](./lecciones/cliente/09/practica.en.md) · 315 min. A meeting and six documents, no programming.
 
 ## What you’ll use
 

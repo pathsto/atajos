@@ -23,6 +23,8 @@ Si no programás, podés seguir una selección de lecciones, de unas 15 horas si
 
 En esas lecturas podés pasar por alto el código. El cierre con un cliente no lo usa.
 
+«Seguir» también propone, desde la cuarta lección, las que esta selección saltea. Cuando pase, elegí la próxima en «Las etapas». El cierre con un cliente termina la selección, no el atajo completo.
+
 Los clientes, los datos y las conversaciones son ficticios. El modelo de lenguaje del proyecto también: contesta con respuestas escritas de antemano, así que lo que midas ahí no habla de un modelo real.
 
 ## Cuánto lleva
@@ -82,8 +84,8 @@ Conversaciones con otros clientes ficticios, para practicar en voz alta. De la 1
 
 Los dos son casos nuevos, sin pasos, y llevan alrededor de cinco horas. Hacé uno para terminar el curso; el otro queda para después.
 
-- [Cierre con un cliente · El pedido cambia a mitad de camino](./lecciones/cliente/09/lectura.md) · [Práctica](./lecciones/cliente/09/practica.md) · 315 min. Una reunión y seis documentos, sin programar. Es la última lección de la etapa 4.
-- [Cierre con código · Segundo caso, sin guía](./lecciones/operar/06/lectura.md) · [Práctica](./lecciones/operar/06/practica.md) · 300 min. Un programa y una página con tu recomendación. Es la última lección de la etapa 3.
+- [Cierre con código · Segundo caso, sin guía](./lecciones/operar/06/lectura.md) · [Práctica](./lecciones/operar/06/practica.md) · 300 min. Un programa y una página con tu recomendación.
+- [Cierre con un cliente · El pedido cambia a mitad de camino](./lecciones/cliente/09/lectura.md) · [Práctica](./lecciones/cliente/09/practica.md) · 315 min. Una reunión y seis documentos, sin programar.
 
 ## Lo que vas a usar
 

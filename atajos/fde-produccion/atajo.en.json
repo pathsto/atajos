@@ -1,5 +1,5 @@
 {
-  "original": "b6bf16717ace",
+  "original": "9bedf43e86b7",
   "titulo": "FDE: from request to production",
   "descripcion": "A customer asks for “an AI.” What do you do from that day until something useful is up and running?",
   "nota_tiempo": "It may take longer if you’re new to programming.",
@@ -800,7 +800,7 @@
           "ficha": {
             "elegilo_si": "You want to practice agreeing on a version and handling a change.",
             "para_que": "Solve a new request with a simulated meeting and six documents.",
-            "requisitos": "A text editor, a spreadsheet or paper, and having done simulated meetings 1 to 3. You hold the meeting with another person or with an AI assistant. No programming."
+            "requisitos": "A text editor, a spreadsheet or paper, and having done “Preparing and holding a first meeting,” “Negotiating a first version” and “Announcing a delay, twice.” You hold the meeting with another person or with an AI assistant. No programming."
           },
           "preguntas": {
             "final": {

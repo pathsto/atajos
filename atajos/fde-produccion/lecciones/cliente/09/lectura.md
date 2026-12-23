@@ -4,7 +4,7 @@ Este es uno de los dos cierres del curso. Hacé uno para terminar; el otro, [«S
 
 Un camping ficticio te pide un asistente para sus correos. Vas a entender el problema con datos, acordar una versión y empezar. Entonces llega un mensaje que cambia lo acordado.
 
-**Necesitás:** un editor de texto, una planilla de cálculo o papel, las plantillas que están más abajo y una persona o un asistente de IA para la reunión. Hacé antes las reuniones simuladas 1 a 3: acá vas a necesitar lo que practicaste en ellas.
+**Necesitás:** un editor de texto, una planilla de cálculo o papel, las plantillas que están más abajo y una persona o un asistente de IA para la reunión. Hacé antes las reuniones simuladas de «Preparar y hacer una primera reunión», «Negociar una primera versión» y «Avisar un atraso, dos veces»: acá vas a necesitar lo que practicaste en ellas.
 **Al terminar tenés:** una carpeta con seis documentos que otra persona podría usar para seguir el trabajo sin vos.
 **Tiempo:** entre cinco horas y cinco horas y media, en tres sesiones. Es una estimación nuestra; todavía no la medimos.
 

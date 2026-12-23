@@ -1156,7 +1156,7 @@
           "ficha": {
             "elegilo_si": "Querés practicar cómo acordar una versión y manejar un cambio.",
             "para_que": "Resolver un pedido nuevo con una reunión simulada y seis documentos.",
-            "requisitos": "Un editor de texto, una planilla de cálculo o papel, y haber hecho las reuniones simuladas 1 a 3. La reunión se hace con otra persona o con un asistente de IA. No se programa."
+            "requisitos": "Un editor de texto, una planilla de cálculo o papel, y haber hecho «Preparar y hacer una primera reunión», «Negociar una primera versión» y «Avisar un atraso, dos veces». La reunión se hace con otra persona o con un asistente de IA. No se programa."
           },
           "lectura": "lecciones/cliente/09/lectura.md",
           "practica": "lecciones/cliente/09/practica.md",
