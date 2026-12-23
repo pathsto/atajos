@@ -35,6 +35,6 @@ APP=../app node --test tools/validar.test.mjs
 node ../app/tools/traducir.mjs atajos/fallar-bien
 ```
 
-El último comando informa las huellas del curso. El validador indica la huella nueva del índice si cambió. También comprueba las carpetas, las fuentes y la cobertura en inglés. GitHub Actions ejecuta la validación en cada PR y al integrar en `main`.
+El último comando informa las huellas del curso. El validador indica la huella nueva del índice si cambió. También comprueba las carpetas, las fuentes y la cobertura en inglés. GitHub Actions ejecuta la validación en cada PR y al integrar en `main`. En cada PR también arma el sitio con la app de `main` y falla si una página pasa el tope de peso.
 
 El material propio se distribuye bajo [CC BY-SA 4.0](LICENSE). Las obras enlazadas conservan sus licencias. Para el libro de SRE de Google y su cuaderno de trabajo (CC BY-NC-ND 4.0) explicamos conceptos con palabras propias y enlazamos los originales.

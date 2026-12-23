@@ -31,3 +31,51 @@ jobs:
       - run: node --test tools/validar.test.mjs
         env:
           APP: app
+
+  # Arma el sitio como al publicar, con la app de main y el contenido de este PR, y mide cada página. No usa secretos, y
+  # del PR solo lee el contenido: los scripts son los de la app.
+  peso:
+    name: Peso de las páginas
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: pr/atajos
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: pathsto/app
+          ref: main
+          path: app
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Con qué commit de la app se arma
+        run: echo "pathsto/app $(git -C app rev-parse HEAD)" | tee -a "$GITHUB_STEP_SUMMARY"
+      - run: npm ci --no-audit --no-fund
+        working-directory: app
+      - name: Juntar el contenido, con los atajos de este PR
+        run: |
+          node app/tools/traer-carreras.mjs "$PWD/contenido" --local "$PWD/pr" >> "$GITHUB_ENV"
+          # Si la app no reconoce esta copia, baja la de main: se mediría otro contenido.
+          diff -r --no-dereference --exclude=.git pr/atajos contenido/atajos
+      - name: Validar y armar el sitio
+        run: npm run build
+        working-directory: app
+        env:
+          SITE_URL: https://pathsto.org # sin la dirección, cada página pesa cerca de 1 KB menos
+      - name: Avisar si a una página le quedan menos de 8 KB
+        run: |
+          node --input-type=module -e '
+            import { TOPE_KB, medirSitio } from "./tools/peso.mjs";
+            for (const { ruta, bytes } of medirSitio("site/dist").paginas) {
+              const quedan = TOPE_KB - bytes / 1024;
+              if (quedan >= 0 && quedan < 8) console.log(`::warning title=Queda poco margen::${ruta} pesa ${(bytes / 1024).toFixed(1)} KB; el tope es ${TOPE_KB} KB`);
+            }'
+        working-directory: app
+      - name: Ninguna página pasa el tope
+        run: node tools/peso.mjs
+        working-directory: app
