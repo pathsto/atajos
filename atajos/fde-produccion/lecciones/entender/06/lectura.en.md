@@ -1,5 +1,5 @@
 ---
-original: b9230e886c41
+original: 4fcb64cbb4ac
 ---
 # “We want an AI to fill them”
 
@@ -13,7 +13,7 @@ The practice gives you one week of data and what to hand in. It doesn’t give y
 
 ## Test the page before you call it done
 
-Ask someone to point to any sentence. You should be able to show which piece of data it comes from, or say that you assumed it.
+Ask someone to point to any sentence. On your own, pick three at random. You should be able to show which piece of data it comes from, or say that you assumed it.
 
 Then read it twice more: as if you worked at the front desk, and as if you were a member. Note what bothers you each time.
 

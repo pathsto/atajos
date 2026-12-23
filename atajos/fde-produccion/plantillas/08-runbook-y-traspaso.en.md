@@ -1,12 +1,12 @@
 ---
-original: 38b8d0e00d3f
+original: 517b50a36f1a
 ---
 # Runbook and handover
 
 **When:** the stage of handing over and running, before you leave.
 **Don’t use it** as a full manual for the system: a runbook resolves one situation. If you have three situations, write three.
 
-The first part is for whoever is on duty. The second is filled in once, with the person taking over. Try both with someone who didn’t write them.
+The first part is for whoever is on duty. The second is filled in once, with the person taking over. Try both with someone who didn’t write them. If there’s nobody, follow them yourself another day, using only what’s written.
 
 ```markdown
 # Runbook · <what you see when it happens>

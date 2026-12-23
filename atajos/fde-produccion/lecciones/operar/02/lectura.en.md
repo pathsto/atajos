@@ -1,10 +1,10 @@
 ---
-original: 5f5dd4cb2a9c
+original: d5996a00f70e
 ---
 # Friday afternoon, no model
 
 - **What you need:** steps 1 to 5 complete. Step 5 is only needed for all the tests to pass together.
-- **What you’ll have done:** the whole assistant with your code, a log without personal data, and a runbook another person was able to follow.
+- **What you’ll have done:** the whole assistant with your code, a log without personal data, and a runbook tested using only what’s written in it.
 - **Time:** between 2 and 3 hours, not measured.
 
 The assistant works while you’re watching it. On Monday the office will use it without you. Elsa, who’s taking charge, is going to find a complaint with no draft. That’s enough to see what the program is missing.

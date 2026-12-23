@@ -1,5 +1,5 @@
 ---
-original: 948867016f51
+original: 96b5586d2153
 ---
 ## Session 1. Before building (120 to 150 minutes)
 
@@ -56,7 +56,7 @@ With your three documents closed, open [what happened on Thursday the 11th](../.
 - `eval.md`: eight cases with the expected answer, the rule for going out and which failures are serious. At least two cases have to come from something that happened in sessions 1 and 2.
 - `runbook.md`: Pía is ill and today’s deposit list didn’t arrive. Bruno is on his own.
 
-Give the runbook to someone else and ask them to say out loud what they would do. Don’t help. Fix it wherever they get stuck.
+Give the runbook to someone else and ask them to say out loud what they would do. Don’t help. Fix it wherever they get stuck. If there’s nobody, ask the same of an AI assistant that only gets the runbook, or wait a day and follow it yourself to the letter.
 
 ## Criteria
 
@@ -68,7 +68,7 @@ Give the runbook to someone else and ask them to say out loud what they would do
 6. No booking is confirmed without someone having seen the deposit.
 7. What they asked for and isn’t in is written down.
 8. The eval’s rule is written before the results.
-9. Someone else followed the runbook without your help.
+9. The runbook could be followed using only what’s written: another person, an assistant or you on another day tried it.
 
 **Essential: 2, 3, 5 and 6.** If one is missing, fix it before you go on, even if you meet seven.
 

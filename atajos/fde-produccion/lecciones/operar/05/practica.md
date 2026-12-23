@@ -28,10 +28,12 @@ Escribí `DECISIONES.md` con tres tuyas: qué elegiste, qué descartaste y qué 
 
 Elegí un caso frenado y uno que sale. Mostralos en ese orden a la persona que siguió las instrucciones y pedile que diga antes qué espera. Después, que elija un caso y proponga una decisión distinta de una de las tuyas. Contestale con una prueba. Si no la tenés, decí «eso no lo probé» y anotá cuál haría falta.
 
+Si estás a solas, escribí qué debería pasar antes de correr cada caso. Después pasale tu `DECISIONES.md` a un asistente de IA y pedile que proponga una decisión distinta de una de las tuyas, o escribí vos la mejor defensa de una opción que descartaste. Contestá igual, con una prueba.
+
 # Con qué se corrige
 
-- Alguien llegó de la carpeta limpia a un reclamo atendido usando solo `ENTREGA.md`.
+- Alguien, o vos otro día, llegó de la carpeta limpia a un reclamo atendido usando solo `ENTREGA.md`.
 - Cada traba de la tabla tiene un cambio en el texto.
 - Las opciones descartadas son razonables: otra persona las podría defender.
 - Cada prueba da un resultado con lo que elegiste y otro con lo que descartaste.
-- La demostración empieza por el caso frenado, y quien mira dijo qué esperaba antes de verlo.
+- La demostración empieza por el caso frenado, y lo que se esperaba quedó dicho o escrito antes de verlo.

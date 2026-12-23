@@ -288,14 +288,14 @@
     },
     {
       "id": "fallar-bien",
-      "titulo": "Fallar bien · Atajo en borrador",
+      "titulo": "Fallar bien · Atajo",
       "autor": "Paths To",
       "url": "https://github.com/pathsto/atajos/blob/main/atajos/fallar-bien/INICIO.md",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
       "tipo": "curso",
       "revisado": null,
-      "por_que": "Para seguir: cuánto puede fallar un servicio, postmortems y reintentos. Era un borrador el 23 de diciembre de 2026."
+      "por_que": "Para seguir: cuánto puede fallar un servicio, postmortems y reintentos."
     },
     {
       "id": "python-random",

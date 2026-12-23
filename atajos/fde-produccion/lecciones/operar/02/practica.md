@@ -26,11 +26,13 @@ En la segunda corrida atendé tres reclamos y salí con `q`. En la tercera, el p
 
 En `casos/respuestas.json`, cambiá la clave `"M-17"` de v1 por `"M-99"` y corré `ver.py 6`. Después, en `pedir_borrador`, atrapá `Exception` en lugar de las dos fallas y correlo de nuevo. ¿Cuál de las dos versiones preferís en producción? Restaurá los dos archivos.
 
-**Corte.** Para lo que sigue necesitás a otra persona un rato. Podés dejarlo para cuando la encuentres.
+**Corte.** Para lo que sigue ayuda tener a otra persona un rato. También se puede hacer con un asistente de IA o a solas: abajo dice cómo.
 
 # Cuarta parte: sin pasos
 
 **A.** Escribí un runbook de hasta siete pasos para «el asistente no muestra borradores». Lo va a seguir alguien de la oficina, sin saber programar. La responsable del sistema es Elsa. Dáselo a alguien que no conozca el proyecto, corré `oficina.py` con `--modelo-caido` y mirá sin ayudar. Corregí el texto donde se trabe.
+
+Si no hay nadie, elegí una de estas dos formas. Pasale solo el runbook a un asistente de IA y pedile que diga qué haría en cada paso y dónde dudaría, sin completar lo que falta. O esperá un día y seguilo vos al pie de la letra, sin usar nada que recuerdes.
 
 **Las que siguen son optativas,** unos 10 minutos más.
 

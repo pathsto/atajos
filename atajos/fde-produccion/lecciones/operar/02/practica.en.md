@@ -1,5 +1,5 @@
 ---
-original: 011c1cc6d255
+original: 0ac39d906e15
 ---
 # Part one: your code
 
@@ -29,11 +29,13 @@ In the second run, handle three complaints and quit with `q`. In the third, the 
 
 In `casos/respuestas.json`, change v1’s `"M-17"` key to `"M-99"` and run `ver.py 6`. Then, in `pedir_borrador`, catch `Exception` instead of the two failures and run it again. Which of the two versions would you rather have in production? Restore both files.
 
-**Stopping point.** For what comes next you need another person for a while. You can leave it until you find someone.
+**Stopping point.** For what comes next it helps to have another person for a while. You can also do it with an AI assistant or on your own: see how below.
 
 # Part four: no steps
 
 **A.** Write a runbook of up to seven steps for “the assistant isn’t showing drafts”. Someone in the office who can’t program will follow it. Elsa is responsible for the system. Give it to someone who doesn’t know the project, run `oficina.py` with `--modelo-caido` and watch without helping. Fix the text wherever they get stuck.
+
+If there’s nobody, choose one of these two ways. Give only the runbook to an AI assistant and ask it to say what it would do at each step and where it would hesitate, without filling in what’s missing. Or wait a day and follow it yourself to the letter, without using anything you remember.
 
 **The next two are optional,** about 10 more minutes.
 

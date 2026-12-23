@@ -1,5 +1,5 @@
 ---
-original: 95bf8f66d750
+original: c72ca2b52157
 ---
 # Annotated library
 
@@ -44,7 +44,7 @@ Everything below was a draft on December 23, 2026, unless noted.
 |---|---|---|
 | Measuring | [Agent Evals](https://pathsto.org/atajos/evals-agentes/) | Draft, 18 parts |
 | Building, giving tools and asking for approval | [LangChain with a store agent](https://pathsto.org/atajos/langchain/) | Draft, 48 parts |
-| Operating and learning from a failure | [Failing well](https://pathsto.org/atajos/fallar-bien/) | Draft, 8 parts |
+| Operating and learning from a failure | [Failing well](https://pathsto.org/atajos/fallar-bien/) | Published, 8 parts |
 | Requesting, reviewing and handing over work done with agents | [Working with agents](https://pathsto.org/working-with-agents/) | Draft, 32 classes |
 | Writing for those who decide and those who fix | [Technical writing and communication](https://pathsto.org/ciberseguridad/tramos/escritura/) | Draft, 8 classes |
 | Looking after data and permissions | [Cybersecurity](https://pathsto.org/ciberseguridad/) | The introduction has 5 published classes and 11 drafts |

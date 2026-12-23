@@ -15,4 +15,4 @@ No hay una respuesta única. Este es un ejemplo.
 - La frase sobre la fuente se puede encontrar en la fuente. Si no la encontrás, es una idea tuya: decilo así.
 - El después cambia lo que alguien puede hacer o contestar. Si solo suena mejor, buscá otra frase.
 
-Si la otra persona prefirió el antes, preguntale qué perdió con el cambio y corregí eso.
+Si en la comprobación ganó el antes, buscá qué se perdió con el cambio y corregí eso.

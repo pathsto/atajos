@@ -3,7 +3,7 @@
 **Cuándo:** etapa de entregar y operar, antes de irte.
 **No la uses** como manual completo del sistema: un runbook resuelve una situación. Si tenés tres situaciones, hacé tres.
 
-La primera parte es para quien está de guardia. La segunda se completa una vez, con quien se queda a cargo. Probá las dos con alguien que no las escribió.
+La primera parte es para quien está de guardia. La segunda se completa una vez, con quien se queda a cargo. Probá las dos con alguien que no las escribió. Si no hay nadie, seguilas vos otro día, usando solo lo escrito.
 
 ```markdown
 # Runbook · <lo que se ve cuando pasa>

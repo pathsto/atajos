@@ -1,7 +1,8 @@
 {
-  "original": "261ba96b1057",
+  "original": "b6bf16717ace",
   "titulo": "FDE: from request to production",
   "descripcion": "A customer asks for “an AI.” What do you do from that day until something useful is up and running?",
+  "nota_tiempo": "It may take longer if you’re new to programming.",
   "etapas": {
     "entender": {
       "titulo": "Understanding the request",
@@ -159,6 +160,10 @@
         },
         "6": {
           "titulo": "The empty courts",
+          "ficha": {
+            "para_que": "Practice this stage with another customer and no steps: from the request to a page to discuss.",
+            "requisitos": "Paper, a calculator and having done “Agreeing on the scope.”"
+          },
           "preguntas": {
             "encargo": {
               "enunciado": "You’ve finished the page for the club’s committee. What does it need so they can discuss it? Name at least four parts.",
@@ -289,6 +294,10 @@
         },
         "5": {
           "titulo": "Why the reply failed",
+          "ficha": {
+            "para_que": "Practice finding the cause of a bad reply and deciding what to try first.",
+            "requisitos": "Paper, and having read “Building on systems that aren’t yours” and “A draft waits for a sign-off.” No programming."
+          },
           "preguntas": {
             "modelo": {
               "enunciado": "An assistant answers shipping questions well but reports yesterday’s stock because it receives a nightly copy. What do you try first?",
@@ -435,6 +444,10 @@
         },
         "4": {
           "titulo": "When something changes",
+          "ficha": {
+            "para_que": "Practice three texts for when something changes: a weekly update, a message so the customer can choose, and a runbook.",
+            "requisitos": "Having written a runbook, as in “Logs, outages and cost,” and knowing how to find a median. No programming."
+          },
           "preguntas": {
             "avisos": {
               "enunciado": "Today you learn that something promised for three days from now will be two days late. What do you send?",
@@ -455,6 +468,10 @@
         },
         "5": {
           "titulo": "Someone else can run it and argue with it",
+          "ficha": {
+            "para_que": "Hand over your project so it can be run without your help, and defend your decisions with tests.",
+            "requisitos": "Python and all six project steps finished. You can do it with another person for an hour, or on your own over two different days."
+          },
           "preguntas": {
             "carpeta-limpia": {
               "enunciado": "Someone follows your instructions, gets stuck and you tell them which command to use. They reach the end. Does that show the instructions work?",
@@ -483,6 +500,11 @@
         },
         "6": {
           "titulo": "Final project in code · Second case, no guide",
+          "ficha": {
+            "elegilo_si": "You want to practice building a solution.",
+            "para_que": "Solve a new request with a program, a page with your recommendation and your list of checks.",
+            "requisitos": "Python and having done the delivery business project. You can do it on your own."
+          },
           "preguntas": {
             "repetidos": {
               "enunciado": "Is it enough to process each reading number only once?",
@@ -555,6 +577,10 @@
         },
         "2": {
           "titulo": "A real business",
+          "ficha": {
+            "para_que": "Prepare the permission and the conditions for working with a real business’s data.",
+            "requisitos": "Somewhere to write, and having followed the delivery business project. You don’t need a business: the practice brings a fictional one."
+          },
           "preguntas": {
             "permiso": {
               "enunciado": "What five things does the permission have to say?",
@@ -579,6 +605,10 @@
         },
         "3": {
           "titulo": "Choosing and trimming a document",
+          "ficha": {
+            "para_que": "Choose which template helps at each point and keep only what someone will use.",
+            "requisitos": "A text editor. To check your message, another person for a minute, or you the next day."
+          },
           "preguntas": {
             "recortar": {
               "enunciado": "In the update for Delia, row 9 said “Risks: none.” Why wasn’t it fine to leave it, given that it was short?",
@@ -639,6 +669,10 @@
         },
         "5": {
           "titulo": "From the conversation to the problem",
+          "ficha": {
+            "para_que": "Separate what you were told from what you assumed, and write the problem on one page.",
+            "requisitos": "A text editor and the notes from a meeting. If you have none, the practice brings a complete conversation."
+          },
           "preguntas": {
             "revisar": {
               "enunciado": "Omar said, “I think Celina approved it. I’m not sure.” What do you write on the problem page?",
@@ -729,6 +763,10 @@
         },
         "8": {
           "titulo": "Correcting your work with a good source",
+          "ficha": {
+            "para_que": "Correct something you’ve already made with one idea from a good source.",
+            "requisitos": "A piece of your own work, for example from this course, and internet access. Some sources are in Spanish. You can do the check with another person, with an AI assistant or on your own."
+          },
           "preguntas": {
             "fuente": {
               "enunciado": "You have 25 minutes and your scope sheet isn’t convincing. Where do you start?",
@@ -759,6 +797,11 @@
         },
         "9": {
           "titulo": "Final project with a customer · The request changes halfway",
+          "ficha": {
+            "elegilo_si": "You want to practice agreeing on a version and handling a change.",
+            "para_que": "Solve a new request with a simulated meeting and six documents.",
+            "requisitos": "A text editor, a spreadsheet or paper, and having done simulated meetings 1 to 3. You hold the meeting with another person or with an AI assistant. No programming."
+          },
           "preguntas": {
             "final": {
               "enunciado": "Irene wants the assistant to confirm a group of 60 on its own and to be there on Wednesday the 17th. Which question changes the work the most?",

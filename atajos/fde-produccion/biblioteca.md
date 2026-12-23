@@ -41,7 +41,7 @@ Todo lo que sigue era un borrador el 23 de diciembre de 2026, salvo que se aclar
 |---|---|---|
 | Medir | [Agent Evals](https://pathsto.org/atajos/evals-agentes/) | Borrador, 18 partes |
 | Construir, dar herramientas y pedir aprobación | [LangChain con un agente de tienda](https://pathsto.org/atajos/langchain/) | Borrador, 48 partes |
-| Operar y aprender de una falla | [Fallar bien](https://pathsto.org/atajos/fallar-bien/) | Borrador, 8 partes |
+| Operar y aprender de una falla | [Fallar bien](https://pathsto.org/atajos/fallar-bien/) | Publicado, 8 partes |
 | Pedir, revisar y entregar trabajo hecho con agentes | [Trabajar con agentes](https://pathsto.org/working-with-agents/) | Borrador, 32 clases |
 | Escribir para quien decide y para quien arregla | [Escritura y comunicación técnica](https://pathsto.org/ciberseguridad/tramos/escritura/) | Borrador, 8 clases |
 | Cuidar datos y permisos | [Ciberseguridad](https://pathsto.org/ciberseguridad/) | La introducción tiene 5 clases publicadas y 11 en borrador |

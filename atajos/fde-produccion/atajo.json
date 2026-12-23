@@ -10,6 +10,7 @@
     "en"
   ],
   "licencia": "CC-BY-SA-4.0",
+  "nota_tiempo": "Puede llevar más si programás hace poco.",
   "etapas": [
     {
       "id": "entender",
@@ -237,6 +238,10 @@
           "titulo": "Las canchas vacías",
           "minutos": 60,
           "optativa": true,
+          "ficha": {
+            "para_que": "Practicar esta etapa con otro cliente y sin pasos: del pedido a una hoja para discutir.",
+            "requisitos": "Papel, calculadora y haber hecho «Acordar el scope»."
+          },
           "lectura": "lecciones/entender/06/lectura.md",
           "practica": "lecciones/entender/06/practica.md",
           "solucion": "lecciones/entender/06/solucion.md",
@@ -429,6 +434,10 @@
           "titulo": "Por qué falló la respuesta",
           "minutos": 40,
           "optativa": true,
+          "ficha": {
+            "para_que": "Practicar cómo encontrar la causa de una respuesta mala y qué probar primero.",
+            "requisitos": "Papel y haber leído «Construir sobre sistemas que no son tuyos» y «Un borrador espera una firma». No se programa."
+          },
           "lectura": "lecciones/construir/05/lectura.md",
           "practica": "lecciones/construir/05/practica.md",
           "solucion": "lecciones/construir/05/solucion.md",
@@ -641,6 +650,10 @@
           "titulo": "Cuando algo cambia",
           "minutos": 75,
           "optativa": true,
+          "ficha": {
+            "para_que": "Practicar tres textos para cuando algo cambia: un aviso semanal, un mensaje para que el cliente elija y un runbook.",
+            "requisitos": "Haber escrito un runbook, como en «Registros, caídas y costo», y saber sacar una mediana. No se programa."
+          },
           "lectura": "lecciones/operar/04/lectura.md",
           "practica": "lecciones/operar/04/practica.md",
           "solucion": "lecciones/operar/04/solucion.md",
@@ -672,6 +685,10 @@
           "titulo": "Que otra persona lo pueda correr y discutir",
           "minutos": 150,
           "optativa": true,
+          "ficha": {
+            "para_que": "Entregar tu proyecto para que se pueda correr sin tu ayuda, y defender tus decisiones con pruebas.",
+            "requisitos": "Python y los seis pasos del proyecto terminados. Podés hacerla con otra persona durante una hora o a solas, en dos días distintos."
+          },
           "lectura": "lecciones/operar/05/lectura.md",
           "practica": "lecciones/operar/05/practica.md",
           "solucion": "lecciones/operar/05/solucion.md",
@@ -714,6 +731,11 @@
           "titulo": "Cierre con código · Segundo caso, sin guía",
           "minutos": 300,
           "grupo_eleccion": "cierre",
+          "ficha": {
+            "elegilo_si": "Querés practicar cómo construir una solución.",
+            "para_que": "Resolver un pedido nuevo con un programa, una página con tu recomendación y tu lista de comprobaciones.",
+            "requisitos": "Python y haber hecho el proyecto de la sodería. Se puede hacer a solas."
+          },
           "lectura": "lecciones/operar/06/lectura.md",
           "practica": "lecciones/operar/06/practica.md",
           "solucion": "lecciones/operar/06/solucion.md",
@@ -817,6 +839,10 @@
           "titulo": "Un negocio de verdad",
           "minutos": 55,
           "optativa": true,
+          "ficha": {
+            "para_que": "Preparar el permiso y las condiciones para trabajar con los datos de un negocio real.",
+            "requisitos": "Un lugar donde escribir y haber seguido el proyecto de la sodería. No hace falta tener un negocio: la práctica trae uno ficticio."
+          },
           "lectura": "lecciones/cliente/02/lectura.md",
           "practica": "lecciones/cliente/02/practica.md",
           "solucion": "lecciones/cliente/02/solucion.md",
@@ -854,6 +880,10 @@
           "titulo": "Elegir y recortar un documento",
           "minutos": 75,
           "optativa": true,
+          "ficha": {
+            "para_que": "Elegir qué plantilla sirve en cada momento y dejar solo lo que alguien va a usar.",
+            "requisitos": "Un editor de texto. Para comprobar tu mensaje, otra persona durante un minuto o vos al día siguiente."
+          },
           "lectura": "lecciones/cliente/03/lectura.md",
           "practica": "lecciones/cliente/03/practica.md",
           "solucion": "lecciones/cliente/03/solucion.md",
@@ -941,6 +971,10 @@
           "titulo": "De la conversación al problema",
           "minutos": 90,
           "optativa": true,
+          "ficha": {
+            "para_que": "Separar lo que te dijeron de lo que supusiste, y escribir el problema en una página.",
+            "requisitos": "Un editor de texto y las notas de una reunión. Si no tenés, la práctica trae una charla completa."
+          },
           "lectura": "lecciones/cliente/05/lectura.md",
           "practica": "lecciones/cliente/05/practica.md",
           "solucion": "lecciones/cliente/05/solucion.md",
@@ -1071,6 +1105,10 @@
           "titulo": "Corregir un trabajo con una buena fuente",
           "minutos": 45,
           "optativa": true,
+          "ficha": {
+            "para_que": "Corregir algo que ya hiciste con una idea tomada de una buena fuente.",
+            "requisitos": "Un trabajo tuyo, por ejemplo del curso, e internet. Varias fuentes están en inglés. La comprobación se hace con otra persona, con un asistente de IA o a solas."
+          },
           "lectura": "lecciones/cliente/08/lectura.md",
           "practica": "lecciones/cliente/08/practica.md",
           "solucion": "lecciones/cliente/08/solucion.md",
@@ -1115,6 +1153,11 @@
           "titulo": "Cierre con un cliente · El pedido cambia a mitad de camino",
           "minutos": 315,
           "grupo_eleccion": "cierre",
+          "ficha": {
+            "elegilo_si": "Querés practicar cómo acordar una versión y manejar un cambio.",
+            "para_que": "Resolver un pedido nuevo con una reunión simulada y seis documentos.",
+            "requisitos": "Un editor de texto, una planilla de cálculo o papel, y haber hecho las reuniones simuladas 1 a 3. La reunión se hace con otra persona o con un asistente de IA. No se programa."
+          },
           "lectura": "lecciones/cliente/09/lectura.md",
           "practica": "lecciones/cliente/09/practica.md",
           "solucion": "lecciones/cliente/09/solucion.md",

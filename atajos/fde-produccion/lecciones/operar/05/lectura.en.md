@@ -1,5 +1,5 @@
 ---
-original: 34282aeef303
+original: 9d1c94c46b01
 ---
 # Someone else can run it and argue with it
 
@@ -12,8 +12,8 @@ Missing --persona: someone has to sign off on every message.
 
 The program did the right thing. Your instructions were missing something that was obvious to you. In this lesson you hand it to someone who only has what’s written down.
 
-- **What you need:** all six steps complete and another person for an hour. If there’s nobody, do it yourself another day, in a clean folder.
-- **What you’ll have done:** instructions someone followed without help, a log of three decisions and a demonstration that starts with a case that gets stopped.
+- **What you need:** all six steps complete and, if you can, another person for an hour. You can also do it on your own: the practice says how in each part.
+- **What you’ll have done:** instructions that could be followed without help, a log of three decisions and a demonstration that starts with a case that gets stopped.
 - **Time:** between 2 and 3 hours, not measured.
 
 ## Watch without helping

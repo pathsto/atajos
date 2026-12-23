@@ -1,5 +1,5 @@
 ---
-original: a39bb8c31898
+original: 67232f65960d
 ---
 # A log with three tests that prove nothing
 
@@ -31,10 +31,12 @@ Write `DECISIONES.md` (decisions) with three of your own: what you chose, what y
 
 Pick one case that gets stopped and one that goes out. Show them in that order to the person who followed the instructions, and ask them to say first what they expect. Then have them choose a case and suggest a decision different from one of yours. Answer with a test. If you don’t have one, say “I didn’t test that” and write down which one it would take.
 
+If you’re on your own, write down what should happen before you run each case. Then give your `DECISIONES.md` to an AI assistant and ask it to suggest a decision different from one of yours, or write the best defense you can of an option you ruled out. Answer the same way, with a test.
+
 # How it’s checked
 
-- Someone got from the clean folder to a handled complaint using only `ENTREGA.md`.
+- Someone, or you on another day, got from the clean folder to a handled complaint using only `ENTREGA.md`.
 - Every snag in the table has a change in the text.
 - The options ruled out are reasonable: someone else could defend them.
 - Every test gives one result with what you chose and another with what you ruled out.
-- The demonstration starts with the case that gets stopped, and whoever is watching said what they expected before seeing it.
+- The demonstration starts with the case that gets stopped, and what was expected was said or written down before seeing it.

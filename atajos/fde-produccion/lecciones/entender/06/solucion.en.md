@@ -1,5 +1,5 @@
 ---
-original: 6bb63ee95647
+original: 28d705ce5956
 ---
 This is one possible answer. Use the list at the end to check yours, even if it took a different route.
 
@@ -30,7 +30,7 @@ This is one possible answer. Use the list at the end to check yours, even if it 
 - My measure compares with last week and can come out badly.
 - I named a failure that stops the trial and two risks to people or their data, each with what I’d do.
 - I separated what’s in the data from what I assumed, and my question for the committee is about one of those assumptions.
-- Someone else pointed to a sentence on the page and I could show which data it comes from, or say that I assumed it.
+- Someone else pointed to a sentence on the page, or I picked three at random, and I could show which data it comes from, or say that I assumed it.
 
 **What would make another answer acceptable.** Starting with a deposit tackles all 9 cases, including the 4 with nobody on the list. It works if it acknowledges the president’s fear, tries it on some of the slots and measures whether bookings drop. Starting with 23:00 works if it first finds out whether anyone wants to play at that time. An assistant that answers messages has to explain what it does better than the fixed text and what happens when it misunderstands.
 

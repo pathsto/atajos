@@ -1,11 +1,11 @@
 ---
-original: 1064e4ed6806
+original: 0aeaf2e72d5b
 ---
 # “I’ll give you my phone and you can look through it”
 
 A fictional corner shop saw your demonstration and wants something similar. The offer is generous and has a problem: the people who wrote to that phone don’t know you’re going to read them. Before you open a file, there are three things to agree on.
 
-- **What you need:** to have shown a project of your own, even one with fictional data.
+- **What you need:** somewhere to write, and to have followed the delivery business project. You don’t need a business: the practice brings a fictional one.
 - **What you’ll have done:** a permission ready to send, a list of the data you’ll ask for and a written condition for putting anything in production.
 - **Time:** between 45 and 60 minutes to get it ready, not measured. Working with a real business takes weeks.
 

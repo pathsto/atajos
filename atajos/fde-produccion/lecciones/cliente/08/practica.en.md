@@ -1,5 +1,5 @@
 ---
-original: 72a1f97dbd00
+original: 69556a96740b
 ---
 Take something you’ve made: a scope sheet, a notice or a conversation.
 
@@ -11,4 +11,4 @@ Take something you’ve made: a scope sheet, a notice or a conversation.
 
 If the link won’t open or the material doesn’t answer your question, note it down and choose another row. That’s a result too.
 
-**Check:** someone else reads the before and the after, without knowing which is which, and says which one they could act on better.
+**Check:** someone else reads the before and the after, without knowing which is which, and says which one they could act on better. If there’s nobody, ask an AI assistant, without other people’s data, or read both yourself the next day.

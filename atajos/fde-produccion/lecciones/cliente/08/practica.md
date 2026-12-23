@@ -8,4 +8,4 @@ Tomá un trabajo tuyo: una hoja de scope, un aviso o una conversación.
 
 Si el enlace no abre o el material no contesta tu pregunta, anotalo y elegí otra fila. También es un resultado.
 
-**Comprobación:** otra persona lee el antes y el después, sin saber cuál es cuál, y dice con cuál podría actuar mejor.
+**Comprobación:** otra persona lee el antes y el después, sin saber cuál es cuál, y dice con cuál podría actuar mejor. Si no hay nadie, pedíselo a un asistente de IA, sin datos de otras personas, o leé los dos vos al día siguiente.

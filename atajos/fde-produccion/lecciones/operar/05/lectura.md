@@ -9,8 +9,8 @@ Falta --persona: alguien tiene que firmar cada envío.
 
 El programa hizo bien. A tus instrucciones les faltaba un dato que para vos era obvio. En esta lección lo entregás a alguien que solo cuenta con lo escrito.
 
-- **Qué necesitás:** los seis pasos completos y otra persona durante una hora. Si no hay nadie, lo hacés vos otro día, en una carpeta limpia.
-- **Qué queda hecho:** unas instrucciones que alguien siguió sin ayuda, un registro de tres decisiones y una demostración que empieza por un caso frenado.
+- **Qué necesitás:** los seis pasos completos y, si podés, otra persona durante una hora. A solas también se hace: la práctica dice cómo en cada parte.
+- **Qué queda hecho:** unas instrucciones que se pudieron seguir sin ayuda, un registro de tres decisiones y una demostración que empieza por un caso frenado.
 - **Tiempo:** entre 2 y 3 horas, sin medir.
 
 ## Mirar sin ayudar

@@ -32,7 +32,7 @@ Estado al 23 de diciembre de 2026:
 |---|---|---|
 | Medir | Atajo Agent Evals | Borrador |
 | Construir y pedir aprobación | Atajo LangChain con un agente de tienda | Borrador |
-| Operar y aprender de una falla | Atajo Fallar bien | Borrador |
+| Operar y aprender de una falla | Atajo Fallar bien | Publicado |
 | Pedir, revisar y entregar con agentes | Camino Trabajar con agentes | Borrador |
 | Escribir para quien decide | Tramo Escritura y comunicación técnica | Borrador |
 | Cuidar datos y permisos | Camino Ciberseguridad, la introducción | 5 clases publicadas, 11 en borrador |

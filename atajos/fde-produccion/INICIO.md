@@ -1,6 +1,8 @@
 # FDE: del pedido a producción
 
-**Borrador** · Un curso corto: entre 25 y 34 horas en el recorrido principal, con lecturas, código, reuniones simuladas y un cierre a elección.
+Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
+
+Un curso corto de unas 25 horas con un cierre: lecturas, código y reuniones simuladas. Lo optativo suma unas 10 más.
 
 Un cliente pide «una IA». ¿Qué hacés desde ese día hasta que algo útil queda andando?
 
@@ -12,7 +14,7 @@ Para la parte con código necesitás Python 3.11 o más nuevo, una terminal y ha
 
 Dos lecciones piden haber usado `INSERT`, `SELECT` y `UPDATE` en SQL. Si nunca los usaste, practicalos antes de «Correr dos veces sin duplicar» o copiá los pasos 3 y 4 de `solucion/` y seguí.
 
-Si no programás, podés seguir esta ruta, de unas 15 horas:
+Si no programás, podés seguir una selección de lecciones, de unas 15 horas. Se sigue desde el plan: lo que hagas queda guardado, pero el sitio no marca el atajo como terminado. Son estas:
 
 1. La primera etapa, sin la lección 4.
 2. De «Construirlo», la lección 1 y las lecturas de la 4 y la 6.
@@ -25,7 +27,7 @@ Los clientes, los datos y las conversaciones son ficticios. El modelo de lenguaj
 
 ## Cuánto lleva
 
-Contá entre 25 y 34 horas para el recorrido principal, con uno solo de los dos cierres. Los minutos de las lecciones suman unas 24 horas y media, y las que tienen código se alargan si programás hace poco. Son varias semanas si le dedicás unas horas por semana. Lo optativo suma otras 10 horas y no hace falta para seguir. Todo esto es una estimación: todavía no lo medimos con lectores.
+Unas 25 horas con un cierre. Lo optativo suma unas 10 más, y podés saltearlo. Puede llevar más si programás hace poco. Son varias semanas si le dedicás unas horas por semana. Todo esto es una estimación: todavía no lo medimos con lectores.
 
 Hacé cada práctica antes de abrir la solución y después contestá las preguntas de memoria.
 

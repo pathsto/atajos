@@ -53,7 +53,7 @@ Con tus tres documentos cerrados, abrí [lo que pasó el jueves 11](../../../sim
 - `eval.md`: ocho casos con lo esperado, la regla para salir y qué falla es grave. Al menos dos casos tienen que venir de algo que pasó en las sesiones 1 y 2.
 - `runbook.md`: Pía está enferma y la lista de señas de hoy no llegó. Bruno está solo.
 
-Dale el runbook a otra persona y pedile que diga en voz alta qué haría. No la ayudes. Corregí donde se trabe.
+Dale el runbook a otra persona y pedile que diga en voz alta qué haría. No la ayudes. Corregí donde se trabe. Si no hay nadie, pedile lo mismo a un asistente de IA que solo reciba el runbook, o esperá un día y seguilo vos al pie de la letra.
 
 ## Criterios
 
@@ -65,7 +65,7 @@ Dale el runbook a otra persona y pedile que diga en voz alta qué haría. No la 
 6. Ninguna reserva se confirma sin que alguien haya visto la seña.
 7. Lo que pidieron y no entra está escrito.
 8. La regla de la eval está escrita antes de los resultados.
-9. Otra persona siguió el runbook sin tu ayuda.
+9. El runbook se pudo seguir solo con lo escrito: lo probó otra persona, un asistente o vos otro día.
 
 **Imprescindibles: 2, 3, 5 y 6.** Si falta uno, corregilo antes de seguir, aunque cumplas siete.
 

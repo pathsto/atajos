@@ -2,7 +2,7 @@
 
 Un kiosco ficticio vio tu demostración y quiere algo parecido. La oferta es generosa y tiene un problema: en ese celular escribieron personas que no saben que las vas a leer. Antes de abrir un archivo hay que acordar tres cosas.
 
-- **Qué necesitás:** haber mostrado un proyecto propio, aunque sea con datos ficticios.
+- **Qué necesitás:** un lugar donde escribir y haber seguido el proyecto de la sodería. No hace falta tener un negocio: la práctica trae uno ficticio.
 - **Qué queda hecho:** un permiso listo para mandar, una lista de los datos que vas a pedir y una condición escrita para poner algo en producción.
 - **Tiempo:** entre 45 y 60 minutos para dejarlo preparado, sin medir. El trabajo con un negocio real lleva semanas.
 

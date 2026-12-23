@@ -1,9 +1,11 @@
 ---
-original: 94994933dee1
+original: a5f745e4b06b
 ---
 # FDE: from request to production
 
-**Draft** · A short course: between 25 and 34 hours on the main path, with readings, code, simulated meetings and a final project you choose.
+Published. No one has reviewed it yet; if you find a mistake, let us know.
+
+A short course of about 25 hours with one final project: readings, code and simulated meetings. The optional parts add about 10 more.
 
 A customer asks for “an AI.” What do you do from that day until something useful is up and running?
 
@@ -15,7 +17,7 @@ For the part with code you need Python 3.11 or newer, a terminal and some experi
 
 Two lessons expect you to have used `INSERT`, `SELECT` and `UPDATE` in SQL. If you never have, practice them before “Run it twice without duplicates,” or copy steps 3 and 4 from `solucion/` and carry on.
 
-If you don’t program, you can follow this route, about 15 hours long:
+If you don’t program, you can follow a selection of lessons, about 15 hours long. You follow it from the course plan: what you do is saved, but the site won’t mark the shortcut as finished. These are the lessons:
 
 1. The first stage, without lesson 4.
 2. From “Building it,” lesson 1 and the readings of lessons 4 and 6.
@@ -28,7 +30,7 @@ The customers, the data and the conversations are fictional. So is the project�
 
 ## How long it takes
 
-Allow between 25 and 34 hours for the main path, counting only one of the two final projects. The minutes given for the lessons add up to about 24 and a half hours, and the ones with code take longer if you’re new to programming. That’s several weeks if you give it a few hours a week. The optional parts add another 10 hours, and you don’t need them to carry on. All of this is an estimate: we haven’t timed it with readers yet.
+About 25 hours with one final project. The optional parts add about 10 more, and you can skip them. It may take longer if you’re new to programming. That’s several weeks if you give it a few hours a week. All of this is an estimate: we haven’t timed it with readers yet.
 
 Do each practice before opening the solution, then answer the questions from memory.
 

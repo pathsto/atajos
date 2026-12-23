@@ -27,4 +27,4 @@ El mensaje abre con lo que la dueña tiene que hacer. Cada salida dice qué se p
 
 El aviso semanal, el mensaje para elegir y el runbook tienen lectores distintos: quien sigue el trabajo, quien decide hoy y quien está frente a la pantalla. Las plantillas traen un ejemplo de cada uno: [actualización semanal](../../../plantillas/06-actualizacion-semanal.md), [aviso de atraso](../../../plantillas/07-aviso-de-atraso.md) y [runbook y traspaso](../../../plantillas/08-runbook-y-traspaso.md).
 
-Para seguir con cortes, reintentos e informes de incidentes, está el atajo Fallar bien, un borrador que está en las fuentes.
+Para seguir con cortes, reintentos e informes de incidentes, está el atajo Fallar bien, que está en las fuentes.

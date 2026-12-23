@@ -1,5 +1,5 @@
 {
-  "original": "2282d5364e85",
+  "original": "4b00437afe0a",
   "recursos": {
     "cuaderno": {
       "titulo": "How to Become a Forward Deployed Engineer in 2027",
@@ -106,8 +106,8 @@
       "por_que": "What goes in a runbook: expected outcome, permissions, errors and escalation. AWS keeps this page for historical reference."
     },
     "fallar-bien": {
-      "titulo": "Failing well · Draft shortcut",
-      "por_que": "To go further: how much a service can fail, postmortems and retries. It was a draft on December 23, 2026."
+      "titulo": "Failing well · Shortcut",
+      "por_que": "To go further: how much a service can fail, postmortems and retries."
     },
     "python-random": {
       "titulo": "random — Generate pseudo-random numbers",

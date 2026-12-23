@@ -1,5 +1,5 @@
 ---
-original: 2038a7081d7a
+original: 3bffe99ecd6e
 ---
 # Wednesday evening, before they ask
 
@@ -30,4 +30,4 @@ The message opens with what the owner has to do. Each way out says what you lose
 
 The weekly update, the message for choosing and the runbook have different readers: whoever follows the work, whoever decides today and whoever is in front of the screen. The templates have an example of each: [weekly update](../../../plantillas/06-actualizacion-semanal.en.md), [delay notice](../../../plantillas/07-aviso-de-atraso.en.md) and [runbook and handover](../../../plantillas/08-runbook-y-traspaso.en.md).
 
-For more on outages, retries and incident reports, see the Failing well shortcut, a draft listed in the sources.
+For more on outages, retries and incident reports, see the Failing well shortcut, listed in the sources.

@@ -1,7 +1,7 @@
 # Viernes a la tarde, sin modelo
 
 - **Qué necesitás:** los pasos 1 a 5 completos. El 5 solo hace falta para que pasen todas las pruebas juntas.
-- **Qué queda hecho:** el asistente entero con tu código, un registro sin datos personales y un runbook que otra persona pudo seguir.
+- **Qué queda hecho:** el asistente entero con tu código, un registro sin datos personales y un runbook probado usando solo lo que está escrito.
 - **Tiempo:** entre 2 y 3 horas, sin medir.
 
 El asistente funciona mientras lo mirás. El lunes lo va a usar la oficina sin vos. Elsa, que queda a cargo, va a encontrar un reclamo sin borrador. Con eso alcanza para ver qué le falta al programa.

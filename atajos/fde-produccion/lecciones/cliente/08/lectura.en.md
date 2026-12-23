@@ -1,5 +1,5 @@
 ---
-original: 890265441123
+original: 0ead5c606ec6
 ---
 # Choose by the step that got stuck
 
@@ -35,7 +35,7 @@ Status on December 23, 2026:
 |---|---|---|
 | Measuring | Agent Evals shortcut | Draft |
 | Building and asking for approval | LangChain with a store agent shortcut | Draft |
-| Operating and learning from a failure | Failing well shortcut | Draft |
+| Operating and learning from a failure | Failing well shortcut | Published |
 | Requesting, reviewing and handing over with agents | Working with agents path | Draft |
 | Writing for those who decide | Technical writing and communication stage | Draft |
 | Looking after data and permissions | Cybersecurity path, the introduction | 5 published classes, 11 drafts |

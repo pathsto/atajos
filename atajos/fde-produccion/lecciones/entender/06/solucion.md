@@ -27,7 +27,7 @@ Esta es una respuesta posible. La lista del final sirve para corregir la tuya, a
 - Mi medida se compara con la semana pasada y puede salir mal.
 - Nombré una falla que frena la prueba y dos riesgos para las personas o sus datos, cada uno con lo que haría.
 - Separé lo que está en los datos de lo que supuse, y mi pregunta para la comisión apunta a una de esas suposiciones.
-- Otra persona señaló una frase de la hoja y pude mostrar de qué dato sale o decir que la supuse.
+- Otra persona señaló una frase de la hoja, o elegí tres al azar, y pude mostrar de qué dato sale o decir que la supuse.
 
 **Qué haría aceptable a otra respuesta.** Empezar con una seña ataca los 9 casos, incluso los 4 sin nadie anotado. Sirve si reconoce el temor del presidente, la prueba en una parte de los turnos y mide si bajan las reservas. Empezar por las 23 sirve si primero averigua si alguien quiere jugar a esa hora. Un asistente que conteste mensajes necesita explicar qué hace mejor que el texto fijo y qué pasa cuando entiende mal.
 
