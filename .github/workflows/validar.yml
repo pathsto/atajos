@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: pathsto/app
-          ref: a19d44c22afc0ba5a5301e432aeedab7cfd725ee
+          ref: 3658669eed4dff44ad0601e9c08788a38c0b113b
           path: app
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -28,3 +28,6 @@ jobs:
       - run: npm ci --workspaces=false --omit=dev --ignore-scripts --no-audit --no-fund
         working-directory: app
       - run: node tools/validar.mjs app
+      - run: node --test tools/validar.test.mjs
+        env:
+          APP: app
