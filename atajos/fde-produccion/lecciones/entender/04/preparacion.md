@@ -10,4 +10,6 @@ La frase del problema quedó así:
 
 Tenela a mano. En la última parte de la práctica la vas a reescribir con los datos de una semana entera.
 
-Si querés ver cómo se llega a esa frase, leé [la lectura](../02/lectura.md). Su práctica no hace falta para seguir.
+Otro día miraste el cierre del depósito, cuando cada repartidor rinde los envases que salieron y volvieron. Llevó 60 minutos. Tres rendiciones coincidieron y llevaron 6 minutos cada una; dos no coincidieron y llevaron 21 cada una. Guardá estos números para la práctica de «Acordar el scope».
+
+Si querés ver cómo se llega a la frase del problema, leé [la lectura](../02/lectura.md). Con este resumen, su práctica no hace falta para seguir.

@@ -1,5 +1,5 @@
 ---
-original: 97c577f526de
+original: db85c781bed3
 ---
 # Forward Deployed Engineer: from request to production
 
@@ -15,7 +15,7 @@ Published. No one has reviewed it yet; if you find a mistake, let us know.
 
 Both use the same lessons. The hours are estimates: we haven’t timed them with readers yet.
 
-**Fast, about 17 hours.** For people who already program and want to work through a case from start to finish. It has eleven lessons: 3, 4 and 5 from the first stage; 1, 2, 4 and 6 from the second; 1 and 2 from the third; 4 from the fourth, and the final project in code at the end. You need to know how to program in Python and to have used SQL.
+**Fast, about 17 hours.** For people who already program and want to work through a case from start to finish. It has eleven lessons: 3, 4 and 5 from the first stage; 1, 2, 4 and 6 from the second; 1 and 2 from the third; 4 from the fourth, and the final project in code at the end. You need to know how to program in Python and to have used SQL. In the lessons, FDE is short for Forward Deployed Engineer, and Palantir is the software company the job is associated with. The first reading mentions a morning at the delivery business’s office: you’ll get a summary of it before the next lesson.
 
 **Full, about 25 hours with one final project.** For people who also want to practice loading data without duplicates, the security review and more conversations with customers, or who would rather finish with the project that has no code. The optional parts add about 10 more.
 

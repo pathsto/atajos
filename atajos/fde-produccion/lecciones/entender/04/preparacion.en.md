@@ -1,5 +1,5 @@
 ---
-original: 87426c000bf4
+original: 15a293a39fb7
 ---
 This route skips “A morning at the office.” To carry on, imagine you spent that morning next to the person who answers messages at a fictional soda and water delivery business. The owner is asking for a WhatsApp bot. This is what you came away with:
 
@@ -13,4 +13,6 @@ The problem sentence ended up like this:
 
 Keep it handy. In the last part of the practice you’ll rewrite it with the data from a whole week.
 
-If you want to see how you get to that sentence, read [the reading](../02/lectura.en.md). You don’t need its practice to carry on.
+On another day you watched the depot close, when each driver checks in the containers that went out and came back. It took 60 minutes. Three checks matched and took 6 minutes each; two didn’t match and took 21 each. Keep these numbers for the practice in “Agreeing on the scope.”
+
+If you want to see how you get to the problem sentence, read [the reading](../02/lectura.en.md). With this summary, you don’t need its practice to carry on.

@@ -12,7 +12,7 @@ Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos
 
 Las dos usan las mismas lecciones. Las horas son estimaciones: todavía no las medimos con lectores.
 
-**Rápida, unas 17 horas.** Para quien ya programa y quiere hacer un caso de punta a punta. Son once lecciones: 3, 4 y 5 de la primera etapa; 1, 2, 4 y 6 de la segunda; 1 y 2 de la tercera; 4 de la cuarta, y al final el cierre con código. Pide saber programar en Python y haber usado SQL.
+**Rápida, unas 17 horas.** Para quien ya programa y quiere hacer un caso de punta a punta. Son once lecciones: 3, 4 y 5 de la primera etapa; 1, 2, 4 y 6 de la segunda; 1 y 2 de la tercera; 4 de la cuarta, y al final el cierre con código. Pide saber programar en Python y haber usado SQL. En las lecciones, FDE es la sigla de Forward Deployed Engineer, y Palantir, la empresa de software con la que se asocia el puesto. La primera lectura menciona una mañana en la oficina de la sodería: la vas a tener resumida antes de la lección siguiente.
 
 **Completa, unas 25 horas con un cierre.** Para quien quiere practicar también la carga sin duplicados, la revisión de seguridad y más conversaciones con clientes, o prefiere terminar con el cierre sin código. Lo optativo suma unas 10 más.
 
