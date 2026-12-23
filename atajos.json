@@ -1,6 +1,6 @@
 {
   "atajos": [
     { "id": "fallar-bien", "carpeta": "fallar-bien", "estado": "publicado", "titulo": "Fallar bien" },
-    { "id": "fde-produccion", "carpeta": "fde-produccion", "estado": "publicado", "titulo": "FDE: del pedido a producción" }
+    { "id": "fde-produccion", "carpeta": "fde-produccion", "estado": "publicado", "titulo": "Forward Deployed Engineer: del pedido a producción" }
   ]
 }

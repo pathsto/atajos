@@ -1,7 +1,7 @@
 {
-  "original": "f616f3e42f44",
+  "original": "b7a1fb334fe8",
   "atajos": {
     "fallar-bien": { "titulo": "Failing well" },
-    "fde-produccion": { "titulo": "FDE: from request to production" }
+    "fde-produccion": { "titulo": "Forward Deployed Engineer: from request to production" }
   }
 }
