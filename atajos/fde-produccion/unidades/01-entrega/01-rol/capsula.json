@@ -38,15 +38,15 @@
     {
       "id": "rol",
       "tipo": "opcion",
-      "enunciado": "Un aviso se titula «Solutions Engineer». La persona programa en los sistemas del cliente y responde por su funcionamiento después de la entrega. ¿Qué trabajo describe?",
+      "enunciado": "Irene trabaja para la empresa que vende un sistema de pedidos. En una imprenta escribió el código que lo une con las máquinas y, si el lunes se traba, la llaman a ella. ¿Qué trabajo hace?",
       "opciones": [
-        "Sales engineer, porque el título habla de soluciones",
+        "Sales engineer, porque trata con quien ya compró",
         "Ingeniero de producto, porque escribe código propio",
         "FDE, por el código y la responsabilidad que asume",
         "Solutions architect, porque trabaja con un cliente"
       ],
       "correcta": 2,
-      "explicacion": "Es el trabajo de un FDE con otro título. Programa del lado del cliente y sigue a cargo cuando el sistema ya se usa. Trabajar con un cliente o programar, por separado, aparece en varios puestos."
+      "explicacion": "Es el trabajo de un FDE, diga lo que diga su contrato. Programa del lado del cliente y sigue a cargo cuando el sistema ya se usa. Trabajar con un cliente o programar, por separado, aparece en varios puestos."
     }
   ]
 }

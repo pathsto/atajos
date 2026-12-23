@@ -1,5 +1,5 @@
 {
-  "original": "6c4bc7018d23",
+  "original": "de881aa02f30",
   "titulo": "What a Forward Deployed Engineer does",
   "fuentes": {
     "pragmatic": {
@@ -26,14 +26,14 @@
   },
   "preguntas": {
     "rol": {
-      "enunciado": "A posting is titled “Solutions Engineer.” The person writes code in the customer’s systems and answers for how it runs after delivery. Which job does it describe?",
+      "enunciado": "Irene works for the company that sells an ordering system. At a print shop she wrote the code that links it to the machines, and if it jams on Monday, she’s the one they call. Which job is she doing?",
       "opciones": [
-        "Sales engineer, because the title mentions solutions",
-        "Product engineer, because they write their own code",
-        "FDE, because of the code and what they answer for",
-        "Solutions architect, because they work with a customer"
+        "Sales engineer, because she deals with the buyer",
+        "Product engineer, because she writes her own code",
+        "FDE, because of the code and what she answers for",
+        "Solutions architect, because she works with a customer"
       ],
-      "explicacion": "It’s an FDE’s job under another title. They program on the customer’s side and are still in charge once the system is in use. Working with a customer or writing code, taken separately, shows up in several roles."
+      "explicacion": "It’s an FDE’s job, whatever her contract says. She programs on the customer’s side and is still in charge once the system is in use. Working with a customer or writing code, taken separately, shows up in several roles."
     }
   }
 }

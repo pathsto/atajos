@@ -1,5 +1,5 @@
 ---
-original: 4817da958856
+original: 005ab5790618
 ---
 # Wednesday evening, before they ask
 
@@ -12,7 +12,7 @@ Before writing, do the math for each way out.
 
 ## The message
 
-> **I need you to choose by noon tomorrow.** The full version won’t be ready on Friday the 11th. Until it is, the office keeps checking the app by hand.
+> **I need you to choose by 8 tonight.** The full version won’t be ready on Friday the 11th. Until it is, the office keeps checking the app by hand.
 >
 > **If we wait,** you get nothing new on Friday and the full version is ready on Tuesday the 15th.
 >

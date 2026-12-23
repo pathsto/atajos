@@ -9,7 +9,7 @@ Antes de escribir, hacé las cuentas de cada salida.
 
 ## El mensaje
 
-> **Necesito que elijas mañana antes de las 12.** El viernes 11 no va a estar la versión completa. Hasta que esté, la oficina sigue consultando la app a mano.
+> **Necesito que elijas hoy antes de las 20.** El viernes 11 no va a estar la versión completa. Hasta que esté, la oficina sigue consultando la app a mano.
 >
 > **Si esperamos,** el viernes no tenés nada nuevo y la completa queda el martes 15.
 >

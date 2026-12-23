@@ -1,5 +1,5 @@
 {
-  "original": "087cb1201a58",
+  "original": "0f8214dae2e1",
   "titulo": "Final exercise · The empty courts",
   "fuentes": {
     "discovery": {
@@ -17,7 +17,7 @@
   },
   "preguntas": {
     "encargo": {
-      "enunciado": "You have an hour and a vague request from an organization you don’t know. What should your page have when you finish? Name at least four parts.",
+      "enunciado": "You’ve finished the page for the club’s committee. What does it need so they can discuss it? Name at least four parts.",
       "explicacion": "If your list starts with the tool, take a step back. The page is useful when someone else can question your assumptions and check your proposal.",
       "respuesta_modelo": "The problem with a number, the calculation that shows the biggest part, a first version with what’s left out, a way to know whether it worked and what would stop it, the risks to people, and the first question for the customer."
     }
