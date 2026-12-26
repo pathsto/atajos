@@ -1,7 +1,7 @@
 ---
-original: 52ef06a63dce
+original: ba40a77d6b6f
 ---
-# Connecting the assistant with MCP
+# The same query from three programs
 
 - **What you need:** Python 3.11 or newer, the project downloaded and to have used `SELECT` in SQL. If you can’t run it, the outputs are saved.
 - **What you’ll have done:** one of the delivery business’s queries available to other programs, which gives no answers about other people’s orders.

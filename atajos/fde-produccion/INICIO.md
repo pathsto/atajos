@@ -2,11 +2,33 @@
 
 Al terminar vas a poder tomar un pedido tan vago como «queremos una IA» y convertirlo en algo que otra persona usa sin vos: encontrar el problema, medirlo, acordar qué entra, construirlo y entregarlo. Lo practicás construyendo en Python un asistente para una sodería ficticia, que revisa cada reclamo, propone una respuesta y no envía nada hasta que una persona lo aprueba.
 
-Es el trabajo de un Forward Deployed Engineer; la primera lección explica qué es. Sirve también si tu puesto tiene otro nombre. No prepara para una entrevista ni promete un trabajo.
+Es el trabajo de un **Forward Deployed Engineer**: escribe software que un cliente usa en su trabajo real, dentro de los sistemas y permisos de ese cliente, y responde por el resultado. En [Qué es un Forward Deployed Engineer](./lecciones/entender/01/lectura.md) está de dónde salió el puesto y qué se discute. El curso sirve también si tu puesto tiene otro nombre. No prepara para una entrevista ni promete un trabajo.
 
-Un curso corto de unas 28 horas con un cierre: lecturas, código y reuniones simuladas. Lo optativo suma unas 11 más.
+Un curso corto con lecturas, código y reuniones simuladas. Tiene un recorrido rápido de unas 17 horas y uno completo de unas 28 con un cierre. Lo optativo suma unas 11 más.
 
 Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
+
+## Elegí un recorrido
+
+Los dos usan las mismas lecciones. Las horas son estimaciones: todavía no las medimos con lectores.
+
+**Recorrido rápido, unas 17 horas.** Para quien ya programa y quiere hacer un caso de punta a punta. Son once lecciones: 3, 4 y 6 de la primera etapa; 1, 2, 4 y 6 de la segunda; 1 y 2 de la tercera; 4 de la cuarta, y al final el cierre con código. Pide saber programar en Python y haber usado SQL. En las lecciones, FDE es la sigla de Forward Deployed Engineer, y Palantir, la empresa de software con la que se asocia el puesto. La primera lectura menciona una mañana en la oficina de la sodería: la vas a tener resumida antes de la lección siguiente.
+
+**Recorrido completo, unas 28 horas con un cierre.** Para quien quiere practicar también la carga sin duplicados, la revisión de seguridad y más conversaciones con clientes, o prefiere terminar con el cierre sin código. Son 31 lecciones: veinte obligatorias, dos cierres para elegir uno y nueve optativas, que suman unas 11 horas más.
+
+En el recorrido rápido se saltea esto:
+
+- La historia del puesto y la mañana en la oficina. Antes de la lección 4 de la primera etapa tenés un resumen de esa mañana.
+- «Elegir qué conviene construir»: cuál de varios pedidos va primero.
+- «Correr dos veces sin duplicar». Antes de «Un borrador espera una firma» copiás ese código ya hecho.
+- La práctica de permisos y revisión de seguridad.
+- «Probarlo al lado del trabajo real»: comparar el asistente con lo que hizo la oficina, antes de que alguien lo use.
+- De la cuarta etapa, todo menos una primera reunión: negociar una versión, avisar un atraso, lograr que el equipo lo use y el cierre con un cliente quedan afuera.
+- Todas las optativas.
+
+«Construir sobre sistemas que no son tuyos» se lee en tres veces, y uno de sus cortes dice que ya podés hacer las lecciones 3 y 4. En el recorrido rápido, leé hasta el primer corte y hacé la 2; leé hasta el segundo y hacé la 4; después terminá la lectura y pasá a la 6.
+
+Si al terminar el recorrido rápido querés seguir, empezá por [Correr dos veces sin duplicar](./lecciones/construir/03/lectura.md): vas a escribir vos la parte que copiaste.
 
 ## Antes de empezar
 
@@ -29,7 +51,7 @@ Los clientes, los datos y las conversaciones son ficticios. El modelo de lenguaj
 
 ## Cuánto lleva
 
-Unas 28 horas con un cierre. Lo optativo suma unas 11 más, y podés saltearlo. Puede llevar más si programás hace poco. Son varias semanas si le dedicás unas horas por semana. Todo esto es una estimación: todavía no lo medimos con lectores.
+El recorrido rápido, unas 17 horas. El completo, unas 28 con un cierre; lo optativo suma unas 11 más, y podés saltearlo. Puede llevar más si programás hace poco. Son varias semanas si le dedicás unas horas por semana. Todo esto es una estimación: todavía no lo medimos con lectores.
 
 Hacé cada práctica antes de abrir la solución y después contestá las preguntas de memoria.
 
@@ -57,7 +79,7 @@ El asistente de la sodería, con código. La 1 se lee en tres veces, siguiendo s
 6. [Comparar dos versiones y frenar](./lecciones/construir/06/lectura.md) · [Práctica](./lecciones/construir/06/practica.md) · 105 min
 7. [Conectar el asistente con MCP](./lecciones/construir/07/lectura.md) · [Práctica](./lecciones/construir/07/practica.md) · 75 min · **optativa**
 
-**Meta intermedia, a unas 12 horas.** Si parás acá, ya tenés un problema con su número, un scope y un asistente que no manda nada sin aprobación.
+**Meta intermedia, a unas 12 horas en el recorrido completo.** Si parás acá, ya tenés un problema con su número, un scope y un asistente que no manda nada sin aprobación.
 
 ## 3. Entregarlo y operarlo
 

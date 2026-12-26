@@ -1,15 +1,37 @@
 ---
-original: 626e6c4f1844
+original: 6f51798d67bf
 ---
 # Forward Deployed Engineer: from request to production
 
 By the end you’ll be able to take a request as vague as “we want an AI” and turn it into something another person uses without you: find the problem, measure it, agree on what goes in, build it and hand it over. You’ll practice by building an assistant in Python for a fictional soda and water delivery business. It checks each complaint, suggests a reply and sends nothing until a person approves it.
 
-That’s the job of a Forward Deployed Engineer; the first lesson explains what that is. It’s useful even if your role has another name. It doesn’t prepare you for an interview or promise you a job.
+That’s the job of a **Forward Deployed Engineer**: someone who writes software a customer uses in their real work, inside that customer’s systems and permissions, and answers for the result. [What a Forward Deployed Engineer is](./lecciones/entender/01/lectura.en.md) covers where the job came from and what people disagree about. The course is useful even if your role has another name. It doesn’t prepare you for an interview or promise you a job.
 
-A short course of about 28 hours with one final project: readings, code and simulated meetings. The optional parts add about 11 more.
+A short course with readings, code and simulated meetings. It has a quick path of about 17 hours and a full path of about 28 with one final project. The optional parts add about 11 more.
 
 Published. No one has reviewed it yet; if you find a mistake, let us know.
+
+## Choose a path
+
+Both use the same lessons. The hours are estimates: we haven’t timed them with readers yet.
+
+**Quick path, about 17 hours.** For people who already program and want to work through a case from start to finish. It has eleven lessons: 3, 4 and 6 from the first stage; 1, 2, 4 and 6 from the second; 1 and 2 from the third; 4 from the fourth, and the final project in code at the end. You need to know how to program in Python and to have used SQL. In the lessons, FDE is short for Forward Deployed Engineer, and Palantir is the software company the job is associated with. The first reading mentions a morning at the delivery business’s office: you’ll get a summary of it before the next lesson.
+
+**Full path, about 28 hours with one final project.** For people who also want to practice loading data without duplicates, the security review and more conversations with customers, or who would rather finish with the project that has no code. It has 31 lessons: twenty required ones, two final projects to choose one from, and nine optional ones, which add about 11 hours more.
+
+The quick path skips this:
+
+- The history of the job and the morning at the office. Before lesson 4 of the first stage you get a summary of that morning.
+- “Choosing what’s worth building”: which of several requests goes first.
+- “Run it twice without duplicates.” Before “A draft waits for a sign-off” you copy that code ready-made.
+- The practice on permissions and security review.
+- “Testing it alongside the real work”: comparing the assistant with what the office did, before anyone uses it.
+- Everything in the fourth stage except a first meeting: negotiating a version, announcing a delay, getting the team to use it and the final project with a customer are left out.
+- All the optional lessons.
+
+“Building on systems that aren’t yours” is read in three goes, and one of its stopping points says you can now do lessons 3 and 4. On the quick path, read up to the first stopping point and do 2; read up to the second and do 4; then finish the reading and move on to 6.
+
+If you want to carry on after the quick path, start with [Run it twice without duplicates](./lecciones/construir/03/lectura.en.md): you’ll write the part you copied.
 
 ## Before you start
 
@@ -32,7 +54,7 @@ The customers, the data and the conversations are fictional. So is the project�
 
 ## How long it takes
 
-About 28 hours with one final project. The optional parts add about 11 more, and you can skip them. It may take longer if you’re new to programming. That’s several weeks if you give it a few hours a week. All of this is an estimate: we haven’t timed it with readers yet.
+The quick path, about 17 hours. The full path, about 28 with one final project; the optional parts add about 11 more, and you can skip them. It may take longer if you’re new to programming. That’s several weeks if you give it a few hours a week. All of this is an estimate: we haven’t timed it with readers yet.
 
 Do each practice before opening the solution, then answer the questions from memory.
 
@@ -60,7 +82,7 @@ The delivery business’s assistant, in code. Read 1 in three goes, following it
 6. [Compare two versions and stop one](./lecciones/construir/06/lectura.en.md) · [Practice](./lecciones/construir/06/practica.en.md) · 105 min
 7. [Connecting the assistant with MCP](./lecciones/construir/07/lectura.en.md) · [Practice](./lecciones/construir/07/practica.en.md) · 75 min · **optional**
 
-**Halfway goal, about 12 hours in.** If you stop here, you already have a problem with its number, a scope and an assistant that sends nothing without approval.
+**Halfway goal, about 12 hours into the full path.** If you stop here, you already have a problem with its number, a scope and an assistant that sends nothing without approval.
 
 ## 3. Handing it over and running it
 

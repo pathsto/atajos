@@ -1,4 +1,4 @@
-# Conectar el asistente con MCP
+# La misma consulta desde tres programas
 
 - **Qué necesitás:** Python 3.11 o más nuevo, el proyecto bajado y haber usado `SELECT` en SQL. Si no lo podés correr, las salidas están guardadas.
 - **Qué queda hecho:** una consulta de la sodería disponible para otros programas, que no contesta sobre pedidos ajenos.

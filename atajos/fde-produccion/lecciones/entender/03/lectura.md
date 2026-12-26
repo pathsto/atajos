@@ -1,4 +1,4 @@
-# Del pedido al problema
+# Renata todavía no construye nada
 
 Esta lectura trata de lo que pasa antes de construir: entender qué necesita el cliente, medirlo, decidir qué entra y descubrir en qué te podés estar equivocando. Al terminar vas a poder explicar por qué cada una de esas cosas ahorra trabajo y en qué casos no alcanza.
 

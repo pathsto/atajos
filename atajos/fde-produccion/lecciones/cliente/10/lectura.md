@@ -1,4 +1,4 @@
-# Que el equipo lo use cuando te vas
+# Un mes después, medio equipo trabaja como antes
 
 - **Qué necesitás:** papel, una calculadora y haber leído «Trabajar en lo de otro».
 - **Qué queda hecho:** tres causas separadas detrás de un número de uso bajo, un plan de una semana y una hoja con quién se queda a cargo.

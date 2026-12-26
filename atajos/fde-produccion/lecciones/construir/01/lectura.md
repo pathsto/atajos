@@ -1,4 +1,4 @@
-# Construir sobre sistemas que no son tuyos
+# Unir, repetir y usar un modelo
 
 Esta lectura trata de tres decisiones técnicas que aparecen en casi cualquier trabajo con un cliente: cómo unir datos que nadie pensó para unir, cómo repetir un proceso sin hacer daño y cuándo un modelo de lenguaje aporta algo. Al terminar vas a poder decir qué prueba haría falta antes de confiar en cada una.
 

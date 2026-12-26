@@ -1,7 +1,7 @@
 ---
-original: f34cd568e894
+original: 5aa8baa03d05
 ---
-# From the request to the problem
+# Renata isn’t building anything yet
 
 This reading is about what happens before building: understanding what the customer needs, measuring it, deciding what’s in and finding out where you might be wrong. By the end you’ll be able to explain why each of those saves work, and when it isn’t enough.
 

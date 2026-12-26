@@ -1,7 +1,7 @@
 ---
-original: ada6dd9da2b6
+original: 28bf61276a42
 ---
-# The request changes halfway
+# A campsite and its emails
 
 This is one of the course’s two final projects. Do one to finish; the other, [“Second case, no guide”](../../operar/06/lectura.en.md), can wait for later.
 

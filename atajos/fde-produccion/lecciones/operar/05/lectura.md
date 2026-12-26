@@ -1,4 +1,4 @@
-# Que otra persona lo pueda correr y discutir
+# «Corré la oficina»
 
 Le pasás la carpeta a alguien y le escribís: «Corré la oficina». Esa persona copia lo que ve en la carpeta y le aparece esto:
 

@@ -1,4 +1,4 @@
-# Que funcione cuando no estás
+# Qué le falta a un sistema terminado
 
 Esta lectura trata de lo que hace falta para que un sistema se use de verdad y siga andando después: qué puede tocar, qué datos ve, cómo se larga de a poco, cómo se sabe que falló y quién se queda con él. Al terminar vas a poder mirar un sistema listo para entregar y señalar qué le falta.
 

@@ -1,4 +1,4 @@
-# El pedido cambia a mitad de camino
+# Un camping y sus correos
 
 Este es uno de los dos cierres del curso. Hacé uno para terminar; el otro, [«Segundo caso, sin guía»](../../operar/06/lectura.md), queda para después.
 
